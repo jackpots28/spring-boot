@@ -1,7 +1,39 @@
 = Spring Boot 1.1 Release Notes
 
-== Upgrading from Spring Boot 1.0
+== New and Noteworthy
 
-=== HealthIndicators
-The `SimpleHealthIndicator` has been renamed to `SimpleDataSourceHealthIndicator`
+=== Version Updates
+Several third-party dependencies have been upgraded to align versions with those defined in the upcoming http://spring.io/platform[Spring IO Platform] release. It is not also possible to use a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
+
+=== Additional Templating Support
+There is now support for Freemarker templates alongside the existing Thymeleaf and JSP support.
+
+=== Metrics and Health Endpoints
+The `/metrics` actuator endpoint now include more information, including heap details, class load count, thread information and garbage collection statistics.
+
+The `HealthIndicator` interface has been improved so that you can register multiple beans. We;ve also added out of the box support for Redis and Mongo indicators (alongside the existing JDBC indicator).
+
+=== Maven Plugin
+The Spring Boot Maven plugin now supports `excludes` which can be used to filter the libraries that bundled as part of your ``fat'' jar. Plugin documentation is now also published as a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/[maven site].
+
+=== Custom Banner
+You can now add a custom banner by adding a `banner.txt` file to your classpath or by setting a `banner.location` property.
+
+=== Liquibase database migrations
+Auto-configuration is now provided for `Liquibase` database migrations. The existing `Flyway` support also remains.
+
+=== Mongo
+Mongo auto-configuration has been improved so that you can now inject `Mongo`, `MongoDbFactory` or `MongoTemplate` beans. GridFS support has also been added via an auto-configured `GridFsTemplate` bean.
+
+=== GemFire
+Auto-configuration support is now available for GemFire, along with a new `spring-boot-starter-data-gemfire` starter POM.
+
+=== Web Improvements
+Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default. 
+
+=== HikariDataSource
+Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikari Connection Pool] library. Simply ensure that the `HikariCP` library is on your classpath and the the Tomcat DBCP is not.
+
+=== ConditionalOnProperty Annotation
+A new `@ConditionalOnProperty` annotation has been added to support conditionally enabling beans based on the presence of an `Environment` property.
 
