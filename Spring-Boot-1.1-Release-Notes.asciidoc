@@ -37,3 +37,21 @@ Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikar
 === ConditionalOnProperty Annotation
 A new `@ConditionalOnProperty` annotation has been added to support conditionally enabling beans based on the presence of an `Environment` property.
 
+== Upgrading from Spring Boot 1.0
+
+=== Test dependences
+The `spring-boot-starter-test` POM is no longer automatically included in the `spring-boot-starter-parent`. Adding default test dependencies to the parent POM seemed like a good idea, unfortunately they couldn't easily be changed or removed.
+
+When upgrading from 1.0 be sure to add a dependency to `spring-boot-starter-test`.
+
+=== Redis Driver
+Spring Boot 1.0 used the Lettuce Redis driver. Spring Boot 1.1 instead uses the Jedis driver. This change should be transparent for most users.
+
+=== HealthIndicators
+The `SimpleHealthIndicator` class has been renamed to `SimpleDataSourceHealthIndicator`.
+
+=== JmsTemplate
+The `JmsTemplate` class now defaults `pubSubDomain` to `true` rather than `false`.
+
+=== ErrorController
+The `ErrorController` interface and related classes have been moved from `spring-boot-actuator` to `spring-boot-autoconfigure`. This change should be transparent for most users, however, some package renames have occurred.
