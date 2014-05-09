@@ -22,7 +22,7 @@ The `ErrorController` interface and related classes have been moved from `spring
 == New and Noteworthy
 
 === Version Updates
-Several third-party dependencies have been upgraded to align versions with those defined in the upcoming http://spring.io/platform[Spring IO Platform] release. It is not also possible to use a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
+Several third-party dependencies have been upgraded to align versions with those defined in the upcoming http://spring.io/platform[Spring IO Platform] release. It is now also possible to use a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
 
 === Additional Templating Support
 There is now support for Freemarker templates alongside the existing Thymeleaf and JSP support.
@@ -30,7 +30,7 @@ There is now support for Freemarker templates alongside the existing Thymeleaf a
 === Metrics and Health Endpoints
 The `/metrics` actuator endpoint now include more information, including heap details, class load count, thread information and garbage collection statistics.
 
-The `HealthIndicator` interface has been improved so that you can register multiple beans. We;ve also added out of the box support for Redis and Mongo indicators (alongside the existing JDBC indicator).
+The `HealthIndicator` interface has been improved so that you can register multiple beans. We've also added out of the box support for Redis and Mongo indicators (alongside the existing JDBC indicator).
 
 === Maven Plugin
 The Spring Boot Maven plugin now supports `excludes` which can be used to filter the libraries that bundled as part of your ``fat'' jar. Plugin documentation is now also published as a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/[maven site].
@@ -51,7 +51,7 @@ Auto-configuration support is now available for GemFire, along with a new `sprin
 Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default. 
 
 === HikariDataSource
-Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikari Connection Pool] library. Simply ensure that the `HikariCP` library is on your classpath and the the Tomcat DBCP is not.
+Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikari Connection Pool] library. Simply ensure that the `HikariCP` library is on your classpath and that the Tomcat DBCP is not.
 
 === ConditionalOnProperty Annotation
 A new `@ConditionalOnProperty` annotation has been added to support conditionally enabling beans based on the presence of an `Environment` property.
