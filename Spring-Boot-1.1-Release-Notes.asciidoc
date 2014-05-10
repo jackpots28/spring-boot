@@ -30,7 +30,7 @@ There is now support for Freemarker templates alongside the existing Thymeleaf a
 === Metrics and Health Endpoints
 The `/metrics` actuator endpoint now include more information, including heap details, class load count, thread information and garbage collection statistics.
 
-The `HealthIndicator` interface has been improved so that you can register multiple beans. We've also added out of the box support for Redis and Mongo indicators (alongside the existing JDBC indicator).
+The `HealthIndicator` interface has been improved so that you can register multiple beans. We've also added out of the box support for Redis, Mongo and RabbitMQ indicators (alongside the existing JDBC indicator).
 
 === Maven Plugin
 The Spring Boot Maven plugin now supports `excludes` which can be used to filter the libraries that bundled as part of your ``fat'' jar. Plugin documentation is now also published as a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/[maven site].
