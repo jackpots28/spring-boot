@@ -14,7 +14,7 @@ Spring Boot 1.0 used the Lettuce Redis driver. Spring Boot 1.1 instead uses the 
 The `SimpleHealthIndicator` class has been renamed to `SimpleDataSourceHealthIndicator`.
 
 === JmsTemplate
-The `JmsTemplate` class now defaults `pubSubDomain` to `true` rather than `false`.
+The `JmsTemplate` class now defaults `pubSubDomain` to `false` rather than `true`.
 
 === ErrorController
 The `ErrorController` interface and related classes have been moved from `spring-boot-actuator` to `spring-boot-autoconfigure`. This change should be transparent for most users, however, some package renames have occurred.
