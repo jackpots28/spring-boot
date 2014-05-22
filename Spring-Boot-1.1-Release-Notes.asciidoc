@@ -25,7 +25,7 @@ The `ErrorController` interface and related classes have been moved from `spring
 Several third-party dependencies have been upgraded to align versions with those defined in the upcoming http://spring.io/platform[Spring IO Platform] release. It is now also possible to use a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
 
 === Additional Templating Support
-There is now support for Freemarker templates alongside the existing Thymeleaf and JSP support.
+There is now support for Freemarker, Groovy and Velocity templates alongside the existing Thymeleaf and JSP support.
 
 === Metrics and Health Endpoints
 The `/metrics` actuator endpoint now include more information, including heap details, class load count, thread information and garbage collection statistics.
