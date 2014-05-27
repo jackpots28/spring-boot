@@ -11,7 +11,7 @@ When upgrading from 1.0 be sure to add a dependency to `spring-boot-starter-test
 Spring Boot 1.0 used the Lettuce Redis driver. Spring Boot 1.1 instead uses the Jedis driver. This change should be transparent for most users.
 
 === HealthIndicators
-The `SimpleHealthIndicator` class has been renamed to `SimpleDataSourceHealthIndicator`.
+The `HealthIndicator` interface has changed to support a richer set of status codes, so it now always returns a `Status`. The default implementation also aggregates any other `HealthIndicators` it finds in the application context, and the `HealthEndpoint` returns an `HttpStatus` that matches the `Status` (e.g. 503 for unavailable). The `SimpleHealthIndicator` class has been renamed to `SimpleDataSourceHealthIndicator`.
 
 === JmsTemplate
 The `JmsTemplate` class now defaults `pubSubDomain` to `false` rather than `true`.
@@ -38,8 +38,11 @@ The Spring Boot Maven plugin now supports `excludes` which can be used to filter
 === Custom Banner
 You can now add a custom banner by adding a `banner.txt` file to your classpath or by setting a `banner.location` property.
 
+=== Flyway database migrations
+Auto-configuration is now provided for `Flyway` database migrations. 
+
 === Liquibase database migrations
-Auto-configuration is now provided for `Liquibase` database migrations. The existing `Flyway` support also remains.
+Auto-configuration is now provided for `Liquibase` database migrations. 
 
 === Mongo
 Mongo auto-configuration has been improved so that you can now inject `Mongo`, `MongoDbFactory` or `MongoTemplate` beans. GridFS support has also been added via an auto-configured `GridFsTemplate` bean.
