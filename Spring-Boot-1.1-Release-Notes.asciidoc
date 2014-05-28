@@ -57,8 +57,11 @@ Auto-configuration support is now available for GemFire, along with a new `sprin
 === Web Improvements
 Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default. 
 
-=== Spring Social Support
-Auto-configuration is now available for Facebook, Twitter and LinkedIn connectors.
+=== Spring Social
+Auto-configuration is now available for Facebook, Twitter and LinkedIn connectors from Spring Social.
+
+=== Spring Mobile
+Spring Mobile auto-configuration has been updated to include support for `SitePreferenceHandler`.
 
 === HikariDataSource
 Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikari Connection Pool] library. Simply ensure that the `HikariCP` library is on your classpath and that the Tomcat DBCP is not.
