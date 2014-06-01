@@ -18,7 +18,7 @@ The `/health` MVC endpoint can now be configured to return different HTTP status
 The `SimpleHealthIndicator` class has been renamed to `DataSourceHealthIndicator`. Additionally we've added basic health check support for Mongo, Redis, Rabbit and Apache Solr. When using Spring Boot Actuator those health checks will automatically be added when a data store or messaging system is auto detected. Certainly the creation of health checks can be disabled.
 
 === JmsTemplate
-The `JmsTemplate` class now defaults `pubSubDomain` to `false` rather than `true`.
+The `JmsTemplate` class now defaults `pubSubDomain` to `false` rather than `true`. The `JmsTemplateAutoConfiguration` class has been renamed to `JmsAutoConfiguration`.
 
 === ErrorController
 The `ErrorController` interface and related classes have been moved from `spring-boot-actuator` to `spring-boot-autoconfigure`. This change should be transparent for most users, however, some package renames have occurred.
