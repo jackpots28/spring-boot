@@ -54,6 +54,9 @@ Mongo auto-configuration has been improved so that you can now inject `Mongo`, `
 === GemFire
 Auto-configuration support is now available for GemFire, along with a new `spring-boot-starter-data-gemfire` starter POM.
 
+=== Elasticsearch
+Auto-configuration support is now available for Elasticseach, along with a new `spring-boot-starter-data-elasticsearch` starter POM.
+
 === Web Improvements
 Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default. 
 
