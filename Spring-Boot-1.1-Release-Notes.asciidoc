@@ -26,6 +26,9 @@ The `ErrorController` interface and related classes have been moved from `spring
 === Multipart Config
 The `MultiPartConfigFactory` had been renamed to `MultipartConfigFactory` (note the different case).
 
+=== Spring Data auto-configuration packages
+Spring Data auto-configuration classes have been moved to sub-packages. Most users will not use them directly, but if you reference them via an `@EnableAutoConfiguration` `exclude` attribute you may need to change your imports.
+
 
 == New and Noteworthy
 
