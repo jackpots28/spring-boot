@@ -23,6 +23,10 @@ The `JmsTemplate` class now defaults `pubSubDomain` to `false` rather than `true
 === ErrorController
 The `ErrorController` interface and related classes have been moved from `spring-boot-actuator` to `spring-boot-autoconfigure`. This change should be transparent for most users, however, some package renames have occurred.
 
+=== Multipart Config
+The `MultiPartConfigFactory` had been renamed to `MultipartConfigFactory` (note the different case).
+
+
 == New and Noteworthy
 
 === Version Updates
