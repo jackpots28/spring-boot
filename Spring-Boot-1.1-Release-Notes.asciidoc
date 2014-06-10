@@ -84,3 +84,6 @@ Two new `@Conditional` annotations have been added to Spring Boot 1.1. `@Conditi
 
 === Spring Integration
 Auto-configuration has been added for Spring Integration. If Spring Integration is on your classpath you will now automatically get `@EnableIntegration` as well as some Spring Integration JMX beans.
+
+=== Jackson
+Support for the Jackson JSON marshaling library has been improved. You will now get auto-configured beans for Jackson's `ObjectMapper` as well as `JodaModule` and `JSR310Module` support when appropriate. You can now also add your own `Module` beans and have them automatically applied.
