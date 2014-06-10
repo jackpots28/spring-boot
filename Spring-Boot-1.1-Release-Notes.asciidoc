@@ -79,14 +79,17 @@ Auto-configuration is now available for Facebook, Twitter and LinkedIn connector
 === Spring Mobile
 Spring Mobile auto-configuration has been updated to include support for `SitePreferenceHandler`.
 
+=== Spring Integration
+Auto-configuration has been added for Spring Integration. If Spring Integration is on your classpath you will now automatically get `@EnableIntegration` as well as some Spring Integration JMX beans.
+
+=== Spring-WS
+A new `spring-boot-starter-ws` is available for Spring Web Services support.
+
+=== Jackson
+Support for the Jackson JSON marshaling library has been improved. You will now get auto-configured beans for Jackson's `ObjectMapper` as well as `JodaModule` and `JSR310Module` support when appropriate. You can now also add your own `Module` beans and have them automatically applied.
+
 === HikariDataSource
 Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikari Connection Pool] library. Simply ensure that the `HikariCP` library is on your classpath and that the Tomcat DBCP is not.
 
 === New Conditional Annotations
 Two new `@Conditional` annotations have been added to Spring Boot 1.1. `@ConditionalOnProperty` supports conditionally enabling beans based on the presence of an `Environment` property and `@ConditionalOnJava` can be used to enable beans based on the JVM version.
-
-=== Spring Integration
-Auto-configuration has been added for Spring Integration. If Spring Integration is on your classpath you will now automatically get `@EnableIntegration` as well as some Spring Integration JMX beans.
-
-=== Jackson
-Support for the Jackson JSON marshaling library has been improved. You will now get auto-configured beans for Jackson's `ObjectMapper` as well as `JodaModule` and `JSR310Module` support when appropriate. You can now also add your own `Module` beans and have them automatically applied.
