@@ -46,6 +46,9 @@ The `HealthIndicator` interface has been improved so that you can register multi
 === Maven Plugin
 The Spring Boot Maven plugin now supports `excludes` which can be used to filter the libraries that bundled as part of your ``fat'' jar. Plugin documentation is now also published as a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/[maven site].
 
+=== Gradle Plugin
+The Spring Boot Gradle plugin now automatically applies exclusion rules based on the `spring-boot-dependencies` POM. See the http://docs.spring.io/spring-boot/docs/1.1.x/reference/htmlsingle/#build-tool-plugins-gradle-exclude-rules[reference documentation] for details.
+
 === Custom Banner
 You can now add a custom banner by adding a `banner.txt` file to your classpath or by setting a `banner.location` property.
 
