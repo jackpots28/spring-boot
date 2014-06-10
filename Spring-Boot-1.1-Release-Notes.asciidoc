@@ -39,7 +39,7 @@ Several third-party dependencies have been upgraded to align versions with those
 There is now support for Freemarker, Groovy and Velocity templates alongside the existing Thymeleaf and JSP support.
 
 === Metrics and Health Endpoints
-The `/metrics` actuator endpoint now include more information, including heap details, class load count, thread information and garbage collection statistics.
+The `/metrics` actuator endpoint now includes more information, including heap details, class load count, thread information and garbage collection statistics.
 
 The `HealthIndicator` interface has been improved so that you can register multiple beans. We've also added out of the box support for Redis, Mongo and RabbitMQ indicators (alongside the existing JDBC indicator).
 
