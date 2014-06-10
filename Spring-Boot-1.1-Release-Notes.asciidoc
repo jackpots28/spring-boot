@@ -79,5 +79,7 @@ Spring Mobile auto-configuration has been updated to include support for `SitePr
 === HikariDataSource
 Support has been added for the https://github.com/brettwooldridge/HikariCP[Hikari Connection Pool] library. Simply ensure that the `HikariCP` library is on your classpath and that the Tomcat DBCP is not.
 
-=== ConditionalOnProperty Annotation
-A new `@ConditionalOnProperty` annotation has been added to support conditionally enabling beans based on the presence of an `Environment` property.
+=== New Conditional Annotations
+Two new `@Conditional` annotations have been added to Spring Boot 1.1. `@ConditionalOnProperty` supports conditionally enabling beans based on the presence of an `Environment` property and `@ConditionalOnJava` can be used to enable beans based on the JVM version.
+
+
