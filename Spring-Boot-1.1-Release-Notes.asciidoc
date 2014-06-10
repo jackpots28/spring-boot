@@ -62,7 +62,7 @@ Mongo auto-configuration has been improved so that you can now inject `Mongo`, `
 Auto-configuration support is now available for GemFire, along with a new `spring-boot-starter-data-gemfire` starter POM.
 
 === HornetQ
-Auto-configuration support is now available for the HornetQ JMS broker, along with a new `spring-boot-starter-hornetq` starter POM. When `org.hornetq:hornetq-jms-server` is available in the classpath, an embedded HornetQ broker is auto-configured by default. Check [the documentation](http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-hornetq) for more details
+Auto-configuration support is now available for the HornetQ JMS broker, along with a new `spring-boot-starter-hornetq` starter POM. When `org.hornetq:hornetq-jms-server` is available in the classpath, an embedded HornetQ broker is auto-configured by default. Check http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-hornetq[the documentation] for more details
 
 === Elasticsearch
 Auto-configuration support is now available for Elasticseach, along with a new `spring-boot-starter-data-elasticsearch` starter POM.
