@@ -67,6 +67,9 @@ Auto-configuration support is now available for the HornetQ JMS broker, along wi
 === Elasticsearch
 Auto-configuration support is now available for Elasticseach, along with a new `spring-boot-starter-data-elasticsearch` starter POM.
 
+=== Apache Solr
+Auto-configuration support is now available for Apache Solr, along with a new `spring-boot-starter-data-solr` starter POM.
+
 === Web Improvements
 Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default. 
 
