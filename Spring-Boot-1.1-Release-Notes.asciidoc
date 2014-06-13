@@ -33,6 +33,11 @@ Spring Data auto-configuration classes have been moved to sub-packages. Most use
 
 Spring Boot now provides Reactor 1.1.2 by default (1.0.x provided Reactor 1.0.1). In Reactor 1.1 the `reactor-tcp` module has been renamed `reactor-net`. If you were using `reactor-tcp` you should update your dependency to use `reactor-net` instead.
 
+=== Running your app using Maven
+
+Spring Boot now forks a process to run your app (i.e. using `mvn spring-boot:run`). This concretely means that command line arguments are no longer available to the application. Check http://docs.spring.io/spring-boot/docs/current/maven-plugin/examples/run-debug.html[this example] for more details.
+
+Check the [new plugin site 
 == New and Noteworthy
 
 === Version Updates
