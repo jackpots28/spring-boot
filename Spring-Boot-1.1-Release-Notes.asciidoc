@@ -37,7 +37,6 @@ Spring Boot now provides Reactor 1.1.2 by default (1.0.x provided Reactor 1.0.1)
 
 Spring Boot now forks a process to run your app (i.e. using `mvn spring-boot:run`). This concretely means that command line arguments are no longer available to the application. Check http://docs.spring.io/spring-boot/docs/current/maven-plugin/examples/run-debug.html[this example] for more details.
 
-Check the [new plugin site 
 == New and Noteworthy
 
 === Version Updates
