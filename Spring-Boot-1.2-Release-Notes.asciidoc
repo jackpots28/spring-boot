@@ -3,19 +3,19 @@
 == Upgrading from Spring Boot 1.1
 
 === Mongo and MongoDbFactory Beans
-The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Monog` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.  
+The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Mongo` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.  
 
 === Renamed VanillaHealthIndicator class
-The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicator`. Most users will not interact with the class directly, however, if you previously imported `org.springframework.boot.actuate.health.VanillaHealthIndicator` in your code you will need to change to `org.springframework.boot.actuate.health.ApplicationHealthIndicator`.
+The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicator`. Most users will not interact with the class directly, however, if you previously imported `org.springframework.boot.actuate.health.VanillaHealthIndicator` in your code you will need to change it to `org.springframework.boot.actuate.health.ApplicationHealthIndicator`.
 
 === Hibernate
-The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa` package. The old `org.springframework.boot.orm.SpringNamingStrategy` remains but is deprecated and will be removed in a future release.
+The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa.hibernate` package. The old `org.springframework.boot.orm.jpa.SpringNamingStrategy` remains but is deprecated and will be removed in a future release.
 
 === Health JSON
 The `/health` actuator endpoint JSON has been slightly modified when only a single `HealthIndicator` is involved. You might need to update any monitoring tools if you previously queried a specific JSON path.
 
 === Spring 4.1
-Spring Boot 1.2 requires Spring Framework 4.1 and is not considered compatible with Spring Framework 4.0
+Spring Boot 1.2 requires Spring Framework 4.1 and is not tested for compatibility with Spring Framework 4.0.
 
 == New and Noteworthy
 
@@ -39,7 +39,7 @@ A new `Banner` interface has been added which can be used in combination with `S
 Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` annotation. The `@EnableJms` annotation is also auto-configured whenever you have `spring-jms.jar` on your classpath.
 
 === Spring Cloud Support
-Auto-configuration has been added for `spring-cloud` and a new `spring-boot-starter-cloud` POM has also been included with this release. Auto-configuration provides the equivalent functionality to the `@CloudScan` annotation.
+Auto-configuration has been added for `spring-cloud` and a new `spring-boot-starter-cloud` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === CLI Updates
 CLI extensions can now be installed and uninstalled using the CLI itself. The `spring install <maven coordinates>` will grab a remote jar and install it into the CLI. `spring uninstall` can be used to remove a previously installed extension.
@@ -66,6 +66,7 @@ The `repackage` task of the `spring-boot-maven-plugin` can now be disabled. This
 
 === Miscellaneous 
 The following miscellaneous updates are also include with Spring Boot 1.2:
+
 * The `RedisProperties` class now includes a `database` field.
 * The `RelaxedDataBinder` class supports `alais` properties.
 * Regex expressions can now be used with all `keystosanitize` properties.
