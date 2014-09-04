@@ -2,26 +2,28 @@
 
 == Upgrading from Spring Boot 1.1
 
-=== `Mongo` and `MongoDbFactory` Beans
+=== Mongo and MongoDbFactory Beans
 The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Monog` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.  
 
 === Renamed VanillaHealthIndicator class
 The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicator`. Most users will not interact with the class directly, however, if you previously imported `org.springframework.boot.actuate.health.VanillaHealthIndicator` in your code you will need to change to `org.springframework.boot.actuate.health.ApplicationHealthIndicator`.
 
 === Hibernate
+The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa` package. The old `org.springframework.boot.orm.SpringNamingStrategy` remains but is deprecated and will be removed in a future release.
 
-
-
-Mongo not a bean
-
-
-=== Dependencies
+=== Version Updates
+Spring Boot 1.2 builds on and requires Spring Framework 4.1. Several 3rd party dependencies have been upgraded with this release including Jackson and Joda Time.
 
 == New and Noteworthy
 
-=== Version Updates
-Spring 4.1
+=== JTA Support
+Spring Boot 1.2 now supports distributed JTA transactions across multiple XA resources using either an Atomkos or Bitronix embedded transaction manager. JTA transactions are also supported when deploying to a suitable Java EE Application Server. 
 
+When a JTA environment is detected, Spring’s `JtaTransactionManager` will be used to manage transactions. Auto-configured JMS, DataSource and JPA beans will be upgraded to support XA transactions. You can use standard Spring idioms such as `@Transactional` to participate in a distributed transaction.
+
+Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the JTA section of the reference manual.
+
+=== 
 === Other
 Composite Any Condition
 
@@ -71,8 +73,8 @@ JNDI DataSource
 
 
 * Consistent json for HealthIndicators
-* 
-* SpringNameStrategy has moved (old is deprecated)
+ 
+
 * Gson Support
 * JNDI Support
 * XA
