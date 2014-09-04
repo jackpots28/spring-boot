@@ -19,41 +19,36 @@ Spring Boot 1.2 builds on and requires Spring Framework 4.1. Several 3rd party d
 === JTA Support
 Spring Boot 1.2 now supports distributed JTA transactions across multiple XA resources using either an Atomkos or Bitronix embedded transaction manager. JTA transactions are also supported when deploying to a suitable Java EE Application Server. 
 
-When a JTA environment is detected, Spring’s `JtaTransactionManager` will be used to manage transactions. Auto-configured JMS, DataSource and JPA beans will be upgraded to support XA transactions. You can use standard Spring idioms such as `@Transactional` to participate in a distributed transaction.
+When a JTA environment is detected, Spring's `JtaTransactionManager` will be used to manage transactions. Auto-configured JMS, DataSource and JPA beans will be upgraded to support XA transactions. You can use standard Spring idioms such as `@Transactional` to participate in a distributed transaction.
 
-Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the JTA section of the reference manual.
+Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the JTA section of the reference manual for details.
 
 === JNDI Lookups
+If you are using a full Java EE Application Server you can now lookup both `DataSource` and JMS `ConnectionFactory` beans from JNDI. Use the `spring.datasource.jndi-name` and `spring.jms.jndi-name` properties in your `application.properties` or `application.yml` file.
+
+=== Banner Interface
+A new `Banner` interface has been added which can be used in combination with `SpringApplication.setBanner(...)` to provide customized banner output. The use of `src/main/resources/banner.txt` is still recommended for simple banners, however, the new interface is useful if you need to do something fancy.
 
 === JMS Support
+Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` annotation. The `@EnableJms` annotation is also auto-configured whenever you have `spring-jms.jar` on your classpath.
+
+=== Spring Cloud Support
+Auto-configuration has been added for `spring-cloud` and a new `spring-boot-starter-cloud` POM has also been included with this release. Auto-configuration provides the equivalent functionality to the `@CloudScan` annotation.
+
+=== CLI Updates
+Install/Uninstall
+@Cachable 
+
 
 
 === Other
 Composite Any Condition
-
-JTA
-Bitronix Atomikos JNDI
-
-Spring Cloud
-
-`@JmsListener` and @EnableJms applied
-
 GSON
-
 RedisProperties database
-
-CLI
-
-Install/Uninstall
-@Cachable 
-
 Maven plugin repackage task can be disabled
-
 RelaxedDataBinder alais
-
 @ConditionalOnBean support for types using String
 
-Banner interface
 
 JCache
 
@@ -71,14 +66,7 @@ Declarative SSL with Jetty and Tomcat
 
 @ConditionalOnProperty
 
-JNDI DataSource
-
-
-
-
 * Consistent json for HealthIndicators
- 
-
 * Gson Support
 * JNDI Support
 * XA
