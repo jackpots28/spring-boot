@@ -1,0 +1,19 @@
+= Spring Boot 1.2 Release Notes
+
+== Upgrading from Spring Boot 1.1
+
+=== Dependencies
+
+== New and Noteworthy
+
+=== Version Updates
+Several third-party dependencies have been upgraded to align versions with those defined in the upcoming http://spring.io/platform[Spring IO Platform] release. It is now also possible to use a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
+
+
+
+* Consistent json for HealthIndicators
+* Renamed VanillaHealthIndicator to ApplicationHealthIndicator
+* SpringNameStrategy has moved (old is deprecated)
+* Gson Support
+* JNDI Support
+* XA
