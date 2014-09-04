@@ -23,7 +23,11 @@ When a JTA environment is detected, Spring’s `JtaTransactionManager` will be u
 
 Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the JTA section of the reference manual.
 
-=== 
+=== JNDI Lookups
+
+=== JMS Support
+
+
 === Other
 Composite Any Condition
 
