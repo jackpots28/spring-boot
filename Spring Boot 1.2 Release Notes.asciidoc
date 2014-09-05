@@ -1,4 +1,4 @@
-= Spring Boot 1.2 Release Notes (M1)
+= Spring Boot 1.2 Release Notes (M1) 
 
 == Upgrading from Spring Boot 1.1
 
