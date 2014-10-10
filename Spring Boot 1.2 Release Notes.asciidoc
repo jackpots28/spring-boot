@@ -1,6 +1,15 @@
-= Spring Boot 1.2 Release Notes (M1) 
+= Spring Boot 1.2 Release Notes (M2) 
 
 == Upgrading from Spring Boot 1.1
+
+=== Jackson defaults
+The auto-configured Jackson `ObjectMapper` now has `MapperFeature.DEFAULT_VIEW_INCLUSION` and 
+`DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` disabled. If you need to revert to the previous settings you can add the following to your `application.properties`:
+
+```
+spring.jackson.mapper.default-view-inclusion=true
+spring.jackson.deserialization.fail-on-unknown-properties=true
+```
 
 === Mongo and MongoDbFactory Beans
 The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Mongo` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.  
@@ -15,7 +24,11 @@ The `SpringNamingStrategy` class has been moved to the `org.springframework.boot
 The `/health` actuator endpoint JSON has been slightly modified when only a single `HealthIndicator` is involved. You might need to update any monitoring tools if you previously queried a specific JSON path.
 
 === Spring 4.1
-Spring Boot 1.2 requires Spring Framework 4.1 and is not tested for compatibility with Spring Framework 4.0.
+Spring Boot 1.2 requires Spring Framework 4.1 and is not compatibility with Spring Framework 4.0.
+
+=== Deprecations
+* The `org.springframework.boot.actuate.system.ApplicationPidListener` class has been superseded by `ApplicationPidFileWriter`
+* The CLI `@EnableRabbitMessaging` annotation has been superseded by `@EnableRabbit` from the `spring-rabbit` project.
 
 == New and Noteworthy
 
