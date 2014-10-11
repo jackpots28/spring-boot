@@ -80,6 +80,9 @@ DataSource pool metrics are now exposed via the `/metrics` actuator endpoint. Th
 === HealthIndicator JSON
 The `/health` actuator endpoint now returns consistent JSON regardless of the number of `HealthIndicators` actually involved. This makes it much easier to query the JSON for a specific item.
 
+=== DiskSpaceHealthIndicator
+Free disk space is now reported as part or the `/health` indicator and will be used trigger a `DOWN` status if it drops below a certain threshold (by default 10Mb). The `health.diskspace.path` and `health.diskspace.threshold` properties can be used to customize the indicator.
+
 === Conditions
 The `@ConditionalOnProperty` annotation has been updated with new `havingValue` and `matchIfMissing` attributes. You can now use the condition to create much more complex property matching conditions. A new `AnyNestedCondition` class has also been added which can be used to compose other `@Conditions`. Finally, the `@ConditionalOnBean` annotation now supports types declared as a String attribute as well as a `Class`.
 
