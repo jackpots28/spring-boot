@@ -101,6 +101,9 @@ Auto-configuration support is now provided for Jersey. Refer to reference docume
 === Apache-Commons DBCP2 Support
 The Apache `commons-dbcp2` database connection pool library is now supported in addition to Tomcat, Hikari and DBCP (v1).
 
+=== Rabbit auto-configuration
+Rabbit auto-configuration has been extended to automatically create a `RabbitMessagingTemplate` bean and a `RabbitListenerContainerFactory` when applicable.
+
 === Maven Plugin 
 The `repackage` task of the `spring-boot-maven-plugin` can now be disabled. This can be useful if you want to use `spring-boot:run` but you don't need ``Fat Jars''.
 
