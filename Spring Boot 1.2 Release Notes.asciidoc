@@ -114,4 +114,4 @@ The following miscellaneous updates are also include with Spring Boot 1.2:
 * The `RelaxedDataBinder` class supports `alais` properties.
 * Regex expressions can now be used with all `keystosanitize` properties.
 * `AnsiOutput` can now be configured using `spring.output.ansi.enabled` property.
-* You can now put `favicon.ico` files in `/public`, `/static`, `/resources` folders next to other static web assets.
+* You can now put `favicon.ico` files in `/public`, `/static`, `/resources` folders (next to other static web assets).
