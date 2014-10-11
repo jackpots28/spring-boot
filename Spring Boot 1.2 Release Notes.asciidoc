@@ -95,6 +95,9 @@ The `spring-actuator` project includes a new `org.springframework.boot.actuate.s
 === Log4j2
 Log4J is now supported as an alternative logging system and `spring-boot-starter-log4j2` start POM is provided. Logback remains the default and recommended logging system.
 
+=== Jersey auto-configuration
+Auto-configuration support is now provided for Jersey. Refer to reference documentation for details.
+
 === Maven Plugin 
 The `repackage` task of the `spring-boot-maven-plugin` can now be disabled. This can be useful if you want to use `spring-boot:run` but you don't need ``Fat Jars''.
 
