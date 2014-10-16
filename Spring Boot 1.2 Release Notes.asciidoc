@@ -26,6 +26,10 @@ The `/health` actuator endpoint JSON has been slightly modified when only a sing
 === Spring 4.1
 Spring Boot 1.2 requires Spring Framework 4.1 and is not compatibility with Spring Framework 4.0.
 
+=== Hikari CP
+
+The version of `com.zaxxer:HikariCP` that's provide by Boot's dependency management now requires Java 8. If you're running on Java 6 or Java 7 you should update your dependency to use `com.zaxxer:HikariCP-java6` instead.
+
 === Deprecations
 * The `org.springframework.boot.actuate.system.ApplicationPidListener` class has been superseded by `ApplicationPidFileWriter`
 * The CLI `@EnableRabbitMessaging` annotation has been superseded by `@EnableRabbit` from the `spring-rabbit` project.
