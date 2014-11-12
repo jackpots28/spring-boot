@@ -142,6 +142,9 @@ Rabbit auto-configuration has been extended to automatically create a `RabbitMes
 === Maven Plugin 
 The `repackage` task of the `spring-boot-maven-plugin` can now be disabled. This can be useful if you want to use `spring-boot:run` but you don't need ``Fat Jars''.
 
+=== Configuration meta-data
+The `spring-boot`, `spring-boot-autoconfigure` and `spring-boot-actuator` jars now include additional meta-data files which can be used by tools developers to provide "`code completion`" support in `application.properties` files. An annotation process is also provided to allow you to generate your own files automatically from `@ConfigurationProperties` classes.
+
 === Miscellaneous 
 The following miscellaneous updates are also include with Spring Boot 1.2:
 
