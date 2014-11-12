@@ -9,7 +9,7 @@ Spring Boot now uses Tomcat 8 and Jetty 9 as embedded servlet containers. This p
 The default logging configuration has been updated with Spring Boot 1.2 to no longer write log files. If you want file output, in addition to console logging, you can use the `logging.path` and/or `logging.file` properties. You can still also completely customize logging by adding your own `logback.xml` file.
 
 === Consistent HTTP URI/body decoding
-A `CharacterEncodingFilter` is now registered automatically for consistent URI/body decoding. You can use the `spring.http.encoding.charset` property if you need something other than `UTF-8` or set `spring.http.encoding.enabled` to false if you don't want the `CharacterEncodingFilter` registered.
+A `CharacterEncodingFilter` is now registered automatically for consistent URI/body decoding. You can use the `spring.http.encoding.charset` property if you need something other than `UTF-8` or set `spring.http.encoding.enabled` to false if you don't want the `CharacterEncodingFilter` registered at all.
 
 === Jackson defaults
 The auto-configured Jackson `ObjectMapper` now has `MapperFeature.DEFAULT_VIEW_INCLUSION` and 
