@@ -77,7 +77,7 @@ Auto-configuration has been added for `spring-cloud` and a new `spring-boot-star
 
 === CLI Updates
 ==== Creating a new project
-The `spring` CLI command line tool includes a new `init` option which can be used to create a project from [start.spring.io](http://start.spring.io). For example, to create a new web application you can type:
+The `spring` CLI command line tool includes a new `init` option which can be used to create a project from http://start.spring.io[start.spring.io]. For example, to create a new web application you can type:
 
 ```
 $ spring init -d=web myapp.zip
