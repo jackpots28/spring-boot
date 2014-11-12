@@ -168,4 +168,5 @@ The following miscellaneous updates are also include with Spring Boot 1.2:
 * `AnsiOutput` can now be configured using `spring.output.ansi.enabled` property.
 * You can now put `favicon.ico` files in `/public`, `/static`, `/resources` folders (next to other static web assets).
 * The location of the file written by `ApplicationPidFileWriter` can now be specified using a `spring.pidfile` property or a `PIDFILE` environment variable.
+* Tomcat `DataSource` information is now automatically exposed via JMX.
 * If you're so inclined, you can now use XML as an `application` properties format.
