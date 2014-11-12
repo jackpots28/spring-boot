@@ -2,6 +2,9 @@
 
 == Upgrading from Spring Boot 1.1
 
+=== Logging output
+The default logging configuration has been updated with Spring Boot 1.2 to no longer write log files. If you want file output, in addition to console logging, you can use the `logging.path` and `logging.file` properties. You can still also completely customize logging by adding your own `logback.xml` file.
+
 === Jackson defaults
 The auto-configured Jackson `ObjectMapper` now has `MapperFeature.DEFAULT_VIEW_INCLUSION` and 
 `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` disabled. If you need to revert to the previous settings you can add the following to your `application.properties`:
