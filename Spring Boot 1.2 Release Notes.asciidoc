@@ -2,6 +2,9 @@
 
 == Upgrading from Spring Boot 1.1
 
+=== Servlet 3.1, Tomcat 8 and Jetty 9
+Spring Boot now uses Tomcat 8 and Jetty 9 as embedded servlet containers. This provides Servlet 3.1 and enhanced WebSocket support out of the box. You can still use Tomcat 7 or Jetty 8 if you prefer not to upgrade. See the https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples[spring-boot-samples] folder for example projects.
+
 === Logging output
 The default logging configuration has been updated with Spring Boot 1.2 to no longer write log files. If you want file output, in addition to console logging, you can use the `logging.path` and/or `logging.file` properties. You can still also completely customize logging by adding your own `logback.xml` file.
 
