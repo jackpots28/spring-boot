@@ -86,7 +86,7 @@ $ spring init -d=web myapp.zip
 ==== CLI extensions
 CLI extensions can now be installed and uninstalled using the CLI itself. The `spring install <maven coordinates>` will grab a remote jar and install it into the CLI. `spring uninstall` can be used to remove a previously installed extension.
 
-==== Other changes
+==== Other CLI changes
 The CLI now detects and support Spring's `@Cachable` annotation.
 
 === Declarative SSL with Jetty and Tomcat
