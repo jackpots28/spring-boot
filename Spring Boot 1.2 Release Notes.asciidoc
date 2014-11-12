@@ -90,7 +90,7 @@ Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` ann
 Auto-configuration has been added for `spring-cloud` and a new `spring-boot-starter-cloud` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === Email Support
-A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to send emails. The `spring.mail.*` properties can be used to customize things such as the SMTP host.
+A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to send emails. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
 
 === CLI Updates
 ==== Creating a new project
