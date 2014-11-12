@@ -99,6 +99,9 @@ The CLI now detects and support Spring's `@Cachable` annotation.
 SSL can now be configured declaratively by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
 
 === Metrics
+==== System metrics
+System metrics are now provided for heap, thread, class and GC information.
+
 ==== DataSource metrics
 DataSource pool metrics are now exposed via the `/metrics` actuator endpoint. The number of active connections and pool usage details are exposed for Tomcat, Hikari and Commons DBCP connection pools.
 
