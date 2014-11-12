@@ -27,7 +27,9 @@ The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you
 The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicator`. Most users will not interact with the class directly, however, if you previously imported `org.springframework.boot.actuate.health.VanillaHealthIndicator` in your code you will need to change it to `org.springframework.boot.actuate.health.ApplicationHealthIndicator`.
 
 === Hibernate
-The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa.hibernate` package. The old `org.springframework.boot.orm.jpa.SpringNamingStrategy` remains but is deprecated and will be removed in a future release.
+The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa.hibernate` package. The old `org.springframework.boot.orm.jpa.SpringNamingStrategy` remains but is deprecated and will be removed in a future release. 
+
+Managed dependencies are now provided for `hibernate-envers`, `hibernate-jpamodelgen` and `hibernate-ehcache`.
 
 ==== PersistenceExceptionTranslationPostProcessor
 A `PersistenceExceptionTranslationPostProcessor` will now be registered by default. If you don't want exception translation set the `spring.dao.exceptiontranslation.enabled` property to `false`.
