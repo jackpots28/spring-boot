@@ -26,6 +26,9 @@ The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicat
 === Hibernate
 The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa.hibernate` package. The old `org.springframework.boot.orm.jpa.SpringNamingStrategy` remains but is deprecated and will be removed in a future release.
 
+==== PersistenceExceptionTranslationPostProcessor
+A `PersistenceExceptionTranslationPostProcessor` will now be registered by default. If you don't want exception translation set the `spring.dao.exceptiontranslation.enabled` property to `false`.
+
 === Health JSON
 The `/health` actuator endpoint JSON has been slightly modified when only a single `HealthIndicator` is involved. You might need to update any monitoring tools if you previously queried a specific JSON path.
 
