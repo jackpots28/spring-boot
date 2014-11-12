@@ -76,9 +76,18 @@ Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` ann
 Auto-configuration has been added for `spring-cloud` and a new `spring-boot-starter-cloud` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === CLI Updates
+==== Creating a new project
+The `spring` CLI command line tool includes a new `init` option which can be used to create a project from [start.spring.io](http://start.spring.io). For example, to create a new web application you can type:
+
+```
+$ spring init -d=web myapp.zip
+```
+
+==== CLI extensions
 CLI extensions can now be installed and uninstalled using the CLI itself. The `spring install <maven coordinates>` will grab a remote jar and install it into the CLI. `spring uninstall` can be used to remove a previously installed extension.
 
-The CLI has also been updated to detect and support the `@Cachable` annotation.
+==== Other changes
+The CLI now detects and support Spring's `@Cachable` annotation.
 
 === Declarative SSL with Jetty and Tomcat
 SSL can now be configured declaratively by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
