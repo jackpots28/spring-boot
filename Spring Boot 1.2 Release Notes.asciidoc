@@ -6,7 +6,7 @@
 Spring Boot now uses Tomcat 8 and Jetty 9 as embedded servlet containers. This provides Servlet 3.1 and enhanced WebSocket support out of the box. You can still use Tomcat 7 or Jetty 8 if you prefer to stick to an older version. See the https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-tomcat7-jsp[`spring-boot-sample-tomcat7-jsp`] and https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-jetty8[`spring-boot-sample-jetty8`] samples for downgrade examples.
 
 === Logging output
-The default logging configuration has been updated with Spring Boot 1.2 to no longer write log files. If you want file output, in addition to console logging, you can use the `logging.path` and/or `logging.file` properties. You can still also completely customize logging by adding your own `logback.xml` file.
+The default logging configuration has been updated with Spring Boot 1.2 to no longer write log files. If you want file output, you can use the `logging.path` and/or `logging.file` properties. You can still also completely customize logging by adding your own `logback.xml` file.
 
 === Consistent HTTP URI/body decoding
 A `CharacterEncodingFilter` is now registered automatically for consistent URI/body decoding. You can use the `spring.http.encoding.charset` property if you need something other than `UTF-8` or set `spring.http.encoding.enabled` to false if you don't want the `CharacterEncodingFilter` registered at all.
