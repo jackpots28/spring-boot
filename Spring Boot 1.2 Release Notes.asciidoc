@@ -92,13 +92,24 @@ The CLI now detects and support Spring's `@Cachable` annotation.
 === Declarative SSL with Jetty and Tomcat
 SSL can now be configured declaratively by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
 
-=== DataSource Metrics and Health Indicator ===
-DataSource pool metrics are now exposed via the `/metrics` actuator endpoint. The number of active connections and pool usage details are exposed for Tomcat, Hikari and Commons DBCP connection pools. In addition the `DataSourceHealthIndicator` now uses the `spring.datasource.validation-query` property (if it has been set) to check the health of the database.
+=== Metrics
+==== DataSource metrics
+DataSource pool metrics are now exposed via the `/metrics` actuator endpoint. The number of active connections and pool usage details are exposed for Tomcat, Hikari and Commons DBCP connection pools.
 
-=== HealthIndicator JSON
+==== Tomcat session metrics
+If you are using Tomcat as your embedded servlet container metrics are now exposed for the number of active and maximum sessions.
+
+==== Dropwizard metrics
+Items from Dropwizard's `MetricRegistry` are now automatically exposed via the `/metrics` endpoint. Gauges and Counters are reflected as a single value. Timers, Meters and Histograms are expanded into sets of metrics containing all the properties of type Number.
+
+=== Health indicators
+==== JSON format
 The `/health` actuator endpoint now returns consistent JSON regardless of the number of `HealthIndicators` actually involved. This makes it much easier to query the JSON for a specific item.
 
-=== DiskSpaceHealthIndicator
+==== DataSourceHealthIndicator
+`DataSourceHealthIndicator` now uses the `spring.datasource.validation-query` property (if it has been set) to check the health of the database.
+
+==== DiskSpaceHealthIndicator
 Free disk space is now reported as part or the `/health` indicator and will be used trigger a `DOWN` status if it drops below a certain threshold (by default 10Mb). The `health.diskspace.path` and `health.diskspace.threshold` properties can be used to customize the indicator.
 
 === Conditions
