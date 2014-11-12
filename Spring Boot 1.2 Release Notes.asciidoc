@@ -47,9 +47,6 @@ The version of `com.zaxxer:HikariCP` that's provide by Boot's dependency managem
 * The `org.springframework.boot.actuate.system.ApplicationPidListener` class has been superseded by `ApplicationPidFileWriter`
 * The CLI `@EnableRabbitMessaging` annotation has been superseded by `@EnableRabbit` from the `spring-rabbit` project.
 
-=== Cloud Starter
-The `spring-boot-starter-cloud` POM has been renamed to `spring-boot-starter-cloud-connectors`.
-
 == New and Noteworthy
 
 === Version Updates
@@ -87,7 +84,7 @@ You can now use `${application.version}` and `${spring-boot.version}` variables 
 Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` annotation. The `@EnableJms` annotation is also auto-configured whenever you have `spring-jms.jar` on your classpath.
 
 === Spring Cloud Support
-Auto-configuration has been added for `spring-cloud` and a new `spring-boot-starter-cloud` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
+Auto-configuration has been added for `spring-cloud-connectors` and a new `spring-boot-starter-cloud-connectors` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === Email Support
 A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to send emails. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
