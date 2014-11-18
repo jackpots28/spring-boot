@@ -46,6 +46,7 @@ The version of `com.zaxxer:HikariCP` that's provide by Boot's dependency managem
 === Deprecations
 * The `org.springframework.boot.actuate.system.ApplicationPidListener` class has been superseded by `ApplicationPidFileWriter`
 * The CLI `@EnableRabbitMessaging` annotation has been superseded by `@EnableRabbit` from the `spring-rabbit` project.
+* The `http.mappers.*` properties are deprecated in favour of their `spring.jackson.serialization.*` equivalents.
 
 == New and Noteworthy
 
