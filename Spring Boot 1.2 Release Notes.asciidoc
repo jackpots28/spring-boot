@@ -1,4 +1,4 @@
-= Spring Boot 1.2 Release Notes (RC1) 
+= Spring Boot 1.2 Release Notes (RC2) 
 
 == Upgrading from Spring Boot 1.1
 
@@ -92,6 +92,9 @@ Auto-configuration has been added for `spring-cloud-connectors` and a new `sprin
 
 === Email Support
 A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to send emails. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
+
+=== Undertow Embedded Servlet Container
+In addition to Tomcat and Jetty, Spring Boot now supports http://undertow.io[Undertow] as an embedded Servlet container. See the reference documentation for details of how to switch.
 
 === CLI Updates
 ==== Creating a new project
