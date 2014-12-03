@@ -43,7 +43,7 @@ The `/health` actuator endpoint now restricts anonymous access. When accessed an
 specified by `endpoints.health.time-to-live`. These restrictions can be disabled, thereby restoring 1.1.x's behavior, by setting `endpoints.health.sensitive` to `false`.
 
 === Spring 4.1
-Spring Boot 1.2 requires Spring Framework 4.1.2 or later and is not compatible with Spring Framework 4.0.
+Spring Boot 1.2 requires Spring Framework 4.1.3 or later and is not compatible with Spring Framework 4.0.
 
 === Hikari CP
 The version of `com.zaxxer:HikariCP` that's provide by Boot's dependency management now requires Java 8. If you're running on Java 6 or Java 7 you should update your dependency to use `com.zaxxer:HikariCP-java6` instead.
