@@ -12,7 +12,11 @@ The default logging configuration has been updated with Spring Boot 1.2 to no lo
 A `CharacterEncodingFilter` is now registered automatically for consistent URI/body decoding. You can use the `spring.http.encoding.charset` property if you need something other than `UTF-8` or set `spring.http.encoding.enabled` to false if you don't want the `CharacterEncodingFilter` registered at all.
 
 === IgnoreDefaultModelOnRedirect with Spring MVC
-Spring MVC auto-configuration now sets the `ignoreDefaultModelOnRedirect` property of `RequestMappingHandlerAdapter` to `true` by default. If you need model attributes to be part of your redirect URLs you can add `spring.mvc.ignore-defaultM-model-on-redirect=false` to your `application.properties`.
+Spring MVC auto-configuration now sets the `ignoreDefaultModelOnRedirect` property of `RequestMappingHandlerAdapter` to `true` by default. If you need model attributes to be part of your redirect URLs you can add the following to your `application.properties`:
+
+```
+spring.mvc.ignore-defaultM-model-on-redirect=false
+```
 
 === Jackson defaults
 The auto-configured Jackson `ObjectMapper` now has `MapperFeature.DEFAULT_VIEW_INCLUSION` and 
