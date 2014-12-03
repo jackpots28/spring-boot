@@ -15,7 +15,7 @@ A `CharacterEncodingFilter` is now registered automatically for consistent URI/b
 Spring MVC auto-configuration now sets the `ignoreDefaultModelOnRedirect` property of `RequestMappingHandlerAdapter` to `true` by default. If you need model attributes to be part of your redirect URLs you can add the following to your `application.properties`:
 
 ```
-spring.mvc.ignore-defaultM-model-on-redirect=false
+spring.mvc.ignore-default-model-on-redirect=false
 ```
 
 === Jackson defaults
