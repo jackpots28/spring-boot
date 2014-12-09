@@ -1,4 +1,4 @@
-= Spring Boot 1.2 Release Notes (RC2) 
+= Spring Boot 1.2 Release Notes
 
 == Upgrading from Spring Boot 1.1
 
