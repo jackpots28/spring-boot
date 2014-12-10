@@ -60,7 +60,8 @@ The property `spring.data.mongo.repositories.enabled` has been renamed to `sprin
 === Deprecations
 * The `org.springframework.boot.actuate.system.ApplicationPidListener` class has been superseded by `ApplicationPidFileWriter`
 * The CLI `@EnableRabbitMessaging` annotation has been superseded by `@EnableRabbit` from the `spring-rabbit` project.
-* The `http.mappers.*` properties are deprecated in favour of their `spring.jackson.serialization.*` equivalents.
+* The `http.mappers.*` properties are deprecated in favor of their `spring.jackson.serialization.*` equivalents.
+* `org.springframework.boot.json.SimpleJsonParser` has been deprecated in favor of `org.springframework.boot.json.BasicJsonParser` to avoid confusion with the JSON Simple library.
 
 == New and Noteworthy
 
