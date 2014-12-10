@@ -94,7 +94,7 @@ Additionally `spring.jackson.date-format` and `spring.jackson.property-naming-st
 A new `Banner` interface has been added which can be used in combination with `SpringApplication.setBanner(...)` to provide customized banner output. The use of `src/main/resources/banner.txt` is still recommended for simple banners, however, the new interface is useful if you need to do something fancy.
 
 === Banner Properties
-You can now use `${application.version}` and `${spring-boot.version}` variables in your `src/main/resources/banner.txt` file to print your application version and/or the version of Spring Boot.
+You can now use `${application.version}`, `${spring-boot.version}`, `${application.formatted-version}` and `${spring-boot.formatted-version}` variables in your `src/main/resources/banner.txt` file to print your application version and/or the version of Spring Boot. The `formatted-version` is enclosed in brackets and includes a `v` prefix (for example, `(v1.2.0.RELEASE)`).
 
 === JMS Support
 Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` annotation. The `@EnableJms` annotation is also auto-configured whenever you have `spring-jms.jar` on your classpath.
