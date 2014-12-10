@@ -45,7 +45,6 @@ A `PersistenceExceptionTranslationPostProcessor` will now be registered by defau
 The `/health` actuator endpoint JSON has been slightly modified when only a single `HealthIndicator` is involved. You might need to update any monitoring tools if you previously queried a specific JSON path.
 
 === Anonymous health access restrictions
-
 The `/health` actuator endpoint now restricts anonymous access. When accessed anonymously the endpoint hides the health details and simply indicates if the server is `UP` or `DOWN`. It also caches the response for the period
 specified by `endpoints.health.time-to-live`. These restrictions can be disabled, thereby restoring 1.1.x's behavior, by setting `endpoints.health.sensitive` to `false`.
 
