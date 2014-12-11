@@ -76,7 +76,7 @@ Spring Boot 1.2 now supports distributed JTA transactions across multiple XA res
 
 When a JTA environment is detected, Spring's `JtaTransactionManager` will be used to manage transactions. Auto-configured JMS, DataSource and JPA beans will be upgraded to support XA transactions. You can use standard Spring idioms such as `@Transactional` to participate in a distributed transaction.
 
-Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the JTA section of the reference manual for details.
+Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#boot-features-jta[JTA section] of the reference manual for details.
 
 === JNDI Lookups
 If you are using a full Java EE Application Server you can now lookup both `DataSource` and JMS `ConnectionFactory` beans from JNDI. Use the `spring.datasource.jndi-name` and `spring.jms.jndi-name` properties in your `application.properties` or `application.yml` file.
@@ -103,7 +103,7 @@ Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` ann
 Auto-configuration has been added for `spring-cloud-connectors` and a new `spring-boot-starter-cloud-connectors` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === Email Support
-A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to send emails. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
+A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#boot-features-email[send emails]. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
 
 === Undertow Embedded Servlet Container
 In addition to Tomcat and Jetty, Spring Boot now supports http://undertow.io[Undertow] as an embedded Servlet container. See the reference documentation for details of how to switch.
