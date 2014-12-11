@@ -30,6 +30,10 @@ spring.jackson.deserialization.fail-on-unknown-properties=true
 === Mongo and MongoDbFactory Beans
 The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Mongo` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.  
 
+=== Moved health.* properties to management.health.*
+
+Health-related configuration keys have been moved from `health` to `management.health` for consistency with other management-related properties.
+
 === Renamed VanillaHealthIndicator class
 The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicator`. Most users will not interact with the class directly, however, if you previously imported `org.springframework.boot.actuate.health.VanillaHealthIndicator` in your code you will need to change it to `org.springframework.boot.actuate.health.ApplicationHealthIndicator`.
 
