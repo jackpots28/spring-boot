@@ -123,7 +123,7 @@ CLI extensions can now be installed and uninstalled using the CLI itself. The `s
 The CLI now detects and support Spring's `@Cacheable` annotation.
 
 === Declarative SSL with Jetty and Tomcat
-SSL can now be configured declaratively by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
+SSL can now be http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#howto-configure-ssl[configured declaratively] by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
 
 === Actuator Endpoints
 A global `endpoints.enabled` property has been added to configure if endpoints should be enabled or disabled by default. This allows you to witch from the current ``opt-out'' model to an ``opt-in'' model. For example, to disable all endpoints _except_ `health` you can use the following `application.properties`:
