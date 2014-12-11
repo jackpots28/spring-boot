@@ -99,7 +99,7 @@ You can now use `${application.version}`, `${spring-boot.version}`, `${applicati
 === JMS Support
 Auto-configuration is now provided for Spring Framework 4.1's `@JmsListener` annotation. The `@EnableJms` annotation is also auto-configured whenever you have `spring-jms.jar` on your classpath.
 
-=== Spring Cloud Support
+=== Spring Cloud Connectors
 Auto-configuration has been added for `spring-cloud-connectors` and a new `spring-boot-starter-cloud-connectors` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === Email Support
