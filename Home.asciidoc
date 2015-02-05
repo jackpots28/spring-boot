@@ -6,3 +6,4 @@ See http://projects.spring.io/spring-boot[projects.spring.io/spring-boot] for de
 See the following release notes for upgrade instructions and ``new and noteworthy'' features:
 
 - link:Spring-Boot-1.1-Release-Notes[v1.1]
+- link:Spring-Boot-1.2-Release-Notes[v1.2]
