@@ -167,7 +167,7 @@ Free disk space is now reported as part or the `/health` indicator and will be u
 The `@ConditionalOnProperty` annotation has been updated with new `havingValue` and `matchIfMissing` attributes. You can now use the condition to create much more complex property matching conditions. A new `AnyNestedCondition` class has also been added which can be used to compose other `@Conditions`. Finally, the `@ConditionalOnBean` annotation now supports types declared as a String attribute as well as a `Class`.
 
 === GSON Support
-It is now possible to use GSON instead of Jackson to create JSON output. Jackson remains the default and recommended choice. If you use GSON you should exclude Jackson libraries from your Maven/Gradle build unless your are using Spring Boot's Actuator which requires Jackson. As of Spring Boot 1.2.2, if both Gson and Jackson are on the classpath, your application will use Gson while the Actuator will continue to use Jackson.
+It is now possible to use GSON instead of Jackson to create JSON output. Jackson remains the default and recommended choice. If you use GSON you should exclude Jackson libraries from your Maven/Gradle build unless your are using Spring Boot's Actuator which requires Jackson. As of Spring Boot 1.2.2, if both Gson and Jackson are on the classpath, you can configure your application to use Gson by setting `spring.http.converters.preferred-mapper` to `gson`.
 
 === EmbeddedServerPortWriter
 The `spring-actuator` project includes a new `org.springframework.boot.actuate.system.EmbeddedServerPortFileWriter` class which can be used to write the port number of the embedded server to file when the application starts up.
