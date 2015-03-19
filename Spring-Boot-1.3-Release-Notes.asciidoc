@@ -1,0 +1,18 @@
+= Spring Boot 1.3 Release Notes
+
+== Upgrading from Spring Boot 1.2
+
+=== Gradle plugin
+
+==== Dependency management
+
+Spring Boot's gradle plugin has been updated in this release to use the https://github.com/spring-gradle-plugins/dependency-management-plugin[dependency management plugin]. Most users should be unaffected by this change, however those who were using the `versionManagement` configuration to apply their own blessed versions will have to update their build scripts.
+
+Rather than requiring a properties file to configure version management, the new plugin allows you to use a Maven bom. For example:
+
+```groovy
+dependencyManagement {
+    imports {
+        mavenBom 'com.example:example-bom:1.0'
+    }
+}
