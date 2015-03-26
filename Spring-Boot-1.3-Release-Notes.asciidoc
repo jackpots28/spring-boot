@@ -6,7 +6,7 @@
 
 ==== Plugin ID
 
-For compatibility with https://plugins.gradle.org[Gradle's Plugin Portal] the ID of Spring Boot's Gradle plugin has changed. It is now `org.springframework.boot:spring-boot`.
+For compatibility with https://plugins.gradle.org[Gradle's Plugin Portal] the ID of Spring Boot's Gradle plugin has changed. It is now `org.springframework.boot.spring-boot`.
 
 ==== Dependency management
 
