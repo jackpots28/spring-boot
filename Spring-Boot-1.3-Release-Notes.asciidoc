@@ -20,6 +20,9 @@ dependencyManagement {
 }
 ```
 
+=== Jetty JSPs
+TBD but basically `org.eclipse.jetty:jetty-jsp` removed from `spring-boot-starter-jetty`
+
 == New and Noteworthy
 
 === Version Updates
