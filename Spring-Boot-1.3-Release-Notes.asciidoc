@@ -31,6 +31,9 @@ Due to the upgrade to Spring Security 4, Spring Boot 1.3 has also upgraded the d
 
 == New and Noteworthy
 
+=== Fully executable JARs
+TBD Run jars using ./myapp.jar and `init.d` support.
+
 === Version Updates
 TBD
 
