@@ -23,6 +23,12 @@ dependencyManagement {
 === Jetty JSPs
 TBD but basically `org.eclipse.jetty:jetty-jsp` removed from `spring-boot-starter-jetty`
 
+=== Spring Security
+Spring Boot 1.3 uses Spring Security 4.0. See the http://docs.spring.io/autorepo/docs/spring-security/4.0.x/reference/htmlsingle/#m3to4[Spring Security documentation] for information on migrating from 3.2.
+
+==== Thymeleaf integration
+Due to the upgrade to Spring Security 4, Spring Boot 1.3 has also upgraded the dependency management and auto-configuration of Thymeleaf's Spring Security support. The coordinates of the new artifact are `org.thymeleaf.extras:thymeleaf-extras-springsecurity4`. Please update your `pom.xml` or `build.gradle` accordingly.
+
 == New and Noteworthy
 
 === Version Updates
