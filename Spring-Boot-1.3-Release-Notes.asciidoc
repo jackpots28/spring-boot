@@ -36,3 +36,6 @@ TBD
 
 === Caching Auto-configuration
 TBD
+
+=== Elasticsearch Monitoring
+TBD gh-2399
