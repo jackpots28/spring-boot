@@ -45,3 +45,4 @@ TBD gh-2399
 
 === TBD
 FlywayMigrationStrategy
+Regex support for `/env` and `/metrics`
