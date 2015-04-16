@@ -38,7 +38,7 @@ TBD Run jars using ./myapp.jar and `init.d` support.
 TBD
 
 === Caching Auto-configuration
-TBD
+TBD + Note about stats
 
 === Elasticsearch Monitoring
 TBD gh-2399
