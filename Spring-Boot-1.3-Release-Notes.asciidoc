@@ -4,9 +4,6 @@
 
 === Gradle plugin
 
-==== Plugin ID
-For compatibility with https://plugins.gradle.org[Gradle's Plugin Portal] the ID of Spring Boot's Gradle plugin has changed. It is now `org.springframework.boot.spring-boot`.
-
 ==== Dependency management
 Spring Boot's gradle plugin has been updated in this release to use the https://github.com/spring-gradle-plugins/dependency-management-plugin[dependency management plugin]. Most users should be unaffected by this change, however those who were using the `versionManagement` configuration to apply their own blessed versions will have to update their build scripts.
 
