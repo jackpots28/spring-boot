@@ -26,6 +26,11 @@ Spring Boot 1.3 uses Spring Security 4.0. See the http://docs.spring.io/autorepo
 ==== Thymeleaf integration
 Due to the upgrade to Spring Security 4, Spring Boot 1.3 has also upgraded the dependency management and auto-configuration of Thymeleaf's Spring Security support. The coordinates of the new artifact are `org.thymeleaf.extras:thymeleaf-extras-springsecurity4`. Please update your `pom.xml` or `build.gradle` accordingly.
 
+
+==== CLI dependency management
+
+Spring Boot 1.3 now supports to use of Maven boms to configure its dependency management in place of the properties file-based metadata. `@DependencyManagementBom` should be used in place of `@GrabMetadata` to provide the coordinates of a bom, for example `@DependencyManagementBom("io.spring.platform:platform-bom:1.1.2.RELEASE")`.
+
 == New and Noteworthy
 
 === Fully executable JARs
