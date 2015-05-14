@@ -45,6 +45,9 @@ TBD + Note about stats
 === Elasticsearch Monitoring
 TBD gh-2399
 
+=== CORS support for actuator endpoints
+The Actuator's endpoint now support CORS. Support is disabled by default but can be enabled by configuring `endpoints.cors.allowed-origins`.
+
 === TBD
 FlywayMigrationStrategy
 Regex support for `/env` and `/metrics`
