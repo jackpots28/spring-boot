@@ -57,3 +57,4 @@ The Actuator's endpoint now support CORS. Support is disabled by default but can
 === TBD
 FlywayMigrationStrategy
 Regex support for `/env` and `/metrics`
+Metrics overhall
