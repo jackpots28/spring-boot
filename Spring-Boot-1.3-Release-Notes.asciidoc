@@ -79,6 +79,7 @@ spring-boot-starter-validation
 
 === Regex support for `/env` and `/metrics`
 
+=== SendGrid
 === TBD
 Admin JMX feature
 Maven Start mojo
@@ -86,9 +87,10 @@ Maven Start mojo
 
 
 === Miscellaneous
-Jackson 8 module
-TransactionTemplate ac
-SendGridAutoConfiguration
-MailServer JNDI
-server.display-name
-FlywayMigrationStrategy
+The following miscellaneous updates are also include with Spring Boot 1.3:
+
+* Jackson's Java 8 module will be automatically registered when using Java 8.
+* A `TransactionTemplate` bean is now included as part of `TransactionAutoConfiguration`.
+* A `MailServer` bean can now be obtained via JNDI by using the `spring.mail.jndi-name` property.
+* You can now configure the servlet name (when using an embedded servlet container) via the `server.display-name` property.
+* Flyway migration strategies can now be configured via a `FlywayMigrationStrategy` bean.
