@@ -87,7 +87,7 @@ The Spring Boot Maven and Gradle plugins can now generate full executable archiv
 $ ./myapp.jar
 ```
 
-and to install as an `init.d` service:
+and to install it as an `init.d` service:
 
 ```
 $ sudo link -s /var/myapp/myapp.jar /etc/init.d/myapp
