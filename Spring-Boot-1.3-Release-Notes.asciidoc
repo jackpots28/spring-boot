@@ -72,12 +72,12 @@ Auto-configuration is now provided for the following cache technologies:
 
 In addition, simple `Map` based in-memory caching is also supported. Caching is automatically configured when your application `@Configuration` is annotated with `@EnableCaching`. Cache statistics are now also exposed as an actuator endpoint (when the underlying technology allows).
 
-For complete details see the http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-caching[updated documentation].
+For complete details see the {docs}#boot-features-caching[updated documentation].
 
 === Actuator Metrics
 The `spring-boot-actuator` metrics support has been extended to support export and aggregation. In addition Java 8 specific `GaugeService` `CounterService` and implementations are provided (and used when possible) which offer improved performance.
 
-See the http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#production-ready-metric-repositories[extended metrics documentation] for details.
+See the {docs}#production-ready-metric-repositories[extended metrics documentation] for details.
 
 === Fully executable JARs and service support
 The Spring Boot Maven and Gradle plugins can now generate full executable archives for Unix based operating systems. Furthermore you can now easily install these JARs as `init.d` or `systemd` services. Running a fully executable JAR is as easy as typing:
@@ -92,7 +92,7 @@ and to install as an `init.d` service:
 $ sudo link -s /var/myapp/myapp.jar /etc/init.d/myapp
 ```
 
-Additional documentation is available in the http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#_unix_linux_services[reference documentation].
+Additional documentation is available in the {docs}#deployment-service[reference documentation].
 
 === OAuth2 Support
 
