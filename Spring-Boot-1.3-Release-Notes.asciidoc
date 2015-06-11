@@ -1,3 +1,5 @@
+:docs:http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+
 = Spring Boot 1.3 Release Notes
 
 == Upgrading from Spring Boot 1.2
@@ -57,7 +59,7 @@ Spring Boot 1.3 includes a new `spring-boot-devtools` module which aims to impro
 * LiveReload support
 * Remote development support (including remote updates and remote debug via an HTTP tunnel).
 
-See the http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#using-boot-devtools[updated documentation] for more information.
+See the {docs}#using-boot-devtools[updated documentation] for more information.
 
 === Caching Auto-configuration
 Auto-configuration is now provided for the following cache technologies:
