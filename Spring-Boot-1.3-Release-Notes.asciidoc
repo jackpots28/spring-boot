@@ -35,8 +35,8 @@ Due to the upgrade to Spring Security 4, Spring Boot 1.3 has also upgraded the d
 === CLI dependency management
 Spring Boot 1.3 now supports to use of Maven boms to configure its dependency management in place of the properties file-based metadata. `@DependencyManagementBom` should be used in place of `@GrabMetadata` to provide the coordinates of a bom, for example `@DependencyManagementBom("io.spring.platform:platform-bom:1.1.2.RELEASE")`.
 
-
-
+=== Spring 4.2
+Spring Boot 1.3 requires Spring Framework 4.2 or later and is not compatible with earlier versions.
 
 == New and Noteworthy
 
