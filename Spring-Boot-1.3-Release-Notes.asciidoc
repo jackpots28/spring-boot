@@ -97,29 +97,31 @@ Additional information is available in the {docs}#deployment-service[reference d
 === OAuth2 Support
 You can now use `@EnableAuthorizationServer` and `@EnableResourceServer` to quickly create OAuth2 authorization and resource servers. In addition `@EnableOAuth2Client` allows your application to act as an OAuth2 client. For details see the overhauled {docs}#boot-features-security-oauth2[security section of the reference guide].
 
-=== Additional HealthIndicators
-Elasticsearch 
-TBD gh-2399
-Email health indicator
-JMS Health indicator
+=== Additional Health Indicators
+Additional `HealthIndicators` are now provided and auto-configured for:
+* Elasticsearch 
+* Email
+* JMS
 
 === CORS support for actuator endpoints
 The Actuator's endpoint now support CORS. Support is disabled by default but can be enabled by configuring `endpoints.cors.allowed-origins`.
 
 === Auto-configuration excludes report
-Excluded in ac rep
+The auto-configuration report (logged at the `DEBUG` level or available via the `/autoconfig` actuator endpoint) now explicitly lists configurations that have been manually excluded via `@SpringBootApplication(exclude=...)` or `@EnableAutoConfiguration(exclude=...)`.
 
 === Validation "Starter POM"
-spring-boot-starter-validation
+A new `spring-boot-starter-validation` "starter POM" is now available to provide JSR-303 bean validation support.
 
 === Regex support for `/env` and `/metrics`
+You can now regular expression to filter the `/env` and `/metrics` actuator endpoints. For example `http://localhost:8080/metrics/.*root.*`.
 
 === SendGrid
-=== TBD
-Admin JMX feature
-Maven Start mojo
+Auto-configuration is now provided for the https://sendgrid.com[SendGrid] email delivery service.
 
+=== Maven start/stop support and Admin features
+The Maven plugin now include `start` and `stop` goals. These allow an allow applications to be started without blocking Maven, allowing other goals to operate on the application. This technique is often used to launch intergration tests from Maven.
 
+A byproduct of this work is that a new `SpringApplicationAdminMXBean` interface has been added which (when enabled) allows a Spring Boot application to be controlled via JMX.
 
 === Miscellaneous
 The following miscellaneous updates are also include with Spring Boot 1.3:
