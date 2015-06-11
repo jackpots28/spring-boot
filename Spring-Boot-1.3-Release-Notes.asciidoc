@@ -72,10 +72,13 @@ In addition, simple `Map` based in-memory caching is also supported. Caching is 
 
 For complete details see the http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-caching[updated documentation].
 
-=== Metrics overhall 
-+ performance
+=== Actuator Metrics
+The `spring-boot-actuator` metrics support has been extended to support export and aggregation. In addition Java 8 specific `GaugeService` `CounterService` and implementations are provided (and used when possible) which offer improved performance.
+
+See the http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#production-ready-metric-repositories[extended metrics documentation] for details.
 
 === Fully executable JARs and service support
+
 TBD Run jars using ./myapp.jar and `init.d` support.
 
 === OAuth2 Support
