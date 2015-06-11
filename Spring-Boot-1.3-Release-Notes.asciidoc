@@ -46,22 +46,49 @@ Spring Boot 1.3 requires Spring Framework 4.2 or later and is not compatible wit
 
 == New and Noteworthy
 
-=== Fully executable JARs
-TBD Run jars using ./myapp.jar and `init.d` support.
-
 === Version Updates
 TBD
+
+=== DevTools
 
 === Caching Auto-configuration
 TBD + Note about stats
 
-=== Elasticsearch Monitoring
+=== Metrics overhall 
++ performance
+
+=== Fully executable JARs and service support
+TBD Run jars using ./myapp.jar and `init.d` support.
+
+=== OAuth2 Support
+
+=== Additional HealthIndicators
+Elasticsearch 
 TBD gh-2399
+Email health indicator
+JMS Health indicator
 
 === CORS support for actuator endpoints
 The Actuator's endpoint now support CORS. Support is disabled by default but can be enabled by configuring `endpoints.cors.allowed-origins`.
 
+=== Auto-configuration excludes report
+Excluded in ac rep
+
+=== Validation "Starter POM"
+spring-boot-starter-validation
+
+=== Regex support for `/env` and `/metrics`
+
 === TBD
+Admin JMX feature
+Maven Start mojo
+
+
+
+=== Miscellaneous
+Jackson 8 module
+TransactionTemplate ac
+SendGridAutoConfiguration
+MailServer JNDI
+server.display-name
 FlywayMigrationStrategy
-Regex support for `/env` and `/metrics`
-Metrics overhall
