@@ -81,7 +81,7 @@ The `spring-boot-actuator` metrics support has been extended to support export a
 See the {docs}#production-ready-metric-repositories[extended metrics documentation] for details.
 
 === Fully executable JARs and service support
-The Spring Boot Maven and Gradle plugins can now generate full executable archives for Unix based operating systems. Furthermore you can now easily install these JARs as `init.d` or `systemd` services. Running a fully executable JAR is as easy as typing:
+The Spring Boot Maven and Gradle plugins can now generate full executable archives for Linux/Unix operating systems. Furthermore you can now easily install these JARs as `init.d` or `systemd` services. Running a fully executable JAR is as easy as typing:
 
 ```
 $ ./myapp.jar
