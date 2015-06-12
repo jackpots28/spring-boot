@@ -67,7 +67,7 @@ Auto-configuration is now provided for the following cache technologies:
 * EhCache
 * Hazelcast
 * Infinispan
-* JCache
+* Any compliant JCache (JSR 107) implementation
 * Redis
 * Guava
 
