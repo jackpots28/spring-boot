@@ -115,7 +115,7 @@ The auto-configuration report (logged at the `DEBUG` level or available via the 
 A new `spring-boot-starter-validation` "starter POM" is now available to provide bean validation (JSR 303) support.
 
 === Regex support for `/env` and `/metrics`
-You can now regular expression to filter the `/env` and `/metrics` actuator endpoints. For example `http://localhost:8080/metrics/.*root.*`.
+You can now use regular expression to filter the `/env` and `/metrics` actuator endpoints. For example `http://localhost:8080/metrics/.*root.*`.
 
 === SendGrid
 Auto-configuration is now provided for the https://sendgrid.com[SendGrid] email delivery service.
