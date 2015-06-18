@@ -1,6 +1,6 @@
 :docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 
-= Spring Boot 1.3 (M1) Release Notes
+= Spring Boot 1.3.0 M1 Release Notes
 
 == Upgrading from Spring Boot 1.2
 
