@@ -13,6 +13,25 @@ TBD
 `spring.pidfile` to `spring.pid.file`
 
 == New and Noteworthy
+TBD
+
+`/logfile` actuator endpoint
+`SpringVersion` class
+ANSI colors in your `banner.txt`
+PID `fail-on-write-error`
+Support for jOOQ 
+Support for Artemis
+Elasticsearch non local nodes
+Launch script conf file support
+Support for Spring Session
+Driver name support for firebird, DB2 and Teradata
+Extra DB Heath Queries for DB2 and Informix
+`useTestClasspath` in Maven
+
+
+
+
+
 
 === JDBC
 
