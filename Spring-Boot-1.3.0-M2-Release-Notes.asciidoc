@@ -10,7 +10,7 @@ For changes in earlier milestones, please refer to:
 TBD
 
 `spring.view.*` to `spring.mvc.view.*`
-
+`spring.pidfile` to `spring.pid.file`
 
 == New and Noteworthy
 
