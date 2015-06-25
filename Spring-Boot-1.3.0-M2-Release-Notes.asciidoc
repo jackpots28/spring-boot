@@ -12,6 +12,10 @@ TBD
 `spring.view.*` to `spring.mvc.view.*`
 `spring.pidfile` to `spring.pid.file`
 
+=== Logging
+
+In Spring Boot 1.2, if you specified a custom logging file using `logging.config` and the file did not exist, it would silently fallback to using the default configuration. Spring Boot 1.3 fails due to the missing file. Similarly, if you provided a custom Logback configuration file which was malformed, Spring Boot 1.2 would fall back to its default configuration. Spring Boot 1.3 fails and reports the problems with the configuration to `System.err`.
+
 == New and Noteworthy
 TBD
 
