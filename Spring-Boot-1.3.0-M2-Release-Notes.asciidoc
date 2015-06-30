@@ -9,8 +9,11 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 1.2
 TBD
 
-`spring.view.*` to `spring.mvc.view.*`
-`spring.pidfile` to `spring.pid.file`
+* Gzip
+* `spring.view.*` to `spring.mvc.view.*`
+* `spring.pidfile` to `spring.pid.file`
+* Security on `/health`
+* logback-spring.xml
 
 === Logging
 
@@ -23,19 +26,24 @@ Spring Boot 1.2 supported native response compression for Tomcat users, or compr
 == New and Noteworthy
 TBD
 
-`/logfile` actuator endpoint
-`SpringVersion` class
-ANSI colors in your `banner.txt`
-PID `fail-on-write-error`
-Support for jOOQ 
-Support for Artemis
-Elasticsearch non local nodes
-Launch script conf file support
-Support for Spring Session
-Driver name support for firebird, DB2 and Teradata
-Extra DB Heath Queries for DB2 and Informix
-`useTestClasspath` in Maven
-matchers with OutputCapture
+* `/logfile` actuator endpoint
+* `SpringVersion` class
+* ANSI colors in your `banner.txt`
+* PID `fail-on-write-error`
+* Support for jOOQ 
+* Support for Artemis
+* Elasticsearch non local nodes
+* Launch script conf file support
+* Support for Spring Session
+* Driver name support for firebird, DB2 and Teradata
+* Extra DB Heath Queries for DB2 and Informix
+* `useTestClasspath` in Maven
+* matchers with OutputCapture
+* Apache AntLib
+* Spring HTTP Resource support
+* Logback `<springProperty>` and `<springProfile>`
+* OutputCapture matchers
+* hint meta-data support for properties
 
 
 
