@@ -45,7 +45,8 @@ TBD
 * Logback `<springProperty>` and `<springProfile>`
 * OutputCapture matchers
 * hint meta-data support for properties
-
+* HAL + rest docs
+* `-default` profile
 
 
 
