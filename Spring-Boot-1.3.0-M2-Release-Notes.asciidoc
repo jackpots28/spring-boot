@@ -47,6 +47,7 @@ TBD
 * hint meta-data support for properties
 * HAL + rest docs
 * `-default` profile
+* Flyway and Liquibase actuator endpoints
 
 
 
