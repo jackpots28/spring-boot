@@ -40,7 +40,7 @@ Spring Boot 1.3 now supports the use of Maven boms to configure its dependency m
 === Spring 4.2
 Spring Boot 1.3 requires Spring Framework 4.2 or later and is not compatible with earlier versions.
 
-=== Deprecations
+=== Deprecations in Spring Boot 1.3
 * The `ConfigurableEmbeddedServletContainer` `setJspServletClassName` and `setRegisterJspServlet` methods have been replaced by `setJspServlet`.
 * The `EndpointMBean` class (and subclasses) now expect an `ObjectMapper` to be provided to the constructor.
 * The `DropwizardMetricWriter` had been replaced by `DropwizardMetricService`.
