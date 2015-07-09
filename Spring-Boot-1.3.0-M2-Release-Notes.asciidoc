@@ -47,7 +47,7 @@ See the {docs}#boot-features-jooq["Using jOOQ"] section of the reference documen
 === Application arguments
 You can now implement the `ApplicationRunner` interface as an alternative to `CommandLineRunner`. This works in the same way but provides arguments as a `ApplicationArguments` interface rather than a `String[]`. You can also inject `ApplicationArguments` directly into any existing bean if you need to access the application arguments.
 
-The `ApplicationArguments` interface provides convenience for accessing "option" and "non-option" arguments. For example:
+The `ApplicationArguments` interface provides convenience methods for accessing "option" and "non-option" arguments. For example:
 
 [java]
 ----
