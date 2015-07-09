@@ -471,6 +471,7 @@ NOTE: As for any type of runtime discovery, the actual class of the `Enum` may n
 There are also some special types that may trigger some smart auto-completion:
 
 * `java.nio.charset.Charset`: auto-completion of charset values
+* `java.util.Locale`: auto-completion of locales
 * `org.springframework.util.MimeType`: auto-completion of content type values
 * `org.springframework.core.io.Resource`: auto-completion of Spring's `Resource` abstraction (see `org.springframework.boot.cli.util.ResourceUtils` for the general structure of the String value that it parses)
 
