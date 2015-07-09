@@ -8,22 +8,28 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 1.3.0 M1
 Please also see the upgrade instructions in the link:Spring-Boot-1.3.0-M1-Release-Notes[1.3.0.M1]
 
+=== Property renames
+The following `application.properties` keys have been renamed to improve consistency:
+* `spring.view.*` to `spring.mvc.view.*`
+* `spring.pidfile` to `spring.pid.file`
+* `server.session-timeout` to `server.session.timeout`
+
 === HTTP Gzip compression
 You no longer need to use Jetty's `GzipFilter` if you want HTTP compression; we now have native support for Tomcat, Undertow and Jetty. To upgrade you'll need to change any `spring.http.gzip.*` properties to `server.compression.*`. For most users this should be as simple as replacing `spring.http.gzip.enabled` with `server.compression.enabled`.
+
+=== Log configuration
+In order to prevent double initialization `spring` specific log configuration files can now be used. It's recommended (although not required) that you rename any default log configuration files to use a `-spring` suffix. For example `logback.xml` would change to `logback-spring.xml`.
+
+=== Groovy templating
+The `GroovyTemplateProperties` class now extends `AbstractTemplateViewResolverProperties` and provides additional configuration options. If you currently define a `prefix.spring.groovy.template.prefix` property to define a custom resource location you should rename it to `prefix.spring.groovy.resource-loader-location`.
+
+=== Security for the /health endpoint
+
 
 === Deprecations in Spring Boot 1.3.0 M2
 * The protected `SpringApplication.afterRefresh` method that takes a `String[]` has been deprecated in favor of a version that takes `ApplicationArguments`.
 
 
-=== Other
-
-* Gzip
-* `spring.view.*` to `spring.mvc.view.*`
-* `spring.pidfile` to `spring.pid.file`
-* Security on `/health`
-* logback-spring.xml
-* GroovyTemplateProperties prefix -> resource-loader-location gh-3374
-* server.session-timeout -> server.session.timeout
 
 === Logging
 
