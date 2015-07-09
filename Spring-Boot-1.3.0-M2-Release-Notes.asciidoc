@@ -11,6 +11,10 @@ Please also see the upgrade instructions in the link:Spring-Boot-1.3.0-M1-Releas
 === HTTP Gzip compression
 You no longer need to use Jetty's `GzipFilter` if you want HTTP compression; we now have native support for Tomcat, Undertow and Jetty. To upgrade you'll need to change any `spring.http.gzip.*` properties to `server.compression.*`. For most users this should be as simple as replacing `spring.http.gzip.enabled` with `server.compression.enabled`.
 
+=== Deprecations in Spring Boot 1.3.0 M2
+* The protected `SpringApplication.afterRefresh` method that takes a `String[]` has been deprecated in favor of a version that takes `ApplicationArguments`.
+
+
 === Other
 
 * Gzip
