@@ -465,6 +465,17 @@ TIP: `Enums` are to be considered a special case here as well since Spring Boot 
 
 NOTE: As for any type of runtime discovery, the actual class of the `Enum` may not be available in the current project. In that case, the property should be considered as a simple `String` value with no further content assistance.
 
+[[binding-ide-auto-completion-types]]
+==== Special types
+
+There are also some special types that may trigger some smart auto-completion:
+
+* `java.nio.charset.Charset`: auto-completion of charset values
+* `org.springframework.util.MimeType`: auto-completion of content type values
+* `org.springframework.core.io.Resource`: auto-completion of Spring's `Resource` abstraction (see `org.springframework.boot.cli.util.ResourceUtils` for the general structure of the String value that it parses)
+
+NOTE: These special auto-completion should not try to validate anything (i.e. if the user types a mime-type that is not in that list, it shouldn't be considered as an error or a warning).
+
 [[binding-ide-documentation]]
 === Documentation
 
