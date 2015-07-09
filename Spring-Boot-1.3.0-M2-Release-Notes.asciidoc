@@ -45,19 +45,26 @@ The following additional actuator endpoints have been added with Spring Boot 1.3
 |Name |Description
 
 | `/logfile`
-| Provides access to the log file (if one has been configured)
+| Provides access to the log file (if one has been configured).
 
 | `/flyway`
-| Provides details of any Flyway database migrations that have been applied
+| Provides details of any Flyway database migrations that have been applied.
 
 | `/liquibase`
-| Provides details of any Liquibase database migrations that have been applied
+| Provides details of any Liquibase database migrations that have been applied.
 |===
+
+=== ANSI color banner.txt files
+You can now use ANSI placeholders in your `banner.txt` file to produce color output. Any `${Ansi.*}`, `${AnsiColor.*}`, `${AnsiBackground.*}` or `${AnsiStyle.*}` properties will be expanded. For example
+
+----
+${AnsiColor.BRIGHT_GREEN}My Application
+${AnsiColor.BRIGHT_YELLOW}${application.formatted-version}${AnsiColor.DEFAULT} 
+----
 
 
 == TBD
 
-* `/logfile` actuator endpoint
 * 
 * ANSI colors in your `banner.txt`
 * PID `fail-on-write-error`
