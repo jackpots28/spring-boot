@@ -63,6 +63,8 @@ TBD
 * server.session config
 * ApplicationArguments and ApplicationRunner
 
+=== Spring Session
+With http://projects.spring.io/spring-session/[Spring Session] and Spring Data Redis on the classpath, web applications will now be auto-configured to store user sessions in Redis. See the https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-session-redis[accompanying sample] for more information.
 
 === JDBC
 
@@ -72,6 +74,3 @@ Spring Boot will now automatically infer the driver class name from the JDBC URL
  - Firebird
  - Teradata
 
-=== Spring Session
-
-With http://projects.spring.io/spring-session/[Spring Session] and Spring Data Redis on the classpath, web applications will now be auto-configured to store user sessions in Redis. See the https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-session-redis[accompanying sample] for more information.
