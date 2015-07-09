@@ -49,7 +49,7 @@ You can now implement the `ApplicationRunner` interface as an alternative to `Co
 
 The `ApplicationArguments` interface provides convenience methods for accessing "option" and "non-option" arguments. For example:
 
-[java]
+[source,java]
 ----
 @Autowired
 public MyBean(ApplicationArguments args) {
