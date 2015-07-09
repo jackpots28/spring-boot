@@ -98,10 +98,8 @@ A new `spring-boot-actuator-docs` modules is provided with Spring Boot 1.3 which
 
 * Support for Artemis
 * Extra DB Heath Queries for DB2 and Informix
-* `useTestClasspath` in Maven
 * Spring HTTP Resource support
 * hint meta-data support for properties
-* HAL + rest docs
 * `-default` profile
 * server.session config
 * ApplicationArguments and ApplicationRunner
@@ -116,9 +114,9 @@ With http://projects.spring.io/spring-session/[Spring Session] and Spring Data R
 === JDBC
 Spring Boot will now automatically infer the driver class name from the JDBC URL for the following databases:
 
- - DB2
- - Firebird
- - Teradata
+* DB2
+* Firebird
+* Teradata
 
 === Miscellaneous
 The following miscellaneous updates are also include with Spring Boot 1.3:
@@ -127,3 +125,4 @@ The following miscellaneous updates are also include with Spring Boot 1.3:
 * You can now used hamcrest matchers with `OutputCapture` to verify tests produce certain output.
 * You can now configure Spring Boot to use Elasticsearch non local nodes
 * The `ApplicationPidFileWriter` can now throw an exception if a `fail-on-write-error` property is set (see the updated javadoc)
+* The Maven plugin now includes a `useTestClasspath` option for use with `spring-boot:run`
