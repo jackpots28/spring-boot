@@ -85,6 +85,14 @@ See the {docs}#boot-features-logback-extensions[Logback extensions] section of t
 === Ant Support
 Spring Boot now includes an AntLib module to help you create executable jars from Ant. See the "{docs}#build-tool-plugins-antlib[Spring Boot AntLib module]" section in the reference docs.
 
+=== Hypermedia for MVC actuator endpoints
+Actuator HTTP endpoints are now enhanced with hypermedia links when you have Spring HATEOAS on your classpath (for example via `spring-boot-starter-hateoas`). A new "discovery page" is also provided with links to all actuator endpoints. Support is also provided for the https://github.com/mikekelly/hal-browser[HAL browser] if its webjar is on the classpath.
+
+See the "${docs}#production-ready-endpoint-hypermedia[Hypermedia for MVC Endpoints]" reference section for more details.
+
+=== Actuator docs endpoint
+A new `spring-boot-actuator-docs` modules is provided with Spring Boot 1.3 which allows actuator documentation to be embedded into your application. Once the modules is on your classpath you can hit `/docs` to get information about the actuator endpoints including a sample of the data that each endpoint returns.
+
 == TBD
 
 * PID `fail-on-write-error`
