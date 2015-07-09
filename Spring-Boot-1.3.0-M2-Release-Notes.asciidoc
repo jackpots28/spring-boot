@@ -62,13 +62,14 @@ ${AnsiColor.BRIGHT_GREEN}My Application
 ${AnsiColor.BRIGHT_YELLOW}${application.formatted-version}${AnsiColor.DEFAULT} 
 ----
 
+=== jOOQ Support
+Auto-configuration is now provided for http://www.jooq.org/[jOOQ]. You can `@Autowire` a jOOQ `DSLContext` directly into your Spring Beans to create type safe database queries. Additional customization is supported via `spring.jooq.*` application properties.
+
+See the "{docs}#boot-features-jooq[Using jOOQ]" section of the reference documentation for details.
 
 == TBD
 
-* 
-* ANSI colors in your `banner.txt`
 * PID `fail-on-write-error`
-* Support for jOOQ 
 * Support for Artemis
 * Elasticsearch non local nodes
 * Driver name support for firebird, DB2 and Teradata
@@ -82,7 +83,6 @@ ${AnsiColor.BRIGHT_YELLOW}${application.formatted-version}${AnsiColor.DEFAULT}
 * hint meta-data support for properties
 * HAL + rest docs
 * `-default` profile
-* Flyway and Liquibase actuator endpoints
 * server.session config
 * ApplicationArguments and ApplicationRunner
 
