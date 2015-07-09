@@ -507,3 +507,4 @@ These are the additional features that an IDE may implement to further improve t
 * Harvest enum documentation
 * Harvest _Simple POJO_ properties documentation
 * Support hint values and hint providers
+* Provides smart auto-completion for known types and enums
