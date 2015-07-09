@@ -10,6 +10,7 @@ Please also see the upgrade instructions in the link:Spring-Boot-1.3.0-M1-Releas
 
 === Property renames
 The following `application.properties` keys have been renamed to improve consistency:
+
 * `spring.view.*` to `spring.mvc.view.*`
 * `spring.pidfile` to `spring.pid.file`
 * `server.session-timeout` to `server.session.timeout`
@@ -150,6 +151,7 @@ With http://projects.spring.io/spring-session/[Spring Session] and Spring Data R
 
 === JDBC
 Spring Boot will now automatically infer the driver class name from the JDBC URL for the following databases:
+
 * DB2
 * Firebird
 * Teradata
