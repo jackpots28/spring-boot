@@ -21,7 +21,7 @@ Spring Boot 1.2 supported native response compression for Tomcat users, or compr
 === Logging
 
 ==== Spring specific configuration
-In order to prevent double initialization `spring` specific log configuration files can now be used. It's recommended (although not required) that you rename any default log configuration files to use a `-spring` suffix. For example `logback.xml` would change to `logback-spring.xml`.
+In order to prevent double initialization Spring specific log configuration files can now be used. It's recommended (although not required) that you rename any default log configuration files to use a `-spring` suffix. For example `logback.xml` would change to `logback-spring.xml`.
 
 ==== Initialization failures
 In Spring Boot 1.2, if you specified a custom logging configuration file using `logging.config` and the file did not exist, it would silently fallback to using the default configuration. Spring Boot 1.3 fails due to the missing file. Similarly, if you provided a custom Logback configuration file which was malformed, Spring Boot 1.2 would fall back to its default configuration. Spring Boot 1.3 fails and reports the problems with the configuration to `System.err`.
@@ -42,7 +42,7 @@ The security settings for what information is visible on the actuator `/health` 
 === jOOQ Support
 Auto-configuration is now provided for http://www.jooq.org/[jOOQ]. You can `@Autowire` a jOOQ `DSLContext` directly into your Spring Beans to create type safe database queries. Additional customization is supported via `spring.jooq.*` application properties.
 
-See the "{docs}#boot-features-jooq[Using jOOQ]" section of the reference documentation for details.
+See the {docs}#boot-features-jooq["Using jOOQ"] section of the reference documentation for details.
 
 === Application arguments
 You can now implement the `ApplicationRunner` interface as an alternative to `CommandLineRunner`. This works in the same way but provides arguments as a `ApplicationArguments` interface rather than a `String[]`. You can also inject `ApplicationArguments` directly into any existing bean if you need to access the application arguments.
