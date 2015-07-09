@@ -8,6 +8,11 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 1.3.0 M1
 Please also see the upgrade instructions in the link:Spring-Boot-1.3.0-M1-Release-Notes[1.3.0.M1]
 
+=== HTTP Gzip compression
+You no longer need to use Jetty's `GzipFilter` if you want HTTP compression; we now have native support for Tomcat, Undertow and Jetty. To upgrade you'll need to change any `spring.http.gzip.*` properties to `server.compression.*`. For most users this should be as simple as replacing `spring.http.gzip.enabled` with `server.compression.enabled`.
+
+=== Other
+
 * Gzip
 * `spring.view.*` to `spring.mvc.view.*`
 * `spring.pidfile` to `spring.pid.file`
