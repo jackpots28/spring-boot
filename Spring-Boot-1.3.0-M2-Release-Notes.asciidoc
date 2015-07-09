@@ -95,7 +95,7 @@ A new `spring-boot-actuator-docs` modules is provided with Spring Boot 1.3 which
 
 == TBD
 
-* PID `fail-on-write-error`
+
 * Support for Artemis
 * Extra DB Heath Queries for DB2 and Informix
 * `useTestClasspath` in Maven
@@ -126,3 +126,4 @@ The following miscellaneous updates are also include with Spring Boot 1.3:
 * A new `SpringBootVersion` class has been added (similar to `SpringVersion` from the core framework)
 * You can now used hamcrest matchers with `OutputCapture` to verify tests produce certain output.
 * You can now configure Spring Boot to use Elasticsearch non local nodes
+* The `ApplicationPidFileWriter` can now throw an exception if a `fail-on-write-error` property is set (see the updated javadoc)
