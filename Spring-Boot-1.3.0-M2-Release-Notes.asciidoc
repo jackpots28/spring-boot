@@ -67,19 +67,31 @@ Auto-configuration is now provided for http://www.jooq.org/[jOOQ]. You can `@Aut
 
 See the "{docs}#boot-features-jooq[Using jOOQ]" section of the reference documentation for details.
 
+=== Logback extensions
+Spring Boot support some new tags which can be used in your logback configuration file. To use the tags you need to first rename any `logback.xml` configuration to `logback-spring.xml`. Once your configuration file has been renamed, the following tags are available.
+
+|===
+|Tag |Description
+
+| `<springProfile>`
+| Allows you to optionally include or exclude sections of configuration based on the active Spring profiles.
+
+| `<springProperty>`
+| Allows you to surface properties from the Spring Environment for use within Logback.
+|===
+
+See the {docs}#boot-features-logback-extensions[Logback extensions] section of the reference documentation for more details.
+
+=== Ant Support
+Spring Boot now includes an AntLib module to help you create executable jars from Ant. See the "{docs}#build-tool-plugins-antlib[Spring Boot AntLib module]" section in the reference docs.
+
 == TBD
 
 * PID `fail-on-write-error`
 * Support for Artemis
-* Elasticsearch non local nodes
-* Driver name support for firebird, DB2 and Teradata
 * Extra DB Heath Queries for DB2 and Informix
 * `useTestClasspath` in Maven
-* matchers with OutputCapture
-* Apache AntLib
 * Spring HTTP Resource support
-* Logback `<springProperty>` and `<springProfile>`
-* OutputCapture matchers
 * hint meta-data support for properties
 * HAL + rest docs
 * `-default` profile
@@ -94,7 +106,6 @@ The fully executable JAR support introduced in 1.3.0.M1 has been updated to allo
 With http://projects.spring.io/spring-session/[Spring Session] and Spring Data Redis on the classpath, web applications will now be auto-configured to store user sessions in Redis. See the https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-session-redis[accompanying sample] for more information.
 
 === JDBC
-
 Spring Boot will now automatically infer the driver class name from the JDBC URL for the following databases:
 
  - DB2
@@ -105,3 +116,5 @@ Spring Boot will now automatically infer the driver class name from the JDBC URL
 The following miscellaneous updates are also include with Spring Boot 1.3:
 
 * A new `SpringBootVersion` class has been added (similar to `SpringVersion` from the core framework)
+* You can now used hamcrest matchers with `OutputCapture` to verify tests produce certain output.
+* You can now configure Spring Boot to use Elasticsearch non local nodes
