@@ -1,4 +1,5 @@
-# Contents
+# Pages
+link:[**Home**]
 
 ## Release Notes
 link:Spring-Boot-1.1-Release-Notes[**v1.1**]
