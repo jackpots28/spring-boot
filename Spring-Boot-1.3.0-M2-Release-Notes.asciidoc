@@ -143,7 +143,7 @@ Additional properties are now provided for session configuration. You can use `s
 Apache Artemis was formed in 2015 when HornetQ was donated to the Apache Foundation. As of Spring Boot 1.3, Apache Artemis is fully supported and can be used in pretty much the same way as HornetQ. If you are migrating to Artemis you should rename any `spring.hornetq.*` properties to `spring.artemis.*`.
 
 === Configuration property meta-data updates
-The `META-INF/spring-configuration-metadata.json` file format has been updated to support a new `property` attribute. This can be used by IDE developers to provided better content assist support. See the {docs}##configuration-metadata-property-attributes[updated appendix] for details.
+The `META-INF/spring-configuration-metadata.json` file format has been updated to support a new `hints` attribute. This can be used by IDE developers to provided better content assist support. See the {docs}##configuration-metadata-property-attributes[updated appendix] for details.
 
 === Fully executable JARs and service support
 The fully executable JAR support introduced in 1.3.0.M1 has been updated to allow `.conf` files to be used for customization. See the updated {docs}#deployment-script-customization[customizing the startup script] section of the reference documentation for details.
