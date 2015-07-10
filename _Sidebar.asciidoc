@@ -15,4 +15,4 @@ link:Working-with-Git-branches[**Working with Git branches**]
 
 ## Help
 
-link:Spring-Boot-Configuration-Binding[**Spring Boot configuration binding**]
+link:Spring-Boot-Configuration-Binding[**Configuration binding**]
