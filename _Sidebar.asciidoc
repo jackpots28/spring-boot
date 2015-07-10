@@ -12,3 +12,7 @@ link:Spring-Boot-1.3-Release-Notes[**v1.3.0** _(pre-release)_]
 ## Developement
 
 link:Working-with-Git-branches[**Working with Git branches**]
+
+## Help
+
+link:Spring-Boot-Configuration-Binding[**Spring Boot configuration binding**]
