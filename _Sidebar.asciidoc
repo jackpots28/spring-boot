@@ -1,6 +1,6 @@
 # Pages
 
-link:/[**Home**]
+https://github.com/spring-projects/spring-boot/wiki[**Home**]
 
 ## Release Notes
 link:Spring-Boot-1.1-Release-Notes[**v1.1**]
