@@ -7,9 +7,11 @@ If you're fixing an issue in 1.2.x the rough sequence of commands would be:
 ----
 $ git checkout 1.2.x
 $ git pull
+----
 
-Make your changes
+_Make your changes_
 
+----
 $ git add
 $ git commit
 $ git checkout master
@@ -30,6 +32,7 @@ $ git checkout master
 $ git pull
 $ git merge --no-ff 1.2.x
 $ git push
+----
 
 Note: This should rarely be necessary. Wherever possible changes should be made in a maintenance branch and merged forwards.
 
