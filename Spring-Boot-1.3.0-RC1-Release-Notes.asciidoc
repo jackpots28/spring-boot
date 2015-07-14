@@ -1,0 +1,16 @@
+:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+
+= Spring Boot 1.3.0 RC1 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-1.3.0-M1-Release-Notes[v1.3.0 M1]
+ - link:Spring-Boot-1.3.0-M1-Release-Notes[v1.3.0 M2]
+
+== Spring Boot CLI
+
+The CLI will now use the repositories configured in Maven's `settings.xml` during dependency resolution. For a repository to be used, the profile in which it is declared must be active.
+
+== TODO
+
+* `logging.pattern.console` and `logging.pattern.file`
