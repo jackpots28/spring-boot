@@ -11,6 +11,12 @@ For changes in earlier milestones, please refer to:
 
 The CLI will now use the repositories configured in Maven's `settings.xml` during dependency resolution. For a repository to be used, the profile in which it is declared must be active.
 
+== Embedded MongoDB
+
+Auto-configuration for https://github.com/flapdoodle-oss/de.flapdoodle.embed.mongo[Embedded MongoDB] has been added. A dependency on `de.flapdoodle.embed:de.flapdoodle.embed.mongo` is all that's necessary to get started.
+Configuration, such as the version of Mongo to use, can be controlled via `application.properties`. Please see the
+{docs}#boot-features-mongo-embedded[documentation] for further information.
+
 == TODO
 
 * `logging.pattern.console` and `logging.pattern.file`
