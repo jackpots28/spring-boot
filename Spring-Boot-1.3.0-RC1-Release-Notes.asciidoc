@@ -28,7 +28,7 @@ If you do not need the functionality provided by the application plugin, but wer
 [indent=0,subs="attributes"]
 ----
     springBoot {
-	mainClassName 'com.example.YourApplication'
+        mainClassName 'com.example.YourApplication'
     }
 ----
 
@@ -37,9 +37,9 @@ for example:
 
 [indent=0,subs="attributes"]
 ----
-ext {
-	applicationDefaultJvmArgs = [ '-Dcom.example.property=true' ]
-}
+    ext {
+        applicationDefaultJvmArgs = [ '-Dcom.example.property=true' ]
+    }
 ----
 
 == TODO
