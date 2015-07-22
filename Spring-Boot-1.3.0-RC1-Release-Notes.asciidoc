@@ -17,6 +17,31 @@ Auto-configuration for https://github.com/flapdoodle-oss/de.flapdoodle.embed.mon
 Configuration, such as the version of Mongo to use, can be controlled via `application.properties`. Please see the
 {docs}#boot-features-mongo-embedded[documentation] for further information.
 
+== Gradle
+
+The Spring Boot Gradle plugin will no longer apply Gradle's https://docs.gradle.org/current/userguide/application_plugin.html[application plugin] by default. If you wish to make use of the application plugin you will have to apply it in your `build.gradle`.
+
+If you do not need the functionality provided by the application plugin, but were using its `mainClassName` or `applicationDefaultJvmArgs` properties then you will need to make some minor updates to your `build.gradle`.
+
+`mainClassName` should now be configured on the `springBoot` extension, for example:
+
+[indent=0,subs="attributes"]
+----
+    springBoot {
+	mainClassName 'com.example.YourApplication'
+    }
+----
+
+`applicationDefaultJvmArgs` should now be configured in your project's `ext` block, 
+for example:
+
+[indent=0,subs="attributes"]
+----
+ext {
+	applicationDefaultJvmArgs = [ '-Dcom.example.property=true' ]
+}
+----
+
 == TODO
 
 * `logging.pattern.console` and `logging.pattern.file`
