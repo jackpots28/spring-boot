@@ -1,5 +1,3 @@
-= IDE features
-
 The purpose of this page is to describe in details the kind of content assistance that is expected from an IDE. It is primarily targeted to IDE developers though anyone interested in understanding these features will find valuable resources in this document.
 
 TIP: This document is heavily based on https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-Configuration-Binding[Spring Boot Configuration Binding].
