@@ -2,7 +2,7 @@
 
 The purpose of this page is to describe in details the kind of content assistance that is expected from an IDE. It is primarily targeted to IDE developers though anyone interested in understanding these features will find valuable resources in this document.
 
-TIP: This document is heavily based on [[Spring Boot Configuration Binding]]
+TIP: This document is heavily based on Spring Boot Configuration Binding[https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-Configuration-Binding]
 
 At the time of writing, Eclipse 3.6.3+ (via STS), Intellij IDEA Ultimate Edition 14.1+ and NetBeans have all support for Spring Boot configuration.
 
