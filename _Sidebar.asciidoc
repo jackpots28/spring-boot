@@ -16,4 +16,5 @@ link:Working-with-Git-branches[**Working with Git branches**]
 ## Help
 
 link:Spring-Boot-Configuration-Binding[**Configuration binding**]
+
 link:IDE-binding-features[**IDE binding features**]
