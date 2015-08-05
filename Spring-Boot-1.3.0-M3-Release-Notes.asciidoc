@@ -51,6 +51,11 @@ If you were configuring your project's main class using the `main` property of t
     }
 ----
 
+== H2 Web Console
+
+Auto-configuration for http://www.h2database.com/html/quickstart.html#h2_console[H2's web console] has been added.
+When you are using Spring Boot's developer tools, adding a dependency on `com.h2database:h2` to your web application is all that is necessary to get started. Please see the {docs}#boot-features-sql-h2-console[documentation] for further information.
+
 == TODO
 
 * `logging.pattern.console` and `logging.pattern.file`
