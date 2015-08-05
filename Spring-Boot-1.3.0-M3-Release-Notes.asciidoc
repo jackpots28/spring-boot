@@ -59,3 +59,4 @@ When you are using Spring Boot's developer tools, adding a dependency on `com.h2
 == TODO
 
 * `logging.pattern.console` and `logging.pattern.file`
+* undertow access log
