@@ -60,3 +60,5 @@ When you are using Spring Boot's developer tools, adding a dependency on `com.h2
 
 * `logging.pattern.console` and `logging.pattern.file`
 * undertow/tomcat access log
+* Logging stack trace order
+* Log4J2 extras
