@@ -1,6 +1,6 @@
 :docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 
-= Spring Boot 1.3.0 RC1 Release Notes
+= Spring Boot 1.3.0 M3 Release Notes
 
 For changes in earlier milestones, please refer to:
 
