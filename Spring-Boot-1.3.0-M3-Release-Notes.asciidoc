@@ -7,8 +7,17 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-1.3.0-M1-Release-Notes[v1.3.0 M1]
  - link:Spring-Boot-1.3.0-M1-Release-Notes[v1.3.0 M2]
 
-== Upgrading from Spring Boot 1.3.0 M1
-See instructions in the link:Spring-Boot-1.3.0-M1-Release-Notes[1.3.0.M1 release notes] for upgrading from v1.2.
+== Upgrading from Spring Boot 1.3.0 M2
+See instructions in the link:Spring-Boot-1.3.0-M2-Release-Notes[1.3.0.M2 release notes] for upgrading from 1.3.0 M2
+
+=== Property renames
+The following `application.properties` keys have been renamed to improve consistency:
+
+* `servet.tomcat.accessLogEnabled` to `server.tomcat.accesslog.enabled`
+* `servet.tomcat.accessLogPattern` to `server.tomcat.accesslog.pattern`
+* `servet.undertow.accessLogDir` to `server.undertow.accesslog.dir`
+* `servet.undertow.accessLogEnabled` to `server.undertow.accesslog.enabled`
+* `servet.undertow.accessLogPattern` to `server.undertow.accesslog.pattern`
 
 === Gradle
 
@@ -67,7 +76,14 @@ When you are using Spring Boot's developer tools, adding a dependency on `com.h2
 == TODO
 
 * `logging.pattern.console` and `logging.pattern.file`
-* undertow/tomcat access log
+* undertow/tomcat access log (#
 * Logging stack trace order
 * Logging jars
 * Log4J2 extras
+* Meta-data module (#1970)
+* Unconditional auto-configuration in report (#2209)
+* Turn off default health indicator (#2298)
+* Exclude auto-config via properties (#2435)
+* Auto-configure `@EnableConfigurationProperties` (#2457)
+* Devtools
+** Persistent session across restart (#2490)
