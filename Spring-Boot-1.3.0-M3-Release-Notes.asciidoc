@@ -82,13 +82,16 @@ When you are using Spring Boot's developer tools, adding a dependency on `com.h2
 ** Class packaging information in log (#3398)
 ** Logging stack trace order (#3399)
 ** Logging jars
-** Log4J2 extras
+** Log4J2 extras (#3549)
+** Property to control exception logging
 ** springProfile logback work with a list of name (#3494)
-
-* Unconditional auto-configuration in report (#2209)
-* Turn off default health indicator (#2298)
-* Exclude auto-config via properties (#2435)
-* Auto-configure `@EnableConfigurationProperties` (#2457)
+* Auto-config
+** Unconditional auto-configuration in report (#2209)
+** Exclude auto-config via properties (#2435)
+** Auto-configure `@EnableConfigurationProperties` (#2457)
+** Selective import of auto-configuration (#3660)
+* Actuator
+** Turn off default health indicator (#2298)
 * Devtools
 ** Persistent session across restart (#2490)
 ** 
@@ -102,5 +105,5 @@ When you are using Spring Boot's developer tools, adding a dependency on `com.h2
 * Messaging
 ** Rabbit listener settings (#3475)
 ** JMS listener settings (#3519)
-
+** Disable JMS/Rabbit listeners (#3587)
 
