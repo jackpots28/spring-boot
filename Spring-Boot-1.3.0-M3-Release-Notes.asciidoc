@@ -85,6 +85,10 @@ We've also improved the detection of default value: if a property is initialized
 
 A new `spring-boot-configuration-metadata` module is now available for any tool developers willing to leverage the configuration meta-data: it offers an API to read the meta-data and build a repository out of it.
 
+=== Health indicators
+
+It is now possible to easily disable the default health indicators via the `management.health.defaults.enabled` property.
+
 == TODO
 
 
@@ -102,8 +106,6 @@ A new `spring-boot-configuration-metadata` module is now available for any tool 
 ** Exclude auto-config via properties (#2435)
 ** Auto-configure `@EnableConfigurationProperties` (#2457)
 ** Selective import of auto-configuration (#3660)
-* Actuator
-** Turn off default health indicator (#2298)
 * Devtools
 ** Persistent session across restart (#2490)
 ** Change outside classpath to trigger livereload (#3469)
