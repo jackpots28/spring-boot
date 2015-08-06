@@ -9,7 +9,7 @@ NOTE: There are other Spring Boot-related features that we could consider. This 
 [[features-ide-canonical-representation]]
 == Canonical key representation
 
-Spring Boot uses the lower-case hyphen format to represent a key (i.e. acme.foo.my-super-property) but as we have seen in <<binding-relaxed>> a set of other formats are supported as well.
+Spring Boot uses the lower-case hyphen format to represent a key (i.e. acme.foo.my-super-property) but as described in https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-Configuration-Binding[Spring Boot Configuration Binding] a set of other formats are supported as well.
 
 Ideally, the IDE should allow the user to define _his_ or _her_ canonical format and auto-complete values accordingly. While in theory there is nothing wrong mixing different formats within the same file or the same project, some combinations may be troublesome, especially with the YAML format.
 
