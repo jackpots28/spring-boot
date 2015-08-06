@@ -75,15 +75,32 @@ When you are using Spring Boot's developer tools, adding a dependency on `com.h2
 
 == TODO
 
-* `logging.pattern.console` and `logging.pattern.file`
-* undertow/tomcat access log (#
-* Logging stack trace order
-* Logging jars
-* Log4J2 extras
-* Meta-data module (#1970)
+
+* Logging
+** `logging.pattern.console` and `logging.pattern.file` (#3367)
+** undertow/tomcat access log (#2491)
+** Class packaging information in log (#3398)
+** Logging stack trace order (#3399)
+** Logging jars
+** Log4J2 extras
+** springProfile logback work with a list of name (#3494)
+
 * Unconditional auto-configuration in report (#2209)
 * Turn off default health indicator (#2298)
 * Exclude auto-config via properties (#2435)
 * Auto-configure `@EnableConfigurationProperties` (#2457)
 * Devtools
 ** Persistent session across restart (#2490)
+** 
+** Change outside classpath to trigger livereload (#3469)
+* Compression (excludeUserAgent #3363)
+* Meta-data
+** Meta-data module (#1970)
+** deprecate hint in the meta-data (#3449 and #3543)
+** handle-as new provider (#3457)
+** Better detection of default value
+* Messaging
+** Rabbit listener settings (#3475)
+** JMS listener settings (#3519)
+
+
