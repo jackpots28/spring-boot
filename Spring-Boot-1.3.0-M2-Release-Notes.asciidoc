@@ -40,6 +40,8 @@ The security settings for what information is visible on the actuator `/health` 
 
 == New and Noteworthy
 
+TIP: Check link:Spring-Boot-1.3.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
 === jOOQ Support
 Auto-configuration is now provided for http://www.jooq.org/[jOOQ]. You can `@Autowire` a jOOQ `DSLContext` directly into your Spring Beans to create type safe database queries. Additional customization is supported via `spring.jooq.*` application properties.
 
