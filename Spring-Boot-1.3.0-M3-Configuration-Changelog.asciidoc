@@ -1,6 +1,14 @@
 Configuration properties change between `1.3.0.M2` and `1.3.0.BUILD-SNAPSHOT`
 
-The following keys were **added**:
+.Deprecated keys in `1.3.0.BUILD-SNAPSHOT`
+|======================
+|Key  |Replacement |Reason
+|`server.tomcat.access-log-enabled` |`server.tomcat.accesslog.enabled` |
+|`server.tomcat.access-log-pattern` |`server.tomcat.accesslog.pattern` |
+|`server.undertow.access-log-dir` |`server.undertow.accesslog.dir` |
+|`server.undertow.access-log-enabled` |`server.undertow.accesslog.enabled` |
+|`server.undertow.access-log-pattern` |`server.undertow.accesslog.pattern` |
+|======================
 
 .New keys in `1.3.0.BUILD-SNAPSHOT`
 |======================
@@ -8,6 +16,7 @@ The following keys were **added**:
 |`endpoints.docs.enabled` |`true` |Enable actuator docs endpoint.
 |`endpoints.hal.enabled` |`true` |Enable the endpoint.
 |`endpoints.links.enabled` |`true` |Enable the endpoint.
+|`logging.exception-conversion-word` |`%rEx` |Conversion word used when logging exceptions.
 |`logging.pattern.console` | |Appender pattern for output to the console.
 |`logging.pattern.file` | |Appender pattern for output to the file.
 |`management.health.defaults.enabled` |`true` |Enable default health indicators.
@@ -42,8 +51,6 @@ The following keys were **added**:
 |`spring.rabbitmq.listener.transaction-size` | |Number of messages to be processed in a transaction.
 |`spring.thymeleaf.template-resolver-order` | |Order of the template resolver in the chain.
 |======================
-
-The following keys were **removed**:
 
 .Removed keys in `1.3.0.BUILD-SNAPSHOT`
 |======================
