@@ -58,6 +58,17 @@ If you were configuring your project's main class using the `main` property of t
 
 TIP: Check link:Spring-Boot-1.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Persistent sessions
+
+Update Tomcat, Jetty and Undertow to serialize session data when the application is stopped and load it again when the application restarts. Persistent session are opt-in; either by setting `persistentSession`
+on the `ConfigurableEmbeddedServletContainer` or by using the property `server.session.persistent=true`.
+
+=== Devtools
+
+Devtools now allow allow additional paths that trigger a reload/restart to be configured via the `spring.devtools.restart.additional-paths` property. When a change occurs in one of those paths a restart or reload will be triggered, depending on the full restart exclude patterns configured via the existing `spring.devtools.restart.exclude` property.
+
+Devtools also enables the `server.session.persistent` flag so that you keep your session information when the application is reloaded.
+
 === Spring Boot CLI
 
 The CLI will now use the repositories configured in Maven's `settings.xml` during dependency resolution. For a repository to be used, the profile in which it is declared must be active.
@@ -109,11 +120,3 @@ A new `spring-boot-configuration-metadata` module is now available for any tool 
 === Health indicators
 
 It is now possible to easily disable the default health indicators via the `management.health.defaults.enabled` property.
-
-== TODO
-
-* Devtools
-** Persistent session across restart (#2490)
-** Change outside classpath to trigger livereload (#3469)
-* Compression (excludeUserAgent #3363)
-
