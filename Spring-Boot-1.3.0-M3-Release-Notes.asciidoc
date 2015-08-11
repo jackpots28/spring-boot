@@ -61,7 +61,7 @@ TIP: Check link:Spring-Boot-1.3.0-M3-Configuration-Changelog[the configuration c
 === Persistent sessions
 
 Update Tomcat, Jetty and Undertow to serialize session data when the application is stopped and load it again when the application restarts. Persistent session are opt-in; either by setting `persistentSession`
-on the `ConfigurableEmbeddedServletContainer` or by using the property `server.session.persistent=true`.
+on the `ConfigurableEmbeddedServletContainer` or by using the property `server.session.persistent=true` (Persistent sessions are enabled by default with Devtools).
 
 === Devtools
 
