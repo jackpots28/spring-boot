@@ -25,12 +25,12 @@ The Spring Boot Gradle plugin will no longer apply Gradle's https://docs.gradle.
 
 If you do not need the functionality provided by the application plugin, but were using its `mainClassName` or `applicationDefaultJvmArgs` properties then you will need to make some minor updates to your `build.gradle`.
 
-The `mainClassName` property should now be configured on the `springBoot` extension, for example:
+The main class should now be configured using the `mainClass` property on the `springBoot` extension, for example:
 
 [indent=0,subs="attributes"]
 ----
     springBoot {
-        mainClassName = 'com.example.YourApplication'
+        mainClass = 'com.example.YourApplication'
     }
 ----
 
