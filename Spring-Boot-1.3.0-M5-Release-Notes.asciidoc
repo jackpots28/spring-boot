@@ -25,3 +25,11 @@ TIP: Check link:Spring-Boot-1.3.0-M4-Configuration-Changelog[the configuration c
 
 === Support for @WebServlet, @WebFilter, and @WebListener
 When using an embedded servlet container, automatic registration of `@WebServlet`, `@WebFilter`, and `@WebListener` annotated classes can now be enabled using `@ServletComponentScan`.
+
+=== Hazelcast auto-configuration
+Auto-configuration is now provided for Hazelcast.
+
+=== Miscellaneous
+* Property binding failures now include better exception messages.
+* The `@SpringBootApplication` annotation now includes `scanBasePackages` and `scanBasePackageClasses` attributes.
+* New `AllNestedConditions` and `NoneNestedConditions` are provided (similar to the existing `AnyNestedCondition`)
