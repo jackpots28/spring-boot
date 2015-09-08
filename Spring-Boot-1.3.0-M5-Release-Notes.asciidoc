@@ -21,7 +21,7 @@ Tomcat's `RemoteIpValve` is now configured and enabled to support `x-forwarded-f
 * `Log4JLoggingSystem` is now deprecated following Apache's https://blogs.apache.org/foundation/entry/apache_logging_services_project_announces[EOL declaration for log4j 1.x].
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-1.3.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-1.3.0-M5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Support for @WebServlet, @WebFilter, and @WebListener
 When using an embedded servlet container, automatic registration of `@WebServlet`, `@WebFilter`, and `@WebListener` annotated classes can now be enabled using `@ServletComponentScan`.
