@@ -20,3 +20,4 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * Error controller trace param change
 * The error.* property rename
 * the x-forwarded-for support
+* logs profile on startup
