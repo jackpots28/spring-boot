@@ -17,6 +17,6 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 
 == TODO
 
-Error controller trace param change
-The error page rename
-the x-forwarded-for support
+* Error controller trace param change
+* The error page rename
+* the x-forwarded-for support
