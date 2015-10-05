@@ -1,5 +1,7 @@
 :docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 
+NOTE: Work in progress. Spring Boot 1.3.0.RC1 has not been released yet.
+
 = Spring Boot 1.3.0 RC1 Release Notes
 For changes in earlier milestones, please refer to:
 
