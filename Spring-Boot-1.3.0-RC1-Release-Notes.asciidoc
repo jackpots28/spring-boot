@@ -26,3 +26,4 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * DevTools proxy configuration
 * Auto-configuration of WebSocket message converter
 * Auto-configuration of Jackson's parameter names module
+* Banner Mode
