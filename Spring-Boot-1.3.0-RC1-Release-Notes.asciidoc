@@ -28,3 +28,4 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * Auto-configuration of Jackson's parameter names module
 * Banner Mode
 * Spring Security header defaults
+* TraceWebFilter inclue options
