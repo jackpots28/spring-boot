@@ -32,3 +32,4 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * Revert stacktrace order
 * https://github.com/spring-projects/spring-boot/issues/4227#issuecomment-149562276
 * war command
+* initOptions on fully exec jars
