@@ -31,3 +31,4 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * TraceWebFilter inclue options
 * Revert stacktrace order
 * https://github.com/spring-projects/spring-boot/issues/4227#issuecomment-149562276
+* war command
