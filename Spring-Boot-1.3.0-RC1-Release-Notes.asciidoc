@@ -29,3 +29,4 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * Banner Mode
 * Spring Security header defaults
 * TraceWebFilter inclue options
+* Revert stacktrace order
