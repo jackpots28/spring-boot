@@ -33,3 +33,16 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 * https://github.com/spring-projects/spring-boot/issues/4227#issuecomment-149562276
 * war command
 * initOptions on fully exec jars
+* Maven addResources
+* Maven activeProfiles
+* Session store dir
+* DelegatingFilterProxy
+* Session not saved with Tomcat anymore
+* DB2 driver detection
+* Eclipse Oomph
+* Template warning not exception
+* Log patterns
+* error properties now renamed server.error
+* Banner to log
+* X-Forward header support for all containers + server.proxy-peer-address=true
+* Active profiles logged on startup
