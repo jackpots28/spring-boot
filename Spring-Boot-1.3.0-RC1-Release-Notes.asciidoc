@@ -18,7 +18,7 @@ For changes in earlier milestones, please refer to:
 The `error.path` property has been renamed to `server.error.path`. If you previously set an `error.path` property in your `application.properties` you should migrate.
 
 === Missing /templates folder errors
-Spring Boot applications no longer fail to start when a `/templates` folder cannot be found. If you are using a templating technology and you forget to add `/templates` a warning is now logged instead.
+Spring Boot applications no longer fail to start when a `/templates` folder cannot be found. If you are using a supported templating technology, and you forget to add `/templates`, a warning is now logged instead.
 
 === MVC Stacktrace output
 Stack trace information is now never included when reporting errors. If you want Spring Boot 1.2 behavior set ` `error.include-stacktrace` to `on-trace-param`.
