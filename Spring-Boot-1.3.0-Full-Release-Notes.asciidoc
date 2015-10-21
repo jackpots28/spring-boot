@@ -8,20 +8,6 @@
 === Deprecations from Spring Boot 1.2
 Classes, methods and properties that were deprecated in Spring Boot 1.2 have been removed in this release. Please ensure that you aren't calling deprecated methods before upgrading.
 
-=== Property renames
-The following `application.properties` keys have been renamed to improve consistency:
-
-* `spring.view.*` to `spring.mvc.view.*`
-* `spring.pidfile` to `spring.pid.file`
-* `error.path` to `server.error.path`
-* `server.session-timeout` to `server.session.timeout`
-* `servet.tomcat.accessLogEnabled` to `server.tomcat.accesslog.enabled`
-* `servet.tomcat.accessLogPattern` to `server.tomcat.accesslog.pattern`
-* `servet.undertow.accessLogDir` to `server.undertow.accesslog.dir`
-* `servet.undertow.accessLogEnabled` to `server.undertow.accesslog.enabled`
-* `servet.undertow.accessLogPattern` to `server.undertow.accesslog.pattern`
-* `spring.oauth2.*` to `security.oauth2.*`
-
 === Jackson
 Spring Boot 1.2 registered any Jackson Module beans with every `ObjectMapper` in the application context. This made it impossible to take complete control of an `ObjectMapper` bean's modules. Spring Boot 1.3 will only register Jackson Module beans with `ObjectMappers` that are created or configured with the auto-configured `Jackson2ObjectMapperBuilder`. This brings the behaviour of module configuration into line with Boot's other Jackson configuration.
 
@@ -123,6 +109,21 @@ The Spring Boot Maven plugin no longer adds `src/main/resources` directly to the
 === CLI dependency management
 Spring Boot 1.3 now supports the use of Maven boms to configure its dependency management in place of the properties file-based metadata. `@DependencyManagementBom` should be used in place of `@GrabMetadata` to provide the coordinates of a bom, for example `@DependencyManagementBom("io.spring.platform:platform-bom:1.1.2.RELEASE")`.
 
+
+=== Property renames
+The following `application.properties` keys have been renamed to improve consistency:
+
+* `spring.view.*` to `spring.mvc.view.*`
+* `spring.pidfile` to `spring.pid.file`
+* `error.path` to `server.error.path`
+* `server.session-timeout` to `server.session.timeout`
+* `servet.tomcat.accessLogEnabled` to `server.tomcat.accesslog.enabled`
+* `servet.tomcat.accessLogPattern` to `server.tomcat.accesslog.pattern`
+* `servet.undertow.accessLogDir` to `server.undertow.accesslog.dir`
+* `servet.undertow.accessLogEnabled` to `server.undertow.accesslog.enabled`
+* `servet.undertow.accessLogPattern` to `server.undertow.accesslog.pattern`
+* `spring.oauth2.*` to `security.oauth2.*`
+
 === Dependencies
 
 ==== Spring 4.2
@@ -130,3 +131,6 @@ Spring Boot 1.3 requires Spring Framework 4.2 or later and is not compatible wit
 
 ==== Spring Security 4.0
 Spring Boot 1.3 uses Spring Security 4.0. See the http://docs.spring.io/autorepo/docs/spring-security/4.0.x/reference/htmlsingle/#m3to4[Spring Security documentation] for information on migrating from 3.2.
+
+
+
