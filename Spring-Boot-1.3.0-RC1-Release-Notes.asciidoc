@@ -14,6 +14,9 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading 
 
+=== Upgrading from 1.2.x
+See https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-1.3.0-M1-Release-Notes#upgrading-from-spring-boot-12[the instructions in the M1 release notes] for upgrade from 1.2.x.
+
 === Property renames
 The `error.path` property has been renamed to `server.error.path`. If you previously set an `error.path` property in your `application.properties` you should migrate.
 
@@ -21,7 +24,7 @@ The `error.path` property has been renamed to `server.error.path`. If you previo
 Spring Boot applications no longer fail to start when a `/templates` folder cannot be found. If you are using a supported templating technology, and you forget to add `/templates`, a warning is now logged instead.
 
 === MVC Stacktrace output
-Stack trace information is now never included when Spring MVC renders an error response. If you want Spring Boot 1.2 behavior set ` `error.include-stacktrace` to `on-trace-param`.
+Stacktrace information is now never included when Spring MVC renders an error response. If you want Spring Boot 1.2 behavior set `error.include-stacktrace` to `on-trace-param`.
 
 === Tomcat session storage
 By default tomcat no longer saves session data in `/tmp`. If you want to use persistent sessions with Tomcat set the `server.session.persistent` property to `true`. The `server.session.store-dir` can be used to save files in a specific location. 
@@ -33,9 +36,6 @@ the Spring HATEOAS HTTP message converter will handle requests for `application/
 
 === Maven spring-boot:run resources
 The Spring Boot Maven plugin no longer adds `src/main/resources` directly to the classpath when using `spring-boot:run`. If you want live, in-place editing we recommend using Devtools. The `addResources` property can be set in your `pom.xml` if you want to restore Spring Boot 1.2. behavior.
-
-=== Upgrading from 1.2.x
-See https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-1.3.0-M1-Release-Notes#upgrading-from-spring-boot-12[the instructions in the M1 release notes] for upgrade from 1.2.x.
 
 == New and Noteworthy
 
