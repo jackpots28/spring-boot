@@ -27,6 +27,9 @@ The `spring.hateoas.apply-to-primary-object-mapper` property has been removed as
 the Spring HATEOAS HTTP message converter will handle requests for `application/json` in addition to requests for
 `application/hal+json`.
 
+=== Maven spring-boot:run resources
+The Spring Boot Maven plugin no longer adds `src/main/resources` directly to the classpath when using `spring-boot:run`. If you want live, in-place editing we recommend using Devtools. The `addResources` property can be set in your `pom.xml` if you want to restore Spring Boot 1.2. behavior.
+
 === Upgrading from 1.2.x
 See https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-1.3.0-M1-Release-Notes#upgrading-from-spring-boot-12[the instructions in the M1 release notes] for upgrade from 1.2.x.
 
@@ -75,7 +78,6 @@ The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
 * Maven activeProfiles
 * DelegatingFilterProxy
 * DB2 driver detection
-* Eclipse Oomph
 * Template warning not exception
 * Log patterns
 * error properties now renamed server.error
