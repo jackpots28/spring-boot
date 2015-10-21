@@ -15,7 +15,7 @@ For changes in earlier milestones, please refer to:
 == Upgrading 
 
 === Property renames
-The `error.path` property has been renamed to `server.error.path`.
+The `error.path` property has been renamed to `server.error.path`. If you previously set an `error.path` property in your `application.properties` you should migrate.
 
 === Missing /templates folder errors
 Spring Boot application no longer fail to start if a `/templates` folder cannot be found. A warning is now logged instead.
