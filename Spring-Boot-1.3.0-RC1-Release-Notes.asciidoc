@@ -28,6 +28,16 @@ See https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-1.3.0-M1-Rel
 === X-Forwarded-For header support
 X-Forwarded-For header support is now provided for Jetty and Undertow. Tomcat support has also been refreshed so that a single `server.proxy-peer-address` property can be set to `true` if X-Forwarded-For headers should be respected. Spring Boot will detect deployments to Cloud Foundry or Heroku and automatically enable support.
 
+=== TraceWebFilter options
+The actuator `TraceWebFilter` (use to trace HTTP request/response details) can now log more information. Use the `management.trace.include` property to configure the options that you want to include (see the `TraceProperties.Include` enum).
+
+=== Logging
+The "`root cause first`" logging change made in M3 has been reverted. Stacktraces now appear in the standard format. You can set `logging.exception-conversion-word` if you prefer "`root cause first`".
+
+=== Fully Executable Jars
+
+
+
 === Miscellaneous
 
 The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
@@ -43,7 +53,6 @@ The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
 * Auto-configuration of WebSocket message converter
 * Auto-configuration of Jackson's parameter names module
 * Spring Security header defaults
-* TraceWebFilter inclue options
 * Revert stacktrace order
 * https://github.com/spring-projects/spring-boot/issues/4227#issuecomment-149562276
 * war command
@@ -58,6 +67,3 @@ The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
 * Template warning not exception
 * Log patterns
 * error properties now renamed server.error
-* Banner to log
-* X-Forward header support for all containers + server.proxy-peer-address=true
-* Active profiles logged on startup
