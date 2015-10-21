@@ -40,7 +40,7 @@ The Spring Boot Maven plugin no longer adds `src/main/resources` directly to the
 == New and Noteworthy
 
 === X-Forwarded-For header support
-X-Forwarded-For header support is now provided for Jetty and Undertow. Tomcat support has also been refreshed so that a single `server.proxy-peer-address` property can be set to `true` if X-Forwarded-For headers should be respected. Spring Boot will detect deployments to Cloud Foundry or Heroku and automatically enable support.
+X-Forwarded-For header support is now included for Jetty and Undertow. Tomcat support has also been refreshed so that a single `server.use-forward-headers` property can be set to `true` if X-Forwarded-For headers should be respected. Spring Boot will detect deployments to Cloud Foundry or Heroku and automatically enable support.
 
 === Session storage
 The location to save persistent session data can now be specified using the `server.session.store-dir` property. You need to also set `server.session.persistent` to `true`.
