@@ -55,7 +55,7 @@ The "`root cause first`" logging change made in M3 has been reverted. Stacktrace
 Fully executable JAR support has been refined to allow the `INIT INFO` section to be customized. See the updated reference documentation for details.
 
 === Error handling
-The `error.include-stacktrace` property can now be used to determine when stack trace attributes should be included. Options are `never`, `always` or `on-trace-param` (with `never` being the default).
+The `error.include-stacktrace` property can now be used to determine when stack trace attributes should be included in MVC error responses. Options are `never`, `always` or `on-trace-param` (with `never` being the default).
 
 === Maven plugin
 The `spring-boot-maven-plugin` now includes a `profiles` property that can be used with `spring-boot:run`. You can configure profiles in your `pom.xml` or use `-Drun.profiles` on the command line. See the {maven-docs}examples/run-profiles.html[updated plugin documentation] for details.
