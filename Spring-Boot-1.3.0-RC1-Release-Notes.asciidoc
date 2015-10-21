@@ -1,4 +1,5 @@
 :docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+:maven-docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/
 
 NOTE: Work in progress. Spring Boot 1.3.0.RC1 has not been released yet.
 
@@ -53,6 +54,9 @@ Fully executable JAR support has been refined to allow the `INIT INFO` section t
 === Error handling
 The `error.include-stacktrace` property can now be used to determine when stack trace attributes should be included. Options are `never`, `always` or `on-trace-param` (with `never` being the default).
 
+=== Maven plugin
+The `spring-boot-maven-plugin` now includes a `profiles` property that can be used with `spring-boot:run`. You can configure profiles in your `pom.xml` or use `-Drun.profiles` on the command line. See the {maven-docs}examples/run-profiles.html[updated plugin documentation] for details.
+
 === Spring CLI
 The `spring` CLI command can now generate executable WAR files. Use `$ spring war <filename.war> <script.groovy>`.
 
@@ -62,7 +66,7 @@ The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
 * Active profiles are now printed to output log when your application starts.
 * The `spring.main.banner-mode` property can be used to switch between `CONSOLE`, `LOG` or `OFF` output.
 * Remote DevTools can now work behind a proxy server (see the `spring.devtools.devtools.proxy.*` properties)
-* Jackson's [parameter names module](https://github.com/FasterXML/jackson-module-parameter-names) (providing Java 8 support) will now be auto-configured when it's on your classpath.
+* Jackson's https://github.com/FasterXML/jackson-module-parameter-names[parameter names module] (providing Java 8 support) will now be auto-configured when it's on your classpath.
 * Spring's WebSocket message converters will now be auto-configured.
 
 == TODO
