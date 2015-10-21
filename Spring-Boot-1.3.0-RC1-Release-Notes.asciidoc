@@ -60,21 +60,14 @@ The `spring` CLI command can now generate executable WAR files. Use `$ spring wa
 The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
 
 * Active profiles are now printed to output log when your application starts.
-
 * The `spring.main.banner-mode` property can be used to switch between `CONSOLE`, `LOG` or `OFF` output.
-
 * Remote DevTools can now work behind a proxy server (see the `spring.devtools.devtools.proxy.*` properties)
+* Jackson's [parameter names module](https://github.com/FasterXML/jackson-module-parameter-names) (providing Java 8 support) will now be auto-configured when it's on your classpath.
+* Spring's WebSocket message converters will now be auto-configured.
 
 == TODO
 
-* Auto-configuration of WebSocket message converter
-* Auto-configuration of Jackson's parameter names module
 * Spring Security header defaults
-* Revert stacktrace order
-* https://github.com/spring-projects/spring-boot/issues/4227#issuecomment-149562276
-* war command
-* initOptions on fully exec jars
-* Maven addResources
 * Maven activeProfiles
 * DelegatingFilterProxy
 * DB2 driver detection
