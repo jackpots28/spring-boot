@@ -21,7 +21,7 @@ The `error.path` property has been renamed to `server.error.path`. If you previo
 Spring Boot applications no longer fail to start when a `/templates` folder cannot be found. If you are using a supported templating technology, and you forget to add `/templates`, a warning is now logged instead.
 
 === MVC Stacktrace output
-Stack trace information is now never included when reporting errors. If you want Spring Boot 1.2 behavior set ` `error.include-stacktrace` to `on-trace-param`.
+Stack trace information is now never included when Spring MVC renders an error response. If you want Spring Boot 1.2 behavior set ` `error.include-stacktrace` to `on-trace-param`.
 
 === Tomcat session storage
 By default tomcat no longer saves session data in `/tmp`. If you want to use persistent sessions with Tomcat set the `server.session.persistent` property to `true`. The `server.session.store-dir` can be used to save files in a specific location. 
