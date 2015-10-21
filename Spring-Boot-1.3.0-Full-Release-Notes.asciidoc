@@ -118,6 +118,7 @@ The following `application.properties` keys have been renamed to improve consist
 * `servet.undertow.accessLogEnabled` to `server.undertow.accesslog.enabled`
 * `servet.undertow.accessLogPattern` to `server.undertow.accesslog.pattern`
 * `spring.oauth2.*` to `security.oauth2.*`
+* `server.tomcat.compression` and `spring.http.gzip` to `server.compression.*`
 
 === Dependencies
 
