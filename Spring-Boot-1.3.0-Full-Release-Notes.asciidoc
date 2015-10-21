@@ -220,7 +220,7 @@ Configuration, such as the version of Mongo to use, can be controlled via `appli
 {docs}#boot-features-mongo-embedded[documentation] for further information.
 
 === ANSI color banner.txt files
-You can now use ANSI placeholders in your `banner.txt` file to produce color output. Any `${Ansi.*}`, `${AnsiColor.*}`, `${AnsiBackground.*}` or `${AnsiStyle.*}` properties will be expanded. For example
+You can now use ANSI placeholders in your `banner.txt` file to produce color output. Any `${Ansi.*}`, `${AnsiColor.*}`, `${AnsiBackground.*}` or `${AnsiStyle.*}` properties will be expanded. For example:
 
 ----
 ${AnsiColor.BRIGHT_GREEN}My Application
