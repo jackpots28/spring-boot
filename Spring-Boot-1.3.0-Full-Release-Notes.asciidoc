@@ -98,7 +98,7 @@ If you were configuring your project's main class using the `main` property of t
 
 === Maven plugin
 
-=== Maven spring-boot:run resources
+==== spring-boot:run resources
 The Spring Boot Maven plugin no longer adds `src/main/resources` directly to the classpath when using `spring-boot:run`. If you want live, in-place editing we recommend using Devtools. The `addResources` property can be set in your `pom.xml` if you want to restore Spring Boot 1.2. behavior.
 
 === CLI dependency management
