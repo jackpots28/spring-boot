@@ -61,7 +61,7 @@ The `error.include-stacktrace` property can now be used to determine when stack 
 The `spring-boot-maven-plugin` now includes a `profiles` property that can be used with `spring-boot:run`. You can configure profiles in your `pom.xml` or use `-Drun.profiles` on the command line. See the {maven-docs}examples/run-profiles.html[updated plugin documentation] for details.
 
 === Log Patterns
-The `logging.pattern.console` and `logging.pattern.file` properties can now be used to specify a logging pattern directly from your `application.properties`. That can be handy If you only want to customize patterns as you no longer need to define your own `logback.xml` file.
+The `logging.pattern.console` and `logging.pattern.file` properties can now be used to specify a logging pattern directly from your `application.properties`. That can be handy If you only want to customize patterns as you no longer need to define your own `log*.xml` file.
 
 === Spring CLI
 The `spring` CLI command can now generate executable WAR files. Use `$ spring war <filename.war> <script.groovy>`.
