@@ -28,17 +28,20 @@ See https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-1.3.0-M1-Rel
 === X-Forwarded-For header support
 X-Forwarded-For header support is now provided for Jetty and Undertow. Tomcat support has also been refreshed so that a single `server.proxy-peer-address` property can be set to `true` if X-Forwarded-For headers should be respected. Spring Boot will detect deployments to Cloud Foundry or Heroku and automatically enable support.
 
+=== Miscellaneous
 
+The following miscellaneous updates are also included with Spring Boot 1.3 RC1:
+
+* Active profiles are now printed to output log when your application starts.
+
+* The `spring.main.banner-mode` property can be used to switch between `CONSOLE`, `LOG` or `OFF` output.
 
 == TODO
 
 * Error controller trace param change
-* the x-forwarded-for support
-* logs profile on startup
 * DevTools proxy configuration
 * Auto-configuration of WebSocket message converter
 * Auto-configuration of Jackson's parameter names module
-* Banner Mode
 * Spring Security header defaults
 * TraceWebFilter inclue options
 * Revert stacktrace order
