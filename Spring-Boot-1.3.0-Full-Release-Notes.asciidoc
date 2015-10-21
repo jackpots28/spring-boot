@@ -119,6 +119,7 @@ The following `application.properties` keys have been renamed to improve consist
 * `servet.undertow.accessLogPattern` to `server.undertow.accesslog.pattern`
 * `spring.oauth2.*` to `security.oauth2.*`
 * `server.tomcat.compression` and `spring.http.gzip` to `server.compression.*`
+* `prefix.spring.groovy.template.prefix` to `prefix.spring.groovy.resource-loader-location`
 
 === Dependencies
 
