@@ -24,6 +24,9 @@ Spring Boot applications no longer fail to start when a `/templates` folder cann
 === MVC Stacktrace output
 Stacktrace information is now never included when Spring MVC renders an error response. If you want Spring Boot 1.2 behavior set `server.error.include-stacktrace` to `on-trace-param`.
 
+=== Cassandra Support
+Auto-configuration is now provided for Cassandra. See the {docs}#boot-features-cassandra[reference documentation] for details.
+
 === Tomcat session storage
 By default tomcat no longer saves session data in `/tmp`. If you want to use persistent sessions with Tomcat set the `server.session.persistent` property to `true`. The `server.session.store-dir` can be used to save files in a specific location. 
 
