@@ -180,6 +180,9 @@ $ sudo link -s /var/myapp/myapp.jar /etc/init.d/myapp
 
 Additional information is available in the {docs}#deployment-service[reference documentation].
 
+=== Cassandra Support
+Auto-configuration is now provided for Cassandra. See the {docs}#boot-features-cassandra[reference documentation] for details.
+
 === OAuth2 Support
 You can now use `@EnableAuthorizationServer` and `@EnableResourceServer` to quickly create OAuth2 authorization and resource servers. In addition, `@EnableOAuth2Client` allows your application to act as an OAuth2 client. For details see the overhauled {docs}#boot-features-security-oauth2[security section of the reference guide].
 
