@@ -50,6 +50,10 @@ The `GroovyTemplateProperties` class now extends `AbstractTemplateViewResolverPr
 
 === Gradle plugin
 
+==== bootRun resources
+The Spring Boot Gradle plugin no longer adds `src/main/resources` directly to the classpath when using `bootRun`. If you want live, in-place editing we recommend using Devtools. The `addResources` property can be set in your gradle build if you want to restore Spring Boot 1.2. behaviour.
+
+
 ==== Dependency management
 Spring Boot's gradle plugin has been updated in this release to use the https://github.com/spring-gradle-plugins/dependency-management-plugin[dependency management plugin]. Most users should be unaffected by this change, however those who were using the `versionManagement` configuration to apply their own blessed versions will have to update their build scripts.
 
