@@ -41,8 +41,8 @@ If you use the `spring-boot-starter-parent`, Maven tokens are only filtered usin
 
 Concretely, if you are still using the standard format (i.e. `${project.version}`) please migrate them (`@project.version@`) or override the `maven-resources-plugin` configuration.
 
-=== Maven spring-boot:run resources
-The Spring Boot Maven plugin no longer adds `src/main/resources` directly to the classpath when using `spring-boot:run`. If you want live, in-place editing we recommend using Devtools. The `addResources` property can be set in your `pom.xml` if you want to restore Spring Boot 1.2. behavior.
+=== Maven spring-boot:run and ./gradlew bootRun resources
+The Spring Boot Maven and Gradle plugins no longer add `src/main/resources` directly to the classpath when using `spring-boot:run` and `bootRun`. If you want live, in-place editing we recommend using Devtools. The `addResources` property can be set in your `pom.xml` or gradle build if you want to restore Spring Boot 1.2. behaviour.
 
 == New and Noteworthy
 
