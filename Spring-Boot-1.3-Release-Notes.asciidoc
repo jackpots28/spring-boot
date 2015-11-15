@@ -207,8 +207,8 @@ Apache Artemis was formed in 2015 when HornetQ was donated to the Apache Foundat
 === Validation "Starter POM"
 A new `spring-boot-starter-validation` "starter POM" is now available to provide bean validation (JSR 303) support.
 
-=== Support for @WebServlet, @WebFilter, and @WebListener
-When using an embedded servlet container, automatic registration of `@WebServlet`, `@WebFilter`, and `@WebListener` annotated classes can now be enabled using `@ServletComponentScan`.
+=== Support for @WebServlet, @WebFilter and @WebListener
+When using an embedded servlet container, automatic registration of `@WebServlet`, `@WebFilter` and `@WebListener` annotated classes can now be enabled using `@ServletComponentScan`.
 
 === Spring resource chains
 You can now configure basic aspects of Spring's `ResourceChainRegistration` via application properties. This allows you to create unique resource names so that you can implement cache busting. The `spring.resources.chain.strategy.content.*` properties can be used to configure fingerprinting based on the content of the resource; and `spring.resources.chain.strategy.fixed.*` properties can be used if you want to use a "fixed version" for your fingerprint.
@@ -337,7 +337,7 @@ It is now possible to _also_ exclude auto-configuration classes via the `spring.
 The `error.include-stacktrace` property can now be used to determine when stack trace attributes should be included in MVC error responses. Options are `never`, `always` or `on-trace-param` (with `never` being the default).
 
 === Actuator Metrics
-The `spring-boot-actuator` metrics support has been extended to support export and aggregation. In addition, Java 8 specific `GaugeService` `CounterService` and implementations are now provided (and used when possible) which offer improved performance.
+The `spring-boot-actuator` metrics support has been extended to support export and aggregation. In addition, Java 8 specific `GaugeService` and `CounterService` implementations are now provided (and used when possible) which offer improved performance.
 
 See the {docs}#production-ready-metric-repositories[extended metrics documentation] for details.
 
