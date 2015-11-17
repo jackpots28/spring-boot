@@ -448,5 +448,5 @@ The following miscellaneous updates are also include with Spring Boot 1.3:
 * `VcapEnvironmentPostProcessor` has been deprecated in favor of `CloudFoundryVcapEnvironmentPostProcessor`.
 * The `LoggingSystem` `initialize` method has been deprecated in favor of a version that accepts `LoggingInitializationContext`.
 * The `ServerPortInfoApplicationContextInitializer` has been deprecated to move it to a new package
-
+* `org.springframework.boot.autoconfigure.orm.jpa.EntityManagerFactoryBuilder` has been deprecated to move it to a new package. `org.springframework.boot.orm.jpa.EntityManagerFactoryBuilder` should be used instead.
 
