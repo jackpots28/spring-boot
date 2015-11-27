@@ -325,6 +325,10 @@ X-Forwarded-For header support is now included for Jetty and Undertow. Tomcat su
 === Configuration properties
 If you are using `@ConfigurationProperties` on beans, you no longer *need* to add `@EnableConfigurationProperties` to your configuration as Spring Boot autoconfigures it now. As before you can ask Spring to create a bean for your `@ConfigurationProperties` class using the value attribute of `@EnableConfigurationProperties` or with a regular `@Bean` definition.
 
+=== Configuration properties conversion
+
+If you need custom type conversion for some configuration keys without a custom `ConversionService` (with bean id `conversionService`), you now need to qualify the `Converter` beans to use with `@ConfigurationPropertiesBinding` as we no longer lookup all `Converter` beans.
+
 === Messaging
 Both JMS and Rabbit endpoints can be easily disabled via configuration. The default container factory that is created if none exists can also be customized via configuration.
 
