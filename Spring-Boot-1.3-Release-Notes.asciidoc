@@ -48,6 +48,10 @@ Spring Boot applications no longer fail to start when a `/templates` folder cann
 === Groovy templating
 The `GroovyTemplateProperties` class now extends `AbstractTemplateViewResolverProperties` and provides additional configuration options. If you currently define a `prefix.spring.groovy.template.prefix` property to define a custom resource location you should rename it to `prefix.spring.groovy.resource-loader-location`.
 
+=== Auto-configuration order
+
+Spring Boot no longer honours `@Order` to manage ordering between auto-configuration classes. Two new annotations have been added to handle that specific use case: `@AutoconfigureBefore` and `@AutoconfigureAfter`. 
+
 === Gradle plugin
 
 ==== bootRun resources
