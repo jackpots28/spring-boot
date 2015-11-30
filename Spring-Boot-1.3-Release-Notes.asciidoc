@@ -50,7 +50,7 @@ The `GroovyTemplateProperties` class now extends `AbstractTemplateViewResolverPr
 
 === Auto-configuration order
 
-Spring Boot no longer honours `@Order` to manage ordering between auto-configuration classes. Two new annotations have been added to handle that specific use case: `@AutoconfigureBefore` and `@AutoconfigureAfter`. 
+Spring Boot no longer honours `@Order` to manage ordering between auto-configuration classes, please use `@AutoconfigureOrder` instead. Note also that you can use `@AutoconfigureBefore` and `@AutoconfigureAfter` to specify the order against specific auto-configuration classes. 
 
 === Gradle plugin
 
