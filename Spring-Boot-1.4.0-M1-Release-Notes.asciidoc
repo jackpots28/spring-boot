@@ -1,0 +1,17 @@
+:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+
+= Spring Boot 1.4.0 M1 Release Notes
+
+== Upgrading from Spring Boot 1.3
+
+=== Deprecations from Spring Boot 1.3
+Classes, methods and properties that were deprecated in Spring Boot 1.3 have been removed in this release. Please ensure that you aren't calling deprecated methods before upgrading.
+
+In particular, log4j 1 support has been removed following https://blogs.apache.org/foundation/entry/apache_logging_services_project_announces[Apache EOL announcement]
+
+=== Jetty JNDI support
+The `spring-boot-starter-jetty` "Starter POM" no longer includes `org.eclipse.jetty:jetty-jndi`. If you are using Jetty with JNDI you will now need to directly add this dependency yourself.
+
+== New and Noteworthy
+
+TIP: Check link:Spring-Boot-1.4.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
