@@ -9,7 +9,7 @@ Classes, methods and properties that were deprecated in Spring Boot 1.3 have bee
 
 In particular, log4j 1 support has been removed following https://blogs.apache.org/foundation/entry/apache_logging_services_project_announces[Apache EOL announcement]
 
-=== DataSource biding
+=== DataSource binding
 
 Prior to Spring Boot 1.4, auto-configured datasources were bound to the `spring.datasource` namespace. In 1.4, we only bind the common settings to `spring.datasource` (see `DataSourceProperties`) and we have defined new _specific_ namespaces for the four connections pools we support (in that order):
 
@@ -18,9 +18,9 @@ Prior to Spring Boot 1.4, auto-configured datasources were bound to the `spring.
 * `spring.datasource.dbcp` for `org.apache.commons.dbcp.BasicDataSource`
 * `spring.datasource.dbcp2` for `org.apache.commons.dbcp2.BasicDataSource`
 
-If you were using specific settings of the connection pool implementation, you will have to move that configuration to the specific namespace. For instance, if you were using Tomcat's `testOnBorrow` flag, you'll have to move it from `spring.datasource.test-on-borrow` to `spring.datasource.tomcat.test-on-borrow`. 
+If you were using specific settings of the connection pool implementation that you are using, you will have to move that configuration to the relevant namespace. For instance, if you were using Tomcat's `testOnBorrow` flag, you'll have to move it from `spring.datasource.test-on-borrow` to `spring.datasource.tomcat.test-on-borrow`. 
 
-If you are using configuration assistance in your IDE, you can see which settings are available per connection pools rather than having all of them mixed in the `spring.datasource` namespace.
+If you are using configuration assistance in your IDE, you can now see which settings are available per connection pools rather than having all of them mixed in the `spring.datasource` namespace. This should make your life much easier figuring out what implementation supports what features.
 
 === Jetty JNDI support
 The `spring-boot-starter-jetty` "Starter POM" no longer includes `org.eclipse.jetty:jetty-jndi`. If you are using Jetty with JNDI you will now need to directly add this dependency yourself.
