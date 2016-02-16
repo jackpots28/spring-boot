@@ -22,6 +22,10 @@ If you were using specific settings of the connection pool implementation that y
 
 If you are using configuration assistance in your IDE, you can now see which settings are available per connection pools rather than having all of them mixed in the `spring.datasource` namespace. This should make your life much easier figuring out what implementation supports what features.
 
+=== JTA settings binding
+
+Similarly to `DataSource binding`, JTA provider-specific configuration properties were bound to `spring.jta`. They are now bound to `spring.jta.atomikos.properties` and `spring.jta.bitronix.properties` respectively; the meta-data for these entries has been greatly improved as well.
+
 === `@ConfigurationProperties` default bean names
 
 When a `@ConfigurationProperties` bean is registered via `@EnableConfigurationProperties(SomeBean.class)`, we used to generate a bean name of the form `<prefix>.CONFIGURATION_PROPERTIES`. As of Spring Boot 1.4, we have changed that pattern to avoid name clashes if two beans use the same prefix. 
