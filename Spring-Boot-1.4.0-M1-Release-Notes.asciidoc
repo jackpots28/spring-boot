@@ -24,7 +24,7 @@ If you are using configuration assistance in your IDE, you can now see which set
 
 === JTA settings binding
 
-Similarly to `DataSource binding`, JTA provider-specific configuration properties were bound to `spring.jta`. They are now bound to `spring.jta.atomikos.properties` and `spring.jta.bitronix.properties` respectively; the meta-data for these entries has been greatly improved as well.
+Similarly to `DataSource binding`, JTA provider-specific configuration properties for Atomikos and Bitronix were bound to `spring.jta`. They are now bound to `spring.jta.atomikos.properties` and `spring.jta.bitronix.properties` respectively; the meta-data for these entries has been greatly improved as well.
 
 === `@ConfigurationProperties` default bean names
 
