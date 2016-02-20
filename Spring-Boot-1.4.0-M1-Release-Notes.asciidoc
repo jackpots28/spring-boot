@@ -98,3 +98,4 @@ If you still want to see the stacktrace of the underlying cause, enable debug lo
 === TODO
 
 * spring-boot-test.jar
+* assertj
