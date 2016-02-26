@@ -95,7 +95,8 @@ Identify and stop the process that's listening on port 8080 or configure this ap
 
 If you still want to see the stacktrace of the underlying cause, enable debug logging for `org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter`.
 
-=== TODO
+=== Test utilities
 
-* spring-boot-test.jar
-* assertj
+`spring-boot-starter-test` now brings the [`Assert4J` assertions library](http://joel-costigliola.github.io/assertj/).
+
+Test utilities from the `org.springframework.boot.test` package have been moved to a `spring-boot-test` dedicated artifact.
