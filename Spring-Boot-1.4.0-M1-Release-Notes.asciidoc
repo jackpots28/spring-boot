@@ -97,6 +97,6 @@ If you still want to see the stacktrace of the underlying cause, enable debug lo
 
 === Test utilities
 
-`spring-boot-starter-test` now brings the [`Assert4J` assertions library](http://joel-costigliola.github.io/assertj/).
+`spring-boot-starter-test` now brings the http://joel-costigliola.github.io/assertj[`Assert4J` assertions library].
 
 Test utilities from the `org.springframework.boot.test` package have been moved to a `spring-boot-test` dedicated artifact.
