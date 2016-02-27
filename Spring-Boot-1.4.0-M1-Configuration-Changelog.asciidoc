@@ -1,13 +1,15 @@
-Configuration properties change between `1.3.2.RELEASE` and `1.4.0.BUILD-SNAPSHOT`
+Configuration properties change between `1.3.3.RELEASE` and `1.4.0.M1`
 
-.New keys in `1.4.0.BUILD-SNAPSHOT`
+.New keys in `1.4.0.M1`
 |======================
 |Key  |Default value |Description
+|`server.ssl.enabled-protocols` | |
 |`spring.data.couchbase.auto-index` |`false` |Automatically create views and indexes.
 |`spring.data.couchbase.bootstrap-hosts` | |Couchbase nodes (host or IP address) to bootstrap from.
 |`spring.data.couchbase.bucket.name` | |Name of the bucket to connect to.
 |`spring.data.couchbase.bucket.password` |`` |Password of the bucket.
 |`spring.data.couchbase.consistency` | |Consistency to apply by default on generated queries.
+|`spring.data.couchbase.repositories.enabled` |`true` |Enable Couchbase repositories.
 |`spring.datasource.dbcp.access-to-underlying-connection-allowed` | |
 |`spring.datasource.dbcp.connection-init-sqls` | |
 |`spring.datasource.dbcp.default-auto-commit` | |
@@ -203,10 +205,13 @@ Configuration properties change between `1.3.2.RELEASE` and `1.4.0.BUILD-SNAPSHO
 |`spring.jta.bitronix.properties.server-id` | |ASCII ID that must uniquely identify this TM instance.
 |`spring.jta.bitronix.properties.skip-corrupted-logs` |`false` |Skip corrupted transactions log entries.
 |`spring.jta.bitronix.properties.warn-about-zero-resource-transaction` |`true` |Log a warning for transactions executed without a single enlisted resource.
+|`spring.redis.cluster.max-redirects` | |Maximum number of redirects to follow when executing commands across the cluster.
+|`spring.redis.cluster.nodes` | |Comma-separated list of "host:port" pairs to bootstrap from.
+|`spring.resources.chain.gzipped` |`false` |Enable resolution of already gzipped resources.
 |`spring.sendgrid.api-key` | |SendGrid api key.
 |======================
 
-.Removed keys in `1.4.0.BUILD-SNAPSHOT`
+.Removed keys in `1.4.0.M1`
 |======================
 |Key  |Default value |Description
 |`server.session-timeout` | |
