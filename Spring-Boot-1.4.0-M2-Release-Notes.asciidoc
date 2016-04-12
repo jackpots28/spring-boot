@@ -9,8 +9,31 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-1.4.0-M1-Release-Notes[1.4.0.M1 release notes] for upgrading from v1.3.
 
 
-
 == New and Noteworthy
+
+Spring 4.3
+
+
+== TODO
+ - Jetty acceptors & selectors 
+ - server.max-http-header-size, max-http-post-size
+ - Banner bean
+ - Image banners
+ - Tomcat `minSpareThreads`
+ - Narayana
+ - Testing stuff
+ - Testing upgrade
+ - BuildInfo stuff + full commit it info
+ - Auto-configure redis repositories
+ - Hibernate 5
+ - Couchbase
+ - Velocity Deprecated
+ - MetricsFilter HTTP method name
+ - Profile negation in YAML
+ - Caffeine cache support
+ - Banner Images
+ - JsonSerialize Deserializer
+
 
 [indent=0]
 ----
