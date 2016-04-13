@@ -128,7 +128,7 @@ You can now use the `InfoContributor` interface to register beans that expose in
 * Build information generated from the Spring Boot Maven or Gradle plugin.
 * Custom information from the Environment (any property starting `info.*`)
 
-Full details are documented in the {docs}#production-ready-application-info["Application information"] section of the reference docs.
+Details are documented in the {docs}#production-ready-application-info["Application information"] section of the reference docs.
 
 === Hibernate 5.1
 
