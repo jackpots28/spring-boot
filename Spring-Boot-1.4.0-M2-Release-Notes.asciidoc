@@ -9,6 +9,24 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 1.4.0 M1
 See instructions in the link:Spring-Boot-1.4.0-M1-Release-Notes[1.4.0.M1 release notes] for upgrading from v1.3.
 
+=== Test utilities and classes
+Spring Boot 1.4 ships with a new `spring-boot-test` module that contains a completely reorganized `org.springframework.boot.test` package. When upgrading a Spring Boot 1.3 application you should migrate from the deprecated classes in the old package to the equivalent class in the new structure. If you're using Linux or OSX, you can use the following command to migrate code:
+
+[indent=0]
+----
+find . -type f -name '*.java' -exec sed -i '' \
+-e s/org.springframework.boot.test.ConfigFileApplicationContextInitializer/org.springframework.boot.test.context.ConfigFileApplicationContextInitializer/g \
+-e s/org.springframework.boot.test.EnvironmentTestUtils/org.springframework.boot.test.util.EnvironmentTestUtils/g \
+-e s/org.springframework.boot.test.OutputCapture/org.springframework.boot.test.rule.OutputCapture/g \
+-e s/org.springframework.boot.test.SpringApplicationContextLoader/org.springframework.boot.test.context.SpringApplicationContextLoader/g \
+-e s/org.springframework.boot.test.SpringBootMockServletContext/org.springframework.boot.test.mock.web.SpringBootMockServletContext/g \
+-e s/org.springframework.boot.test.TestRestTemplate/org.springframework.boot.test.web.client.TestRestTemplate/g \
+{} \;
+----
+
+
+=== Hibernate 5
+
 
 == New and Noteworthy
 
