@@ -69,9 +69,29 @@ You can now use image files to render ASCII art banners. Drop a `banner.gif`, `b
 
 image::https://raw.githubusercontent.com/wiki/spring-projects/spring-boot/images/spring-banner-image.png[banner image]
 
+=== JSON Components
+A new `@JsonComponent` annotation is now provided for custom Jackson `JsonSerializer` and/or `JsonDeserializer` registration. This can be a useful way to decouple JSON serialization logic:
+
+[source,java,index=0]
+----
+@JsonComponent
+public class Example {
+
+    public static class Serializer extends JsonSerializer<SomeObject> {
+        // ...
+    }
+
+    public static class Deserializer extends JsonDeserializer<SomeObject> {
+        // ...
+    }
+
+}
+----
+
+Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObjectDeserializer` base classes which provide useful alternatives to the standard Jackson versions when serializing Objects. See the {docs}#boot-features-json-components[updated documentation] for details.
+
 === Test improvements
 
-=== JSON Components
 
 === Couchbase support
 
