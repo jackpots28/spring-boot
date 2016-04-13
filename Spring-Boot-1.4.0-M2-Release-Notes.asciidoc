@@ -1,14 +1,18 @@
 :docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 :framework-docs: http://docs.spring.io/spring-framework/docs/4.3.0.RC1/spring-framework-reference/htmlsingle/
 
+
 = Spring Boot 1.4.0 M2 Release Notes
 
 For changes in earlier milestones, please refer to:
 
  - link:Spring-Boot-1.4.0-M1-Release-Notes[v1.4.0 M1]
 
+
 == Upgrading from Spring Boot 1.4.0 M1
 See instructions in the link:Spring-Boot-1.4.0-M1-Release-Notes[1.4.0.M1 release notes] for upgrading from v1.3.
+
+
 
 === Test utilities and classes
 Spring Boot 1.4 ships with a new `spring-boot-test` module that contains a completely reorganized `org.springframework.boot.test` package. When upgrading a Spring Boot 1.3 application you should migrate from the deprecated classes in the old package to the equivalent class in the new structure. If you're using Linux or OSX, you can use the following command to migrate code:
@@ -39,6 +43,8 @@ TIP: Whilst migrating tests you may also want to replace any `@RunWith(SpringJUn
 
 For more details on the `@SpringBootTest` annotation refer to the {docs}#boot-features-testing-spring-boot-applications[updated documentation].
 
+
+
 === Hibernate 5
 Hibernate 5.1 is now used as the default JPA persistence provider. If you are upgrading from Spring Boot 1.3 you will be moving from Hibernate 4.3 to Hibernate 5.1. Please refer to https://github.com/hibernate/hibernate-orm/blob/5.0/migration-guide.adoc[Hibernate migration documentation] for general upgrade instructions. In addition you should be aware of the following:
 
@@ -56,21 +62,33 @@ If you have major problems upgrading to Hibernate 5.1 you can downgrade to the o
 
 NOTE: Hibernate 4.3 will not be supported past Spring Boot 1.4. Please https://github.com/spring-projects/spring-boot/issues/new[raise an issue] if you find a bug that prevents you from upgrading.
 
+
+
 === Guava caches
 Developers using Guava cache support are advised to migrate to https://github.com/ben-manes/caffeine[Caffeine].
 
+
+
 == New and Noteworthy
+
+
 
 === Spring Framework 4.3
 Spring Boot 1.4 builds on and requires Spring Framework 4.3. There are a number of nice refinements in Spring Framework 4.3 including new Spring MVC `@RequestMapping` annotations, Refer to the {framework-docs}#new-in-4.3[Spring Framework reference documentation] for details.
 
+
+
 === Third-party library upgrades
 A number of third party libraries have been upgraded to the latest version. Highlights include Hibernate 5.1, Jackson 2.7, Solr 5.5, Spring Data Hopper, Spring Session 1.2 & Hazelcast 3.6.  
+
+
 
 === Image Banners
 You can now use image files to render ASCII art banners. Drop a `banner.gif`, `banner.jpg` or `banner.png` file into `src/main/resources` to have it automatically converted to ASCII. You can use the `banner.image.width` and `banner.image.height` properties to tweak the size, or use `banner.image.invert` to invert the colors.
 
 image::https://raw.githubusercontent.com/wiki/spring-projects/spring-boot/images/spring-banner-image.png[banner image]
+
+
 
 === JSON Components
 A new `@JsonComponent` annotation is now provided for custom Jackson `JsonSerializer` and/or `JsonDeserializer` registration. This can be a useful way to decouple JSON serialization logic:
@@ -93,6 +111,8 @@ public class Example {
 
 Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObjectDeserializer` base classes which provide useful alternatives to the standard Jackson versions when serializing Objects. See the {docs}#boot-features-json-components[updated documentation] for details.
 
+
+
 === Couchbase support
 Full auto-configuration support is now provided for Couchbase. You can easily access a `Bucket` and `Cluster bean by adding the `spring-boot-starter-data-couchbase` starter POM and providing a little configuration:
 
@@ -104,6 +124,8 @@ spring.couchbase.bucket.password=secret
 ----
 
 It's also possible to use Couchbase as a backing store for a Spring Data `Repository` or as a `CacheManager`. Refer to the {docs}#boot-features-couchbase[updated documentation] for details.
+
+
 
 === Neo4J Support
 Auto-configuration support is now provided for Neo4J. You can connect to a remote server or run an embedded Neo4J server. You can also use Neo4J to back a Spring Data `Repository`, for example:
@@ -121,11 +143,17 @@ public interface CityRepository extends GraphRepository<City> {
 
 Full details are provided in the {docs}#boot-features-neo4j[Neo4J section] of the reference documentation.
 
+
+
 === Redis Spring Data repositories
 Redis can now be used to back Spring Data repositories. See the http://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
 
+
+
 === Narayana transaction manager support
 Auto-configuration support is now included for the Narayana transaction manager. You can choose between Narayana, Bitronix or Atomkos if you need JTA support. See {docs}#boot-features-jta-narayana[the updated reference guide] for details.
+
+
 
 === Actuator info endpoint improvements
 You can now use the `InfoContributor` interface to register beans that expose information to the `/info` actuator endpoint. Out of the box support is provided for:
@@ -136,6 +164,8 @@ You can now use the `InfoContributor` interface to register beans that expose in
 
 Details are documented in the {docs}#production-ready-application-info["Application information"] section of the reference docs.
 
+
+
 === MetricsFilter improvements
 The `MetricsFilter` can now submit metrics in both the classic "merged" form, or grouped per HTTP method. Use `endpoints.metrics.filter` properties to change the configuration:
 
@@ -145,11 +175,17 @@ endpoints.metrics.filter.gauge-submissions=grouped
 endpoints.metrics.filter.counter-submissions=grouped,merged
 ---- 
 
+
+
 === Caffeine cache support
 Auto-configuration is provided for Caffeine v2.2 (a Java 8 rewrite of Guava’s caching support). Existing Guava cache users should consider migrating to Caffeine as Guava cache support will be dropped in a future release.
 
+
+
 === Test improvements
 Spring Boot 1.4 includes a major overhaul of testing support. Test classes and utilities are now provided in dedicated `spring-boot-test` and `spring-boot-test-autoconfigure` jars (although most users will continue to pick them up via the `spring-boot-starter-test` POM). We've added AssertJ, JSONassert and JsonPath dependencies to the test starter.
+
+
 
 ==== @SpringBootTest
 With Spring Boot 1.3 there were multiple ways of writing a Spring Boot test. You could use `@SpringApplicationConfiguration`, `@ContextConfiguration` with the `SpringApplicationContextLoader`, `@IntegrationTest` or `@WebIntegrationTest`. With Spring Boot 1.4, a single `@SpringBootTest` annotation replaces all of those.
@@ -200,10 +236,14 @@ public class MyTest {
 
 See the {docs}#boot-features-testing-spring-boot-applications[updated reference documentation] for details.
 
+
+
 ==== Auto-detection of test configuration
 Test configuration can now be automatically detected for most test. If you follow the Spring Boot recommended conventions for structuring your code the `@SpringBootApplication` class will be loaded when no explicit configuration is defined. If you need to load a different `@Configuration` class you can either included as a nested inner-class in your test, or use the `classes` attribute of `@SpringBootTest`.
 
 See {docs}#boot-features-testing-spring-boot-applications-detecting-config[Detecting test configuration] for details.
+
+
 
 ==== Mocking and spying beans
 It's quite common to want to replace a single bean in your `ApplicationContext` with a mock for testing purposes. With Spring Boot 1.4 this now as easy as annotating a field in your test with `@MockBean`:
@@ -246,6 +286,8 @@ See the {docs}#boot-features-testing-spring-boot-applications-mocking-beans[mock
  - The minimum number of spare threads for Tomcat can now be configured using `server.tomcat.min-spare-threads`
  - Profile negation in now supported in `application.yml` files. Use the familiar `!` prefix in `spring.profiles` values
 
+
+
 == Deprecations in Spring Boot 1.4.0
 * Velocity support has been deprecated since it is no longer actively maintained and support has support has been deprecated in Spring Framework 4.3.
 * Some constructors in `UndertowEmbeddedServletContainer` have been deprecated (most uses should be unaffected).
@@ -254,6 +296,8 @@ See the {docs}#boot-features-testing-spring-boot-applications-mocking-beans[mock
 * The protected `InfoEndpoint.getAdditionalInfo` method has been deprecated in favor of the `InfoContributor` interface.
 * `org.springframework.boot.autoconfigure.test.ImportAutoConfiguration` has been moved to `org.springframework.boot.autoconfigure.`
 * All classes in the `org.springframework.boot.test` package have been deprecated. See the "upgrading" notes above for details.
+
+
 
 == Property Renames
 * `spring.jackson.serialization-inclusion` should be replaced with `spring.jackson.default-property-inclusion`
