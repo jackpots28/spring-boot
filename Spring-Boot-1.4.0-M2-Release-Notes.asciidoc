@@ -198,10 +198,43 @@ public class MyTest {
 }
 ----
 
+See the {docs}#boot-features-testing-spring-boot-applications[updated reference documentation] for details.
 
 ==== Auto-detection of test configuration
+Test configuration can now be automatically detected for most test. If you follow the Spring Boot recommended conventions for structuring your code the `@SpringBootApplication` class will be loaded when no explicit configuration is defined. If you need to load a different `@Configuration` class you can either included as a nested inner-class in your test, or use the `classes` attribute of `@SpringBootTest`.
 
-==== Mocking beans
+See {docs}#boot-features-testing-spring-boot-applications-detecting-config[Detecting test configuration] for details.
+
+==== Mocking and spying beans
+It's quite common to want to replace a single bean in your `ApplicationContext` with a mock for testing purposes. With Spring Boot 1.4 this now as easy as annotating a field in your test with `@MockBean`:
+
+[source,java,indent=0]
+----
+@RunWith(SpringRunner.class)
+@SpringBootTest
+public class MyTest {
+
+    @MockBean
+    private RemoteService remoteService;
+
+    @Autowired
+    private Reverser reverser;
+
+    @Test
+    public void exampleTest() {
+        // RemoteService has been injected into the reverser bean
+        given(this.remoteService.someCall()).willReturn("mock");
+        String reverse = reverser.reverseSomeCall();
+        assertThat(reverse).isEqualTo("kcom");
+    }
+
+}
+----
+
+You can also use `@SpyBean` if you want to spy on an existing bean rather than using a full mock.
+
+See the {docs}#boot-features-testing-spring-boot-applications-mocking-beans[mocking section] of the reference documentation for more details.
+
 
 ==== Auto-configured tests
 
