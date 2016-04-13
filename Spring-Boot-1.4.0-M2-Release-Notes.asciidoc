@@ -26,29 +26,14 @@ find . -type f -name '*.java' -exec sed -i '' \
 
 Additionally, Spring Boot 1.4 attempts to rationalize and simplify the various ways that a Spring Boot test can be run.  You should migrate the following classes to use the new `@SpringBootTest` annotation:
 
-|===
-|Previous |Replacement
+ - `@SpringApplicationConfiguration(classes=MyConfig.class)` to `@SpringBootTest(classes=MyConfig.class)`
+ - `@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)` to `@SpringBootTest(classes=MyConfig.class)`
+ - `@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)` to 
+`@SpringBootTest(classes=MyConfig.class)`
+ - `@IntegrationTest` to `@SpringBootTest(webEnvironment=WebEnvironment.NONE)`
+ - `@IntegrationTest with @WebAppConfiguration` to `@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
+ - `@WebIntegrationTest` to `@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
 
-|`@SpringApplicationConfiguration(classes=MyConfig.class)`
-|`@SpringBootTest(classes=MyConfig.class)`
-
-|`@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)`
-|`@SpringBootTest(classes=MyConfig.class)`
-
-|`@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)`
-|`@SpringBootTest(classes=MyConfig.class)`
-
-|`@IntegrationTest`
-|`@SpringBootTest(webEnvironment=WebEnvironment.NONE)`
-
-|`@IntegrationTest with @WebAppConfiguration`
-|`@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
-
-
-|`@WebIntegrationTest`
-|`@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
-
-|===
 
 
 
