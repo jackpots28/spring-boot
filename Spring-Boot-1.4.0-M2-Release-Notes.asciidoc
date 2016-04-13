@@ -71,7 +71,7 @@ Developers using Guava cache support are advised to migrate to https://github.co
 
 == New and Noteworthy
 
-
+TIP: Check link:Spring-Boot-1.4.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Spring Framework 4.3
 Spring Boot 1.4 builds on and requires Spring Framework 4.3. There are a number of nice refinements in Spring Framework 4.3 including new Spring MVC `@RequestMapping` annotations. Refer to the {framework-docs}#new-in-4.3[Spring Framework reference documentation] for details.
