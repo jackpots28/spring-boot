@@ -24,15 +24,15 @@ find . -type f -name '*.java' -exec sed -i '' \
 {} \;
 ----
 
-Additionally, Spring Boot 1.4 attempts to rationalize and simplify the various ways that a Spring Boot test can be run.  You should migrate the following classes to use the new `@SpringBootTest` annotation:
+Additionally, Spring Boot 1.4 attempts to rationalize and simplify the various ways that a Spring Boot test can be run.  You should migrate the following to use the new `@SpringBootTest` annotation:
 
- - `@SpringApplicationConfiguration(classes=MyConfig.class)` to `@SpringBootTest(classes=MyConfig.class)`
- - `@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)` to `@SpringBootTest(classes=MyConfig.class)`
- - `@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)` to 
+ - From `@SpringApplicationConfiguration(classes=MyConfig.class)` to `@SpringBootTest(classes=MyConfig.class)`
+ - From `@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)` to `@SpringBootTest(classes=MyConfig.class)`
+ - From `@ContextConfiguration(classes=MyConfig.class, loader=SpringApplicationContextLoader.class)` to 
 `@SpringBootTest(classes=MyConfig.class)`
- - `@IntegrationTest` to `@SpringBootTest(webEnvironment=WebEnvironment.NONE)`
- - `@IntegrationTest with @WebAppConfiguration` to `@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
- - `@WebIntegrationTest` to `@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
+ - From `@IntegrationTest` to `@SpringBootTest(webEnvironment=WebEnvironment.NONE)`
+ - From `@IntegrationTest with @WebAppConfiguration` to `@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
+ - From `@WebIntegrationTest` to `@SpringBootTest(webEnvironment=WebEnvironment.DEFINED_PORT)` (or `RANDOM_PORT`)
 
 
 
