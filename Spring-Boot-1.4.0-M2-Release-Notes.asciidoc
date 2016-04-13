@@ -114,7 +114,7 @@ Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObje
 
 
 === Couchbase support
-Full auto-configuration support is now provided for Couchbase. You can easily access a `Bucket` and `Cluster bean by adding the `spring-boot-starter-data-couchbase` starter POM and providing a little configuration:
+Full auto-configuration support is now provided for Couchbase. You can easily access a `Bucket` and `Cluster` bean by adding the `spring-boot-starter-data-couchbase` starter POM and providing a little configuration:
 
 [indent=0]
 ----
@@ -239,7 +239,7 @@ See the {docs}#boot-features-testing-spring-boot-applications[updated reference 
 
 
 ==== Auto-detection of test configuration
-Test configuration can now be automatically detected for most test. If you follow the Spring Boot recommended conventions for structuring your code the `@SpringBootApplication` class will be loaded when no explicit configuration is defined. If you need to load a different `@Configuration` class you can either included as a nested inner-class in your test, or use the `classes` attribute of `@SpringBootTest`.
+Test configuration can now be automatically detected for most tests. If you follow the Spring Boot recommended conventions for structuring your code the `@SpringBootApplication` class will be loaded when no explicit configuration is defined. If you need to load a different `@Configuration` class you can either include it as a nested inner-class in your test, or use the `classes` attribute of `@SpringBootTest`.
 
 See {docs}#boot-features-testing-spring-boot-applications-detecting-config[Detecting test configuration] for details.
 
@@ -283,7 +283,7 @@ Full application auto-configuration is sometime overkill for tests, you often on
 * `@WebMvcTest` - For testing Spring MVC `@Controllers` using MockMVC.
 * `@DataJpaTest` - For testing Spring Data JPA elements
 
-Many of the annotation provide additional auto-configuration that specific to testing. For example, if you use `@WebMvcTest` you can `@Autowire` a fully configure `MockMvc` instance.
+Many of the annotations provide additional auto-configuration that's specific to testing. For example, if you use `@WebMvcTest` you can `@Autowire` a fully configure `MockMvc` instance.
 
 See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-tests[reference documentation] for details.
 
@@ -311,27 +311,27 @@ public class MyJsonTests {
 See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-json-tests[JSON section] of the reference documentation or the Javadocs for details.
 
 === Miscellaneous 
-* `server.jetty.acceptors` and `server.jetty.selectors` properties have been added to configure the number of Jetty acceptors and serlectors.
+* `server.jetty.acceptors` and `server.jetty.selectors` properties have been added to configure the number of Jetty acceptors and selectors.
 * `server.max-http-header-size` and `server.max-http-post-size` can be used to constrain maximum sizes for HTTP headers and HTTP POSTs. Settings work on Tomcat, Jetty and Undertow.
- - The minimum number of spare threads for Tomcat can now be configured using `server.tomcat.min-spare-threads`
- - Profile negation in now supported in `application.yml` files. Use the familiar `!` prefix in `spring.profiles` values
+* The minimum number of spare threads for Tomcat can now be configured using `server.tomcat.min-spare-threads`
+* Profile negation in now supported in `application.yml` files. Use the familiar `!` prefix in `spring.profiles` values
 
 
 
 == Deprecations in Spring Boot 1.4.0
-* Velocity support has been deprecated since it is no longer actively maintained and support has support has been deprecated in Spring Framework 4.3.
+* Velocity support has been deprecated since support has been deprecated as of Spring Framework 4.3.
 * Some constructors in `UndertowEmbeddedServletContainer` have been deprecated (most uses should be unaffected).
 * The `locations` and `merge` attributes of the `@ConfigurationProperties` annotation have been deprecated in favor of directly configuring the `Environment`.
 * The protected `SpringApplication.printBanner` method should no longer be used to print a custom banner. Use the `Banner` interface instead.
 * The protected `InfoEndpoint.getAdditionalInfo` method has been deprecated in favor of the `InfoContributor` interface.
-* `org.springframework.boot.autoconfigure.test.ImportAutoConfiguration` has been moved to `org.springframework.boot.autoconfigure.`
+* `org.springframework.boot.autoconfigure.test.ImportAutoConfiguration` has been moved to `org.springframework.boot.autoconfigure`.
 * All classes in the `org.springframework.boot.test` package have been deprecated. See the "upgrading" notes above for details.
 
 
 
 == Property Renames
-* `spring.jackson.serialization-inclusion` should be replaced with `spring.jackson.default-property-inclusion`
-* `spring.activemq.pooed` should be replaced with `spring.activemq.pool.enabled`
-* `spring.jpa.hibernate.naming-strategy` should be replaced with `spring.jpa.hibernate.naming.strategy`
-* `server.tomcat.max-http-header-size` should be replaced with `server.max-http-header-size`
+* `spring.jackson.serialization-inclusion` should be replaced with `spring.jackson.default-property-inclusion`.
+* `spring.activemq.pooed` should be replaced with `spring.activemq.pool.enabled`.
+* `spring.jpa.hibernate.naming-strategy` should be replaced with `spring.jpa.hibernate.naming.strategy`.
+* `server.tomcat.max-http-header-size` should be replaced with `server.max-http-header-size`.
 
