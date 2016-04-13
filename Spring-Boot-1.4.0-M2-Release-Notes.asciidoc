@@ -1,4 +1,5 @@
 :docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+:framework-docs: http://docs.spring.io/spring-framework/docs/4.3.0.RC1/spring-framework-reference/htmlsingle/
 
 = Spring Boot 1.4.0 M2 Release Notes
 
@@ -57,42 +58,40 @@ NOTE: Hibernate 4.3 will not be supported past Spring Boot 1.4. Please https://g
 
 == New and Noteworthy
 
-Spring 4.3
+=== Spring Framework 4.3
+Spring Boot 1.4 builds on and requires Spring Framework 4.3. There are a number of nice refinements in Spring Framework 4.3 including new Spring MVC `@RequestMapping` annotations, Refer to the {framework-docs}#new-in-4.3[Spring Framework reference documentation] for details.
 
-== Deprecations in Spring Boot 1.4.0
+=== Third-party library upgrades
+A number of third party libraries have been upgraded to the latest version. Highlights include Hibernate 5.1, Jackson 2.7, Solr 5.5, Spring Data Hopper, Spring Session 1.2 & Hazelcast 3.6.  
 
-== TODO
+=== Image Banners
+
+=== Test improvements
+
+=== JSON Components
+
+=== Couchbase support
+
+=== Narayana transaction manager support
+
+=== Actuator `/info` improvements
+ - BuildInfo stuff + full commit it info
+
+=== Hibernate 5.1
+
+=== MetricsFilter improvements
+
+=== Caffeine cache support
+
+=== Redis Spring Data repositories
+
+=== Miscellaneous 
  - Jetty acceptors & selectors 
  - server.max-http-header-size, max-http-post-size
- - Banner bean
- - Image banners
  - Tomcat `minSpareThreads`
- - Narayana
- - Testing stuff
- - Testing upgrade
- - BuildInfo stuff + full commit it info
- - Auto-configure redis repositories
- - Hibernate 5
- - Couchbase
- - Velocity Deprecated
- - MetricsFilter HTTP method name
  - Profile negation in YAML
- - Caffeine cache support
- - Banner Images
- - JsonSerialize Deserializer
+
+== Deprecations in Spring Boot 1.4.0
+ - Velocity Deprecated
 
 
-[indent=0]
-----
-find . -type f -name '*.java' -exec sed -i '' \
--e s/org.springframework.boot.test.ConfigFileApplicationContextInitializer/org.springframework.boot.test.context.ConfigFileApplicationContextInitializer/g \
--e s/org.springframework.boot.test.EnvironmentTestUtils/org.springframework.boot.test.util.EnvironmentTestUtils/g \
--e s/org.springframework.boot.test.IntegrationTest/org.springframework.boot.test.context.IntegrationTest/g \
--e s/org.springframework.boot.test.IntegrationTestPropertiesListener/org.springframework.boot.test.context.IntegrationTestPropertiesListener/g \
--e s/org.springframework.boot.test.OutputCapture/org.springframework.boot.test.rule.OutputCapture/g \
--e s/org.springframework.boot.test.SpringApplicationConfiguration/org.springframework.boot.test.context.SpringApplicationConfiguration/g \
--e s/org.springframework.boot.test.SpringBootMockServletContext/org.springframework.boot.test.mock.web.SpringBootMockServletContext/g \
--e s/org.springframework.boot.test.TestRestTemplate/org.springframework.boot.test.web.client.TestRestTemplate/g \
--e s/org.springframework.boot.test.WebIntegrationTest/org.springframework.boot.test.context.web.WebIntegrationTest/g \
-{} \;
-----
