@@ -75,7 +75,7 @@ image::https://raw.githubusercontent.com/wiki/spring-projects/spring-boot/images
 === JSON Components
 A new `@JsonComponent` annotation is now provided for custom Jackson `JsonSerializer` and/or `JsonDeserializer` registration. This can be a useful way to decouple JSON serialization logic:
 
-[source,java,index=0]
+[source,java,indent=0]
 ----
 @JsonComponent
 public class Example {
@@ -108,7 +108,7 @@ It's also possible to use Couchbase as a backing store for a Spring Data `Reposi
 === Neo4J Support
 Auto-configuration support is now provided for Neo4J. You can connect to a remote server or run an embedded Neo4J server. You can also use Neo4J to back a Spring Data `Repository`, for example:
 
-[indent=0,source,java]
+[source,java,indent=0]
 ----
 public interface CityRepository extends GraphRepository<City> {
 
