@@ -277,8 +277,38 @@ See the {docs}#boot-features-testing-spring-boot-applications-mocking-beans[mock
 
 
 ==== Auto-configured tests
+Full application auto-configuration is sometime overkill for tests, you often only want to auto-configure a specific "slice" of your application. Spring Boot 1.4 introduces a number of specialized test annotations that can be used for testing specific parts of your application:
 
+* `@JsonTest` - For testing JSON marshalling and unmarshalling.
+* `@WebMvcTest` - For testing Spring MVC `@Controllers` using MockMVC.
+* `@DataJpaTest` - For testing Spring Data JPA elements
 
+Many of the annotation provide additional auto-configuration that specific to testing. For example, if you use `@WebMvcTest` you can `@Autowire` a fully configure `MockMvc` instance.
+
+See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-tests[reference documentation] for details.
+
+==== JSON AssertJ assertions
+New `JacksonTester`, `GsonTester` and `BasicJsonTester` classes can be used in combination with AssertJ to test JSON marshalling and unmarshalling. Testers can be used with the `@JsonTest` annotation or directly on a test class:
+
+[source,java,indent=0]
+----
+@RunWith(SpringRunner.class)
+@JsonTest
+public class MyJsonTests {
+
+    private JacksonTester<VehicleDetails> json;
+
+    @Test
+    public void testSerialize() throws Exception {
+        VehicleDetails details = new VehicleDetails("Honda", "Civic");
+        assertThat(this.json.write(details)).isEqualToJson("expected.json");
+        assertThat(this.json.write(details)).hasJsonPathStringValue("@.make");
+    }
+
+}
+----
+
+See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-json-tests[JSON section] of the reference documentation or the Javadocs for details.
 
 === Miscellaneous 
 * `server.jetty.acceptors` and `server.jetty.selectors` properties have been added to configure the number of Jetty acceptors and serlectors.
