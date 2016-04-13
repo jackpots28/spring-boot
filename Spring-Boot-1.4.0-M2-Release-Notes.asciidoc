@@ -56,6 +56,9 @@ If you have major problems upgrading to Hibernate 5.1 you can downgrade to the o
 
 NOTE: Hibernate 4.3 will not be supported past Spring Boot 1.4. Please https://github.com/spring-projects/spring-boot/issues/new[raise an issue] if you find a bug that prevents you from upgrading.
 
+=== Guava caches
+Developers using Guava cache support are advised to migrate to https://github.com/ben-manes/caffeine[Caffeine].
+
 == New and Noteworthy
 
 === Spring Framework 4.3
@@ -118,6 +121,9 @@ public interface CityRepository extends GraphRepository<City> {
 
 Full details are provided in the {docs}#boot-features-neo4j[Neo4J section] of the reference documentation.
 
+=== Redis Spring Data repositories
+Redis can now be used to back Spring Data repositories. See the http://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
+
 === Narayana transaction manager support
 Auto-configuration support is now included for the Narayana transaction manager. You can choose between Narayana, Bitronix or Atomkos if you need JTA support. See {docs}#boot-features-jta-narayana[the updated reference guide] for details.
 
@@ -130,13 +136,17 @@ You can now use the `InfoContributor` interface to register beans that expose in
 
 Details are documented in the {docs}#production-ready-application-info["Application information"] section of the reference docs.
 
-=== Hibernate 5.1
-
 === MetricsFilter improvements
+The `MetricsFilter` can now submit metrics in both the classic "merged" form, or grouped per HTTP method. Use `endpoints.metrics.filter` properties to change the configuration:
+
+[indent=0]
+----
+endpoints.metrics.filter.gauge-submissions=grouped
+endpoints.metrics.filter.counter-submissions=grouped,merged
+---- 
 
 === Caffeine cache support
-
-=== Redis Spring Data repositories
+Auto-configuration is provided for Caffeine v2.2 (a Java 8 rewrite of Guava’s caching support). Existing Guava cache users should consider migrating to Caffeine as Guava cache support will be dropped in a future release.
 
 === Test improvements
 
