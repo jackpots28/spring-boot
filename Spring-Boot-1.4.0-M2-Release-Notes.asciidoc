@@ -90,9 +90,6 @@ public class Example {
 
 Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObjectDeserializer` base classes which provide useful alternatives to the standard Jackson versions when serializing Objects. See the {docs}#boot-features-json-components[updated documentation] for details.
 
-=== Test improvements
-
-
 === Couchbase support
 
 === Narayana transaction manager support
@@ -107,6 +104,8 @@ Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObje
 === Caffeine cache support
 
 === Redis Spring Data repositories
+
+=== Test improvements
 
 === Miscellaneous 
  - Jetty acceptors & selectors 
