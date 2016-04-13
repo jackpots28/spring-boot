@@ -46,7 +46,7 @@ Hibernate 5.1 is now used as the default JPA persistence provider. If you are up
 
 If you have major problems upgrading to Hibernate 5.1 you can downgrade to the older Hibernate version by overriding the `hibernate.version` property in your `pom.xml`:
 
-[indent=0,source=xml]
+[indent=0,source,xml]
 ----
 <properties>
 	<hibernate.version>4.3.11.Final</hibernate.version>
