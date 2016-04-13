@@ -127,7 +127,7 @@ Redis can now be used to back Spring Data repositories. See the http://docs.spri
 === Narayana transaction manager support
 Auto-configuration support is now included for the Narayana transaction manager. You can choose between Narayana, Bitronix or Atomkos if you need JTA support. See {docs}#boot-features-jta-narayana[the updated reference guide] for details.
 
-=== Actuator `/info` improvements
+=== Actuator info endpoint improvements
 You can now use the `InfoContributor` interface to register beans that expose information to the `/info` actuator endpoint. Out of the box support is provided for:
 
 * Full or partial Git information generated from a build plugin (set `management.info.git.mode=full` to expose full details)
