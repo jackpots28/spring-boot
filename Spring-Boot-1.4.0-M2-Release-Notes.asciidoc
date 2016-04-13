@@ -151,12 +151,23 @@ Auto-configuration is provided for Caffeine v2.2 (a Java 8 rewrite of Guava’s 
 === Test improvements
 
 === Miscellaneous 
- - Jetty acceptors & selectors 
- - server.max-http-header-size, max-http-post-size
- - Tomcat `minSpareThreads`
- - Profile negation in YAML
+* `server.jetty.acceptors` and `server.jetty.selectors` properties have been added to configure the number of Jetty acceptors and serlectors.
+* `server.max-http-header-size` and `server.max-http-post-size` can be used to constrain maximum sizes for HTTP headers and HTTP POSTs. Settings work on Tomcat, Jetty and Undertow.
+ - The minimum number of spare threads for Tomcat can now be configured using `server.tomcat.min-spare-threads`
+ - Profile negation in now supported in `application.yml` files. Use the familiar `!` prefix in `spring.profiles` values
 
 == Deprecations in Spring Boot 1.4.0
- - Velocity Deprecated
+* Velocity support has been deprecated since it is no longer actively maintained and support has support has been deprecated in Spring Framework 4.3.
+* Some constructors in `UndertowEmbeddedServletContainer` have been deprecated (most uses should be unaffected).
+* The `locations` and `merge` attributes of the `@ConfigurationProperties` annotation have been deprecated in favor of directly configuring the `Environment`.
+* The protected `SpringApplication.printBanner` method should no longer be used to print a custom banner. Use the `Banner` interface instead.
+* The protected `InfoEndpoint.getAdditionalInfo` method has been deprecated in favor of the `InfoContributor` interface.
+* `org.springframework.boot.autoconfigure.test.ImportAutoConfiguration` has been moved to `org.springframework.boot.autoconfigure.`
+* All classes in the `org.springframework.boot.test` package have been deprecated. See the "upgrading" notes above for details.
 
+== Property Renames
+* `spring.jackson.serialization-inclusion` should be replaced with `spring.jackson.default-property-inclusion`
+* `spring.activemq.pooed` should be replaced with `spring.activemq.pool.enabled`
+* `spring.jpa.hibernate.naming-strategy` should be replaced with `spring.jpa.hibernate.naming.strategy`
+* `server.tomcat.max-http-header-size` should be replaced with `server.max-http-header-size`
 
