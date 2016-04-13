@@ -91,6 +91,18 @@ public class Example {
 Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObjectDeserializer` base classes which provide useful alternatives to the standard Jackson versions when serializing Objects. See the {docs}#boot-features-json-components[updated documentation] for details.
 
 === Couchbase support
+Full auto-configuration support is now provided for Couchbase. You can easily access a `Bucket` and `Cluster bean by adding the `spring-boot-starter-data-couchbase` starter POM and providing a little configuration:
+
+[indent=0]
+----
+spring.couchbase.bootstrap-hosts=my-host-1,192.168.1.123
+spring.couchbase.bucket.name=my-bucket
+spring.couchbase.bucket.password=secret
+----
+
+It's also possible to use Couchbase as a backing store for a Spring Data `Repository` or as a `CacheManager`. Refer to the {docs}#boot-features-couchbase[updated documentation] for details.
+
+=== Neo4J Support
 
 === Narayana transaction manager support
 
