@@ -38,9 +38,22 @@ TIP: Whilst migrating tests you may also want to replace any `@RunWith(SpringJUn
 
 For more details on the `@SpringBootTest` annotation refer to the {docs}#boot-features-testing-spring-boot-applications[updated documentation].
 
-
 === Hibernate 5
+Hibernate 5.1 is now used as the default JPA persistence provider. If you are upgrading from Spring Boot 1.3 you will be moving from Hibernate 4.3 to Hibernate 5.1. Please refer to https://github.com/hibernate/hibernate-orm/blob/5.0/migration-guide.adoc[Hibernate migration documentation] for general upgrade instructions. In addition you should be aware of the following:
 
+* `SpringNamingStrategy` is no longer used as Hibernate 5.1 has removed support for the old `NamingStrategy` interface. A new `SpringPhysicalNamingStrategy` is now auto-configured which is used in combination with Hibernate's default `ImplicitNamingStrategy`. This should be very close to (if not identical) to Spring Boot 1.3 defaults, however, you should check your Database schema is correct when upgrading.
+* In order to minimize upgrade pain, we set `hibernate.id.new_generator_mappings` is set to `false` for Hibernate 5. The Hibernate team generally don't recommend this setting, so if your happy to deal with generator changes, you might want to set `spring.jpa.hibernate.use-new-id-generator-mappings` to `true` in your `application.properties` file.
+
+If you have major problems upgrading to Hibernate 5.1 you can downgrade to the older Hibernate version by overriding the `hibernate.version` property in your `pom.xml`:
+
+[indent=0,source=xml]
+----
+<properties>
+	<hibernate.version>4.3.11.Final</hibernate.version>
+</properties>
+----
+
+NOTE: Hibernate 4.3 will not be supported past Spring Boot 1.4. Please https://github.com/spring-projects/spring-boot/issues/new[raise an issue] if you find a bug that prevents you from upgrading.
 
 == New and Noteworthy
 
