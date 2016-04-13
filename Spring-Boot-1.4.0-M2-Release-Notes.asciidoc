@@ -283,7 +283,7 @@ Full application auto-configuration is sometime overkill for tests, you often on
 * `@WebMvcTest` - For testing Spring MVC `@Controllers` using MockMVC.
 * `@DataJpaTest` - For testing Spring Data JPA elements
 
-Many of the annotations provide additional auto-configuration that's specific to testing. For example, if you use `@WebMvcTest` you can `@Autowire` a fully configure `MockMvc` instance.
+Many of the annotations provide additional auto-configuration that's specific to testing. For example, if you use `@WebMvcTest` you can `@Autowire` a fully configured `MockMvc` instance.
 
 See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-tests[reference documentation] for details.
 
@@ -310,6 +310,10 @@ public class MyJsonTests {
 
 See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-json-tests[JSON section] of the reference documentation or the Javadocs for details.
 
+=== Auto-configuration for Spring REST Docs
+
+Combined with the support for auto-configuring `MockMvc` described above, auto-configuration for Spring REST Docs has been introduced. REST Docs can be enabled using the new `@AutoConfigureRestDocs` annotation. This will result in the `MockMvc` instance being automatically configured to use REST Docs and also removes the need to use REST Docs' JUnit rule. Please see the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfigured-rest-docs[relevant section] of the reference documentation for further details.
+
 === Miscellaneous 
 * `server.jetty.acceptors` and `server.jetty.selectors` properties have been added to configure the number of Jetty acceptors and selectors.
 * `server.max-http-header-size` and `server.max-http-post-size` can be used to constrain maximum sizes for HTTP headers and HTTP POSTs. Settings work on Tomcat, Jetty and Undertow.
@@ -334,4 +338,3 @@ See the {docs}#boot-features-testing-spring-boot-applications-testing-autoconfig
 * `spring.activemq.pooed` should be replaced with `spring.activemq.pool.enabled`.
 * `spring.jpa.hibernate.naming-strategy` should be replaced with `spring.jpa.hibernate.naming.strategy`.
 * `server.tomcat.max-http-header-size` should be replaced with `server.max-http-header-size`.
-
