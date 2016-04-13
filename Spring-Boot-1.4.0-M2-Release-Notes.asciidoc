@@ -103,7 +103,7 @@ spring.couchbase.bucket.password=secret
 It's also possible to use Couchbase as a backing store for a Spring Data `Repository` or as a `CacheManager`. Refer to the {docs}#boot-features-couchbase[updated documentation] for details.
 
 === Neo4J Support
-Auto-configuration support is now provided for Neo4J. You can connect to a remote Neo4J server, or run the embedded Neo4J server. You can also use Neo4J to back a Spring Data `Repository`, for example:
+Auto-configuration support is now provided for Neo4J. You can connect to a remote server or run an embedded Neo4J server. You can also use Neo4J to back a Spring Data `Repository`, for example:
 
 [indent=0,source,java]
 ----
@@ -119,6 +119,7 @@ public interface CityRepository extends GraphRepository<City> {
 Full details are provided in the {docs}#boot-features-neo4j[Neo4J section] of the reference documentation.
 
 === Narayana transaction manager support
+Auto-configuration support is now included for the Narayana transaction manager. You can choose between Narayana, Bitronix or Atomkos if you need JTA support. See {docs}#boot-features-jta-narayana[the updated reference guide] for details.
 
 === Actuator `/info` improvements
  - BuildInfo stuff + full commit it info
