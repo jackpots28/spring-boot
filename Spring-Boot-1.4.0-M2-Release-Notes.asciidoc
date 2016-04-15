@@ -84,7 +84,7 @@ TIP: Check link:Spring-Boot-1.4.0-M2-Configuration-Changelog[the configuration c
 === Spring Framework 4.3
 Spring Boot 1.4 builds on and requires Spring Framework 4.3. There are a number of nice refinements in Spring Framework 4.3 including new Spring MVC `@RequestMapping` annotations. Refer to the {framework-docs}#new-in-4.3[Spring Framework reference documentation] for details.
 
-
+Note that the test framework in Spring Framework 4.3 requires JUnit 4.12. See https://jira.spring.io/browse/SPR-13275[SPR-13275] for further details.
 
 === Third-party library upgrades
 A number of third party libraries have been upgraded to their latest version. Updates include Hibernate 5.1, Jackson 2.7, Solr 5.5, Spring Data Hopper, Spring Session 1.2 & Hazelcast 3.6.  
