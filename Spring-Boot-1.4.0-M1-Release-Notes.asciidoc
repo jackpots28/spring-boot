@@ -45,6 +45,11 @@ The new conventional name is `<prefix>-<fqn>`, where `<prefix>` is the environme
 === Jetty JNDI support
 The `spring-boot-starter-jetty` "Starter POM" no longer includes `org.eclipse.jetty:jetty-jndi`. If you are using Jetty with JNDI you will now need to directly add this dependency yourself.
 
+
+=== `spring-boot.version`
+
+The `spring-boot.version` property has been removed from the `spring-boot-dependencies` pom. See https://github.com/spring-projects/spring-boot/issues/5014[issue 5104] for details.
+
 == New and Noteworthy
 
 TIP: Check link:Spring-Boot-1.4.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
