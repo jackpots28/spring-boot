@@ -6,7 +6,7 @@
 For changes in earlier milestones, please refer to:
 
  - link:Spring-Boot-1.4.0-M1-Release-Notes[v1.4.0 M1]
- - link:Spring-Boot-1.4.0-M2-Release-Notes[v1.4.0 M1]
+ - link:Spring-Boot-1.4.0-M2-Release-Notes[v1.4.0 M2]
 
 
 == Upgrading from Spring Boot 1.4.0 M2
