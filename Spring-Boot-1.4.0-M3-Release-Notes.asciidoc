@@ -14,7 +14,11 @@ See instructions in the link:Spring-Boot-1.4.0-M1-Release-Notes[1.4.0.M1 release
 
 
 === Remote Shell
-The `CRaSH` properties have moved from the `shell.*` namespace to the `management.shell.*`. Also, the authentication type should now be defined via `management.shell.auth.type`.
+The `CRaSH` properties have moved from the `shell.*` namespace to the `management.shell.*` namespace. Also, the authentication type should now be defined via `management.shell.auth.type`.
+
+=== Multipart support
+
+The multipart properties have moved from the `multipart.*` namespace to the `spring.http.multipart.*` namespace.
 
 === Integration Starter
 
