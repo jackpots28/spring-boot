@@ -41,6 +41,10 @@ Spring Boot supports more backend stores for Spring Session: alongside Redis, JD
 spring.session.store-type=redis
 ```
 
+=== Launch script identity
+
+When the launch script is determining the application's default identity, the canonical name of the directory containing the jar will now be used. Previously, if the directory containing the jar was a symlink, the name of the symlink was used. If you require more control over the application's identity, the `APP_NAME` environment variable should be used.
+
 == New and Noteworthy
 
 TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
