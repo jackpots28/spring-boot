@@ -343,6 +343,6 @@ Combined with the support for auto-configuring `MockMvc` described above, auto-c
 
 == Property Renames
 * `spring.jackson.serialization-inclusion` should be replaced with `spring.jackson.default-property-inclusion`.
-* `spring.activemq.pooed` should be replaced with `spring.activemq.pool.enabled`.
+* `spring.activemq.pooled` should be replaced with `spring.activemq.pool.enabled`.
 * `spring.jpa.hibernate.naming-strategy` should be replaced with `spring.jpa.hibernate.naming.strategy`.
 * `server.tomcat.max-http-header-size` should be replaced with `server.max-http-header-size`.
