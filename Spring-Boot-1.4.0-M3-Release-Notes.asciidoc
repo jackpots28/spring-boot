@@ -51,13 +51,17 @@ When the launch script is determining the application's default identity, the ca
 === TestRestTemplate
 The `TestRestTemplate` class no longer directly extends `RestTemplate` (although it continues to offer the same methods). This allows `TestRestTemplate` to be configured as a bean without it being accidentally injected. If you need access to the actual underlying `RestTemplate` use the `getRestTemplate()` method.
 
+=== Forced character encoding
+Forced character encoding now only applies to requests (and not responses). If you want to force encoding for both requests and responses set `spring.http.encoding.force` to `true`.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
-
 
 === ErrorPageRegistry 
 New `ErrorPageRegistry` and `ErrorPageRegistrar` interfaces allow error pages to be registered in a consistent way regardless of the use of an embedded servlet container. The `ErrorPageFilter` class has been updated to that it is now a `ErrorPageRegistry` and not a fake `ConfigurableEmbeddedServletContainer`.
 
+=== PrincipalExtractor
+The `PrincipalExtractor` interface can now be used if you need to extract the OAuth2 `Principal` using custom logic.
 
 == Deprecations in Spring Boot 1.4.0.M3
 
