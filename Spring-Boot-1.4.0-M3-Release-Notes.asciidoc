@@ -13,6 +13,9 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-1.4.0-M2-Release-Notes[1.4.0.M2 release notes] for upgrading from v1.4.0.M2 and earlier.
 
 
+=== Dispatch Options Request
+The default `spring.mvc.dispatch-options-request` property has changed from `false` to `true` to align with Spring Framework's preferred default. If you don't want `OPTIONS` requests to be dispatched to `FrameworkServlet.doService` you should explicitly set `spring.mvc.dispatch-options-request` to `false`.
+
 === Remote Shell
 The `CRaSH` properties have moved from the `shell.*` namespace to the `management.shell.*` namespace. Also, the authentication type should now be defined via `management.shell.auth.type`.
 
