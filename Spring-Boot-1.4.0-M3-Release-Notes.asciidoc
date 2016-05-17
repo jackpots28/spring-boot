@@ -52,9 +52,11 @@ The `TestRestTemplate` class no longer directly extends `RestTemplate` (although
 TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
-== Deprecations
+== Deprecations in Spring Boot 1.4.0.M3
 
 * `PropertiesConfigurationFactory.setProperties(Properties)` is deprecated in favor of using `PropertySources`.
+* Several classes in the `org.springframework.boot.context.embedded` package have been deprecated and relocated to `org.springframework.boot.web.servlet`.
+* All classes in the `org.springframework.boot.context.web` package have been deprecated and relocated.
 
 == TODO
 `spring.http.encoding.force` 
