@@ -20,11 +20,9 @@ The default `spring.mvc.dispatch-options-request` property has changed from `fal
 The `CRaSH` properties have moved from the `shell.*` namespace to the `management.shell.*` namespace. Also, the authentication type should now be defined via `management.shell.auth.type`.
 
 === Multipart support
-
 The multipart properties have moved from the `multipart.*` namespace to the `spring.http.multipart.*` namespace.
 
 === Integration Starter
-
 `spring-boot-starter-integration` has been streamlined by removing four modules that are not necessarily used by a typical Spring Integration application. The four modules are:
 
  - `spring-integration-file`
@@ -37,7 +35,6 @@ If your application relies on any of these four modules, you should add an expli
 Additionally, `spring-integration-java-dsl` has been added to the starter. Using the DSL is the recommended way to configure Spring Integration in your application.
 
 === Spring Session auto-configuration improvements
-
 Spring Boot supports more backend stores for Spring Session: alongside Redis, JDBC, MongoDB, Hazelcast and in memory concurrent hash maps are also supported. A new `spring.session.store-type` mandatory property has been introduced to select the store Spring Session should be using. If you were using Spring Session with the redis store previously, you'll need to set the following to you configuration now:
 
 ```
@@ -45,13 +42,19 @@ spring.session.store-type=redis
 ```
 
 === Launch script identity
-
 When the launch script is determining the application's default identity, the canonical name of the directory containing the jar will now be used. Previously, if the directory containing the jar was a symlink, the name of the symlink was used. If you require more control over the application's identity, the `APP_NAME` environment variable should be used.
+
+=== TestRestTemplate
+The `TestRestTemplate` class no longer directly extends `RestTemplate` (although it continues to offer the same methods). This allows `TestRestTemplate` to be configured as a bean without it being accidentally injected. If you need access to the actual underlying `RestTemplate` use the `getRestTemplate()` method.
 
 == New and Noteworthy
 
 TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+
+== Deprecations
+
+* `PropertiesConfigurationFactory.setProperties(Properties)` is deprecated in favor of using `PropertySources`.
 
 == TODO
 `spring.http.encoding.force` 
