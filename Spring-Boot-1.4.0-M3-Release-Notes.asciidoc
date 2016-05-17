@@ -28,7 +28,7 @@ The `CRaSH` properties have moved from the `shell.*` namespace to the `managemen
 The multipart properties have moved from the `multipart.*` namespace to the `spring.http.multipart.*` namespace.
 
 === Integration Starter
-`spring-boot-starter-integration` has been streamlined by removing four modules that are not necessarily used by a typical Spring Integration application. The four modules are:
+`spring-boot-starter-integration` has been streamlined by removing four modules that are not necessarily used by a typical Spring Integration application. The four modules removed were:
 
  - `spring-integration-file`
  - `spring-integration-http`
