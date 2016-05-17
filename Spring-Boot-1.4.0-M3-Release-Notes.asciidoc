@@ -12,6 +12,10 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 1.4.0 M2
 See instructions in the link:Spring-Boot-1.4.0-M2-Release-Notes[1.4.0.M2 release notes] for upgrading from v1.4.0.M2 and earlier.
 
+=== Renamed starters
+The following starters have been renamed, the old ones will be removed in Spring Boot 2.0
+* `spring-boot-starter-ws` -> `spring-boot-starter-webservices`
+* `spring-boot-starter-redis` -> `spring-boot-starter-data-redis`
 
 === Dispatch Options Request
 The default `spring.mvc.dispatch-options-request` property has changed from `false` to `true` to align with Spring Framework's preferred default. If you don't want `OPTIONS` requests to be dispatched to `FrameworkServlet.doService` you should explicitly set `spring.mvc.dispatch-options-request` to `false`.
@@ -48,8 +52,11 @@ When the launch script is determining the application's default identity, the ca
 The `TestRestTemplate` class no longer directly extends `RestTemplate` (although it continues to offer the same methods). This allows `TestRestTemplate` to be configured as a bean without it being accidentally injected. If you need access to the actual underlying `RestTemplate` use the `getRestTemplate()` method.
 
 == New and Noteworthy
-
 TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+=== ErrorPageRegistry 
+New `ErrorPageRegistry` and `ErrorPageRegistrar` interfaces allow error pages to be registered in a consistent way regardless of the use of an embedded servlet container. The `ErrorPageFilter` class has been updated to that it is now a `ErrorPageRegistry` and not a fake `ConfigurableEmbeddedServletContainer`.
 
 
 == Deprecations in Spring Boot 1.4.0.M3
@@ -57,6 +64,9 @@ TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration c
 * `PropertiesConfigurationFactory.setProperties(Properties)` is deprecated in favor of using `PropertySources`.
 * Several classes in the `org.springframework.boot.context.embedded` package have been deprecated and relocated to `org.springframework.boot.web.servlet`.
 * All classes in the `org.springframework.boot.context.web` package have been deprecated and relocated.
+* The `spring-boot-starter-ws` POM has been renamed to `spring-boot-starter-webservices`.
+* The `spring-boot-starter-redis` POM has been renamed to `spring-boot-starter-data-redis`.
+
 
 == TODO
 `spring.http.encoding.force` 
