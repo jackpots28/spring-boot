@@ -40,11 +40,7 @@ If your application relies on any of these four modules, you should add an expli
 Additionally, `spring-integration-java-dsl` and `spring-integration-jmx` have now been added to the starter. Using the DSL is the recommended way to configure Spring Integration in your application.
 
 === Spring Session auto-configuration improvements
-Spring Boot supports more backend stores for Spring Session: alongside Redis, JDBC, MongoDB, Hazelcast and in memory concurrent hash maps are also supported. A new `spring.session.store-type` mandatory property has been introduced to select the store Spring Session should be using. If you were using Spring Session with the redis store previously, you'll need to set the following to you configuration now:
-
-```
-spring.session.store-type=redis
-```
+Spring Boot supports more backend stores for Spring Session: alongside Redis, JDBC, MongoDB, Hazelcast and in memory concurrent hash maps are also supported. A new `spring.session.store-type` mandatory property has been introduced to select the store Spring Session should be using. 
 
 === Launch script identity
 When the launch script is determining the application's default identity, the canonical name of the directory containing the jar will now be used. Previously, if the directory containing the jar was a symlink, the name of the symlink was used. If you require more control over the application's identity, the `APP_NAME` environment variable should be used.
