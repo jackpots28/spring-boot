@@ -57,6 +57,10 @@ Forced character encoding now only applies to requests (and not responses). If y
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Convention based error pages
+Custom error pages for a given status code can now be created by following a convention based approach. Create a static HTML file in `/public/error` or add a template to /templates/error` using the status code as the filename. For example, to register a custom 404 file you could add `src/main/resource/public/error/404.html`. See 
+{docs}#boot-features-error-handling-custom-error-pages[the updated reference documentation] for details.
+
 === ErrorPageRegistry 
 New `ErrorPageRegistry` and `ErrorPageRegistrar` interfaces allow error pages to be registered in a consistent way regardless of the use of an embedded servlet container. The `ErrorPageFilter` class has been updated to that it is now a `ErrorPageRegistry` and not a fake `ConfigurableEmbeddedServletContainer`.
 
@@ -70,7 +74,3 @@ The `PrincipalExtractor` interface can now be used if you need to extract the OA
 * All classes in the `org.springframework.boot.context.web` package have been deprecated and relocated.
 * The `spring-boot-starter-ws` POM has been renamed to `spring-boot-starter-webservices`.
 * The `spring-boot-starter-redis` POM has been renamed to `spring-boot-starter-data-redis`.
-
-
-== TODO
-`spring.http.encoding.force` 
