@@ -10,7 +10,7 @@ For changes in earlier milestones, please refer to:
 
 
 == Upgrading from Spring Boot 1.4.0 M2
-See instructions in the link:Spring-Boot-1.4.0-M2-Release-Notes[1.4.0.M2 release notes] for upgrading from v1.4.0.M1
+See instructions in the link:Spring-Boot-1.4.0-M2-Release-Notes[1.4.0.M2 release notes] for upgrading from v1.4.0.M2
 
 
 === Remote Shell
