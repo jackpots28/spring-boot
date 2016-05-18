@@ -122,7 +122,7 @@ Additionally, Spring Boot also now provides `JsonObjectSerializer` and `JsonObje
 
 
 === Couchbase support
-Full auto-configuration support is now provided for Couchbase. You can easily access a `Bucket` and `Cluster` bean by adding the `spring-boot-starter-data-couchbase` starter POM and providing a little configuration:
+Full auto-configuration support is now provided for Couchbase. You can easily access a `Bucket` and `Cluster` bean by adding the `spring-boot-starter-data-couchbase` "Starter" and providing a little configuration:
 
 [indent=0]
 ----
@@ -191,7 +191,7 @@ Auto-configuration is provided for Caffeine v2.2 (a Java 8 rewrite of Guava’s 
 
 
 === Test improvements
-Spring Boot 1.4 includes a major overhaul of testing support. Test classes and utilities are now provided in dedicated `spring-boot-test` and `spring-boot-test-autoconfigure` jars (although most users will continue to pick them up via the `spring-boot-starter-test` POM). We've added AssertJ, JSONassert and JsonPath dependencies to the test starter.
+Spring Boot 1.4 includes a major overhaul of testing support. Test classes and utilities are now provided in dedicated `spring-boot-test` and `spring-boot-test-autoconfigure` jars (although most users will continue to pick them up via the `spring-boot-starter-test` "Starter"). We've added AssertJ, JSONassert and JsonPath dependencies to the test starter.
 
 
 
