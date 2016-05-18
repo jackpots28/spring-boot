@@ -43,7 +43,7 @@ When a `@ConfigurationProperties` bean is registered via `@EnableConfigurationPr
 The new conventional name is `<prefix>-<fqn>`, where `<prefix>` is the environment key prefix specified in the `@ConfigurationProperties` annotation and <fqn> the fully qualified name of the bean. If the annotation does not provide any prefix, only the fully qualified name of the bean is used.
 
 === Jetty JNDI support
-The `spring-boot-starter-jetty` "Starter POM" no longer includes `org.eclipse.jetty:jetty-jndi`. If you are using Jetty with JNDI you will now need to directly add this dependency yourself.
+The `spring-boot-starter-jetty` "Starter" no longer includes `org.eclipse.jetty:jetty-jndi`. If you are using Jetty with JNDI you will now need to directly add this dependency yourself.
 
 
 === `spring-boot.version`
