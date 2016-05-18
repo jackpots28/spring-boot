@@ -69,5 +69,5 @@ The `PrincipalExtractor` interface can now be used if you need to extract the OA
 * `PropertiesConfigurationFactory.setProperties(Properties)` is deprecated in favor of using `PropertySources`.
 * Several classes in the `org.springframework.boot.context.embedded` package have been deprecated and relocated to `org.springframework.boot.web.servlet`.
 * All classes in the `org.springframework.boot.context.web` package have been deprecated and relocated.
-* The `spring-boot-starter-ws` POM has been renamed to `spring-boot-starter-webservices`.
-* The `spring-boot-starter-redis` POM has been renamed to `spring-boot-starter-data-redis`.
+* The `spring-boot-starter-ws` "Starter" has been renamed to `spring-boot-starter-webservices`.
+* The `spring-boot-starter-redis` "Starter" has been renamed to `spring-boot-starter-data-redis`.
