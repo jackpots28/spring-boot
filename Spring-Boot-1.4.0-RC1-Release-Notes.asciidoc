@@ -1,0 +1,23 @@
+:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+
+
+= Spring Boot 1.4.0 RC1 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-1.4.0-M1-Release-Notes[v1.4.0 M1]
+ - link:Spring-Boot-1.4.0-M2-Release-Notes[v1.4.0 M2]
+ - link:Spring-Boot-1.4.0-M3-Release-Notes[v1.4.0 M3]
+
+
+== Upgrading from Spring Boot 1.4.0 M3
+See instructions in the link:Spring-Boot-1.4.0-M3-Release-Notes[1.4.0.M3 release notes] for upgrading from v1.4.0.M2 and earlier.
+
+=== MongoDB 3
+The default version of Mongo's Java Driver is now 3.2.2 (from 2.14.2) and `spring-boot-starter-data-mongodb` has been updated to use the new, preferred `mongodb-driver` artifact.
+
+The auto-configuration for Embedded MongoDB has also been updated to use 3.2.2 as its default version.
+
+== Deprecations in Spring Boot 1.4.0.RC1
+
+* The `spring-boot-starter-hornetq` starter has been deprecated in favor of using `spring-boot-starter-artemis`
