@@ -18,6 +18,24 @@ The default version of Mongo's Java Driver is now 3.2.2 (from 2.14.2) and `sprin
 
 The auto-configuration for Embedded MongoDB has also been updated to use 3.2.2 as its default version.
 
+=== Spring Batch Starter
+
+The `spring-boot-starter-batch` starter does not bring a default database anymore. If you were relying on this arrangement, please add a database (driver) of your choice, e.g.
+
+```xml
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-batch</artifactId>
+</dependency>
+<dependency>
+	<groupId>org.hsqldb</groupId>
+	<artifactId>hsqldb</artifactId>
+	<scope>runtime</scope>
+</dependency>
+```
+
+If you had an exclusion on `hsqldb` to bring your own, you can now remove the exclusion.
+
 == Deprecations in Spring Boot 1.4.0.RC1
 
 * The `spring-boot-starter-hornetq` starter has been deprecated in favor of using `spring-boot-starter-artemis`
