@@ -36,6 +36,13 @@ The `spring-boot-starter-batch` starter does not bring a default database anymor
 
 If you had an exclusion on `hsqldb` to bring your own, you can now remove the exclusion.
 
+== New and Noteworthy
+TIP: Check link:Spring-Boot-1.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Secured connection for Artemis/HornetQ
+
+Spring Boot now allows to connect against a secured Artemis/HornetQ broker. 
+
 == Deprecations in Spring Boot 1.4.0.RC1
 
 * The `spring-boot-starter-hornetq` starter has been deprecated in favor of using `spring-boot-starter-artemis`
