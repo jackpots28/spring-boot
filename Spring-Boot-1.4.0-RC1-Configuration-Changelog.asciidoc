@@ -1,0 +1,23 @@
+Configuration properties change between `1.4.0.M3` and `1.4.0.RC1`
+
+.Deprecated keys in `1.4.0.RC1`
+|======================
+|Key  |Replacement |Reason
+|`management.security.role` |`management.security.roles` |
+|======================
+
+.New keys in `1.4.0.RC1`
+|======================
+|Key  |Default value |Description
+|`management.security.roles` |`ADMIN` |Comma-separated list of roles that can access the management endpoint.
+|`spring.artemis.password` | |Login password of the broker.
+|`spring.artemis.user` | |Login user of the broker.
+|`spring.hornetq.password` | |Login password of the broker.
+|`spring.hornetq.user` | |Login user of the broker.
+|`spring.jest.connection-timeout` |`3000` |Connection timeout in milliseconds.
+|`spring.jest.password` | |Login password.
+|`spring.jest.read-timeout` |`3000` |Read timeout in milliseconds.
+|`spring.jest.uris` |`http://localhost:9200` |Comma-separated list of the elasticsearch instances to use.
+|`spring.jest.username` | |Login user.
+|`spring.mvc.locale-resolver` | |Define how the locale should be resolved.
+|======================
