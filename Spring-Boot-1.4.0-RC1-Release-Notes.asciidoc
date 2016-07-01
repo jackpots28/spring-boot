@@ -18,24 +18,6 @@ The default version of Mongo's Java Driver is now 3.2.2 (from 2.14.2) and `sprin
 
 The auto-configuration for Embedded MongoDB has also been updated to use 3.2.2 as its default version.
 
-=== Hibernate
-
-The default version of Hibernate is now 5.2 that has http://in.relation.to/2016/06/01/hibernate-orm-520-final-release/[several incompatible changes compared to 5.1]. In particular the `hibernate-entitymanager` and `hibernate-java8` module have been merged in `hibernate-core` so Spring Boot no longer provides dependency management for them.
-
-If you need to downgrade the hibernate version, make sure to _at least_ add the `hibernate-entitymanager` yourself, something like:
-
-```xml
-<dependency>
-	<groupId>org.springframework.boot</groupId>
-	<artifactId>spring-boot-starter-data-jpa</artifactId>
-</dependency>
-<dependency>
-	<groupId>org.hibernate</groupId>
-	<artifactId>hibernate-entitymanager</artifactId>
-	<version>${hibernate.version}</version>
-</dependency>
-``` 
-
 === Spring Batch Starter
 
 The `spring-boot-starter-batch` starter does not bring a default database anymore. If you were relying on this arrangement, please add a database (driver) of your choice, e.g.
