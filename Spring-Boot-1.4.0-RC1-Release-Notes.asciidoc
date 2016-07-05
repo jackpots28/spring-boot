@@ -36,12 +36,20 @@ The `spring-boot-starter-batch` starter does not bring a default database anymor
 
 If you had an exclusion on `hsqldb` to bring your own, you can now remove the exclusion.
 
+=== Hibernate
+
+Spring Boot nows uses Hibernate `5.0.9.Final` by default. If you want to use Hibernate `5.2.x`, updating only the version works as of `5.2.1.Final` since the Hibernate team has re-introduced `hibernate-entitymanager`.
+
 === Server header
 
 The `Server` HTTP response header is no longer set unless the `server.server-header` property is set.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Unified `@EntityScan` annotation
+
+`org.springframework.boot.autoconfigure.domain.EntityScan` can now be used to specify the packages to use for JPA, Neo4J, MongoDB, Cassandra and Couchbase. As a result, the JPA-specific `org.springframework.boot.orm.jpa.EntityScan` is now deprecated and `NodeEntityScan` introduced in a previous milestone has been removed.
 
 === Third-party library upgrades
 
@@ -89,5 +97,5 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 
 == Deprecations in Spring Boot 1.4.0.RC1
 
-* The `spring-boot-starter-hornetq` starter has been deprecated in favor of using `spring-boot-starter-artemis`
+* The `spring-boot-starter-hornetq` starter has been deprecated in favour of using `spring-boot-starter-artemis`
 * `management.security.role` has been deprecated in favour of `management.security.roles`
