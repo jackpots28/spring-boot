@@ -20,7 +20,7 @@ The auto-configuration for Embedded MongoDB has also been updated to use 3.2.2 a
 
 === Spring Batch Starter
 
-The `spring-boot-starter-batch` starter does not bring a default database anymore. If you were relying on this arrangement, please add a database (driver) of your choice, e.g.
+The `spring-boot-starter-batch` starter no longer depends on an embedded database. If you were relying on this arrangement, please add a database (driver) of your choice, e.g.
 
 ```xml
 <dependency>
@@ -34,7 +34,7 @@ The `spring-boot-starter-batch` starter does not bring a default database anymor
 </dependency>
 ```
 
-If you had an exclusion on `hsqldb` to bring your own, you can now remove the exclusion.
+If you had an exclusion on `hsqldb` as you were already configuring your own, you can now remove the exclusion.
 
 === Hibernate
 
