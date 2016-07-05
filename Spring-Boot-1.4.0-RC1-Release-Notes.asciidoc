@@ -60,6 +60,9 @@ public RestTemplate restTemplate(RestTemplateBuilder builder) {
 }
 ```
 
+The auto-configured `TestRestTemplate` now uses the `RestTemplateBuilder` as well.
+
+
 === @RestClientTest
 
 The `@RestClientTest` annotation can be used if you want to test REST clients. By default it will auto configure Jackson and GSON support, configure a `RestTemplateBuilder` and add support for `MockRestServiceServer`.
@@ -68,15 +71,21 @@ The `@RestClientTest` annotation can be used if you want to test REST clients. B
 
 Spring Boot auto-configures a `JestClient` and a dedicated `HealthIndicator` if jest is on the classpath. This allows you to use `Elasticsearch` even when `spring-data-elasticsearch` isn't on the classpath.
 
+=== Spring Session JDBC Initializer
+
+If Spring Session is configured to use the JDBC store, the schema is now created automatically on startup.
+
 === Secured connection for Artemis/HornetQ
 
 Spring Boot now allows to connect against a secured Artemis/HornetQ broker. 
 
 === Miscellaneous
 
+* The actuator exposes a new `headdump` endpoint that returns a GZip compressed `hprof` heap dump file
+* Spring Mobile is now auto-configured for all supported template engines
 * The Spring Boot maven plugin allows to bundle `system` scoped artifacts using the new `includeSystemScope` attribute
 * `spring.mvc.log-resolved-exception` enables warnings logs for exceptions that are resolved by an `HandlerExceptionResolver`
-* Spring Mobile is now auto-configured for all supported template engines
+* `spring.data.cassandra.schema-action` allows to customize the schema action to take on startup
 
 == Deprecations in Spring Boot 1.4.0.RC1
 
