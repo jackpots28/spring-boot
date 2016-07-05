@@ -55,7 +55,7 @@ TIP: Check link:Spring-Boot-1.4.0-RC1-Configuration-Changelog[the configuration 
 
 A number of third party libraries have been upgraded to their latest version. Updates include Jetty 9.3, Tomcat 8.5, Jersey 2.23, Artemis 1.3, Ehcache 3.1, Elasticsearch 2.3, Spring REST Docs 1.1, Spring AMQP 1.6 & Spring Integration 4.3.
 
-A bunch of maven plugins were also upgraded.
+Several Maven plugins were also upgraded.
 
 === RestTemplate builder
 
