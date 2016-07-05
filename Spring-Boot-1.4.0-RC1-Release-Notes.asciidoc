@@ -73,7 +73,7 @@ The auto-configured `TestRestTemplate` now uses the `RestTemplateBuilder` as wel
 
 === @RestClientTest
 
-The `@RestClientTest` annotation can be used if you want to test REST clients. By default it will auto configure Jackson and GSON support, configure a `RestTemplateBuilder` and add support for `MockRestServiceServer`.
+The `@RestClientTest` annotation can be used if you want to test REST clients. By default it will auto-configure Jackson and GSON support, configure a `RestTemplateBuilder` and add support for `MockRestServiceServer`.
 
 === Jest support
 
