@@ -36,14 +36,37 @@ The `spring-boot-starter-batch` starter does not bring a default database anymor
 
 If you had an exclusion on `hsqldb` to bring your own, you can now remove the exclusion.
 
+=== Server header
+
+The `Server` HTTP response header is no longer set unless the `server.server-header` property is set.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Third-party library upgrades
 
-A number of third party libraries have been upgraded to their latest version. Updates include Jetty 9.3, Tomcat 8.5, Jersey 2.23, MongoDB Java Driver 3.0, Artemis 1.3, Ehcache 3.1, Elasticsearch 2.3, Spring REST Docs 1.1, Spring AMQP 1.6 & Spring Integration 4.3.
+A number of third party libraries have been upgraded to their latest version. Updates include Jetty 9.3, Tomcat 8.5, Jersey 2.23, Artemis 1.3, Ehcache 3.1, Elasticsearch 2.3, Spring REST Docs 1.1, Spring AMQP 1.6 & Spring Integration 4.3.
 
 A bunch of maven plugins were also upgraded.
+
+=== RestTemplate builder
+
+A new `RestTemplateBuilder` can be used to easily create a `RestTemplate` with sensible defaults. By default, the built `RestTemplate`will attempt to use the most suitable `ClientHttpRequestFactory` and will be aware of the `MessageConverter` instances to use (including Jackson). The builder includes a number of useful methods that can be used to quickly configure a `RestTemplate`. For example, to add BASIC auth support you can use
+
+```
+@Bean
+public RestTemplate restTemplate(RestTemplateBuilder builder) {
+    return builder.basicAuthorization("user", "secret").build();
+}
+```
+
+=== @RestClientTest
+
+The `@RestClientTest` annotation can be used if you want to test REST clients. By default it will auto configure Jackson and GSON support, configure a `RestTemplateBuilder` and add support for `MockRestServiceServer`.
+
+=== Jest support
+
+Spring Boot auto-configures a `JestClient` and a dedicated `HealthIndicator` if jest is on the classpath. This allows you to use `Elasticsearch` even when `spring-data-elasticsearch` isn't on the classpath.
 
 === Secured connection for Artemis/HornetQ
 
@@ -53,7 +76,9 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 
 * The Spring Boot maven plugin allows to bundle `system` scoped artifacts using the new `includeSystemScope` attribute
 * `spring.mvc.log-resolved-exception` enables warnings logs for exceptions that are resolved by an `HandlerExceptionResolver`
+* Spring Mobile is now auto-configured for all supported template engines
 
 == Deprecations in Spring Boot 1.4.0.RC1
 
 * The `spring-boot-starter-hornetq` starter has been deprecated in favor of using `spring-boot-starter-artemis`
+* `management.security.role` has been deprecated in favour of `management.security.roles`
