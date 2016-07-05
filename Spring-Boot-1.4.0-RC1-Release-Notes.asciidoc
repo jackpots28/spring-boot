@@ -92,8 +92,8 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 * The actuator exposes a new `headdump` endpoint that returns a GZip compressed `hprof` heap dump file
 * Spring Mobile is now auto-configured for all supported template engines
 * The Spring Boot maven plugin allows to bundle `system` scoped artifacts using the new `includeSystemScope` attribute
-* `spring.mvc.log-resolved-exception` enables warnings logs for exceptions that are resolved by an `HandlerExceptionResolver`
-* `spring.data.cassandra.schema-action` allows to customize the schema action to take on startup
+* `spring.mvc.log-resolved-exception` enables the automatic logging of a warning when an exception is resolved by a `HandlerExceptionResolver`
+* `spring.data.cassandra.schema-action` you be used to customize the schema action to take on startup
 
 == Deprecations in Spring Boot 1.4.0.RC1
 
