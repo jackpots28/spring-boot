@@ -77,7 +77,7 @@ The `@RestClientTest` annotation can be used if you want to test REST clients. B
 
 === Jest support
 
-Spring Boot auto-configures a `JestClient` and a dedicated `HealthIndicator` if jest is on the classpath. This allows you to use `Elasticsearch` even when `spring-data-elasticsearch` isn't on the classpath.
+Spring Boot auto-configures a `JestClient` and a dedicated `HealthIndicator` if Jest is on the classpath. This allows you to use `Elasticsearch` even when `spring-data-elasticsearch` isn't on the classpath.
 
 === Spring Session JDBC Initializer
 
