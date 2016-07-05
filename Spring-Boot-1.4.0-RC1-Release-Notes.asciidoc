@@ -59,7 +59,7 @@ Several Maven plugins were also upgraded.
 
 === RestTemplate builder
 
-A new `RestTemplateBuilder` can be used to easily create a `RestTemplate` with sensible defaults. By default, the built `RestTemplate`will attempt to use the most suitable `ClientHttpRequestFactory` and will be aware of the `MessageConverter` instances to use (including Jackson). The builder includes a number of useful methods that can be used to quickly configure a `RestTemplate`. For example, to add BASIC auth support you can use
+A new `RestTemplateBuilder` can be used to easily create a `RestTemplate` with sensible defaults. By default, the built `RestTemplate` will attempt to use the most suitable `ClientHttpRequestFactory` available on the classpath and will be aware of the `MessageConverter` instances to use (including Jackson). The builder includes a number of useful methods that can be used to quickly configure a `RestTemplate`. For example, to add BASIC auth support you can use
 
 ```
 @Bean
