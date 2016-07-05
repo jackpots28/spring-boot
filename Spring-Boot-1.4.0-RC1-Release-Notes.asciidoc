@@ -39,9 +39,20 @@ If you had an exclusion on `hsqldb` to bring your own, you can now remove the ex
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Third-party library upgrades
+
+A number of third party libraries have been upgraded to their latest version. Updates include Jetty 9.3, Tomcat 8.5, Jersey 2.23, MongoDB Java Driver 3.0, Artemis 1.3, Ehcache 3.1, Elasticsearch 2.3, Spring REST Docs 1.1, Spring AMQP 1.6 & Spring Integration 4.3.
+
+A bunch of maven plugins were also upgraded.
+
 === Secured connection for Artemis/HornetQ
 
 Spring Boot now allows to connect against a secured Artemis/HornetQ broker. 
+
+=== Miscellaneous
+
+* The Spring Boot maven plugin allows to bundle `system` scoped artifacts using the new `includeSystemScope` attribute
+* `spring.mvc.log-resolved-exception` enables warnings logs for exceptions that are resolved by an `HandlerExceptionResolver`
 
 == Deprecations in Spring Boot 1.4.0.RC1
 
