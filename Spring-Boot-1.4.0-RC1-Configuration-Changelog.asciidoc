@@ -9,6 +9,9 @@ Configuration properties change between `1.4.0.M3` and `1.4.0.RC1`
 .New keys in `1.4.0.RC1`
 |======================
 |Key  |Default value |Description
+|`endpoints.heapdump.enabled` | |Enable the endpoint.
+|`endpoints.heapdump.path` | |Endpoint URL path.
+|`endpoints.heapdump.sensitive` | |Mark if the endpoint exposes sensitive information.
 |`management.security.roles` |`ADMIN` |Comma-separated list of roles that can access the management endpoint.
 |`management.ssl.ciphers` | |
 |`management.ssl.client-auth` | |
