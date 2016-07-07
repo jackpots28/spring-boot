@@ -41,8 +41,53 @@ If you had an exclusion on `hsqldb` as you were already configuring your own, yo
 Spring Boot nows uses Hibernate `5.0.9.Final` by default. If you want to use Hibernate `5.2.x`, updating only the version works as of `5.2.1.Final` since the Hibernate team has re-introduced `hibernate-entitymanager`.
 
 === Server header
-
 The `Server` HTTP response header is no longer set unless the `server.server-header` property is set.
+
+=== @EntityScan
+The `@org.springframework.boot.orm.jpa.EntityScan` annotation has been deprecated and should be replaced with `@org.springframework.boot.autoconfigure.domain.EntityScan` or explicit configuration.
+
+For example, if you have following configuration:
+
+```java
+import org.springframework.boot.autoconfigure.SpringApplication;
+import org.springframework.boot.orm.jpa.EntityScan;
+
+@SpringBootApplication
+@EntityScan(basePackageClasses=Customer.class)
+public class MyApplication {
+
+    // ....
+
+}
+```
+
+If you're using an auto-configured `LocalContainerEntityManagerFactoryBean`, switch to:
+
+```java
+import org.springframework.boot.autoconfigure.SpringApplication;
+import org.springframework.boot.autoconfigure.domain.EntityScan;
+
+@SpringBootApplication
+@EntityScan(basePackageClasses=Customer.class)
+public class MyApplication {
+
+    // ....
+
+}
+```
+
+Or if you're defining your own `LocalContainerEntityManagerFactoryBean` drop the `@EntityScan` annotation entirely and either call `LocalContainerEntityManagerFactoryBean.setPackagesToScan(...)` or make use of the `EntityManagerFactoryBuilder` `packages(...)` method:
+
+```java
+@Bean
+public LocalContainerEntityManagerFactoryBean entityManagerFactory(
+        EntityManagerFactoryBuilder builder) {
+    return builder
+        .dataSource(...)
+        .properties(...)
+        .packages().build(Customer.class);
+
+```
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
