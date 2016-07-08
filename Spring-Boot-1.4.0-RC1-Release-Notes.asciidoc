@@ -84,8 +84,8 @@ public LocalContainerEntityManagerFactoryBean entityManagerFactory(
         EntityManagerFactoryBuilder builder) {
     return builder
         .dataSource(...)
-        .properties(Customer.class)
-        .packages().build();
+        .properties(...)
+        .packages(Customer.class).build();
 
 ```
 
