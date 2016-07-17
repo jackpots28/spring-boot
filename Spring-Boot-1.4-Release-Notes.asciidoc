@@ -6,3 +6,4 @@ Full release notes will be available when 1.4.0 has been released. For now you c
 * link:Spring-Boot-1.4.0-M2-Release-Notes[v1.4.0 M2]
 * link:Spring-Boot-1.4.0-M3-Release-Notes[v1.4.0 M3]
 * link:Spring-Boot-1.4.0-RC1-Release-Notes[v1.4.0 RC1]
+* link:Spring-Boot-1.4.0-RC1-Release-Notes[v1.4.0 GA (WIP)]
