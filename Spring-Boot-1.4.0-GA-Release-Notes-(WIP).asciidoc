@@ -222,6 +222,12 @@ If you had an exclusion on `hsqldb` as you were already configuring your own, yo
 
 
 
+=== Downgrading Tomcat
+As of Tomcat 8.5.4 the `tomcat-juli` module is now packaged as part of `tomcat-embedded`.
+Most users won't notice this change, however, if you manually downgrade to an older version of Tomcat you'll now need to add the `tomcat-juli` module yourself. See the {docs}#howto-use-tomcat-7[how-to documentation section] for updated instructions.
+
+
+
 === Dispatch Options Request
 The default `spring.mvc.dispatch-options-request` property has changed from `false` to `true` to align with Spring Framework's preferred default.
 If you don't want `OPTIONS` requests to be dispatched to `FrameworkServlet.doService` you should explicitly set `spring.mvc.dispatch-options-request` to `false`.
