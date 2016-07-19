@@ -22,6 +22,18 @@ The following starters have been renamed, the old ones will be removed in Spring
 
 
 
+=== DataSourceProperties get methods
+Some `get...` methods from `DataSourceProperties` have been changed to be more consistent with other `@ConfigurationProperties` classes. If you previously directly called any of the following  methods in your code, you will need to migrate to the new `determine...()` equivalents:
+
+* `getDriverClassName()` -> `determineDriverClassName()`
+* `getUrl()` -> `determineUrl()`
+* `getUsername()` -> `determineUsername()`
+* `getPassword()` -> `determineUsername()`
+
+NOTE: The `get` methods are not deprecated but their behavior has changed, make sure that you manually check for usage when upgrading.
+
+
+
 === DataSource binding
 Prior to Spring Boot 1.4, auto-configured datasources were bound to the `spring.datasource` namespace.
 In 1.4, we only bind the common settings to `spring.datasource` (see `DataSourceProperties`) and we have defined new _specific_ namespaces for the four connections pools we support (in that order):
