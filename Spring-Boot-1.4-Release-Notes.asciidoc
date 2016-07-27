@@ -760,7 +760,8 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 * `management.security.role` has been deprecated in favour of `management.security.roles`
 * The `@org.springframework.boot.orm.jpa.EntityScan` annotation has been deprecated in favor of `@org.springframework.boot.autoconfigure.domain.EntityScan` or explicit configuration.
 * `TomcatEmbeddedServletContainerFactory.getValves()` has been deprecated in favor of `getContextValves()`.
-
+* `org.springframework.boot.actuate.system.EmbeddedServerPortFileWriter` has been deprecated in favor of `org.springframework.boot.system.EmbeddedServerPortFileWriter`
+* `org.springframework.boot.actuate.system.ApplicationPidFileWriter` has been deprecated in favor of `org.springframework.boot.system.ApplicationPidFileWriter`
 
 == Property Renames
 * `spring.jackson.serialization-inclusion` should be replaced with `spring.jackson.default-property-inclusion`.
