@@ -746,8 +746,9 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 Spring Boot 1.4 GA ships with the Spring Data "Hopper" release out of the box. Users that would like to try the "Ingalls" release train (available in milestone one at the time of writing) can do so by just setting the `spring-data-releasetrain.version` property to `Ingalls-M1` and declaring the Spring milestone repository. 
 
 Depending on what modules of Spring Data you use, you might have to upgrade a couple of transitive dependencies, too:
-* Spring Data REST users will have to upgrade to Spring HATEOAS 0.21 (set `spring-hateoas.version` to `0.21.0.RELEASE`).
-* Spring Data Redis users using Jedis as driver will have to upgrade to 2.9 (set `jedis.version` to `2.9.0`).
+
+* Spring Data REST users will have to upgrade to Spring HATEOAS 0.21 (set `spring-hateoas.version` to `0.21.0.RELEASE`)
+* Spring Data Redis users using Jedis as driver will have to upgrade to 2.9 (set `jedis.version` to `2.9.0`)
 
 
 
