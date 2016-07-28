@@ -639,6 +639,7 @@ Spring Boot 1.4 introduces a number of specialized test annotations that can be 
 
 * `@JsonTest` - For testing JSON marshalling and unmarshalling.
 * `@WebMvcTest` - For testing Spring MVC `@Controllers` using MockMVC.
+* `@RestClientTest` - For testing RestTemplate calls.
 * `@DataJpaTest` - For testing Spring Data JPA elements
 
 Many of the annotations provide additional auto-configuration that's specific to testing.
