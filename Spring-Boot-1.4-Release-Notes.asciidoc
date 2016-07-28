@@ -510,7 +510,7 @@ See the {docs}#boot-features-json-components[updated documentation] for details.
 
 === Convention based error pages
 Custom error pages for a given status code can now be created by following a convention based approach.
-Create a static HTML file in `/public/error` or add a template to /templates/error` using the status code as the filename.
+Create a static HTML file in `/public/error` or add a template to `/templates/error` using the status code as the filename.
 For example, to register a custom 404 file you could add `src/main/resource/public/error/404.html`.
 See {docs}#boot-features-error-handling-custom-error-pages[the updated reference documentation] for details.
 
