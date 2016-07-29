@@ -767,7 +767,7 @@ Depending on what modules of Spring Data you use, you might have to upgrade a co
 * `PropertiesConfigurationFactory.setProperties(Properties)` is deprecated in favor of using `PropertySources`.
 * Several classes in the `org.springframework.boot.context.embedded` package have been deprecated and relocated to `org.springframework.boot.web.servlet`.
 * All classes in the `org.springframework.boot.context.web` package have been deprecated and relocated.
-* The `spring-boot-starter-ws` "Starter" has been renamed to `spring-boot-starter-webservices`.
+* The `spring-boot-starter-ws` "Starter" has been renamed to `spring-boot-starter-web-services`.
 * The `spring-boot-starter-redis` "Starter" has been renamed to `spring-boot-starter-data-redis`.
 * The `spring-boot-starter-hornetq` starter and auto-configuration has been deprecated in favour of using `spring-boot-starter-artemis`
 * `management.security.role` has been deprecated in favour of `management.security.roles`
