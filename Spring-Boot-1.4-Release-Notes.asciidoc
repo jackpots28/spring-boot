@@ -693,7 +693,7 @@ Please see the {docs}#boot-features-testing-spring-boot-applications-testing-aut
 
 
 ==== Test utilities
-`spring-boot-starter-test` now brings the http://joel-costigliola.github.io/assertj[`Assert4J` assertions library].
+`spring-boot-starter-test` now brings the http://joel-costigliola.github.io/assertj[`AssertJ` assertions library].
 
 Test utilities from the `org.springframework.boot.test` package have been moved to a `spring-boot-test` dedicated artifact.
 
