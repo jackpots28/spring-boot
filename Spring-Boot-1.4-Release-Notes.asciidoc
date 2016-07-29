@@ -17,7 +17,7 @@ Log4j 1 support has been removed following https://blogs.apache.org/foundation/e
 === Renamed starters
 The following starters have been renamed, the old ones will be removed in Spring Boot 2.0
 
-* `spring-boot-starter-ws` -> `spring-boot-starter-webservices`
+* `spring-boot-starter-ws` -> `spring-boot-starter-web-services`
 * `spring-boot-starter-redis` -> `spring-boot-starter-data-redis`
 
 
