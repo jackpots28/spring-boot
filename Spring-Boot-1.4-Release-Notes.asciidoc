@@ -306,7 +306,10 @@ The default version of Mongo's Java Driver is now 3.2.2 (from 2.14.2) and `sprin
 
 The auto-configuration for Embedded MongoDB has also been updated to use 3.2.2 as its default version.
 
+=== Thymeleaf 3
 
+By default, Spring Boot uses Thymeleaf 2.1 but it is now compatible with Thymeleaf 3 as well, check the
+http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-use-thymeleaf-3[updated documentation] for more details.
 
 === Executable jar layout
 The layout of executable jars has changed. If you are using Spring Boot's Maven, Gradle, or Ant support to build your application this change will not affect you.
