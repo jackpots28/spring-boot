@@ -322,6 +322,23 @@ http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-use-t
 The layout of executable jars has changed. If you are using Spring Boot's Maven, Gradle, or Ant support to build your application this change will not affect you.
 If you are building an executable archive yourself, please be aware that an application's dependencies are now packaged in `BOOT-INF/lib` rather than `lib`, and an application's own classes are now packaged in `BOOT-INF/classes` rather than the root of the jar.
 
+==== Integration tests with the `maven-failsafe-plugin`
+
+As of Failsafe `2.19`, `target/classes` is no longer on the classpath and the project's built jar is used instead. The plugin won't be able to find your classes due to the change in the executable jar layout. There are two ways to work around this issue:
+
+. Downgrade to `2.18.1` so that you use `target/classes` instead
+. Configure the `spring-boot-maven-plugin` to use a _classifier_ for the `repackage` goal. That way, the original jar will be available and used by the plugin. For example
+```xml
+<plugin>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-maven-plugin</artifactId>
+    <configuration>
+        <classifier>exec</classifier>
+    </configuration>
+</plugin>
+``` 
+
+TIP: Watch https://issues.apache.org/jira/browse/SUREFIRE-1198[SUREFIRE-1198] for updates on this issue.
 
 
 === HornetQ
