@@ -338,6 +338,8 @@ As of Failsafe `2.19`, `target/classes` is no longer on the classpath and the pr
 </plugin>
 ``` 
 
+NOTE: If you are using Spring Boot's dependency management, there is nothing to do as you'll use `2.18.1` by default.
+
 TIP: Watch https://issues.apache.org/jira/browse/SUREFIRE-1198[SUREFIRE-1198] for updates on this issue.
 
 
