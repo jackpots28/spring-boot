@@ -322,7 +322,12 @@ http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-use-t
 The layout of executable jars has changed. If you are using Spring Boot's Maven, Gradle, or Ant support to build your application this change will not affect you.
 If you are building an executable archive yourself, please be aware that an application's dependencies are now packaged in `BOOT-INF/lib` rather than `lib`, and an application's own classes are now packaged in `BOOT-INF/classes` rather than the root of the jar.
 
-==== Integration tests with the `maven-failsafe-plugin`
+==== Jersey classpath scanning limitations
+
+The change to the layout of executable jars means that a https://java.net/jira/browse/JERSEY-2085[limitation in Jersey's classpath scanning] now affects executable jar files
+as well as executable war files. To work around the problem, classes that you wish to be scanned by Jersey should be packaged in a jar and included as a dependency in `BOOT-INF/lib`. The Spring Boot launcher should then be http://docs.spring.io/spring-boot/docs/1.4.x/reference/htmlsingle/#howto-extract-specific-libraries-when-an-executable-jar-runs[configured to unpack those jars on start up] so that Jersey can scan their contents.
+
+=== Integration tests with the `maven-failsafe-plugin`
 
 As of Failsafe `2.19`, `target/classes` is no longer on the classpath and the project's built jar is used instead. The plugin won't be able to find your classes due to the change in the executable jar layout. There are two ways to work around this issue:
 
