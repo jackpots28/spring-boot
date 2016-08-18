@@ -764,6 +764,12 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 
 
 
+=== Annotation processing
+
+Apache HttpCore 4.4.5 https://github.com/apache/httpcore/commit/9e065bad07c9ca771c42e5b4f1dc12118c5e75c9[removed a handful of annotations]. This is a binary incompatible change if you are using an annotation processor and are sub-classing a class that uses one of the removed annotations. For example, if the class was using `@Immutable` you will see compile-time annotation processing fail with `[ERROR] diagnostic: error: cannot access org.apache.http.annotation.Immutable`.
+
+The problem can be avoided by downgrading to HttpCore 4.4.4 or, preferably, by structuring your code so that the problematic class is not subject to compile-time annotation processing.
+
 === Miscellaneous
 * `server.jetty.acceptors` and `server.jetty.selectors` properties have been added to configure the number of Jetty acceptors and selectors.
 * `server.max-http-header-size` and `server.max-http-post-size` can be used to constrain maximum sizes for HTTP headers and HTTP POSTs. Settings work on Tomcat, Jetty and Undertow.
@@ -776,6 +782,7 @@ Spring Boot now allows to connect against a secured Artemis/HornetQ broker.
 * `spring.data.cassandra.schema-action` you be used to customize the schema action to take on startup
 * Spring Boot's fat jar format should now consume much less memory
 * Locale to Charset mapping is now supported via the `spring.http.encoding.mapping.<locale>=<charset>` property
+
 
 === Spring Data "Ingalls" release train support
 Spring Boot 1.4 GA ships with the Spring Data "Hopper" release out of the box. Users that would like to try the "Ingalls" release train (available in milestone one at the time of writing) can do so by just setting the `spring-data-releasetrain.version` property to `Ingalls-M1` and declaring the Spring milestone repository. 
