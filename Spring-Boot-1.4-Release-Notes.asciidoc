@@ -353,6 +353,18 @@ Support for HornetQ has been deprecated. Users of HornetQ should consider migrat
 
 
 
+=== `@Transactional` default to cglib proxies
+
+When Boot auto-configures the transaction management, `proxyTargetClass` is now set to `true` (meaning that cglib proxies are created rather than requiring your bean to implement an interface). If you want to align that behaviour for other aspects that aren't auto-configured, you'll need to explicitly enable the property now:
+
+```java
+@EnableCaching(proxyTargetClass = true)
+```
+
+NOTE: If you happen to use `@Transactional` on interfaces, you'll have to be explicit and add `@EnableTransactionManagement` to your configuration.  This will restore the previous behaviour.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
