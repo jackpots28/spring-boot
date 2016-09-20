@@ -333,15 +333,17 @@ As of Failsafe `2.19`, `target/classes` is no longer on the classpath and the pr
 
 . Downgrade to `2.18.1` so that you use `target/classes` instead
 . Configure the `spring-boot-maven-plugin` to use a _classifier_ for the `repackage` goal. That way, the original jar will be available and used by the plugin. For example
-```xml
-<plugin>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-maven-plugin</artifactId>
-    <configuration>
-        <classifier>exec</classifier>
-    </configuration>
-</plugin>
-``` 
+
+[indent=0,source,xml]
+----
+	<plugin>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-maven-plugin</artifactId>
+		<configuration>
+			<classifier>exec</classifier>
+		</configuration>
+	</plugin>
+----
 
 NOTE: If you are using Spring Boot's dependency management, there is nothing to do as you'll use `2.18.1` by default.
 
