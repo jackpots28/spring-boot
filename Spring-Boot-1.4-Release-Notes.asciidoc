@@ -796,6 +796,7 @@ The problem can be avoided by downgrading to HttpCore 4.4.4 or, preferably, by s
 * `spring.data.cassandra.schema-action` you be used to customize the schema action to take on startup
 * Spring Boot's fat jar format should now consume much less memory
 * Locale to Charset mapping is now supported via the `spring.http.encoding.mapping.<locale>=<charset>` property
+* By default, the locale configured using `spring.mvc.locale` is now overridden by a request's `Accept-Language` header. To restore 1.3's behaviour where the header is ignored, set `spring.mvc.locale-resolver` to `fixed`.
 
 
 === Spring Data "Ingalls" release train support
