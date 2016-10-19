@@ -1,1 +1,2 @@
 - https://github.com/spring-projects/spring-boot/issues/7170#event-826053584
+- Devtools exclude default
