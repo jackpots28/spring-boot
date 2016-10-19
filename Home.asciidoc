@@ -12,4 +12,4 @@ See the following release notes for upgrade instructions and ``new and noteworth
 
 == Upcoming releases (work in progress)
 
-- - link:Spring-Boot-1.5-Release-Notes[v1.5]
+- link:Spring-Boot-1.5-Release-Notes[v1.5]
