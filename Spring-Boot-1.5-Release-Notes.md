@@ -1,2 +1,3 @@
 - https://github.com/spring-projects/spring-boot/issues/7170#event-826053584
 - Devtools exclude default
+- Neo4j: `spring.data.neo4j.session.scope` removed and `spring.data.neo4j.open-in-view` added.
