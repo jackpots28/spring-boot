@@ -421,6 +421,12 @@ The CLI will now use the repositories configured in Maven's `settings.xml` durin
 
 The CLI  can also now generate executable WAR files. Use `$ spring war <filename.war> <script.groovy>`.
 
+=== Annotation processing
+
+Apache HttpCore 4.4.5 https://github.com/apache/httpcore/commit/9e065bad07c9ca771c42e5b4f1dc12118c5e75c9[removed a handful of annotations]. This is a binary incompatible change if you are using an annotation processor and are sub-classing a class that uses one of the removed annotations. For example, if the class was using `@Immutable` you will see compile-time annotation processing fail with `[ERROR] diagnostic: error: cannot access org.apache.http.annotation.Immutable`.
+
+The problem can be avoided by downgrading to HttpCore 4.4.4 or, preferably, by structuring your code so that the problematic class is not subject to compile-time annotation processing.
+
 === Miscellaneous
 The following miscellaneous updates are also include with Spring Boot 1.3:
 
