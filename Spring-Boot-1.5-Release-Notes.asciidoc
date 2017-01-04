@@ -62,13 +62,29 @@ TIP: Check link:Spring-Boot-1.5-Configuration-Changelog[the configuration change
 
 === Third-party library upgrades
 A number of third party libraries have been upgraded to their latest version.
-Updates include ....
+Updates include Spring Data Ingalls, Jetty 9.4, JooQ 3.9, AssertJ 2.6.0, Hikari 2.4 and Neo4J 2.1. Several Maven plugins have also been upgraded.
 
-Several Maven plugins were also upgraded.
+
+=== Loggers endpoint
+{docs}#production-ready-loggers[updated documentation]
+MVC + JMX
+
+=== Kafka
+
+=== Cloud Foundry actuator extensions
+
+=== Transaction manager properties
+
+=== JmxEndpoint interface
+
+=== AuditEvent JMX Support
 
 
 === Miscellaneous
-
+* Mockito 2.5 can now be used with `@MockBean` (compatibility with Mockito 1.9 remains)
+* The embedded launch script now supports a `force-stop`
+* Cassandra user defined types are now resolved (via Spring Data's `SimpleUserTypeResolver`)
+* The `skip` property now works for the Spring Boot Maven Plugin `run`, 'stop' and 'repackage` goals
 
 == Deprecations in Spring Boot 1.5
 * `TomcatEmbeddedServletContainerFactory.setTldSkip` has been deprecated in favor of `setTldSkipPatterns`
