@@ -169,7 +169,7 @@ For more details, see {docs}#build-tool-plugins-gradle-configuration-custom-repa
 * The embedded launch script now supports a `force-stop`
 * Cassandra user defined types are now resolved (via Spring Data's `SimpleUserTypeResolver`)
 * The `skip` property now works for the Spring Boot Maven Plugin `run`, 'stop' and 'repackage` goals
-* If multiple `main` method classes are found, the Maven and Gradle plugin will now automatically the one annotated with `@SpringBootApplication`
+* If multiple `main` method classes are found, the Maven and Gradle plugins will now automatically use the one annotated with `@SpringBootApplication`
 
 == Deprecations in Spring Boot 1.5
 * `TomcatEmbeddedServletContainerFactory.setTldSkip` has been deprecated in favor of `setTldSkipPatterns`
