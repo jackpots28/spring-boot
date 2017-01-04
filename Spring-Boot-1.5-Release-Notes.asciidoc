@@ -47,8 +47,8 @@ If you currently listen for an `ApplicationStartedEvent` in your code you should
 Both the Maven and Gradle plugins now by default exclude packaging of the `spring-boot-devtools` jar in "fat" jars. If you are using devtools remote support you will now need to explicitly set the `excludeDevtools` property in your `build.gradle` or `pom.xml` file.
 
 
-=== Gradle v1
-The Spring Boot Gradle plugin is no longer compatible with Gradle v1. Please ensure you are Gradle 2.0 or higher.
+=== Gradle 1.x
+The Spring Boot Gradle plugin is no longer compatible with Gradle 1.x Please ensure you are Gradle 2.0 or higher.
 
 
 === Remote CRaSH shell
