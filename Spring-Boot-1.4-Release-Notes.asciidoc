@@ -798,15 +798,6 @@ The problem can be avoided by downgrading to HttpCore 4.4.4 or, preferably, by s
 * By default, the locale configured using `spring.mvc.locale` is now overridden by a request's `Accept-Language` header. To restore 1.3's behaviour where the header is ignored, set `spring.mvc.locale-resolver` to `fixed`.
 
 
-=== Spring Data "Ingalls" release train support
-Spring Boot 1.4 GA ships with the Spring Data "Hopper" release out of the box. Users that would like to try the "Ingalls" release train (available in milestone one at the time of writing) can do so by just setting the `spring-data-releasetrain.version` property to `Ingalls-M1` and declaring the Spring milestone repository. 
-
-Depending on what modules of Spring Data you use, you might have to upgrade a couple of transitive dependencies, too:
-
-* Spring Data REST users will have to upgrade to Spring HATEOAS 0.21 (set `spring-hateoas.version` to `0.21.0.RELEASE`)
-* Spring Data Redis users using Jedis as driver will have to upgrade to 2.9 (set `jedis.version` to `2.9.0`)
-
-
 
 == Deprecations in Spring Boot 1.4
 * Velocity support has been deprecated since support has been deprecated as of Spring Framework 4.3.
