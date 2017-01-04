@@ -1,5 +1,5 @@
-:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
-:maven-docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/
+:docs: http://docs.spring.io/spring-boot/docs/1.4.x/reference/htmlsingle/
+:maven-docs: http://docs.spring.io/spring-boot/docs/1.4.x/maven-plugin/
 :framework-docs: http://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/htmlsingle/
 
 = Spring Boot 1.4.0 Release Notes
