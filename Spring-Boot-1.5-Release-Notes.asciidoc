@@ -43,6 +43,16 @@ Spring Integration's `@IntegrationComponentScan` annotation is now auto-configur
 If you currently listen for an `ApplicationStartedEvent` in your code you should refactor to use `ApplicationStartingEvent`. We renamed this class to more accurately reflect what it does. 
 
 
+=== Devtools excluded by default
+Both the Maven and Gradle plugins now by default exclude packaging of the `spring-boot-devtools` jar in "fat" jars. If you are using devtools remote support you will now need to explicitly set the `excludeDevtools` property in your `build.gradle` or `pom.xml` file.
+
+
+=== Gradle v1
+The Spring Boot Gradle plugin is no longer compatible with Gradle v1. Please ensure you are Gradle 2.0 or higher.
+
+
+=== Remote CRaSH shell
+Unfortunately the http://crashub.org/[CRaSH project] used by Spring Boot to provide remote SSH support is no longer being actively maintained. With regret, we've decided to deprecate remote actuator SSH support and it's scheduled to be removed entirely in Spring Boot 2.0.
 
 
 == New and Noteworthy
@@ -116,3 +126,4 @@ Multiple Main Methods 6496
 - Devtools exclude default
 - Neo4j: `spring.data.neo4j.session.scope` removed and `spring.data.neo4j.open-in-view` added.
 - No integration `<artifactId>spring-integration-jmx</artifactId>`
+Support custom fat jar layouts
