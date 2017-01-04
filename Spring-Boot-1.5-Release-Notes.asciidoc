@@ -52,7 +52,7 @@ Both the Maven and Gradle plugins now by default exclude packaging of the `sprin
 
 
 === Gradle 1.x
-The Spring Boot Gradle plugin is no longer compatible with Gradle 1.x Please ensure you are Gradle 2.0 or higher.
+The Spring Boot Gradle plugin is no longer compatible with Gradle 1.x and early versions of Gradle 2.x. Please ensure you are Gradle 2.9 or higher.
 
 
 === Remote CRaSH shell
