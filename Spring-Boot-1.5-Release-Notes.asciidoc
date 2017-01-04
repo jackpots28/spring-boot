@@ -165,7 +165,7 @@ For more details, see {docs}#build-tool-plugins-gradle-configuration-custom-repa
 
 
 === Miscellaneous
-* Mockito 2.5 can now be used with `@MockBean` (compatibility with Mockito 1.9 remains)
+* Mockito 2.x can now be used with `@MockBean` (compatibility with Mockito 1.9 remains)
 * The embedded launch script now supports a `force-stop`
 * Cassandra user defined types are now resolved (via Spring Data's `SimpleUserTypeResolver`)
 * The `skip` property now works for the Spring Boot Maven Plugin `run`, 'stop' and 'repackage` goals
