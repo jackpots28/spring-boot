@@ -35,10 +35,19 @@ Several Maven plugins were also upgraded.
 
 
 == Deprecations in Spring Boot 1.5
-
+* `TomcatEmbeddedServletContainerFactory.setTldSkip` has been deprecated in favor of `setTldSkipPatterns`
+* `ApplicationStartedEvent` has been replaced by `ApplicationStartingEvent`
+* Several constants in `LoggingApplicationListener` have been replaced by versions in `LogFile`
+* `GuavaCacheStatisticsProvider` has been deprecated since Guava support will be dropped in Spring Framework 5. Upgrade to Caffeine 
+* CRaSH support has been deprecated since it's no longer actively maintained
+* Several protected methods in `EndpointMBeanExporter` have been deprecated following the introduction of `JmxEndpoint`
+* `SearchStrategy.PARENTS` has been replaced with `SearchStrategy.ANCESTORS`.
+* Apache DBCP support has been deprecated in favor of DBCP 2
+* The `server.undertow.buffers-per-region` property has been deprecated because it is not used (see https://issues.jboss.org/browse/UNDERTOW-587[UNDERTOW-587])
+* `@AutoConfigureTestDatabase` has been moved from `org.springframework.boot.test.autoconfigure.orm.jpa` to `org.springframework.boot.test.autoconfigure.jdbc`
 
 == Property Renames
-
+The `server.max-http-post-size` property has been replaced by technology specific variants (for example `server.tomcat.max-http-post-size`)
 
 
 
