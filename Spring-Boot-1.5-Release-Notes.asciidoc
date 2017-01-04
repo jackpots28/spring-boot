@@ -43,6 +43,10 @@ Spring Integration's `@IntegrationComponentScan` annotation is now auto-configur
 If you currently listen for an `ApplicationStartedEvent` in your code you should refactor to use `ApplicationStartingEvent`. We renamed this class to more accurately reflect what it does. 
 
 
+=== Spring Integration Starter
+The `spring-boot-starter-integration` POM no longer includes `spring-integration-jmx`. If you require Spring Integration JMX support you should include a `spring-integration-jmx` dependency yourself.
+
+
 === Devtools excluded by default
 Both the Maven and Gradle plugins now by default exclude packaging of the `spring-boot-devtools` jar in "fat" jars. If you are using devtools remote support you will now need to explicitly set the `excludeDevtools` property in your `build.gradle` or `pom.xml` file.
 
@@ -79,12 +83,24 @@ MVC + JMX
 
 === AuditEvent JMX Support
 
+=== NamedEndpoint interface
+
+=== Vendor specific flyway migrations
+
+=== Testing updates
+@JdbcTest + exclude support
+
+
+=== Custom fat jar layouts
+
+
 
 === Miscellaneous
 * Mockito 2.5 can now be used with `@MockBean` (compatibility with Mockito 1.9 remains)
 * The embedded launch script now supports a `force-stop`
 * Cassandra user defined types are now resolved (via Spring Data's `SimpleUserTypeResolver`)
 * The `skip` property now works for the Spring Boot Maven Plugin `run`, 'stop' and 'repackage` goals
+* If multiple `main` method classes are found, the Maven and Gradle plugin will now automatically the one annotated with `@SpringBootApplication`
 
 == Deprecations in Spring Boot 1.5
 * `TomcatEmbeddedServletContainerFactory.setTldSkip` has been deprecated in favor of `setTldSkipPatterns`
@@ -99,7 +115,8 @@ MVC + JMX
 * `@AutoConfigureTestDatabase` has been moved from `org.springframework.boot.test.autoconfigure.orm.jpa` to `org.springframework.boot.test.autoconfigure.jdbc`
 
 == Property Renames
-The `server.max-http-post-size` property has been replaced by technology specific variants (for example `server.tomcat.max-http-post-size`)
+* The `server.max-http-post-size` property has been replaced by technology specific variants (for example `server.tomcat.max-http-post-size`)
+* The `spring.data.neo4j.session.scope` property has been removed.
 
 
 
