@@ -20,7 +20,27 @@ The following starters that were renamed in Spring Boot 1.4 have now been remove
 
 
 === Actuator security
-Actuator "sensitive" endpoints are now secure by default (even if don't have a dependency on "Spring Security"). In addition the role required to access the endpoints has changed from `ADMIN` to `ACTUATOR`. If your existing Spring Boot 1.4 application makes use of Spring Security (and doesn't have any custom security configuration) things should work as before. If you're upgrading a Spring Boot 1.4 application that doesn't have dependency on Spring Security *and* you wish to retain open access to your sensitive endpoints you'll need to set `management.security.enabled` to `false`. See the {docs}#production-ready-sensitive-endpoints[updated reference documentation] for more details.
+Actuator "sensitive" endpoints are now secure by default (even if don't have a dependency on "Spring Security"). If your existing Spring Boot 1.4 application makes use of Spring Security (and doesn't have any custom security configuration) things should work as before. If you're upgrading a Spring Boot 1.4 application that doesn't have dependency on Spring Security *and* you wish to retain open access to your sensitive endpoints you'll need to set `management.security.enabled` to `false`. See the {docs}#production-ready-sensitive-endpoints[updated reference documentation] for more details.
+
+The default role required to access the endpoints has also changed from `ADMIN` to `ACTUATOR`. This is to prevent accidental exposure of endpoints if you happen to use the `ADMIN` role for other purposes. If you want to restore Spring Boot 1.4 behavior set the `management.security.roles` property to `ADMIN`. 
+
+
+=== InMemoryMetricRepository 
+The `InMemoryMetricRepository` no longer directly implements `MultiMetricRepository`. A new `InMemoryMultiMetricRepository` bean is now registered that satisfies the `MultiMetricRepository` interface and is backed by a regular `InMemoryMetricRepository`. Since most users will be interacting with `MetricRepository` or `MultiMetricRepository` interfaces (rather than the in-memory implementation) this change should be transparent.
+
+
+=== spring.jpa.database
+The `spring.jpa.database` can now be auto-detected for common databases from the `spring.datasource.url` property. If you've manually defined `spring.jpa.database`, and you use a common database, you might want to try removing the property altogether.
+
+
+
+=== @IntegrationComponentScan
+Spring Integration's `@IntegrationComponentScan` annotation is now auto-configured. If you follow the {docs}#using-boot-structuring-your-code[recommended project structure], you should try removing it.
+
+
+
+=== ApplicationStartedEvent
+If you currently listen for an `ApplicationStartedEvent` in your code you should refactor to use `ApplicationStartingEvent`. We renamed this class to more accurately reflect what it does. 
 
 
 
