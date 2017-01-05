@@ -19,6 +19,15 @@ The following starters that were renamed in Spring Boot 1.4 have now been remove
 * `spring-boot-starter-redis` -> `spring-boot-starter-data-redis`
 
 
+=== Spring Session store
+Previously, if you had Spring Session and Redis with no particular configuration, Redis was automatically used to store sessions. You now need to specify the store type; existing users of Spring Session with Redis should add the following to their configuration:
+
+[source,properties]
+----
+spring.session.store-type=redis
+----
+
+
 === Actuator security
 Actuator "sensitive" endpoints are now secure by default (even if don't have a dependency on "Spring Security"). If your existing Spring Boot 1.4 application makes use of Spring Security (and doesn't have any custom security configuration) things should work as before. If you're upgrading a Spring Boot 1.4 application that doesn't have dependency on Spring Security *and* you wish to retain open access to your sensitive endpoints you'll need to set `management.security.enabled` to `false`. See the {docs}#production-ready-sensitive-endpoints[updated reference documentation] for more details.
 
