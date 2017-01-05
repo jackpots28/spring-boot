@@ -134,12 +134,12 @@ Audits are automatically recoded for authentication and authorization event and 
 
 
 === Transaction manager properties
-It's not possible to configure various aspects of an auto-configured `PlatformTransactionManager` using `spring.transaction.*` properties.
+It's now possible to configure various aspects of an auto-configured `PlatformTransactionManager` using `spring.transaction.*` properties.
 Currently the "default-timeout" and `rollback-on-commit-failure` properties are supported.
 
 
 === JmxEndpoint interface
-A new `JmxEndpoint` interface has been introduced to allow you to develop actuator endpoints that are only expesed via JMX.
+A new `JmxEndpoint` interface has been introduced to allow you to develop actuator endpoints that are only exposed via JMX.
 The interface is very similar to the `MvcEndpoint` interface already provided for MVC only endpoints.
 
 
