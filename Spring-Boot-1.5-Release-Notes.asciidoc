@@ -56,7 +56,7 @@ The Spring Boot Gradle plugin is no longer compatible with Gradle 1.x and early 
 
 
 === Remote CRaSH shell
-Unfortunately the http://crashub.org/[CRaSH project] used by Spring Boot to provide remote SSH support is no longer being actively maintained. With regret, we've decided to deprecate remote actuator SSH support and it's scheduled to be removed entirely in Spring Boot 2.0.
+Unfortunately the http://www.crashub.org/[CRaSH project] used by Spring Boot to provide remote SSH support is no longer being actively maintained. With regret, we've decided to deprecate remote actuator SSH support and it's scheduled to be removed entirely in Spring Boot 2.0.
 
 
 == New and Noteworthy
