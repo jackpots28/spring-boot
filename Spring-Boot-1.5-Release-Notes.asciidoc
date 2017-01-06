@@ -129,7 +129,7 @@ You can read more about the Cloud Foundry endpoint in the {docs}#production-read
 === LDAP support
 Spring Boot now offers auto-configuration for any compliant LDAP server as well as support for the embedded in-memory LDAP server from https://www.ldap.com/unboundid-ldap-sdk-for-java[Unbounded].
 
-See {docs}##boot-features-ldap[thedocumentation] for more details.
+See {docs}#boot-features-ldap[the documentation] for more details.
 
 === AuditEvents JMX Support
 A new `AuditEventsJmxEndpoint` bean now allows you to query previously recorded `AuditEvents` over JMX.
