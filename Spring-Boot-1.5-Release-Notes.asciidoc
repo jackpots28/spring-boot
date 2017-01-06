@@ -8,7 +8,7 @@
 
 === Deprecations from Spring Boot 1.4
 Classes, methods and properties that were deprecated in Spring Boot 1.4 have been removed in this release.
-Please ensure that you aren't calling deprecated methods before upgrading.
+Please ensure that you aren't calling deprecated methods before upgrading. In particular, the HornetQ and Velocity support have been removed.
 
 
 
@@ -177,10 +177,15 @@ This feature allows experimental layouts https://github.com/dsyer/spring-boot-th
 For more details, see {docs}#build-tool-plugins-gradle-configuration-custom-repackager[the updated documentation].
 
 
+=== JmsTemplate customizations
+It is now possible to customize the auto-configured `JmsTemplate` using additional keys available in the `spring.jms.template.*` namespace. 
+
+
 
 === Miscellaneous
 * Mockito 2.x can now be used with `@MockBean` (compatibility with Mockito 1.9 remains)
 * The embedded launch script now supports a `force-stop`
+* A new health check for Cassandra has been added
 * Cassandra user defined types are now resolved (via Spring Data's `SimpleUserTypeResolver`)
 * The `skip` property now works for the Spring Boot Maven Plugin `run`, 'stop' and 'repackage` goals
 * If multiple `main` method classes are found, the Maven and Gradle plugins will now automatically use the one annotated with `@SpringBootApplication`
@@ -189,7 +194,7 @@ For more details, see {docs}#build-tool-plugins-gradle-configuration-custom-repa
 * `TomcatEmbeddedServletContainerFactory.setTldSkip` has been deprecated in favor of `setTldSkipPatterns`
 * `ApplicationStartedEvent` has been replaced by `ApplicationStartingEvent`
 * Several constants in `LoggingApplicationListener` have been replaced by versions in `LogFile`
-* `GuavaCacheStatisticsProvider` has been deprecated since Guava support will be dropped in Spring Framework 5. Upgrade to Caffeine
+* Caching with Guava has been deprecated since Guava support will be dropped in Spring Framework 5. Upgrade to Caffeine
 * CRaSH support has been deprecated since it's no longer actively maintained
 * Several protected methods in `EndpointMBeanExporter` have been deprecated following the introduction of `JmxEndpoint`
 * `SearchStrategy.PARENTS` has been replaced with `SearchStrategy.ANCESTORS`.
