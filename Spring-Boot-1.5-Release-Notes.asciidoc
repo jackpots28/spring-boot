@@ -131,7 +131,7 @@ Spring Boot now offers auto-configuration for any compliant LDAP server as well 
 
 See {docs}#boot-features-ldap[the documentation] for more details.
 
-=== AuditEvents Enndpoint Support
+=== AuditEvents Endpoint Support
 A new `AuditEventsJmxEndpoint` bean now allows you to query previously recorded `AuditEvents` over JMX.
 The MBean exposes `AuditEventRepository` `find` methods via `getData` operations.
 Audits are automatically recoded for authentication and authorization event and you can record your own events using the `AuditEventRepository`. That information is also exposed by a new `/auditevents` MVC endpoint.
