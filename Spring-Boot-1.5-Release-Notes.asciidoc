@@ -67,6 +67,10 @@ The Spring Boot Gradle plugin is no longer compatible with Gradle 1.x and early 
 === Remote CRaSH shell
 Unfortunately the http://www.crashub.org/[CRaSH project] used by Spring Boot to provide remote SSH support is no longer being actively maintained. With regret, we've decided to deprecate remote actuator SSH support and it's scheduled to be removed entirely in Spring Boot 2.0.
 
+=== OAuth 2 Resource Filter
+
+The default order of the OAuth2 resource filter has changed from `3` to `SecurityProperties.ACCESS_OVERRIDE_ORDER - 1`. This places it after the actuator endpoints but before the basic authentication filter chain. The default can be restored by setting `security.oauth2.resource.filter-order = 3`
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
