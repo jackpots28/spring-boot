@@ -19,6 +19,10 @@ The following starters that were renamed in Spring Boot 1.4 have now been remove
 * `spring-boot-starter-redis` -> `spring-boot-starter-data-redis`
 
 
+=== @ConfigurationProperties validation
+If you have `@ConfigurationProperties` classes that use JSR-330 constraint annotations, you should now additionally annotate them with `@Validated`. Existing validation will currently continue to work, however, a warning will be logged. In the future, classes without `@Validated` will not be validated at all. 
+
+
 === Spring Session store
 Previously, if you had Spring Session and Redis with no particular configuration, Redis was automatically used to store sessions. You now need to specify the store type; existing users of Spring Session with Redis should add the following to their configuration:
 
