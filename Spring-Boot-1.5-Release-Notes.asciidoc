@@ -20,7 +20,7 @@ The following starters that were renamed in Spring Boot 1.4 have now been remove
 
 
 === @ConfigurationProperties validation
-If you have `@ConfigurationProperties` classes that use JSR-330 constraint annotations, you should now additionally annotate them with `@Validated`. Existing validation will currently continue to work, however, a warning will be logged. In the future, classes without `@Validated` will not be validated at all. 
+If you have `@ConfigurationProperties` classes that use JSR-303 constraint annotations, you should now additionally annotate them with `@Validated`. Existing validation will currently continue to work, however, a warning will be logged. In the future, classes without `@Validated` will not be validated at all. 
 
 
 === Spring Session store
