@@ -2,8 +2,8 @@
 
 ## Overview
 
-Canonical properties allow spring boot applications to access properties from underlying sources in a uniform manor.
-No matter what format is used by the underling source, Spring Boot application can always use a canonical name to obtain it.
+Canonical properties allow spring boot applications to access properties from underlying sources in a uniform manner.
+No matter what format is used by the underlying source, Spring Boot application can always use a canonical name to obtain it.
 
 A canonical name is composed of elements separated in dots.
 The last dot separates the prefix from the property name.
@@ -11,15 +11,15 @@ Names are alpha-numeric (`a-z` `0-9`) and must be lowercase, the only other char
 A property name cannot start with a number.
 
 A typical Spring Boot canonical property would be something like `spring.jpa.databaseplatform=mysql`.
-An indexed property would be `spring.myexample.ulr[0]=http://example.com`.
+An indexed property would be `spring.myexample.url[0]=http://example.com`.
 
 ## Input Sources
 
 ### Properties Files
 
 #### Simple Types
-Simple YAML properties are converted into the canonical by removing any special characters and converting to lowercase.
-For example, the following YAML properties all result in the mapping `spring.jpa.database-platform=mysql`:
+Simple properties are converted into the canonical by removing any special characters and converting to lowercase.
+For example, the following YAML properties all result in the mapping `spring.jpa.databaseplatform=mysql`:
 
 [source,properties]
 ----
@@ -28,7 +28,7 @@ spring.jpa.databasePlatform=mysql
 spring.JPA.database_platform=mysql
 ----
 
-NOTE: We recommend that properties are stored in in lowercase kabab format. i.e. `my.property-name=foo`.
+NOTE: We recommend that properties are stored in lowercase kabab format. i.e. `my.property-name=foo`.
 
 #### List Types
 List types in properties files should be referenced using `[ ]` notation:
@@ -46,7 +46,7 @@ An abbreviated form is also supported:
 spring.my-example.url[]=http://example.com,http://spring.io
 ----
 
-NOTE: The `[]` indictor is required for list types.
+NOTE: The `[]` indicator is required for list types.
 For example, `spring.example.foo=`bar,baz` is a property containing the String "bar,baz"
 , and not a list of two elements.
 
@@ -63,7 +63,7 @@ spring.myexample.url[1]=http://spring.io
 
 #### Simple Types
 Simple YAML properties are converted into the canonical by removing any special characters and converting to lowercase.
-For example, the following YAML properties all result in the mapping `spring.jpa.database-platform=mysql`:
+For example, the following YAML properties all result in the mapping `spring.jpa.databaseplatform=mysql`:
 
 [source,yaml]
 ----
