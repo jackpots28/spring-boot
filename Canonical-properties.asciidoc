@@ -182,3 +182,5 @@ So `my.value[0]=foo`, `my.value[2]=bar`.
 ### Map Types
 
 ### Other Types
+
+JNDI ??
