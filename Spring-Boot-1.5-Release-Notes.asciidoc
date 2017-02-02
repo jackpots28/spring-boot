@@ -113,7 +113,7 @@ For more details see {docs}#production-ready-loggers[the updated documentation].
 
 === Apache Kafka support
 Spring Boot 1.5 include auto-configuration support for Apache Kafka via the https://projects.spring.io/spring-kafka/[`spring-kafka`] project.
-To use Kafka simple include the `spring-kafka`depenency and configure the appropriate `spring.kafka.*` application properties.
+To use Kafka simply include the `spring-kafka`depenency and configure the appropriate `spring.kafka.*` application properties.
 
 Recieving messages from Kafka is as simple as annotating a method:
 
