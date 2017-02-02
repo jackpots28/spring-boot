@@ -79,6 +79,10 @@ The default order of the OAuth2 resource filter has changed from `3` to `Securit
 
 The JSP servlet is no longer in development mode by default. Development mode is automatically enabled when using DevTools. It can also be enabled explicitly by setting `server.jsp-servlet.init-parameters.development=true`.
 
+=== Ignored paths and `@EnableWebSecurity`
+
+In Spring Boot 1.4 and earlier, the Actuator would always configure some ignored paths irrespective of the use of `@EnableWebSecurity`. This has been corrected in 1.5 so that using `@EnableWebSecurity` will switch off all auto-configuration of web security thereby allowing you to take complete control.
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-1.5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
