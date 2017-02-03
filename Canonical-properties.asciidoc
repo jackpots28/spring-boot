@@ -132,10 +132,10 @@ In addition, if an environment variable ends in a number the trailing `_` may be
 * `MY_FOO_1` = `my.foo[1]`
 * `MY_FOO_1_2` = `my.foo[1][2]``
 
-### Command Line Parameters
+### System properties
 
 #### Simple Types
-Command line variables are converted into canonical form by lowercasing and removing any special characters.
+System properties are converted into canonical form by lowercasing and removing any special characters.
 For example, the following command line parameters will all result in `spring.jpa.databaseplatform=mysql` :
 
 ----
@@ -145,7 +145,7 @@ For example, the following command line parameters will all result in `spring.jp
 ----
 
 #### List Types
-List types in command line parameters should be referenced using `[ ]` notation:
+List types in system properties should be referenced using `[ ]` notation:
 
 [source,properties]
 ----
