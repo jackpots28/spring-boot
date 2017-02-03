@@ -67,9 +67,11 @@ For example, the following YAML properties all result in the mapping `spring.jpa
 
 [source,yaml]
 ----
-spring.jpa.database-platform: mysql
-spring.jpa.databasePlatform: mysql
-spring.JPA.database_platform: mysql
+spring:
+  jpa:
+    database-platform: mysql
+    databasePlatform: mysql
+    database_platform: mysql
 ----
 
 NOTE: We recommend that properties are stored in yaml in lowercase kabab format. i.e. `my.property-name=foo`.
