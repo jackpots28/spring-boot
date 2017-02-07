@@ -1,0 +1,6 @@
+:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+
+= Spring Boot 2.0.0 M1 Release Notes
+
+== Upgrading from Spring Boot 1.5
+
