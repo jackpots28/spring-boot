@@ -1,0 +1,40 @@
+:docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/reference/htmlsingle/
+:maven-docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/maven-plugin/
+:framework-docs: http://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
+
+= Spring Boot 2.0 Release Notes
+
+== Upgrading from Spring Boot 1.5
+
+=== Java 8 baseline
+Spring Boot 2.0 requires Java 8 or later. Java 6 and 7 are no longer supported.
+
+=== `@ConditionalOnBean`
+`@ConditionalOnBean` now uses a logical AND rather than a logical OR when determining whether or not the condition has been met.
+
+=== Remote CRaSH shell
+Following its deprecation in 1.5, support for the http://www.crashub.org/[CRaSH project] and remote actuator SSH support that it provided has been removed.
+
+
+=== Servlet Filters
+The default dispatcher types for a Filter are now `DipatcherType.REQUEST` this aligns Spring Boot's default with the Servlet specification's default.
+
+=== Spring Security
+Spring Security's filter is now auto-configured with `ASYNC`, `ERROR`,  and `REQUEST` dispatcher types. This aligns Spring Boot's default configuration with Spring Security's default configuration.
+
+=== Spring Session
+Spring Session's filter is now auto-configured with `ASYNC`, `ERROR`,  and `REQUEST` dispatcher types. This aligns Spring Boot's default configuration with Spring Session's default configuration.
+
+=== Jetty
+The minimum supported version of Jetty is now 9.4
+
+=== Tomcat
+The minimum supported version of Tomcat is now 8.5
+
+=== Hibernate
+The minimum supported version of Hibernate is now 5.2
+
+== New and Noteworthy
+
+=== Spring Framework 5.0
+Spring Boot 2.0 builds on and requires Spring Framework 5.0. There are a number of nice refinements in Spring Framework 5.0 including extensive support for building reactive applications. Please refer to the https://github.com/spring-projects/spring-framework/wiki/What's-New-in-the-Spring-Framework#whats-new-in-spring-framework-5x[Spring Framework Wiki] for details.
