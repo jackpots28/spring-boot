@@ -45,7 +45,7 @@ The `InMemoryMetricRepository` no longer directly implements `MultiMetricReposit
 === spring.jpa.database
 The `spring.jpa.database` can now be auto-detected for common databases from the `spring.datasource.url` property. If you've manually defined `spring.jpa.database`, and you use a common database, you might want to try removing the property altogether.
 
-Several database have more than one `Dialect` (for instance, Microsoft SQL Server has 3) so we might configure one that doesn't match the version of the database you are using. If you had a working setup before and would like to rely on Hibernate to auto-detect the `Dialect`, set `spring.jpa.database=none`. Alternatively, you can always set the dialect yourself using the `spring.jpa.database-platform` property.
+Several database have more than one `Dialect` (for instance, Microsoft SQL Server has 3) so we might configure one that doesn't match the version of the database you are using. If you had a working setup before and would like to rely on Hibernate to auto-detect the `Dialect`, set `spring.jpa.database=default`. Alternatively, you can always set the dialect yourself using the `spring.jpa.database-platform` property.
 
 
 === @IntegrationComponentScan
