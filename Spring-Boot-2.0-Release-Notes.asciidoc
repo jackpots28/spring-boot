@@ -34,6 +34,10 @@ The minimum supported version of Tomcat is now 8.5
 === Hibernate
 The minimum supported version of Hibernate is now 5.2
 
+=== Gradle
+
+The minimum supported version of Gradle is now 3.4
+
 == New and Noteworthy
 
 === Spring Framework 5.0
