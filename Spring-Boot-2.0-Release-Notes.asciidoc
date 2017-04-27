@@ -42,3 +42,8 @@ The minimum supported version of Gradle is now 3.4
 
 === Spring Framework 5.0
 Spring Boot 2.0 builds on and requires Spring Framework 5.0. There are a number of nice refinements in Spring Framework 5.0 including extensive support for building reactive applications. Please refer to the https://github.com/spring-projects/spring-framework/wiki/What's-New-in-the-Spring-Framework#whats-new-in-spring-framework-5x[Spring Framework Wiki] for details.
+
+
+== TODO
+
+https://github.com/spring-projects/spring-boot/pull/9011/
