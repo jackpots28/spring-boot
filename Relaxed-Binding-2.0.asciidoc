@@ -9,7 +9,7 @@ Spring Boot allows you to configure properties for your application using proper
 environment variables and command-line arguments. The link:https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-relaxed-binding[relaxed rules] for specifying properties in this manner remain unchanged.
 There are however some enhancements made to these rules:
 
-Collections in environment variables:
+==== Collections in environment variables:
 
 The `[` and `]` characters cannot be used in environment variable names so instead a special form of `_` is used.
 Any numeric value surrounded by underscores is converted to the `[`,`]` form. For example:
@@ -27,7 +27,7 @@ Comma-separated lists can be specified in a single line as:
 
 * `MY_FOO__` = `a,b,c`
 
-Merging Collections:
+==== Merging Collections:
 
 If `Collection` properties are specified in multiple property sources, only the elements from the property source with the highest precedence will be used.
 Properties from different property sources will *NOT* be combined when binding to a `Collection`. For example, if a `.properties` file has
@@ -73,17 +73,17 @@ NOTE: Using the `@Value` annotation also requires specifying the properties in t
 
 The new Binding API has replaced a lot of the old classes used for relaxed binding and relaxed property resolution.
 
-1. The `RelaxedDataBinder` has been replaced by the `Binder` class. For example, the following POJO,
+- The `RelaxedDataBinder` has been replaced by the `Binder` class. For example, the following POJO,
 
 ```java
 class FooProperties {
 
 	private String bar;
 	public String getBar() { ... }
-    void setBar(String bar) { ... }
+        void setBar(String bar) { ... }
 }
 ```
-can be bound as follows
+can be bound as follows:
 
 ```java
 Binder binder = Binder.get(environment);
@@ -91,8 +91,8 @@ FooProperties foo = binder.bind("foo", Bindable.of(FooProperties.class)).get();
 ```
 Details about the `bind` method can be found in the javadoc.
 
-2. The `RelaxedPropertyResolver` which was used to resolve properties in a relaxed way has also been removed.
-Instead, properties should be read directly from the environment using the uniform format
+- The `RelaxedPropertyResolver` which was used to resolve properties in a relaxed way has also been removed.
+Instead, properties should be read directly from the environment using the uniform format:
 
 ```java
 this.environment.containsProperty("spring.jpa.database-platform")
@@ -100,15 +100,15 @@ this.environment.containsProperty("spring.jpa.database-platform")
 
 == Constraints
 
-1. Collections must always be specified as a whole. Omitting indices will lead to an `UnboundConfigurationPropertiesException` For example, the following is not allowed,
+- Collections must always be specified as a whole. Omitting indices will lead to an `UnboundConfigurationPropertiesException` For example, the following is not allowed,
 
 ```java
 foo[0] = a
 foo[2] = b
 ```
 
-2. Properties from non-enumerable property sources cannot be bound in a relaxed manner.
+- Properties from non-enumerable property sources cannot be bound in a relaxed manner.
 
-3. If a class annotated with `@ConfigurationProperties` needs to be validated, it must be annotated with `@Validated`.
+- If a class annotated with `@ConfigurationProperties` needs to be validated, it must be annotated with `@Validated`.
 
 
