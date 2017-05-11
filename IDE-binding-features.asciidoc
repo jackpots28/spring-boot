@@ -92,7 +92,7 @@ A hint _provider_ may also be specified. The purpose of the provider is to defin
 Several providers may be specified but only one is active at a time. The IDE must try them in the order in which they are defined in the meta-data and apply the first one they support. If none are supported, no special content assistance should be provider either.
 
 [[deprecation]]
-== Hints
+== Deprecation
 
 It is possible to flag a property as _deprecated_. The `deprecation` element contains a `reason`, a `replacement` and (as of Spring Boot 2.0) a `level`.
 
