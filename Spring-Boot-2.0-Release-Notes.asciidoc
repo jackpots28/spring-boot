@@ -106,6 +106,25 @@ Here is an example of manual metadata for a property that got moved in Spring Bo
 
 So far, when a deprecated property is not bound anymore, we remove the metadata altogether. This new feature allows to flag a property (`server.context-parameters` here) as an error. Newer versions of your favorite IDE should use that to offer assistance.
 
+=== Gradle plugin
+
+Spring Boot's Gradle plugin has been largely rewritten to enable a https://github.com/spring-projects/spring-boot/issues?utf8=✓&q=label%3A%22theme%3A%20gradle-plugin%22%20milestone%3A2.0.0.M1%20[number of significant improvements]. You can read more about the plugin's capabilities in its https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/reference[reference] and https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/api[api] documentation.
+
+==== Building executable jars and wars
+
+The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively. Both tasks extend their equivalent standard Gradle jar or war task, giving you access to all of the usual configuration options and behaviour.
+
+==== Dependency management
+
+Spring Boot's Gradle plugin no longer automatically applies the https://github.com/spring-gradle-plugins/dependency-management-plugin[dependency management plugin]. Instead, Spring Boot's plugin now reacts to the dependency management plugin being applied by importing the correct version of the `spring-boot-dependencies` bom. This gives you more control over how and when dependency management is configured. For most applications applying the dependency management plugin will be sufficient:
+
+[source,groovy]
+----
+apply plugin: 'io.spring.dependency-management'
+----
+
+Please note that the dependency management plugin remains a transitive dependency of `spring-boot-gradle-plugin` so there's no need for it to be listed as a `classpath` dependency in your `buildscript` configuration.
+
 
 == Known issues
 The current milestone has a few known problems. If you've encountered one of those, please subscribe to those GitHub issues:
