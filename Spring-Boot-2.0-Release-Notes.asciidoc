@@ -69,6 +69,10 @@ Testing support has been removed from Spring Boot's CLI in favour of moving to b
 
 The `ignoreNestedProperties` attribute has been removed.
 
+=== Multipart configuration
+
+To better reflect their Servlet-specific nature, the multipart `spring.http.multipart.*` configuration properties have been renamed to `spring.servlet.multipart.*`.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
