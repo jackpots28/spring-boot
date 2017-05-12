@@ -6,6 +6,11 @@
 
 == Upgrading from Spring Boot 1.5
 
+=== Deprecations from Spring Boot 1.5
+Classes, methods and properties that were deprecated in Spring Boot 1.5 have been removed in this release.
+Please ensure that you aren't calling deprecated methods before upgrading.
+
+
 === Java 8 baseline
 Spring Boot 2.0 requires Java 8 or later. Java 6 and 7 are no longer supported.
 
@@ -15,6 +20,11 @@ Spring Boot 2.0 requires Java 8 or later. Java 6 and 7 are no longer supported.
 === Remote CRaSH shell
 Following its deprecation in 1.5, support for the http://www.crashub.org/[CRaSH project] and remote actuator SSH support that it provided has been removed.
 
+=== Dedicated Hazelcast auto-config for Caching
+It is no longer possible to auto-configure both a general `HazelcastInstance` and a dedicated `HazelcastInstance` for caching. As a result, the `spring.cache.hazelcast.config` property is no longer available.
+
+=== Default connection pool
+The default connection pool has switch from Tomcat to HikariCP. If you used `spring.datasource.type` to force the use of Hikari in a Tomcat-based application, you can now remove that override.
 
 === Servlet Filters
 The default dispatcher types for a Filter are now `DipatcherType.REQUEST` this aligns Spring Boot's default with the Servlet specification's default.
@@ -41,17 +51,62 @@ The minimum supported version of Gradle is now 3.4
 Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`.
 With the new support of Spring WebFlux, `spring-boot-starter-mustache` and `spring-boot-starter-thymeleaf` aren't depending on on those anymore. It is the developer's responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux` as dependencies.
 
+=== Solr health indicator
+The detail of the health check for Solr no longer define a `solrStatus` attribute. Rather a `status` property is now defined and correspond to the integer value of the standard `status` property. 
+
+=== Default Proxying strategy
+Spring Boot now uses CGLIB proxying by default, including for the AOP support. If you need proxy-based proxy, set the `spring.aop.proxy-target-class` to `false`.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Spring Framework 5.0
 Spring Boot 2.0 builds on and requires Spring Framework 5.0. There are a number of nice refinements in Spring Framework 5.0 including extensive support for building reactive applications. Please refer to the https://github.com/spring-projects/spring-framework/wiki/What's-New-in-the-Spring-Framework#whats-new-in-spring-framework-5x[Spring Framework Wiki] for details.
 
+=== Reactive data support
+Spring Boot 2 provides auto-configuration for the following datastore:
+
+* MongoDB (`spring-boot-starter-mongodb-reactive`)
+* Redis (`spring-boot-starter-redis-reactive`)
+* Cassandra (`spring-boot-starter-cassandra-reactive`)
+
+`@DataMongoTest` also enables reactive repositories if necessary.
+
+=== `@WebFluxTest` support
+Reactive controllers can be tested using `@WebFluxTest` that provides a similar support than `@WebMvcTest` for Spring MVC. In particular a `WebTestClient` is auto-configured.
+
+=== `WebTestClient` auto-configuration with `@SpringBootTest`
+When using `@SpringBootTest` with an actual server (that is, either `DEFINED_PORT` or `RANDOM_PORT`), a `WebTestClient` is available the same way `TestRestTemplate` is.
+
+=== Deprecation level
+It is now possible to define a deprecation level for a property in the metadata. The level can either be `warning` (default) or `error`. 
+
+Here is an example of manual metadata for a property that got moved in Spring Boot 2:
+
+[source,json]
+----
+{
+  "name": "server.context-parameters",
+  "type": "java.util.Map<java.lang.String,java.lang.String>",
+  "description": "ServletContext parameters.",
+  "deprecation": {
+    "level": "error",
+    "replacement": "server.servlet.context-parameters"
+  }
+}
+----
+
+So far, when a deprecated property is not bound anymore, we remove the metadata altogether. This new feature allows to flag a property (`server.context-parameters` here) as an error. Newer versions of your favorite IDE could use that to offer asistance.
+
+
 == Known issues
 The current milestone has a few known problems. If you've encountered one of those, please subscribe to those GitHub issues:
 
 * https://github.com/spring-projects/spring-boot/issues/9146[#9146] Devtools restart doesn't work with WebFlux + reactor-netty
 
+== Deprecations in Spring Boot 2.0
+
+* The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favor of `WebApplicationType` enum
 
 == TODO
 
