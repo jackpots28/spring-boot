@@ -52,10 +52,10 @@ Previously several Spring Boot starters were transitively depending on Spring MV
 With the new support of Spring WebFlux, `spring-boot-starter-mustache` and `spring-boot-starter-thymeleaf` aren't depending on on those anymore. It is the developer's responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux` as dependencies.
 
 === Solr health indicator
-The detail of the health check for Solr no longer define a `solrStatus` attribute. Rather a `status` property is now defined and correspond to the integer value of the standard `status` property. 
+The detail of the health check for Solr no longer defines a `solrStatus` attribute. Rather a `status` property is now defined and corresponds to the integer value of the standard `status` property. 
 
 === Default Proxying strategy
-Spring Boot now uses CGLIB proxying by default, including for the AOP support. If you need proxy-based proxy, set the `spring.aop.proxy-target-class` to `false`.
+Spring Boot now uses CGLIB proxying by default, including for the AOP support. If you need proxy-based proxy, you'll need to set the `spring.aop.proxy-target-class` to `false`.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
@@ -64,7 +64,7 @@ TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration c
 Spring Boot 2.0 builds on and requires Spring Framework 5.0. There are a number of nice refinements in Spring Framework 5.0 including extensive support for building reactive applications. Please refer to the https://github.com/spring-projects/spring-framework/wiki/What's-New-in-the-Spring-Framework#whats-new-in-spring-framework-5x[Spring Framework Wiki] for details.
 
 === Reactive data support
-Spring Boot 2 provides auto-configuration for the following datastore:
+Spring Boot 2 provides auto-configuration for the following data store with reactive support:
 
 * MongoDB (`spring-boot-starter-mongodb-reactive`)
 * Redis (`spring-boot-starter-redis-reactive`)
@@ -96,7 +96,7 @@ Here is an example of manual metadata for a property that got moved in Spring Bo
 }
 ----
 
-So far, when a deprecated property is not bound anymore, we remove the metadata altogether. This new feature allows to flag a property (`server.context-parameters` here) as an error. Newer versions of your favorite IDE could use that to offer asistance.
+So far, when a deprecated property is not bound anymore, we remove the metadata altogether. This new feature allows to flag a property (`server.context-parameters` here) as an error. Newer versions of your favorite IDE should use that to offer assistance.
 
 
 == Known issues
@@ -106,7 +106,7 @@ The current milestone has a few known problems. If you've encountered one of tho
 
 == Deprecations in Spring Boot 2.0
 
-* The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favor of `WebApplicationType` enum
+* The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favour of the `WebApplicationType` enum
 
 == TODO
 
