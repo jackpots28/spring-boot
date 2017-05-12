@@ -61,6 +61,10 @@ The detail of the health check for Solr no longer defines a `solrStatus` attribu
 === Default Proxying strategy
 Spring Boot now uses CGLIB proxying by default, including for the AOP support. If you need proxy-based proxy, you'll need to set the `spring.aop.proxy-target-class` to `false`.
 
+=== CLI-based testing
+
+Testing support has been removed from Spring Boot's CLI in favour of moving to building the application with Maven or Gradle and using their rich testing support.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
