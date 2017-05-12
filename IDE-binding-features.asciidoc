@@ -100,7 +100,7 @@ The `reason` is a text (same as the `description`) that indicates why the proper
 
 Finally, the `level` provides a way to define if the configuration property is still bound. By default (`warning`) means the property is still bound and can be used (but will be removed in a future release). If the value is set to `error` the property should be displayed with an error indicator (it will not be bound). If the `level` has any other value (including `null`) it should be considered equal to `warning`.
 
-It is advisable that deprecated keys aren't displayed first in auto-completion (since they aren't supposed to be used). Keys that are deprecated with `error` level should not show up at all.
+It is advisable that deprecated keys aren't displayed first in auto-completion (since they aren't supposed to be used). Keys that are deprecated with `error` level should not show up at all or if they show in auto-completion, it should be clear that they are no longer usable.
 
 == Wrapping Up
 
