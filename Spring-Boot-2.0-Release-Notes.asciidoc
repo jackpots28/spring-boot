@@ -24,7 +24,7 @@ Following its deprecation in 1.5, support for the http://www.crashub.org/[CRaSH 
 It is no longer possible to auto-configure both a general `HazelcastInstance` and a dedicated `HazelcastInstance` for caching. As a result, the `spring.cache.hazelcast.config` property is no longer available.
 
 === Default connection pool
-The default connection pool has switch from Tomcat to HikariCP. If you used `spring.datasource.type` to force the use of Hikari in a Tomcat-based application, you can now remove that override.
+The default connection pool has switched from Tomcat to HikariCP. If you used `spring.datasource.type` to force the use of Hikari in a Tomcat-based application, you can now remove that override.
 
 === Servlet Filters
 The default dispatcher types for a Filter are now `DipatcherType.REQUEST` this aligns Spring Boot's default with the Servlet specification's default.
