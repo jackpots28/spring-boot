@@ -47,6 +47,10 @@ The minimum supported version of Hibernate is now 5.2
 === Gradle
 The minimum supported version of Gradle is now 3.4
 
+=== SendGrid
+The minimum supported version of SendGrid's Java client is now 3.2. In support of this upgrade, the `username` and
+`password` properties have been removed as an API key is now the only supported means of authentication.
+
 === Starter transitive dependencies
 Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`.
 With the new support of Spring WebFlux, `spring-boot-starter-mustache` and `spring-boot-starter-thymeleaf` aren't depending on on those anymore. It is the developer's responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux` as dependencies.
