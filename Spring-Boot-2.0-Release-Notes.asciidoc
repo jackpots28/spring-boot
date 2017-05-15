@@ -20,6 +20,9 @@ Spring Boot 2.0 requires Java 8 or later. Java 6 and 7 are no longer supported.
 === Remote CRaSH shell
 Following its deprecation in 1.5, support for the http://www.crashub.org/[CRaSH project] and remote actuator SSH support that it provided has been removed.
 
+=== Spring Loaded
+As the Spring Loaded project has been moved to the attic, its support has been removed. We advise to use Devtools instead.
+
 === Dedicated Hazelcast auto-config for Caching
 It is no longer possible to auto-configure both a general `HazelcastInstance` and a dedicated `HazelcastInstance` for caching. As a result, the `spring.cache.hazelcast.config` property is no longer available.
 
