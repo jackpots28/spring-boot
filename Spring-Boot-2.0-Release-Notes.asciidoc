@@ -86,8 +86,11 @@ TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration c
 === Spring Framework 5.0
 Spring Boot 2.0 builds on and requires Spring Framework 5.0. There are a number of nice refinements in Spring Framework 5.0 including extensive support for building reactive applications. Please refer to the https://github.com/spring-projects/spring-framework/wiki/What's-New-in-the-Spring-Framework#whats-new-in-spring-framework-5x[Spring Framework Wiki] for details.
 
+=== WebFlux and WebFlux.fn support
+Spring Boot 2.0 provides a new starter for supporting the Reactive Spring web frameworks, for both annotation and functional based variants. `spring-boot-starter-webflux` brings WebFlux itself, plus Reactor Netty as a default web engine (`spring-boot-starter-reactor-netty`).
+
 === Reactive data support
-Spring Boot 2 provides auto-configuration for the following data store with reactive support:
+Spring Boot 2.0 provides auto-configuration for the following data store with reactive support:
 
 * MongoDB (`spring-boot-starter-mongodb-reactive`)
 * Redis (`spring-boot-starter-redis-reactive`)
