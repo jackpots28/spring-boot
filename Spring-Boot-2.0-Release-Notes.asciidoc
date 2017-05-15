@@ -76,6 +76,10 @@ The `ignoreNestedProperties` attribute has been removed.
 
 To better reflect their Servlet-specific nature, the multipart `spring.http.multipart.*` configuration properties have been renamed to `spring.servlet.multipart.*`.
 
+=== Mustache templates default file extension
+
+The default file extension for Mustache templates was `.html`, it is now `.mustache` to align with the official spec and most IDE plugins. You can override this new default by changing the `spring.mustache.suffix` configuration key.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -149,4 +153,3 @@ The current milestone has a few known problems. If you've encountered one of tho
 == TODO
 
 * https://github.com/spring-projects/spring-boot/pull/9011/
-* Mustache rename
