@@ -177,7 +177,25 @@ flyway.locations=db/migration/{vendor}
 
 See {docs}#howto-execute-flyway-database-migrations-on-startup[this how-to] for more details.
 
+=== Deprecation level
+It is now possible to define a deprecation level for a property in the metadata. The level can either be `warning` (default) or `error`. 
 
+Here is an example of manual metadata for a property that got moved in Spring Boot 2:
+
+[source,json]
+----
+{
+  "name": "server.context-parameters",
+  "type": "java.util.Map<java.lang.String,java.lang.String>",
+  "description": "ServletContext parameters.",
+  "deprecation": {
+    "level": "error",
+    "replacement": "server.servlet.context-parameters"
+  }
+}
+----
+
+So far, when a deprecated property is not bound anymore, we remove the metadata altogether. This new feature allows to flag a property (`server.context-parameters` here) as an error. Newer versions of your favorite IDE should use that to offer assistance.
 
 === Testing updates
 It's now possible to exclude auto-configuration that would usually be imported by a `@Test...` annotation.
