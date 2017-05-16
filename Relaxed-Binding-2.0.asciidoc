@@ -1,15 +1,136 @@
 = Spring Boot Relaxed Binding 2.0
 
-The purpose of this page is to describe in detail the new rules for binding properties from the environment as well as reading them from the environment.
+The purpose of this page is to describe in detail the relaxed rules for binding properties to the environment as well as reading them from the environment.
 
 [[setting-properties]]
 == Setting properties in the environment
 
 Spring Boot allows you to configure properties for your application using properties files, YAML files,
-environment variables and command-line arguments. The link:https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-relaxed-binding[relaxed rules] for specifying properties in this manner remain unchanged.
-There are however some enhancements made to these rules:
+environment variables and command-line arguments.
 
-==== Collections in environment variables:
+## Input Sources
+
+### Properties Files
+
+#### Simple Types
+Simple properties are bound by removing any special characters and converting to lowercase.
+For example, the following properties all result in the mapping `spring.jpa.databaseplatform=mysql`:
+
+[source,properties]
+----
+spring.jpa.database-platform=mysql
+spring.jpa.databasePlatform=mysql
+spring.JPA.database_platform=mysql
+----
+
+NOTE: We recommend that properties are stored in lowercase kabab format. i.e. `my.property-name=foo`.
+
+#### List Types
+List types in properties files should be referenced using `[ ]` notation:
+
+[source,properties]
+----
+spring.my-example.url[0]=http://example.com
+spring.my-example.url[1]=http://spring.io
+----
+
+Comma-separated values are also supported.
+
+[source,properties]
+----
+spring.my-example.urls=http://example.com,http://spring.io
+----
+
+Both of the mappings above result in the following properties:
+
+[source,properties]
+----
+spring.myexample.url[0]=http://example.com
+spring.myexample.url[1]=http://spring.io
+----
+
+### YAML Files
+
+#### Simple Types
+Simple YAML properties are bound by removing any special characters and converting to lowercase.
+For example, the following YAML properties all result in the mapping `spring.jpa.databaseplatform=mysql`:
+
+[source,yaml]
+----
+spring:
+  jpa:
+    database-platform: mysql
+    databasePlatform: mysql
+    database_platform: mysql
+----
+
+NOTE: We recommend that properties are stored in yaml in lowercase kabab format. i.e. `my.property-name=foo`.
+
+
+#### Lists
+YAML list type may be specified in the standard or abbreviated form:
+
+[source,yaml]
+----
+spring:
+  my-example:
+    url:
+      - http://example.com
+      - http://spring.io
+----
+
+[source,yaml]
+----
+spring:
+  my-example:
+    url: http://example.com, http://spring.io
+----
+
+Both are mapped as follows:
+
+[source,properties]
+----
+spring.myexample.url[0]=http://example.com
+spring.myexample.url[1]=http://spring.io
+----
+
+#### Maps
+Maps in yaml files may be specified in the standard form:
+
+[source,yaml]
+----
+spring:
+  my-example:
+    foo: bar
+    hello: world
+----
+
+This get mapped as:
+
+[source,properties]
+----
+spring.myexample.foo=bar
+spring.myexample.hello=world
+----
+
+For map keys with `.` in them, surround the key name with `[]`. For example:
+[source,yaml]
+----
+spring:
+  my-example:
+    '[foo.baz]': bar
+----
+
+### Environment Variables
+
+#### Simple Types
+Environment variables are bound by lowercasing and replacing `_` with `.`.
+
+For example: `SPRING_JPA_DATABASEPLATFORM=mysql` results in the property `spring.jpa.databaseplatform=mysql`.
+
+NOTE: The `_` delimiter must not be used within a property name. i.e. `database-platform` must be written as `DATABASEPLATFORM` and *not* `DATABASE_PLATFORM`.
+
+#### Lists
 
 The `[` and `]` characters cannot be used in environment variable names so instead a special form of `_` is used.
 Any numeric value surrounded by underscores is converted to the `[`,`]` form. For example:
@@ -23,27 +144,41 @@ In addition, if an environment variable ends in a number the trailing `_` may be
 * `MY_FOO_1` = `my.foo[1]`
 * `MY_FOO_1_2` = `my.foo[1][2]``
 
-Comma-separated lists can be specified in a single line as:
+### System properties
 
-* `MY_FOO__` = `a,b,c`
+#### Simple Types
+System properties are bound by lowercasing and removing any special characters.
+For example, the following command line parameters will all result in `spring.jpa.databaseplatform=mysql` :
 
-==== Merging Collections:
+----
+-Dspring.jpa.database-platform=mysql
+-Dspring.jpa.databasePlatform=mysql
+-Dspring.JPA.database_platform=mysql
+----
 
-If `Collection` properties are specified in multiple property sources, only the elements from the property source with the highest precedence will be used.
-Properties from different property sources will *NOT* be combined when binding to a `Collection`. For example, if a `.properties` file has
+#### List Types
+List types in system properties should be referenced using `[ ]` notation:
 
-```properties
-foo[0] = 1
-foo[1] = 2
-```
+[source,properties]
+----
+-D"spring.my-example.url[0]=http://example.com"
+-D"spring.my-example.url[1]=http://spring.io"
+----
 
-and the Environment has
+Comma-separated values are also supported:
 
-```
-foo=3,4
-```
+[source,properties]
+----
+-Dspring.my-example.url=http://example.com,http://spring.io
+----
 
-the bound collection will only contain the elements `3` and `4`.
+Both of the mappings above result in the following properties:
+
+[source,properties]
+----
+spring.myexample.url[0]=http://example.com
+spring.myexample.url[1]=http://spring.io
+----
 
 [[reading-properties]]
 == Reading properties from the environment
@@ -69,7 +204,7 @@ this.environment.containsProperty("spring.jpa.database-platform")
 NOTE: Using the `@Value` annotation also requires specifying the properties in the uniform format.
 
 [[migration-path]]
-== Migration Path
+== Migrating from 1.x to 2.0
 
 The new Binding API has replaced a lot of the old classes used for relaxed binding and relaxed property resolution.
 
@@ -80,7 +215,7 @@ class FooProperties {
 
 	private String bar;
 	public String getBar() { ... }
-        void setBar(String bar) { ... }
+    void setBar(String bar) { ... }
 }
 ```
 can be bound as follows:

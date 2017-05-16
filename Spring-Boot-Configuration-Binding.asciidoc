@@ -1,6 +1,6 @@
 = Spring Boot Configuration Binding
 
-The purpose of this page is to describe in details how configuration keys are bound to actual objects. It is primarily targeted to IDE developers though anyone interested in understanding how binding works will find valuable resources in this document.
+The purpose of this page is to describe in detail how configuration keys are bound to actual objects. It is primarily targeted to IDE developers though anyone interested in understanding how binding works will find valuable resources in this document.
 
 NOTE: Expected IDE features are described https://github.com/spring-projects/spring-boot/wiki/IDE-binding-features[in a separate document].
 
@@ -43,10 +43,10 @@ public class Foo {
 
     private String id = "";
     private int port;
-    
+
     public String getId() { ... }
     void setId(String id) { ... }
-    
+
     public int getPort() { ... }
     public void setPort(int port) { ... }
 }
@@ -66,9 +66,9 @@ public class Foo {
 
   private final List<String> items = new ArrayList<>();
   private Set<Integer> counters;
-  
+
   public List<String> getItems() { .... }
-  
+
   public Set<Integer> getCounters() { ... }
   public void setCounters(Set<Integer> counters) { ... }
 }
@@ -78,25 +78,36 @@ The following keys will do what is expected (assuming foo is the context to whic
 
 ```properties
 foo.items[1]=twoBis
-foo.items[3]=four
+foo.items[2]=four
 
 foo.counters=1,2,3
 ```
 
 [NOTE]
 ====
-The rule of thumb is that a getter should be present to access the collection. If the collection needs to be initialized or if a comma separated value is provided in configuration, a setter is necessary. The obvious collection-based rules apply: it is not possible to set a particular item in the collection if the underlying type does not expose it. As a result, the following wouldn't work:
-
-* `foo.items=one,two,three` as there is no setter to pass this collection of 3 items
-* `foo.counters[2] = 3` as the `Set` does not expose a way to access a particular element of the collection
+The rule of thumb is that a getter should be present to access the collection. If the collection needs to be initialized, a setter has to be provided.
 ====
+
+NOTE: If `Collection` properties are specified in multiple property sources, only the elements from the property source with the highest precedence will be used.
+Properties from different property sources will *NOT* be combined when binding to a `Collection`. For example, if a `.properties` file has
+
+```properties
+foo[0] = 1
+foo[1] = 2
+```
+
+and the Environment has
+
+```
+foo=3,4
+```
+
+the bound collection will only contain the elements `3` and `4`.
 
 [[binding-use-cases-array]]
 === Array-based binding
 
-Binding of arrays follows the same rules as for Collections. The main difference is that you may initialize an array with a certain size and everything would work fine as long as you do not have to _grow_ the array (i.e. without a setter).
-
-Of course, if the array needs to grow or if it is not initialized, a setter is required.
+Binding of arrays requires a setter.
 
 [[binding-use-cases-map]]
 === Map-based binding
@@ -107,8 +118,12 @@ As for collections, it is possible to contribute arbitrary values to a map by sp
 public class Foo {
 
   private final Map<String,Integer> items = new HashMap<>();
-  
+
   public Map<String,Integer> getItems() { .... }
+
+  private final Map<String,List<String>> listMap = new HashMap<>();
+
+  public Map<String,List<String>> getListMap() { .... }
 }
 ```
 
@@ -119,19 +134,24 @@ foo.items.one=1
 foo.items[two]=2
 ```
 
-TIP: If the `key` contains a dot, you must use the bracket notation, i.e. `foo.items[two.bar]=2` will set the `two.bar` key.
+NOTE: If the `key` contains a dot, you must use the bracket notation if the value type in the Map is not a scalar value. If the value type is scalar, you can omit the brackets. For example, for the above scenario, a valid example is
+
+```java
+foo.items.bar.baz=1
+foo.listMap[two.bar]=2
+```
 
 [[binding-use-cases-nested]]
 === Nested property
 
-There are several level of nesting. So far we've used simple values but more complex objects can be processed. Let's imagine the following object
+There are several levels of nesting. So far we've used simple values but more complex objects can be processed. Let's imagine the following object
 
 ```java
 public class Bar {
     private String id;
     private Integer counter;
     private boolean active;
-    
+
     // getter and setter
 }
 ```
@@ -142,9 +162,9 @@ A simple nesting would work as follows:
 public class Foo {
 
   private final Bar bar = new Bar();
-    
+
   public Bar getBar() { ... }
-    
+
 }
 ```
 
@@ -196,7 +216,7 @@ foo.bars.one.active=false
 foo.bars[two].id=IdOfBarWithKeyTwo
 ```
 
-Finally, nesting can use as many level as you want. The `.` is used as the character to navigate between those relationships. Let's consider this rather complex key: 
+Finally, nesting can use as many level as you want. The `.` is used as the character to navigate between those relationships. Let's consider this rather complex key:
 
 ```
 foo.items.myKey.customer.address.street=Acme street
@@ -218,12 +238,10 @@ The table below describes the rules regarding getter/setter presence
 .Getter and setter
 |======================
 |Binding type  |Getter |Setter |Example
-|Simple |Not technically necessary |Required| `foo.name=myName` 
-|Collection |Required |Required |`foo.items=1,2,3`
-|List (index) |Required |Not required if the collection is initialized | `foo.items[1]=2`
-|List (comma-separated |Required |Required |`foo.items=1,2,3`
-|Array (index) |Required |Not required if the array is initialized with acceptable bounds | `foo.items[1]=2`
-|Array (comma-separated |Required |Required |`foo.items=1,2,3`
+|Simple |Not technically necessary |Required| `foo.name=myName`
+|Collection |Required |Not required if collection is initialized|`foo.items=1,2,3`
+|List |Required |Not required if the collection is initialized | `foo.items[1]=2`
+|Array |Required |Required | `foo.items[1]=2`
 |Map |Required |Not required if the map is initialized |`foo.items.one=1`
 |Navigation |Required |Not required if the instance is initialized |`foo.bar.name=myName`
 |======================
@@ -239,7 +257,7 @@ public class FooProperties {
 
     private String id = "";
     private final Bar bar = new Bar;
-    
+
     public String getId() { ... }
     pulic void setId(String id) { ... }
 
@@ -268,14 +286,14 @@ foo.bar.active=true
 
 TIP: All the other binding types that we have seen above would obviously work here as well.
 
-You could also apply the same mechanism on a `@Bean` declaration. In that case, biding will be applied once the object has been build. This is typically useful to provide a friendly configuration for a third party object. 
+You could also apply the same mechanism on a `@Bean` declaration. In that case, binding will be applied once the object has been built. This is typically useful to provide a friendly configuration for a third party object.
 
 Let's consider that `FooProperties` is some 3rd party `Foo` class that we use within our Spring Boot application:
 
 ```java
 @Configuration
 public class MyConfig {
-  
+
   @Bean
   @ConfigurationProperties("foo")
   public Foo foo() {
@@ -311,7 +329,7 @@ Spring Boot uses a canonical format that is lower case and use hyphen to separat
 .Key formats
 |======================
 |Name  |Example
-|canonical |`foo.id` - `foo.first-name` - `foo.last-name`
+|uniform |`foo.id` - `foo.first-name` - `foo.last-name`
 |camel case |`foo.id` - `foo.firstName` - `foo.lastName`
 |underscore |`foo.id` - `foo.first_name` - `foo.last_name`
 |upper case |`FOO_ID` - `FOO_FIRST-NAME` - `FOO_LAST-NAME`
@@ -320,6 +338,7 @@ Spring Boot uses a canonical format that is lower case and use hyphen to separat
 NOTE: There are actually many more variants that are supported
 
 The main reason behind relaxed binding is to offer flexibility, particularly when the property source does not support certain characters: OS environment variables must be upper case or could not contain a dot on certain OSes.
+Details about relaxed binding as per property source can be found link:Relaxed-Binding-2.0.asciidoc[here].
 
 [[binding-meta-data]]
 == Configuration meta-data
@@ -339,7 +358,7 @@ The properties are a _finite_ set of what is exposed by the current module. Whil
 [[binding-meta-data-singular-or-nested]]
 === Singular value vs. nested property
 
-Cases such as Collection or Map-based bindings are easy to discover because the type of the property says so. It is harder to figure out whether any other type of property is a single value or represent a concept we should navigate to. 
+Cases such as Collection or Map-based bindings are easy to discover because the type of the property says so. It is harder to figure out whether any other type of property is a single value or represent a concept we should navigate to.
 
 To take back the previous example, we could have wrote `foo.bar=???` which would have failed obviously since there is not setter and the intention of that object is to offer an object exposing additional properties.
 
@@ -358,15 +377,15 @@ import com.acme.Bar;
 public class FooProperties {
 
     private String id = "";
-    
+
     @NestedConfigurationProperty
     private final Bar bar = new Bar;
-    
+
     public String getId() { ... }
     public void setId(String id) { ... }
 
     public Bar getBar() { ... }
-   
+
 }
 ```
 
@@ -384,10 +403,10 @@ For instance
 public class MyProperties {
 
     public static final int DEFAULT_INDEX = 0;
-    
+
     private String name = "myName";
     private int index = DEFAULT_INDEX;
-    
+
     // getter and setter
 }
 ```
@@ -397,7 +416,7 @@ public class MyProperties {
 
 Documentation is only extracted from field Javadoc. The main reason behind this decision is that the description of a configuration key may greatly differ from the one you usually write for a setter. Besides, the processor does not clean any of the Javadoc tag that is present so having a separate location for the documentation is necessary.
 
-NOTE: If the property does not have a related field or if the field does not match the convention, the documentation is not available. 
+NOTE: If the property does not have a related field or if the field does not match the convention, the documentation is not available.
 
 The Javadoc is only obviously accessible if the source code is available. No description is therefore available for:
 
