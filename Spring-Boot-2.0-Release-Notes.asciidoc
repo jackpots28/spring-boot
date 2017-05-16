@@ -36,7 +36,7 @@ The default dispatcher types for a Filter are now `DipatcherType.REQUEST` this a
 Spring Security's filter is now auto-configured with `ASYNC`, `ERROR`,  and `REQUEST` dispatcher types. This aligns Spring Boot's default configuration with Spring Security's default configuration.
 
 === Spring Session
-Spring Session's filter is now auto-configured with `ASYNC`, `ERROR`,  and `REQUEST` dispatcher types. This aligns Spring Boot's default configuration with Spring Session's default configuration.
+Spring Session's filter is now auto-configured with `ASYNC`, `ERROR`,  and `REQUEST` dispatcher types. This aligns Spring Boot's default configuration with Spring Session's default configuration. Note that as of Spring Session 2.0,  Mongo and GemFire support has been removed.
 
 === Jetty
 The minimum supported version of Jetty is now 9.4
@@ -132,7 +132,3 @@ The current milestone has a few known problems. If you've encountered one of tho
 == Deprecations in Spring Boot 2.0
 
 * The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favour of the `WebApplicationType` enum
-
-== TODO
-
-* https://github.com/spring-projects/spring-boot/pull/9011/
