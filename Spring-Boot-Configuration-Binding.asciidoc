@@ -338,7 +338,7 @@ Spring Boot uses a canonical format that is lower case and use hyphen to separat
 NOTE: There are actually many more variants that are supported
 
 The main reason behind relaxed binding is to offer flexibility, particularly when the property source does not support certain characters: OS environment variables must be upper case or could not contain a dot on certain OSes.
-Details about relaxed binding as per property source can be found link:Relaxed-Binding-2.0.asciidoc[here].
+Details about relaxed binding as per property source can be found link:https://github.com/spring-projects/spring-boot/wiki/Relaxed-Binding-2.0[here].
 
 [[binding-meta-data]]
 == Configuration meta-data
