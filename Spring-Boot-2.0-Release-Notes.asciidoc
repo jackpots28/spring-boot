@@ -104,26 +104,6 @@ Reactive controllers can be tested using `@WebFluxTest` that provides a similar 
 === `WebTestClient` auto-configuration with `@SpringBootTest`
 When using `@SpringBootTest` with an actual server (that is, either `DEFINED_PORT` or `RANDOM_PORT`), a `WebTestClient` is available the same way `TestRestTemplate` is.
 
-=== Deprecation level
-It is now possible to define a deprecation level for a property in the metadata. The level can either be `warning` (default) or `error`. 
-
-Here is an example of manual metadata for a property that got moved in Spring Boot 2:
-
-[source,json]
-----
-{
-  "name": "server.context-parameters",
-  "type": "java.util.Map<java.lang.String,java.lang.String>",
-  "description": "ServletContext parameters.",
-  "deprecation": {
-    "level": "error",
-    "replacement": "server.servlet.context-parameters"
-  }
-}
-----
-
-So far, when a deprecated property is not bound anymore, we remove the metadata altogether. This new feature allows to flag a property (`server.context-parameters` here) as an error. Newer versions of your favorite IDE should use that to offer assistance.
-
 === Gradle plugin
 
 Spring Boot's Gradle plugin has been largely rewritten to enable a https://github.com/spring-projects/spring-boot/issues?utf8=✓&q=label%3A%22theme%3A%20gradle-plugin%22%20milestone%3A2.0.0.M1%20[number of significant improvements]. You can read more about the plugin's capabilities in its https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/reference[reference] and https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/api[api] documentation.
