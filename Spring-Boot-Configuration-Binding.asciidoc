@@ -121,24 +121,24 @@ public class Foo {
 
   public Map<String,Integer> getItems() { .... }
 
-  private final Map<String,List<String>> listMap = new HashMap<>();
+  private final Map<String,Map<String, Integer>> nested = new HashMap<>();
 
-  public Map<String,List<String>> getListMap() { .... }
+  public Map<String,Map<String, Integer>> getNested() { .... }
 }
 ```
 
-Here are some valid example
+Here are some valid examples
 
 ```java
 foo.items.one=1
 foo.items[two]=2
 ```
 
-NOTE: If the `key` contains a dot, you must use the bracket notation if the value type in the Map is not a scalar value. If the value type is scalar, you can omit the brackets. For example, for the above scenario, a valid example is
+NOTE: If the `key` contains a dot, you must use the bracket notation if it is a nested Map. For example, for the above scenario, a valid example that will use the key `bar.baz` is
 
 ```java
 foo.items.bar.baz=1
-foo.listMap[two.bar]=2
+foo.nested[bar.baz].bling=2
 ```
 
 [[binding-use-cases-nested]]
