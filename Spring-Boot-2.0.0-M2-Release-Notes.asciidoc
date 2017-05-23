@@ -1,0 +1,8 @@
+= Spring Boot 2.0.0 M2 Release Notes
+
+== Upgrading from Spring Boot 2.0.0 M2
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
