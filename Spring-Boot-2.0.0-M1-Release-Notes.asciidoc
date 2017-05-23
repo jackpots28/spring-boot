@@ -133,6 +133,6 @@ The current milestone has a few known problems. If you've encountered one of tho
 
 * https://github.com/spring-projects/spring-boot/issues/9146[#9146] Devtools restart doesn't work with WebFlux + reactor-netty
 
-== Deprecations in Spring Boot 2.0
+== Deprecations in Spring Boot 2.0.0 M1
 
 * The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favour of the `WebApplicationType` enum
