@@ -17,6 +17,9 @@ Spring Boot 2.0 requires Java 8 or later. Java 6 and 7 are no longer supported.
 === Embedded containers package structure
 In order to support reactive use cases, the embedded containers package structure has been refactored quite extensively. `EmbeddedServletContainer` has been renamed to `WebServer` and the `org.springframework.boot.context.embedded` package has been relocated to `org.springframework.boot.web.embedded`. For instance, if you were customizing the embedded Tomcat container using the `TomcatEmbeddedServletContainerFactory` callback interface, you should now use `TomcatServletWebServerFactory`.
 
+=== Actuator default mapping
+Actuator endpoints are now mapped under `/application` by default. For instance, the `/info` endpoint is now available at `/application/info`. It is possible to override this default using the `management.context-path` attribute.
+
 === `@ConditionalOnBean`
 `@ConditionalOnBean` now uses a logical AND rather than a logical OR when determining whether or not the condition has been met.
 
