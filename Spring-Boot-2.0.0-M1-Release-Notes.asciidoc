@@ -102,9 +102,9 @@ Spring Boot 2.0 provides a new starter for supporting the Reactive Spring web fr
 === Reactive data support
 Spring Boot 2.0 provides auto-configuration for the following data store with reactive support:
 
-* MongoDB (`spring-boot-starter-mongodb-reactive`)
-* Redis (`spring-boot-starter-redis-reactive`)
-* Cassandra (`spring-boot-starter-cassandra-reactive`)
+* MongoDB (`spring-boot-starter-data-mongodb-reactive`)
+* Redis (`spring-boot-starter-data-redis-reactive`)
+* Cassandra (`spring-boot-starter-data-cassandra-reactive`)
 
 `@DataMongoTest` also enables reactive repositories if necessary.
 
