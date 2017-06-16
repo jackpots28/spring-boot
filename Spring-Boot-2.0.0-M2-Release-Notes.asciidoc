@@ -70,7 +70,7 @@ spring.kafka.listener.type=batch
 Web filters are now initialized eagerly on all supported containers.
 
 === Auto-configuration report
-Unconditional classes are included in the auto-configuration report.
+Unconditional classes are included in the response from the autoconfig Actuator endpoint.
 
 === Reset logger operation
 The Loggers endpoint allows to reset a logger level to its default. 
