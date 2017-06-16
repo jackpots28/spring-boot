@@ -7,9 +7,25 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.0.0 M1
 See instructions in the link:Spring-Boot-2.0.0-M1-Release-Notes[2.0.0.M1 release notes] for upgrading from v2.0.0.M1 and earlier.
 
+=== Status code for POST on `/loggers`
+The return status code for post operations on the `/loggers` endpoint has changed from 200 to 204.
+
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-=== Quartz support
+=== Quartz Scheduler
 Spring Boot 2 provides support for the Quartz scheduler that can be used via the `spring-boot-starter-quartz` dedicated starter. Both in-memory and jdbc stores are available.
+
+=== Json starter
+A new `spring-boot-starter-json` starter gathers the necessary bits to read and write json. It provides not only `jackson-databind` but also useful modules when working with Java8: `jackson-datatype-jdk8`, `jackson-datatype-jsr310` and `jackson-module-parameter-names`
+
+=== InfluxDB
+If the InfluxDB java client and the `spring.influx.url` is set, an `InfluxDB` client is now automatically configured. Support for credentials is available as well
+
+=== Web filters initialization
+Web filters are now initialized eagerly on all supported containers.
+
+=== Auto-configuration report
+Unconditional classes are now included in the auto-configuration report.
