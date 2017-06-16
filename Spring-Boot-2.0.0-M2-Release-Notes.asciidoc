@@ -22,10 +22,10 @@ The return status code for post operations on the `/loggers` endpoint has change
 TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Quartz Scheduler
-Spring Boot 2 provides support for the Quartz scheduler that can be used via the `spring-boot-starter-quartz` dedicated starter. Both in-memory and jdbc stores are available.
+Spring Boot 2 provides support for the Quartz scheduler that can be used via the `spring-boot-starter-quartz` dedicated starter. Both in-memory and jdbc stores can be configured.
 
 === Spring Data Web configuration
-Spring Boot exposes a new `spring.data.web` configuration namespaces that allows to easily configure paging and sorting.
+Spring Boot exposes a new `spring.data.web` configuration namespace that allows to easily configure paging and sorting.
 
 === Json starter
 A new `spring-boot-starter-json` starter gathers the necessary bits to read and write json. It provides not only `jackson-databind` but also useful modules when working with Java8: `jackson-datatype-jdk8`, `jackson-datatype-jsr310` and `jackson-module-parameter-names`.
@@ -33,21 +33,21 @@ A new `spring-boot-starter-json` starter gathers the necessary bits to read and 
 This new starter is now used where `jackson-databind` was previously defined.
 
 === Thymeleaf starter
-The Thymeleaf starter now include `thymeleaf-extras-java8time` out of the box.
+The Thymeleaf starter now includes `thymeleaf-extras-java8time` out of the box.
 
 === InfluxDB
-If the InfluxDB java client and the `spring.influx.url` is set, an `InfluxDB` client is now automatically configured. Support for credentials is available as well
+If the InfluxDB java client and the `spring.influx.url` is set, an `InfluxDB` client is now automatically configured. Support for credentials is available as well.
 
 === JdbcTemplate
 The `JdbcTemplate` that Spring Boot auto-configures can now be customized via the `spring.jdbc.template` namespace. Also, the `NamedParameterJdbcTemplate` that is auto-configured reuses the `JdbcTemplate` behind the scenes.
 
 === jOOQ
-The jOOQ dialect is now detected automatically based on the `DataSource` (similarly to what is done for the JPA dialect).
+Spring Boot detects the jOOQ dialect automatically based on the `DataSource` (similarly to what is done for the JPA dialect).
 
 Also a `@JooqTest` has been introduced to ease testing where only jOOQ has to be used.
 
 === `@DataRedisTest`
-A new slice annotation for Redis is now available.
+A new slice annotation for Redis is available.
 
 === Mongo client customizations
 It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
@@ -66,7 +66,7 @@ spring.kafka.listener.type=batch
 Web filters are now initialized eagerly on all supported containers.
 
 === Auto-configuration report
-Unconditional classes are now included in the auto-configuration report.
+Unconditional classes are included in the auto-configuration report.
 
 === Reset logger operation
-The Loggers endpoint now allows to reset a logger level to its default. 
+The Loggers endpoint allows to reset a logger level to its default. 
