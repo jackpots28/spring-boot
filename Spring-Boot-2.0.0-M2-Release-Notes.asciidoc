@@ -11,7 +11,6 @@ See instructions in the link:Spring-Boot-2.0.0-M1-Release-Notes[2.0.0.M1 release
 The return status code for post operations on the `/loggers` endpoint has changed from 200 to 204.
 
 
-
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -32,11 +31,22 @@ The Thymeleaf starter now include `thymeleaf-extras-java8time` out of the box.
 === InfluxDB
 If the InfluxDB java client and the `spring.influx.url` is set, an `InfluxDB` client is now automatically configured. Support for credentials is available as well
 
-=== jOOQ dialect
+=== JdbcTemplate
+The `JdbcTemplate` that Spring Boot auto-configures can now be customized via the `spring.jdbc.template` namespace. Also, the `NamedParameterJdbcTemplate` that is auto-configured reuses the `JdbcTemplate` behind the scenes.
+
+=== jOOQ
 The jOOQ dialect is now detected automatically based on the `DataSource` (similarly to what is done for the JPA dialect).
+
+Also a `@JooqTest` has been introduced to ease testing where only jOOQ has to be used.
+
+=== Mongo client customizations
+It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
 
 === Web filters initialization
 Web filters are now initialized eagerly on all supported containers.
 
 === Auto-configuration report
 Unconditional classes are now included in the auto-configuration report.
+
+=== Reset logger operation
+The Loggers endpoint now allows to reset a logger level to its default. 
