@@ -33,8 +33,6 @@ Configuration properties change between `2.0.0.M1` and `2.0.0.M2`
 .Removed keys in `2.0.0.M2`
 |======================
 |Key  |Default value |Description
-|`spring.devtools.remote.debug.enabled` |`true` |Enable remote debug support.
-|`spring.devtools.remote.debug.local-port` |`8000` |Local remote debug server port.
 |`spring.jta.atomikos.properties.console-file-count` |`1` |Number of debug logs files that can be created.
 |`spring.jta.atomikos.properties.console-file-limit` |`-1` |How many bytes can be stored at most in debug logs files.
 |`spring.jta.atomikos.properties.console-file-name` |`tm.out` |Debug logs file name.
