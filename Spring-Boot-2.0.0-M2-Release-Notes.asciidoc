@@ -46,11 +46,21 @@ The jOOQ dialect is now detected automatically based on the `DataSource` (simila
 
 Also a `@JooqTest` has been introduced to ease testing where only jOOQ has to be used.
 
+=== `@DataRedisTest`
+A new slice annotation for Redis is now available.
+
 === Mongo client customizations
 It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
 
 === Cassandra
 The `spring.data.cassandra` now exposes pooling options.
+
+=== Kafka listener types
+It is now possible to create a batch listener to consume a list of `ConsumerRecord` at once:
+
+```
+spring.kafka.listener.type=batch
+```
 
 === Web filters initialization
 Web filters are now initialized eagerly on all supported containers.
