@@ -1,8 +1,15 @@
 = Spring Boot 2.0.0 M2 Release Notes
 
-== Upgrading from Spring Boot 2.0.0 M2
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.0.0-M1-Release-Notes[v2.0.0 M1]
+
+== Upgrading from Spring Boot 2.0.0 M1
+See instructions in the link:Spring-Boot-2.0.0-M1-Release-Notes[2.0.0.M1 release notes] for upgrading from v2.0.0.M1 and earlier.
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-
+=== Quartz support
+Spring Boot 2 provides support for the Quartz scheduler that can be used via the `spring-boot-starter-quartz` dedicated starter. Both in-memory and jdbc stores are available.
