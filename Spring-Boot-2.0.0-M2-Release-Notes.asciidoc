@@ -7,6 +7,13 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.0.0 M1
 See instructions in the link:Spring-Boot-2.0.0-M1-Release-Notes[2.0.0.M1 release notes] for upgrading from v2.0.0.M1 and earlier.
 
+=== Default connection pool
+The default connection pool has changed from Tomcat to Hikari. If you are using Hikari in an environment where `tomcat-jdbc` is provided, you can now remove the `spring.datasource.type` override. Similarly, if you want to stay with the Tomcat connection pool, simply add the following to your configuration:
+
+```
+spring.datasource.type=org.apache.tomcat.jdbc.pool.DataSource
+```
+
 === Status code for POST on `/loggers`
 The return status code for post operations on the `/loggers` endpoint has changed from 200 to 204.
 
@@ -41,6 +48,9 @@ Also a `@JooqTest` has been introduced to ease testing where only jOOQ has to be
 
 === Mongo client customizations
 It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
+
+=== Cassandra
+The `spring.data.cassandra` now exposes pooling options.
 
 === Web filters initialization
 Web filters are now initialized eagerly on all supported containers.
