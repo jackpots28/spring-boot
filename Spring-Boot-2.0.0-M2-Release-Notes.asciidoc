@@ -18,11 +18,22 @@ TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration c
 === Quartz Scheduler
 Spring Boot 2 provides support for the Quartz scheduler that can be used via the `spring-boot-starter-quartz` dedicated starter. Both in-memory and jdbc stores are available.
 
+=== Spring Data Web configuration
+Spring Boot exposes a new `spring.data.web` configuration namespaces that allows to easily configure paging and sorting.
+
 === Json starter
-A new `spring-boot-starter-json` starter gathers the necessary bits to read and write json. It provides not only `jackson-databind` but also useful modules when working with Java8: `jackson-datatype-jdk8`, `jackson-datatype-jsr310` and `jackson-module-parameter-names`
+A new `spring-boot-starter-json` starter gathers the necessary bits to read and write json. It provides not only `jackson-databind` but also useful modules when working with Java8: `jackson-datatype-jdk8`, `jackson-datatype-jsr310` and `jackson-module-parameter-names`.
+
+This new starter is now used where `jackson-databind` was previously defined.
+
+=== Thymeleaf starter
+The Thymeleaf starter now include `thymeleaf-extras-java8time` out of the box.
 
 === InfluxDB
 If the InfluxDB java client and the `spring.influx.url` is set, an `InfluxDB` client is now automatically configured. Support for credentials is available as well
+
+=== jOOQ dialect
+The jOOQ dialect is now detected automatically based on the `DataSource` (similarly to what is done for the JPA dialect).
 
 === Web filters initialization
 Web filters are now initialized eagerly on all supported containers.
