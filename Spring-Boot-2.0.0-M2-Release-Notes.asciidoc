@@ -17,6 +17,10 @@ spring.datasource.type=org.apache.tomcat.jdbc.pool.DataSource
 === Status code for POST on `/loggers`
 The return status code for post operations on the `/loggers` endpoint has changed from 200 to 204.
 
+=== Elasticsearch
+
+Elasticsearch has been upgraded to 5.4. In line with https://www.elastic.co/blog/elasticsearch-the-server[Elastic's announcement that embedded Elasticsearch is no longer supported], auto-configuration of a `NodeClient` has been removed. A `TransportClient` can be auto-configured by using `spring.data.elasticsearch.cluster-nodes` to provide the addresses of one or more nodes to connect to.
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
