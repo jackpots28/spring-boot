@@ -1,0 +1,23 @@
+= Spring Boot 2.0.0 M3 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.0.0-M2-Release-Notes[v2.0.0 M2]
+
+== Upgrading from Spring Boot 2.0.0 M2
+See instructions in the link:Spring-Boot-2.0.0-M2-Release-Notes[2.0.0.M2 release notes] for upgrading from v2.0.0.M2 and earlier.
+
+=== Maven plugin properties
+
+The plugin configuration attributes that are exposed as properties now all start with a `spring-boot` prefix for consistency and to avoid clashes with other plugins.
+
+For instance, the following command enables the `foo` profile using the command line:
+
+```
+mvn spring-boot:run -Dspring-boot.run.profiles=foo
+```
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.0.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
