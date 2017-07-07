@@ -2,25 +2,6 @@
 
 NOTE: We do have a `reactor` theme with a https://github.com/spring-projects/spring-boot/labels/theme%3A%20actuator[list of tasks/ideas].
 
-
-## Reactor requirements
-
-### Reactor as a core dependency
-If reactor becomes a core dependency of the actuator, it means we can run everything with a single engine as it's far easier to provide a blocking approach if the underlying implementation isn't. One possible outcome is that the contract of the endpoints can be defined using `Mono` and `Flux` even if we're not using them it in a reactive fashion.
-
-Doing so would allow us to use benefit from extra features pretty much out of the box:
-
-* Running things in parallel
-* Timeout management
-
-This would also ease our goal to have a single implementation for each endpoint. Requiring reactor for this is a bold move though.
-
-### Reactor is optional
-If reactor is optional, it will force us to find an API that is independent somewhat to Spring MVC if we want to avoid duplications. A direct advantage of this is that we could consider supporting actuator endpoints with JAX-RS.
-
-We could still offer running things in parallel and timeout management but we'd have to implement that ourselves when reactor isn't on the classpath.
-
-
 ## Endpoints
 
 ### Architecture
