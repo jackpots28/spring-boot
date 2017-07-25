@@ -37,8 +37,11 @@ Customizers for Jetty, Tomcat, and Undertow are now called when configuring a re
 
 Consumer- and producer-specific properties can now be configured via the environment. (https://github.com/spring-projects/spring-boot/pull/9775[#9775])
 
-=== WebTestClient codes
+=== WebTestClient codecs
 
-The codecs of the auto-configured `WebTestClient` are now customised in the way as those of `WebClient`. (https://github.com/spring-projects/spring-boot/issues/9577[#9577])
+The codecs of the auto-configured `WebTestClient` are now customised in the same way as those of `WebClient`. (https://github.com/spring-projects/spring-boot/issues/9577[#9577])
 
+=== Spring Session
+
+The session repository filter's order and dispatcher types can be be configured via the environment using the `spring.session.servlet.filter-order` and `spring.session.servlet.filter-dispatcher-types` properties respectively. (https://github.com/spring-projects/spring-boot/issues/8301[#8301])
 
