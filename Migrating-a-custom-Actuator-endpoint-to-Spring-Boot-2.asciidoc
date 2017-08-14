@@ -56,6 +56,7 @@ A JMX MBean can expose the contract as is with a major adaptation. Because a typ
 Each endpoint gets automatically a dedicated configuration namespace at `endpoints.<endpointId>`. For instance, the `loggers` endpoint above exposes the following properties by default:
 
 * `endpoints.loggers.enabled`: control if the endpoint is to be created and exposed
+* `endpoints.loggers.cache.time-to-live`: defined the maximum time (in milliseconds) the general read operation should be cached (default to `0`, i.e. no caching)
 * `endpoints.loggers.jmx.enabled`: control if the endpoint should be exposed as a JMX Mbean (override the main `endpoints.loggers.enabled
 ` property if necessary)
 * `endpoints.loggers.web.enabled`: control if the endpoint should be exposed as a web endpoint (override the main `endpoints.loggers.enabled
