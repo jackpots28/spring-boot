@@ -37,7 +37,7 @@ If we translate to the web endpoint, this would exposes the following:
 
 * `#loggers`: `GET` on `/application/loggers`
 * `#loggerLevels`: `GET` on `/application/loggers/{name}`. For instance, to get the log levels of `com.example.acme`, you'd initiate a `GET` request on `/application/loggers/com.example.acme`
-* `#configureLogLevel`: `POST` on `/application/loggers/{name}`. This endpoint has an additional attribute that needs to be resolved as it is not used to further select the resource to update. In this particular case, a body with a `configuredLevel` is expected, something like:
+* `#configureLogLevel`: `POST` on `/application/loggers/{name}`. This operation has an additional parameter that needs to be resolved as it is not used to further select the resource to update. In this particular case, a body with a `configuredLevel` is expected, something like:
 ```json
 {
 	"configuredLevel": "WARN"
