@@ -6,3 +6,9 @@ For changes in earlier milestones, please refer to:
 
 = Upgrading from Spring Boot 2.0.0 M3
 See instructions in the link:Spring-Boot-2.0.0-M3-Release-Notes[2.0.0.M3 release notes] for upgrading from v2.0.0.M3 and earlier.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
