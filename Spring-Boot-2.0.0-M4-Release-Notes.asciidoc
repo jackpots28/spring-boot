@@ -8,7 +8,13 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-2.0.0-M3-Release-Notes[2.0.0.M3 release notes] for upgrading from v2.0.0.M3 and earlier.
 
 === Actuator
-Spring Boot 2.0 brings a lot of changes to Actuator. For a quick overview, https://spring.io/blog/2017/08/22/introducing-actuator-endpoints-in-spring-boot-2-0[check out the dedicated blog post]. The team also wrote a wiki page that describes link:Migrating-a-custom-Actuator-endpoint-to-Spring-Boot-2[how to migrate your existing Actuator endpoints] to the new infrastructure.
+Spring Boot 2.0 brings *a lot of changes* to Actuator. You should expect changes in the programming model, configuration keys and the response format of some endpoints:
+
+* `/env` has a new format (link:https://github.com/spring-projects/spring-boot/issues/9864[#9864])
+* `/health` has been splitted in two (link:https://github.com/spring-projects/spring-boot/issues/9721[#9864])
+* Hypermedia support has been simplified (link:https://github.com/spring-projects/spring-boot/issues/9901[#9901])
+
+For a quick overview, https://spring.io/blog/2017/08/22/introducing-actuator-endpoints-in-spring-boot-2-0[check out the dedicated blog post]. The team also wrote a wiki page that describes link:Migrating-a-custom-Actuator-endpoint-to-Spring-Boot-2[how to migrate your existing Actuator endpoints] to the new infrastructure.
 
 === Security
 The Security support has been revisited as well. Developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details.
