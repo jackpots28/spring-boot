@@ -30,6 +30,9 @@ We are still working on this feature and expect some adaptation in future milest
 === Security
 Security auto-configuration has been completely revisited: developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details about the change.
 
+=== Jolokia
+Jolokia is no longer an endpoint and is disabled by default for consistency with all web endpoints. Its configuration infrastructure has moved to `management.jolokia`.  To enable Jolokia, add `management.jolokia.enabled=true` to your configuration.
+
 === Build
 Spring Boot now requires Gradle 4.x. (link:https://github.com/spring-projects/spring-boot/issues/9516[#9516])
 
