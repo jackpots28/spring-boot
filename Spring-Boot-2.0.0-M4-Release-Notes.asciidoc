@@ -25,6 +25,11 @@ Another important change is that there is no longer a separate security auto-con
 1. Enable Actuator web endpoints: `endpoints.all.web.enabled=true` in your configuration
 2. Create or adapt your security configuration to secure endpoints with the role of your choice (see the `Security` section below)
 
+Some configuration elements have moved as well:
+
+* `endpoints.cors` to `management.endpoints.cors`
+* `endpoints.jmx` to `management.endpoints.jmx`
+
 We are still working on this feature and expect some adaptation in future milestones so please reach out to us if you have trouble upgrading!
 
 === Security
