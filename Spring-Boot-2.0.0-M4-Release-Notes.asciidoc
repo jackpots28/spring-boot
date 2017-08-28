@@ -10,8 +10,9 @@ See instructions in the link:Spring-Boot-2.0.0-M3-Release-Notes[2.0.0.M3 release
 === Actuator
 Spring Boot 2.0 brings *important changes* to the Actuator: you should expect changes in the programming model, configuration keys and the response format of some endpoints. Actuator is now natively supported on Spring MVC, Spring WebFlux and Jersey.
 
-If you have custom actuator endpoints, please https://spring.io/blog/2017/08/22/introducing-actuator-endpoints-in-spring-boot-2-0[check out the dedicated blog post]. The team also wrote a wiki page that describes link:Migrating-a-custom-Actuator-endpoint-to-Spring-Boot-2[how to migrate your existing Actuator endpoints] to the new infrastructure.
+NOTE: We are still working on this feature and expect some adaptation in future milestones so please reach out to us if you have trouble upgrading!
 
+==== User-facing changes
 Important user-facing changes include:
 
 * In Spring Boot 2, endpoints are relocated to `/application` by default and this milestone does not allow actuator endpoints to be mapped to the root (link:https://github.com/spring-projects/spring-boot/issues/9898[#9898])
@@ -23,17 +24,22 @@ Important user-facing changes include:
 * `/application/liquibase` has a new format (link:https://github.com/spring-projects/spring-boot/issues/9974[#9974])
 * `/application/health` now exposes full details only. For a status-only output, a new `/application/status` is available (link:https://github.com/spring-projects/spring-boot/issues/9721[#9864])
 
+
+==== Migrate custom endpoints
+If you have custom actuator endpoints, please https://spring.io/blog/2017/08/22/introducing-actuator-endpoints-in-spring-boot-2-0[check out the dedicated blog post]. The team also wrote a wiki page that describes link:Migrating-a-custom-Actuator-endpoint-to-Spring-Boot-2[how to migrate your existing Actuator endpoints] to the new infrastructure.
+
+==== Security
 Another important change is that there is no longer a separate security auto-configuration for the Actuator:(`management.security.enabled`) no longer exists and web endpoints are disabled by default (`endpoints.all.web.enabled`) to prevent exposing sensitive information by default. The `sensitive` flag of each endpoint is also gone to make things more explicit in the security configuration. To restore the previous behaviour:
 
 1. Enable Actuator web endpoints: `endpoints.all.web.enabled=true` in your configuration
 2. Create or adapt your security configuration to secure endpoints with the role of your choice (see the `Security` section below)
 
+==== Configuration
 Some configuration elements have moved as well:
 
 * `endpoints.cors` to `management.endpoints.cors`
 * `endpoints.jmx` to `management.endpoints.jmx`
 
-We are still working on this feature and expect some adaptation in future milestones so please reach out to us if you have trouble upgrading!
 
 === Security
 Security auto-configuration has been completely revisited: developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details about the change.
