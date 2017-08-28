@@ -71,5 +71,8 @@ Automatic initialization of a database is only performed when an embedded `DataS
 === Parameters compilation flag
 Maven-based applications using `spring-boot-starter-parent` use the `-parameters` flag by default.
 
+=== Auto-configuration test utilities
+A new link:https://github.com/spring-projects/spring-boot/tree/f6134a8862889bc6a3cb758c75fedfc6b2d74693/spring-boot-test/src/main/java/org/springframework/boot/test/context/runner[`ApplicationContextRunner` test utility] makes it very easy to test your auto-configurations. We're moving all our test suite to this new model. A dedicated section in the reference documentation is expected for the next milestone.
+
 === Java 9 support
 We've started to work on Java 9 support and full support has not been reached yet. Please report any issue you encounter with Java 9.
