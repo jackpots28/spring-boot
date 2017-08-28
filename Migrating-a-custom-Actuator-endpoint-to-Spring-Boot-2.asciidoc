@@ -1,11 +1,9 @@
 This document describes the new endpoint infrastructure in Spring Boot 2 and, in particular, how existing endpoints should migrate to it.
 
-NOTE: This is work in progress
-
 # General overview
 The purpose of this overhaul is to extend the contract in such a way that writing tech specific code is removed entirely. This allows us to offer actuator support on Servlet-based apps (Spring MVC _and_ Jersey) as well as reactive apps. 
 
-The main contract of an endpoint is defined by a `@Endpoint` annotated class that provides read and/or write operation(s). Here is a basic example for the well known loggers endpoint:
+The main contract of an endpoint is defined by a `@Endpoint` annotated class that provides operation(s). Here is a basic example for the well known loggers endpoint:
 
 ```java
 @Endpoint(id = "loggers")
@@ -35,14 +33,16 @@ This endpoint exposes three operations:
 
 If we translate to the web endpoint, this would exposes the following:
 
-* `#loggers`: `GET` on `/application/loggers`
-* `#loggerLevels`: `GET` on `/application/loggers/{name}`. For instance, to get the log levels of `com.example.acme`, you'd initiate a `GET` request on `/application/loggers/com.example.acme`
-* `#configureLogLevel`: `POST` on `/application/loggers/{name}`. This operation has an additional parameter that needs to be resolved as it is not used to further select the resource to update. In this particular case, a body with a `configuredLevel` is expected, something like:
+* `GET` on `/application/loggers`: `#loggers`
+* `GET` on `/application/loggers/{name}`: `#loggerLevels`, for instance, to get the log levels of `com.example.acme`, you'd initiate a `GET` request on `/application/loggers/com.example.acme`
+*  `POST` on `/application/loggers/{name}`: `#configureLogLevel`. This operation has an additional parameter that needs to be resolved as it is not used to further select the resource to update. In this particular case, a body with a `configuredLevel` is expected, something like:
 ```json
 {
 	"configuredLevel": "WARN"
 }
 ```
+
+Additional parameters of read operations will be automatically mapped from request attributes.
 
 ## JMX MBean
 
@@ -59,8 +59,7 @@ Each endpoint gets automatically a dedicated configuration namespace at `endpoin
 * `endpoints.loggers.cache.time-to-live`: defined the maximum time (in milliseconds) the general read operation should be cached (default to `0`, i.e. no caching)
 * `endpoints.loggers.jmx.enabled`: control if the endpoint should be exposed as a JMX Mbean (override the main `endpoints.loggers.enabled
 ` property if necessary)
-* `endpoints.loggers.web.enabled`: control if the endpoint should be exposed as a web endpoint (override the main `endpoints.loggers.enabled
-` property if necessary)
+* `endpoints.loggers.web.enabled`: control if the endpoint should be exposed as a web endpoint (override the main `endpoints.loggers.enabled` property if necessary)
 
 ## Extensions
 
@@ -109,6 +108,6 @@ public LoggersEndpoint loggersEndpoint(LoggingSystem loggingSystem) {
 ```
 
 ## Configuration properties
-We would like to make sure that the configuration of the implementation is separated completely. This was done for the most part but wasn't consistently applied. While all endpoint implementations were flagged with `@ConfigurationProperties`, this is no longer necessary as common features are exposed automatically.
+We would like to make sure that the configuration of the implementation is separated completely. This was done for the most part but wasn't consistently applied. While all endpoint implementations were flagged with `@ConfigurationProperties`, this is no longer necessary as common features are exposed automatically: if you have `spring-boot-configuration-processor` it will create the metadata for your endpoint (i.e. it will detect `@Endpoint` annotated types).
 
 The endpoint is usually a way to expose a feature that should have its dedicated `Properties` type. Please use that or create an instance if necessary. See also https://github.com/spring-projects/spring-boot/issues/10007[#10007]
