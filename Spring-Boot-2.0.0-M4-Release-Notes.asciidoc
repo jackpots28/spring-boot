@@ -53,12 +53,23 @@ Spring Boot now requires Gradle 4.x. (link:https://github.com/spring-projects/sp
 Maven projects are now compiled with the `-parameters` compiler flag by default. (link:https://github.com/spring-projects/spring-boot/issues/9323[#9323], see link:https://github.com/spring-projects/spring-boot/issues/9839[#9839] for Gradle support in 2.0.0.M5)
 
 === Database Migration
-Liquibase and Flyway configuration keys were moved - check out link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog].
-
+Liquibase and Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.liquibase` and `spring.flyway` respectively).
 
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Actuator
+Already covered at large in the migration part, Actuator now runs natively on Spring MVC, Spring WebFlux and Jersey. Adding the dependency and enabling web endpoints (using for instance `endpoints.all.web.enabled`) is all that's required. 
+
 === Configuration migration assistance
 As Spring Boot 2 brings important configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for configuration keys that were removed or relocated. Check out your favourite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])
+
+=== Database initializer
+Automatic initialization of a database is only performed when an embedded `DataSource` is detected: this impacts Spring Batch, Spring Integration, Spring Session and the Quartz support. A new mode has been introduced to let you control whichd database type should trigger the initialization.
+
+=== Parameters compilation flag
+Maven-based applications using `spring-boot-starter-parent` use the `-parameters` flag by default.
+
+=== Java 9 support
+We've started to work on Java 9 support and full support has not been reached yet. Please report any issue you encounter with Java 9.
