@@ -60,5 +60,5 @@ Liquibase and Flyway configuration keys were moved - check out link:Spring-Boot-
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-=== Developer support
-With all those configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for Boot properties - check out your favorite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])
+=== Configuration migration assistance
+As Spring Boot 2 brings important configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for configuration keys that were removed or relocated. Check out your favourite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])
