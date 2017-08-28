@@ -20,10 +20,15 @@ Important user-facing changes include:
 * `/application/env` has a new format (link:https://github.com/spring-projects/spring-boot/issues/9864[#9864])
 * `/application/health` now exposes full details only. For a status-only output, a new `/application/status` is available (link:https://github.com/spring-projects/spring-boot/issues/9721[#9864])
 
+Another important change is that there is no longer a separate security auto-configuration for the Actuator:(`management.security.enabled`) no longer exists and web endpoints are disabled by default (`endpoints.all.web.enabled`) to prevent exposing sensitive information by default. To restore the previous behaviour:
+
+1. Enable Actuator web endpoints: `endpoints.all.web.enabled=true` in your configuration
+2. Create or adapt your security configuration to secure endpoints with the role of your choice (see the `Security` section below)
+
 We are still working on this feature and expect some adaptation in future milestones so please reach out to us if you have trouble upgrading!
 
 === Security
-The Security support has been revisited as well. Developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details.
+Security auto-configuration has been completely revisited: developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details about the change.
 
 === Build
 Spring Boot now requires Gradle 4.x. (link:https://github.com/spring-projects/spring-boot/issues/9516[#9516])
