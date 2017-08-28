@@ -14,8 +14,8 @@ Spring Boot 2.0 brings a lot of changes to Actuator. For a quick overview, https
 The Security support has been revisited as well. Developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Boot 2.0 Security wiki page] for more details.
 
 === Build
-Spring Boot now requires Gradle 4.x.
-With both Gradle and Maven, projects are now compiled with the `-parameters` compiler flag by default.
+Spring Boot now requires Gradle 4.x. (link:https://github.com/spring-projects/spring-boot/issues/9516[#9516])
+Maven projects are now compiled with the `-parameters` compiler flag by default. (link:https://github.com/spring-projects/spring-boot/issues/9323[#9323], see link:https://github.com/spring-projects/spring-boot/issues/9839[#9839] for Gradle)
 
 === Database Migration
 Liquibase and Flyway configuration keys were moved - check out link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog].
@@ -26,4 +26,4 @@ Liquibase and Flyway configuration keys were moved - check out link:Spring-Boot-
 TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Developer support
-With all those configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for Boot properties - check out your favorite IDE auto-completion for extra help!
+With all those configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for Boot properties - check out your favorite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])
