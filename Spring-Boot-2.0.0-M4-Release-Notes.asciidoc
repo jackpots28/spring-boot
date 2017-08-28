@@ -21,7 +21,8 @@ The Security support has been revisited as well. Developers should read the comp
 
 === Build
 Spring Boot now requires Gradle 4.x. (link:https://github.com/spring-projects/spring-boot/issues/9516[#9516])
-Maven projects are now compiled with the `-parameters` compiler flag by default. (link:https://github.com/spring-projects/spring-boot/issues/9323[#9323], see link:https://github.com/spring-projects/spring-boot/issues/9839[#9839] for Gradle)
+
+Maven projects are now compiled with the `-parameters` compiler flag by default. (link:https://github.com/spring-projects/spring-boot/issues/9323[#9323], see link:https://github.com/spring-projects/spring-boot/issues/9839[#9839] for Gradle support in 2.0.0.M5)
 
 === Database Migration
 Liquibase and Flyway configuration keys were moved - check out link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog].
