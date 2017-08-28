@@ -39,7 +39,7 @@ Some configuration elements have moved as well:
 
 * `endpoints.cors` to `management.endpoints.cors`
 * `endpoints.jmx` to `management.endpoints.jmx`
-
+* `endpoints.health.mapping` to `management.health.status.http-mapping`
 
 === Security
 Security auto-configuration has been completely revisited: developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details about the change.
