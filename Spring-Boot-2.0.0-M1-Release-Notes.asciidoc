@@ -23,23 +23,23 @@ A number of `server.*` properties that are Servlet-specific have moved to `serve
 |===
 |Old property | New property
 
-|server.context-parameters.*
-|server.servlet.context-parameters.*
+|`server.context-parameters.*`
+|`server.servlet.context-parameters.*`
 
-|server.context-path
-|server.servlet.context-path
+|`server.context-path`
+|`server.servlet.context-path`
 
-|server.jsp.class-name
-|server.servlet.jsp.class-name
+|`server.jsp.class-name`
+|`server.servlet.jsp.class-name`
 
-|server.jsp.init-parameters.*
-|server.servlet.jsp.init-parameters.*
+|`server.jsp.init-parameters.*`
+|`server.servlet.jsp.init-parameters.*`
 
-|server.jsp.registered
-|server.servlet.jsp.registered
+|`server.jsp.registered`
+|`server.servlet.jsp.registered`
 
-|server.path
-|server.servlet.path
+|`server.path`
+|`server.servlet.path`
 
 |===
 
