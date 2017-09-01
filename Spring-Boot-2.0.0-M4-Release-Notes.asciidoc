@@ -57,6 +57,10 @@ Maven projects are now compiled with the `-parameters` compiler flag by default.
 === Database Migration
 Liquibase and Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.liquibase` and `spring.flyway` respectively).
 
+=== Auto-configuration ordering
+
+The default value of `@AutoConfigureOrder` has changed from `Ordered.LOWEST_PRECEDENCE` to `0`. (https://github.com/spring-projects/spring-boot/issues/10142[#10142])
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
