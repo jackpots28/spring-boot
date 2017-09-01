@@ -66,7 +66,7 @@ The default value of `@AutoConfigureOrder` has changed from `Ordered.LOWEST_PREC
 TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Actuator
-Already covered at large in the migration part, Actuator now runs natively on Spring MVC, Spring WebFlux and Jersey. Adding the dependency and enabling web endpoints (using for instance `endpoints.all.web.enabled`) is all that's required. 
+Already covered at large in the migration part, Actuator now runs natively on Spring MVC, Spring WebFlux and Jersey. Adding the dependency and enabling web endpoints (using for instance `endpoints.default.web.enabled`) is all that's required. 
 
 === Configuration migration assistance
 As Spring Boot 2 brings important configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for configuration keys that were removed or relocated. Check out your favourite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])
