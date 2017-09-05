@@ -13,7 +13,7 @@ strategy to determine whether to use `httpBasic` or `formLogin`. A user with a a
 To disable security for all endpoints, you can set `security.basic.enabled=false`.
 
 NOTE: All web actuator endpoints are disabled by default to prevent accidental exposure of sensitive endpoints. To enable all web actuators you can set
-`endpoints.all.web.enabled=true`.
+`endpoints.default.web.enabled=true`.
 
 [[custom-security]]
 == Custom Security
