@@ -29,9 +29,9 @@ Important user-facing changes include:
 If you have custom actuator endpoints, please https://spring.io/blog/2017/08/22/introducing-actuator-endpoints-in-spring-boot-2-0[check out the dedicated blog post]. The team also wrote a wiki page that describes link:Migrating-a-custom-Actuator-endpoint-to-Spring-Boot-2[how to migrate your existing Actuator endpoints] to the new infrastructure.
 
 ==== Security
-Another important change is that there is no longer a separate security auto-configuration for the Actuator:(`management.security.enabled`) no longer exists and web endpoints are disabled by default (`endpoints.all.web.enabled`) to prevent exposing sensitive information by default. The `sensitive` flag of each endpoint is also gone to make things more explicit in the security configuration. To restore the previous behaviour:
+Another important change is that there is no longer a separate security auto-configuration for the Actuator:(`management.security.enabled`) no longer exists and web endpoints are disabled by default (`endpoints.default.web.enabled`) to prevent exposing sensitive information by default. The `sensitive` flag of each endpoint is also gone to make things more explicit in the security configuration. To restore the previous behaviour:
 
-1. Enable Actuator web endpoints: `endpoints.all.web.enabled=true` in your configuration
+1. Enable Actuator web endpoints: `endpoints.default.web.enabled=true` in your configuration
 2. Create or adapt your security configuration to secure endpoints with the role of your choice (see the `Security` section below)
 
 ==== Configuration
