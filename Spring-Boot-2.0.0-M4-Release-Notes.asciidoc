@@ -41,8 +41,6 @@ Some configuration elements have moved as well:
 * `endpoints.jmx` to `management.endpoints.jmx`
 * `endpoints.health.mapping` to `management.health.status.http-mapping`
 
-TODO Property updates from commit 14b7be83259087e42b4a498fb8014b9126b346cf
-
 === Security
 Security auto-configuration has been completely revisited: developers should read the companion blog post (TODO) and refer to the link:Spring-Boot-Security-2.0[Spring Boot 2.0 Security wiki page] for more details about the change.
 
@@ -56,6 +54,9 @@ Maven projects are now compiled with the `-parameters` compiler flag by default.
 
 === Database Migration
 Liquibase and Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.liquibase` and `spring.flyway` respectively).
+
+=== Database Initialization
+Database initialization for Spring Batch, Spring Integration, Spring Session and Quartz now occurs by default only when using and embedded database. The `enabled` property has been replaced with a more expressive enum. For example, if you want to always perform Spring Batch initialization you can set `spring.batch.initialize-schema=always`.
 
 === Auto-configuration ordering
 
