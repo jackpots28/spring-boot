@@ -15,7 +15,7 @@ NOTE: We are still working on this feature and expect some adaptation in future 
 ==== User-facing changes
 Important user-facing changes include:
 
-* Boot's own metrics have been replaced with support, including auto-configuration, for https://micrometer.io[Micrometer] and dimensional metrics (https://github.com/spring-projects/spring-boot/pulls/9970[#9970]). You can learn more about Micrometer in its http://micrometer.io/docs[user manual] and Boot's https://docs.spring.io/spring-boot/docs/2.0.0.M4/reference/htmlsingle/#production-ready-metrics[reference guide]
+* Boot's own metrics have been replaced with support, including auto-configuration, for https://micrometer.io[Micrometer] and dimensional metrics. You can learn more about Micrometer in its http://micrometer.io/docs[user manual] and Boot's https://docs.spring.io/spring-boot/docs/2.0.0.M4/reference/htmlsingle/#production-ready-metrics[reference guide] (https://github.com/spring-projects/spring-boot/pulls/9970[#9970])
 * Endpoint's path are no longer configurable (i.e. `endpoints.<id>.path`)
 * The Hypermedia support has been simplified (link:https://github.com/spring-projects/spring-boot/issues/9901[#9901])
 * Regex-based matching now uses query parameters rather than path variables (link:https://github.com/spring-projects/spring-boot/issues/9796[#9796])
