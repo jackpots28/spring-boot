@@ -12,6 +12,9 @@ Spring Boot 2.0 brings *important changes* to the Actuator: you should expect ch
 
 NOTE: We are still working on this feature and expect some adaptation in future milestones so please reach out to us if you have trouble upgrading!
 
+==== Build
+The code of the Actuator has been split in two modules: the existing `spring-boot-actuator` and a new `spring-boot-actuator-autoconfigure`. If you were importing the actuator using its original module (`spring-boot-actuator`), please consider using the `spring-boot-starter-actuator` starter instead.
+
 ==== User-facing changes
 Important user-facing changes include:
 
