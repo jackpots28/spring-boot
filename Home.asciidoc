@@ -14,4 +14,4 @@ See the following release notes for upgrade instructions and ``new and noteworth
 
 == Useful Links
 
-- link:Spring-Boot-with-Java-9[Running Spring Boot in Java 9]
+- link:Spring-Boot-with-Java-9[Running Spring Boot on Java 9]
