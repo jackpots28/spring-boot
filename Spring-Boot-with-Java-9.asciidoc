@@ -1,0 +1,28 @@
+This page gathers the things that you need to know if you want to run Spring Boot apps in Java 9.
+
+NOTE: The issue tracker has https://github.com/spring-projects/spring-boot/issues?q=is%3Aopen+is%3Aissue+label%3A%22theme%3A+java9%22[a "java9" theme] that gathers all unresolved known issues. Please consider looking at that list before reporting a new issue.
+
+# Project setup
+
+In order to properly run Spring-based application with Java9, you need to make sure to use AspectJ 1.9 (in beta a the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
+
+# Testing
+
+The latest `maven-surefire-plugin` version (`2.20.1`) https://issues.apache.org/jira/browse/SUREFIRE-1424[introduced a regression] when running tests on Java 9. You can either downgrade to `2.20.0` on explicitly add one module to prevent it to include `java.se.ee`:
+
+```xml
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-surefire-plugin</artifactId>
+	<configuration>
+		<argLine>--add-modules java.base</argLine>
+	</configuration>
+</plugin>
+```
+
+# Known limitations
+
+These libraries do not have full support for Java 9 yet:
+
+* Apache Cassandra, see https://github.com/spring-projects/spring-boot/issues/10453[#10453]
+* Liquibase, see https://github.com/spring-projects/spring-boot/issues/10442[#10442]
