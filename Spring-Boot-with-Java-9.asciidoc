@@ -1,14 +1,14 @@
-This page gathers the things that you need to know if you want to run Spring Boot apps in Java 9.
+This page gathers the things that you need to know if you want to run Spring Boot apps on Java 9.
 
-NOTE: The issue tracker has https://github.com/spring-projects/spring-boot/issues?q=is%3Aopen+is%3Aissue+label%3A%22theme%3A+java9%22[a "java9" theme] that gathers all unresolved known issues. Please consider looking at that list before reporting a new issue.
+NOTE: The issue tracker has https://github.com/spring-projects/spring-boot/issues?q=is%3Aopen+is%3Aissue+label%3A%22theme%3A+java9%22[a Java 9 theme] that gathers all unresolved known issues. Please look at that list before reporting a new issue.
 
 # Project setup
 
-In order to properly run Spring-based application with Java9, you need to make sure to use AspectJ 1.9 (in beta a the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
+In order to properly run Spring-based application with Java 9, you need to use AspectJ 1.9 (in beta at the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
 
 # Testing
 
-The latest `maven-surefire-plugin` version (`2.20.1`) https://issues.apache.org/jira/browse/SUREFIRE-1424[introduced a regression] when running tests on Java 9. You can either downgrade to `2.20.0` on explicitly add one module to prevent it to include `java.se.ee`:
+The latest `maven-surefire-plugin` version (`2.20.1`) https://issues.apache.org/jira/browse/SUREFIRE-1424[introduced a regression] when running tests on Java 9. You can either downgrade to `2.20.0` or explicitly add one module to prevent it from including `java.se.ee`:
 
 ```xml
 <plugin>
