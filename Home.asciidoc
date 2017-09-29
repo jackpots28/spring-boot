@@ -11,3 +11,7 @@ See the following release notes for upgrade instructions and ``new and noteworth
 - link:Spring-Boot-1.4-Release-Notes[v1.4]
 - link:Spring-Boot-1.5-Release-Notes[v1.5]
 - link:Spring-Boot-2.0-Release-Notes[v2.0 (work in progress)]
+
+== Useful Links
+
+- link:Spring-Boot-with-Java-9[Running Spring Boot in Java 9]
