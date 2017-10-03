@@ -1,0 +1,38 @@
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.0.0-M1-Release-Notes[v2.0.0 M1]
+ - link:Spring-Boot-2.0.0-M2-Release-Notes[v2.0.0 M2]
+ - link:Spring-Boot-2.0.0-M3-Release-Notes[v2.0.0 M3]
+ - link:Spring-Boot-2.0.0-M4-Release-Notes[v2.0.0 M4]
+
+== Upgrading from Spring Boot 2.0.0 M4
+See instructions in the link:Spring-Boot-2.0.0-M4-Release-Notes[2.0.0.M4 release notes] for upgrading from v2.0.0.M4 and earlier.
+
+=== Surefire defaults
+Custom include/exclude patterns have been aligned to latest Surefire's defaults. If you were relying on ours, update your plugin configuration accordingly. They used to be as follows:
+
+```xml
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-surefire-plugin</artifactId>
+    <configuration>
+        <includes>
+             <include>**/*Tests.java</include>
+             <include>**/*Test.java</include>
+        </includes>
+        <excludes>
+            <exclude>**/Abstract*.java</exclude>
+        </excludes>
+    </configuration>
+</plugin>
+```
+
+TIP: If you are using JUnit 5, you should http://junit.org/junit5/docs/5.0.0/user-guide/#running-tests-build-maven[downograde Surefire to `2.19.1`]. The `**/*Tests.java` pattern is not included in this version so if you are relying on that, make sure to add it in your configuration.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.0.0-M5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Java 9 support
+Besides a handful identified cases, the `master` build passes with Java 9. There is a link:Spring-Boot-with-Java-9[dedicated page] that provides more details if you want to run Spring Boot apps with Java 9.
