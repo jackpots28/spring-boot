@@ -1,10 +1,5 @@
 Configuration properties change between `2.0.0.M4` and `2.0.0.BUILD-SNAPSHOT`
 
-.Deprecated keys in `2.0.0.BUILD-SNAPSHOT`
-|======================
-|Key  |Replacement |Reason
-|======================
-
 .New keys in `2.0.0.BUILD-SNAPSHOT`
 |======================
 |Key  |Default value |Description
