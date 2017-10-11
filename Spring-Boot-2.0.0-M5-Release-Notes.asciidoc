@@ -36,3 +36,16 @@ TIP: Check link:Spring-Boot-2.0.0-M5-Configuration-Changelog[the configuration c
 
 === Java 9 support
 Besides a handful identified cases, the `master` build passes with Java 9. There is a link:Spring-Boot-with-Java-9[dedicated page] that provides more details if you want to run Spring Boot apps with Java 9.
+
+=== TODO
+Lettuce instead of Jedis
+Micrometer
+Spring Framework 5.0 GA
+Concourse
+MongoProperties https://github.com/spring-projects/spring-boot/issues/4017
+OAuth
+REST Assured RestDocs
+Json B Support
+Session Delete Endpoint
+Mockito 1.x dropped 2.x no longer using internal APIs
+
