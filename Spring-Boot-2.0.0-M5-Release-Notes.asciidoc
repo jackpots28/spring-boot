@@ -34,6 +34,9 @@ TIP: If you are using JUnit 5, you should http://junit.org/junit5/docs/5.0.0/use
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+==== Updated project structure and CI
+Spring Boot now uses http://concourse.ci/[concourse.ci] for continuous integration and release. The project POM files have also been restructured so that they are simpler. These changes should be transparent to most users, but if you find any issues with our published POMs please https://github.com/spring-projects/spring-boot/issues/new[report them].
+
 === Java 9 support
 Besides a handful identified cases, the `master` build passes with Java 9. There is a link:Spring-Boot-with-Java-9[dedicated page] that provides more details if you want to run Spring Boot apps with Java 9.
 
