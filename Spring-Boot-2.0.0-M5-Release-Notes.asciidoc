@@ -61,9 +61,5 @@ In addition to Jackson and Gson we now also support JSON-B for JSON binding. The
 === Session Endpoint
 Spring Session users can now find and delete sessions via a `/application/sessions` Actuator Endpoint. 
 
-=== TODO
-
-MongoProperties https://github.com/spring-projects/spring-boot/issues/4017
-
 
 
