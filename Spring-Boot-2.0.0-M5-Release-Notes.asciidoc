@@ -38,7 +38,7 @@ Functionality from the http://projects.spring.io/spring-security-oauth/[Spring S
 If you depend on Spring Security OAuth features that have not yet been migrated you will need to add `org.springframework.security.oauth:spring-security-oauth2` and configure things manually. If you only need OAuth 2.0 client support you can use the auto-configuration provided by Spring Boot 2.0. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
 
 === Mockito 1.x
-Mockito 1.x is no longer supported for `@MockBean` and `@SpyBean`. If you don't use `spring-boot-starter-test` to manage your dependencies you should upgrade to Mockito 2.x. Thanks to https://github.com/szczepiq[Szczepan Faber] from the Mockito team we've now also been able to migrate away from Mockito internal APIs.
+Mockito 1.x is no longer supported for `@MockBean` and `@SpyBean`. If you don't use `spring-boot-starter-test` to manage your dependencies you should upgrade to Mockito 2.x.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
