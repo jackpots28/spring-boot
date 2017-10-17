@@ -40,6 +40,9 @@ If you depend on Spring Security OAuth features that have not yet been migrated 
 === Mockito 1.x
 Mockito 1.x is no longer supported for `@MockBean` and `@SpyBean`. If you don't use `spring-boot-starter-test` to manage your dependencies you should upgrade to Mockito 2.x.
 
+=== Configuring Gradle `bootRun`
+The `BootRun` task now provides properties for configuring the application's arguments (`args`) and JVM arguments (`jvmArgs`). More advanced configuration is available via `execSpec`. See the https://docs.spring.io/spring-boot/docs/2.0.0.M5/gradle-plugin/reference/html/#running-your-application[Gradle plugin's documentation] for more details.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -60,6 +63,5 @@ In addition to Jackson and Gson we now also support JSON-B for JSON binding. The
 
 === Session Endpoint
 Spring Session users can now find and delete sessions via a `/application/sessions` Actuator Endpoint. 
-
 
 
