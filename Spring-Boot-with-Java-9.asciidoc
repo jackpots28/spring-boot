@@ -2,6 +2,10 @@ This page gathers the things that you need to know if you want to run Spring Boo
 
 NOTE: The issue tracker has https://github.com/spring-projects/spring-boot/issues?q=is%3Aopen+is%3Aissue+label%3A%22theme%3A+java9%22[a Java 9 theme] that gathers all unresolved known issues. Please look at that list before reporting a new issue.
 
+# Requirements
+
+Spring Boot 2 is required to run with Java 9 and we have no plans to support Java 9 https://github.com/spring-projects/spring-boot/issues/10646#issuecomment-336789642[on Spring Boot `1.5.x`].
+
 # Project setup
 
 In order to properly run Spring-based application with Java 9, you need to use AspectJ 1.9 (in beta at the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
