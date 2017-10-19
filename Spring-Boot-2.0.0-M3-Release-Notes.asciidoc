@@ -6,7 +6,7 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-2.0.0-M2-Release-Notes[v2.0.0 M2]
 
 == Upgrading from Spring Boot 2.0.0 M2
-See instructions in the link:Spring-Boot-2.0.0-M2-Release-Notes[2.0.0.M2 release notes] for upgrading from v2.0.0.M2 and earlier.
+See instructions in the link:Spring-Boot-2.0.0-M2-Release-Notes[2.0.0.M2 release notes] for upgrading from v2.0.0.M1 and earlier.
 
 === Maven plugin properties
 
