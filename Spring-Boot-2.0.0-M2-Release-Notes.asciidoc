@@ -5,7 +5,7 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-2.0.0-M1-Release-Notes[v2.0.0 M1]
 
 == Upgrading from Spring Boot 2.0.0 M1
-See instructions in the link:Spring-Boot-2.0.0-M1-Release-Notes[2.0.0.M1 release notes] for upgrading from v2.0.0.M1 and earlier.
+See instructions in the link:Spring-Boot-2.0.0-M1-Release-Notes[2.0.0.M1 release notes] for upgrading from Spring Boot 1.5.
 
 === Default connection pool
 The default connection pool has changed from Tomcat to Hikari. If you are using Hikari in an environment where `tomcat-jdbc` is provided, you can now remove the `spring.datasource.type` override. Similarly, if you want to stay with the Tomcat connection pool, simply add the following to your configuration:
