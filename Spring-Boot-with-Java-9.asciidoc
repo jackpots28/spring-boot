@@ -4,7 +4,7 @@ NOTE: The issue tracker has https://github.com/spring-projects/spring-boot/issue
 
 # Requirements
 
-Spring Boot 2 is required to run with Java 9 and we have no plans to support Java 9 https://github.com/spring-projects/spring-boot/issues/10646#issuecomment-336789642[on Spring Boot `1.5.x`].
+Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported). If you are using 1.5 and wish to use Java 9 you should upgrade to 2.0 as we have no plans to support Java 9 https://github.com/spring-projects/spring-boot/issues/10646#issuecomment-336789642[on Spring Boot `1.5.x`].
 
 # Project setup
 
