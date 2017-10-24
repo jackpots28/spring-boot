@@ -8,7 +8,7 @@ Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported).
 
 # Project setup
 
-In order to properly run Spring-based application with Java 9, you need to use AspectJ 1.9 (in beta at the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
+In order to properly run Spring-based application with Java 9, you need to use AspectJ 1.9 (in RC at the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
 
 # Testing
 
