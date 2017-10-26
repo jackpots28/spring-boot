@@ -71,6 +71,9 @@ Already covered at large in the migration part, Actuator now runs natively on Sp
 === Configuration migration assistance
 As Spring Boot 2 brings important configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for configuration keys that were removed or relocated. Check out your favourite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])
 
+=== Detection of DataSource initialization
+If Flyway or Liquibase is managing the schema of your `DataSource` and you're using an embedded database, Spring Boot will now automatically switch off Hibernate's automatic DDL feature.
+
 === Database initializer
 Database initialization for Spring Batch, Spring Integration, Spring Session and Quartz now occurs by default only when using and embedded database. The `enabled` property has been replaced with a more expressive enum. For example, if you want to always perform Spring Batch initialization you can set `spring.batch.initialize-schema=always`.
 
