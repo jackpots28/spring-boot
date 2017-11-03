@@ -9,6 +9,9 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.0.0 M5
 See instructions in the link:Spring-Boot-2.0.0-M5-Release-Notes[2.0.0.M5 release notes] for upgrading from v2.0.0.M4 and earlier.
 
+=== Configuration
+
+The behavior of the `spring.config.location` configuration has been fixed; it previously added a location to the list of default ones, now it replaces the default locations. If you were relying on the way it was handled previously, you should now use `spring.config.additional-location` instead.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
