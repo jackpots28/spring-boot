@@ -9,10 +9,10 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.0.0 M5
 See instructions in the link:Spring-Boot-2.0.0-M5-Release-Notes[2.0.0.M5 release notes] for upgrading from v2.0.0.M4 and earlier.
 
-=== Configuration
-
+=== Configuration location
 The behavior of the `spring.config.location` configuration has been fixed; it previously added a location to the list of default ones, now it replaces the default locations. If you were relying on the way it was handled previously, you should now use `spring.config.additional-location` instead.
 
+=== WARN message for implicit `open-in-view`
 From now on, applications that don't explicitly enable `spring.jpa.open-in-view` will get a WARN message during startup. While this behavior is a friendly default, this can lead to issues if you're not fully aware of what's that doing for you. This message makes sure that you understand that database queries may be performed during view rendering. If you're fine with that, you can configure explicitly this property and never get that WARN message again.
 
 == New and Noteworthy
