@@ -12,3 +12,14 @@ See instructions in the link:Spring-Boot-2.0.0-M5-Release-Notes[2.0.0.M5 release
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Error conventions support in Spring WebFlux
+Spring Boot now supports the same error conventions with WebFlux as it does with MVC: default views and JSON responses for errors, custom error views, and more... Check out the https://docs.spring.io/spring-boot/docs/2.0.0.M6/reference/html/boot-features-developing-web-applications.html#boot-features-webflux-error-handling[dedicated section in the reference documentation].
+
+=== TLS configuration and HTTP/2 support
+You can now configure SSL for your WebFlux application with `server.ssl.*` configuration properties. This is supported for all available servers: Tomcat, Jetty, Undertow and Reactor Netty.
+
+You can now configure HTTP/2 for your MVC or WebFlux application: using `server.http2.enabled`.
+For this milestone, only Tomcat and Undertow are supported (see https://github.com/spring-projects/spring-boot/issues/10902[#10902] for Jetty support). 
+
+Depending on your choice of server and JDK, https://docs.spring.io/spring-boot/docs/2.0.0.M6/reference/html/howto-embedded-web-servers.html#howto-configure-http2[restrictions and prerequisites can apply].
