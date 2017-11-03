@@ -9,6 +9,12 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.0.0 M5
 See instructions in the link:Spring-Boot-2.0.0-M5-Release-Notes[2.0.0.M5 release notes] for upgrading from v2.0.0.M4 and earlier.
 
+=== Actuator configuration changes
+Management Server-related properties have been moved from `management.*` to `management.server.*`.
+We also fixed the meaning of `management.server.context-path`: it is now the endpoint management equivalent of `server.context-path` (only active when `management.server.port` is set). Additionally, you can also set the base path for the management endpoints with a new, separate property: `management.endpoints.web.base-path`.
+
+For example, if you've set `management.server.context-path=/management` and `management.endpoints.web.base-path=/application`, you'll be able to reach the health endpoint at the following path: `/management/application/health`.
+
 === Configuration location
 The behavior of the `spring.config.location` configuration has been fixed; it previously added a location to the list of default ones, now it replaces the default locations. If you were relying on the way it was handled previously, you should now use `spring.config.additional-location` instead.
 
