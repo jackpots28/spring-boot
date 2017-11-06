@@ -49,3 +49,6 @@ If you were extending Spring Boot's JPA configuration to register mapping resour
 
 === `@SendTo` support with `@KafkaListener`
 Kafka listeners using the auto-configured factory now supports `@SendTo`.
+
+=== Data Sources Metrics
+By default, all available data sources are instrumented (the mix, max and usage metrics are made available for each).
