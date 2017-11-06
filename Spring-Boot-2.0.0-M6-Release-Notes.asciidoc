@@ -21,6 +21,9 @@ The behavior of the `spring.config.location` configuration has been fixed; it pr
 === WARN message for implicit `open-in-view`
 From now on, applications that don't explicitly enable `spring.jpa.open-in-view` will get a WARN message during startup. While this behavior is a friendly default, this can lead to issues if you're not fully aware of what's that doing for you. This message makes sure that you understand that database queries may be performed during view rendering. If you're fine with that, you can configure explicitly this property and never get that WARN message again.
 
+=== Harmonized `mainClassName` in Gradle builds
+`BootRun`, `BootJar`, and `BootWar` all use `mainClassName` as the property to configure the name of the main class. This makes the three Boot-specific tasks consistent with each other, and also aligns them with Gradle's own application plugin.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -34,3 +37,6 @@ You can now configure HTTP/2 for your MVC or WebFlux application: using `server.
 For this milestone, only Tomcat and Undertow are supported (see https://github.com/spring-projects/spring-boot/issues/10902[#10902] for Jetty support). 
 
 Depending on your choice of server and JDK, https://docs.spring.io/spring-boot/docs/2.0.0.M6/reference/html/howto-embedded-web-servers.html#howto-configure-http2[restrictions and prerequisites can apply].
+
+=== Configurable JPA mapping resources
+If you were extending Spring Boot's JPA configuration to register mapping resources, there is now a `spring.jpa.mapping-resources` property.
