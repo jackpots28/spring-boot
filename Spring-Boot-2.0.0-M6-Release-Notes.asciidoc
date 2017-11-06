@@ -30,6 +30,9 @@ It is now mandatory that your `@ConfigurationProperties` object is annotated wit
 === DataSource Initialization
 `DataSource` initialization is now only enabled for embedded data sources and will switch off as soon as you're using a production database. The new `spring.datasource.initialization-mode` (replacing `spring.datasource.initialize`) offers more control.
 
+=== Spring Mobile
+Auto-configuration and dependency management for Spring Mobile has been removed.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -52,3 +55,20 @@ Kafka listeners using the auto-configured factory now supports `@SendTo`.
 
 === Data Sources Metrics
 By default, all available data sources are instrumented (the mix, max and usage metrics are made available for each).
+
+=== Kotlin extension
+Spring Boot now ships a Kotlin `runApplication` extension:
+
+```kotlin
+package com.example.demo
+
+import org.springframework.boot.autoconfigure.SpringBootApplication
+import org.springframework.boot.runApplication
+
+@SpringBootApplication
+class DemoApplication
+
+fun main(args: Array<String>) {
+    runApplication<DemoApplication>(*args)
+}
+```
