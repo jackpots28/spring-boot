@@ -24,6 +24,9 @@ From now on, applications that don't explicitly enable `spring.jpa.open-in-view`
 === Harmonized `mainClassName` in Gradle builds
 `BootRun`, `BootJar`, and `BootWar` all use `mainClassName` as the property to configure the name of the main class. This makes the three Boot-specific tasks consistent with each other, and also aligns them with Gradle's own application plugin.
 
+=== `ConfigurationProperties` validation
+It is now mandatory that your `@ConfigurationProperties` object is annotated with `@Validated` if you want to turn on validation.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -40,3 +43,6 @@ Depending on your choice of server and JDK, https://docs.spring.io/spring-boot/d
 
 === Configurable JPA mapping resources
 If you were extending Spring Boot's JPA configuration to register mapping resources, there is now a `spring.jpa.mapping-resources` property.
+
+=== `@SendTo` support with `@KafkaListener`
+Kafka listeners using the auto-configured factory now supports `@SendTo`.
