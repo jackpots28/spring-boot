@@ -27,6 +27,9 @@ From now on, applications that don't explicitly enable `spring.jpa.open-in-view`
 === `ConfigurationProperties` validation
 It is now mandatory that your `@ConfigurationProperties` object is annotated with `@Validated` if you want to turn on validation.
 
+=== DataSource Initialization
+`DataSource` initialization is now only enabled for embedded data sources and will switch off as soon as you're using a production database. The new `spring.datasource.initialization-mode` (replacing `spring.datasource.initialize`) offers more control.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
