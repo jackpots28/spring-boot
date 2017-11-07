@@ -1,0 +1,74 @@
+Spring Boot 2.0 Migration Guide
+
+This document is meant to help you migrate your application to Spring Boot 2 by providing a curated list of resources and thematic sections that mirror the developer guide. 
+
+TIP: The migration guide is still work in progress
+
+# Useful resources
+
+- link:Spring-Boot-2.0.0-Release-Notes[Spring Boot 2.0.0 Release Notes]
+- link:Spring-Boot-with-Java-9[Running Spring Boot on Java 9]
+
+# Spring Boot Features
+
+## SpringApplication
+
+### Web Environment
+
+### Using the ApplicationRunner or CommandLineRunner
+
+
+## Externalized Configuration
+
+### Type-safe Configuration Properties
+
+
+## Developing Web Applications
+
+## Security
+
+
+
+## Working with SQL databases
+
+### Configuring a DataSource
+
+### JPA and Spring Data
+
+
+## Working with NoSQL Technologies
+
+### Redis
+
+# Spring Boot Actuator
+
+## Endpoints
+
+### Jolokia
+
+## Monitoring and Management over HTTP
+
+## Metrics
+
+# Build Tool Plugins
+
+## Spring Boot Maven Plugin
+
+## Spring Boot Gradle Plugin
+
+# How-To Guides
+
+## Database Initialization
+
+### Initialize a Database
+
+### Flyway
+
+The namespace for Flyway has moved to `spring.flyway`. 
+
+### Liquibase
+
+The namespace for Liquibase has moved to `spring.liquibase`.
+
+
+
