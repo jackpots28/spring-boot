@@ -15,18 +15,64 @@ TIP: The migration guide is still work in progress
 
 ### Web Environment
 
+Spring Boot applications can now operates in more modes so `spring.main.web-environment` property is now deprecated in favour of `spring.main.web-application-type` that provides more control.
+
 ### Using the ApplicationRunner or CommandLineRunner
 
+In `1.x`, `ApplicationRunner` and `CommandLineRunner` beans were invoked as part of the startup process. This was confusing as Spring Boot gave the full startup time only once all runners have completed. In `2.x` they are invoked _after_ the startup process has completed and the HTTP connector (if any) starts accepting requests.
+
+If you were using this callback to initialize something, please update your code to use `@PostConstruct`. If you want to invoke something as late as possible, you can implement `SmartInitializingBean`.
 
 ## Externalized Configuration
 
 ### Type-safe Configuration Properties
 
+#### Relaxed binding
+
+The rules related to relaxed binding have been tightened and are described link:Canonical-properties[in a separate WIKI page]. We now ask you to structure your configuration keys in one of those formats:
+
+* Kebab-case (recommended): `spring.jpa.database-platform`
+* Camel-case: `spring.jpa.databasePlatform`
+* Snake-case: `spring.jpa.database_platform`
+
+Environment properties _must now_ use the usual upper case underscore format, i.e. `SPRING_JPA_DATABASEPLATFORM` (please note that the lack of underscore between `database` and `platform`).
 
 ## Developing Web Applications
 
 ## Security
 
+Spring Boot 2 greatly simplifies the default security configuration and makes adding custom security easy. Rather than having several security-related auto-configurations, Spring Boot now has a single behaviour that backs off as soon as you add your own `WebSecurityConfigurerAdapter`.
+
+These should help you getting started:
+
+* https://spring.io/blog/2017/09/15/security-changes-in-spring-boot-2-0-m4[Security changes in Spring Boot] (blog post)
+* link:Spring-Boot-Security-2.0[Security migration use cases]
+
+A number of properties can no longer be used:
+
+```
+management.security.enabled
+management.security.roles
+management.security.sessions
+security.basic.authorize-mode
+security.basic.enabled
+security.basic.path
+security.basic.realm
+security.enable-csrf
+security.headers.cache
+security.headers.content-security-policy
+security.headers.content-security-policy-mode
+security.headers.content-type
+security.headers.frame
+security.headers.hsts
+security.headers.xss
+security.ignored
+security.require-ssl
+security.sessions
+security.user.name
+security.user.password
+security.user.role
+```
 
 
 ## Working with SQL databases
@@ -69,6 +115,5 @@ The namespace for Flyway has moved to `spring.flyway`.
 ### Liquibase
 
 The namespace for Liquibase has moved to `spring.liquibase`.
-
 
 
