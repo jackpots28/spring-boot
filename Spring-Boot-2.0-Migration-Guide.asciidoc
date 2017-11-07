@@ -1,6 +1,6 @@
 Spring Boot 2.0 Migration Guide
 
-This document is meant to help you migrate your application to Spring Boot 2 by providing a curated list of resources and thematic sections that mirror the developer guide. 
+This document is meant to help you migrate your application to Spring Boot 2 by providing a curated list of resources and thematic sections that mirror the developer guide.
 
 TIP: The migration guide is still work in progress
 
@@ -48,12 +48,12 @@ These should help you getting started:
 * https://spring.io/blog/2017/09/15/security-changes-in-spring-boot-2-0-m4[Security changes in Spring Boot] (blog post)
 * link:Spring-Boot-Security-2.0[Security migration use cases]
 
-A number of properties can no longer be used:
+### Default security
+The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible. One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login).
+
+You are affected if you were using any of the following properties:
 
 ```
-management.security.enabled
-management.security.roles
-management.security.sessions
 security.basic.authorize-mode
 security.basic.enabled
 security.basic.path
@@ -69,10 +69,33 @@ security.headers.xss
 security.ignored
 security.require-ssl
 security.sessions
-security.user.name
-security.user.password
-security.user.role
 ```
+
+### Default user
+Spring Boot no longer configures a user (`security.user.*` properties are gone). You will have to expose a `UserDetailsService` bean instead. https://github.com/spring-projects/spring-boot/blob/424793d806006144726796b7a656dbaf783d59c6/spring-boot-samples/spring-boot-sample-secure/src/main/java/sample/secure/SampleSecureApplication.java#L41[This sample demonstrates how to do it].
+
+### Actuator Security
+
+There is no longer a separate security auto-configuration for the Actuator  (`management.security.*` property are gone). The `sensitive` flag of each endpoint is also gone to make things more explicit in the security configuration. If you were relying to this behaviour, you need to create or adapt your security configuration to secure endpoints with the role of your choice.
+
+For instance, assuming the following config
+
+```
+endpoints.flyway.sensitive=false
+endpoints.info.sensitive=true
+management.security.roles=MY_ADMIN
+```
+
+```
+http
+    .authorizeRequests()
+        .requestMatchers(EndpointRequest.to("flyway", "status")).permitAll()
+        .requestMatchers(EndpointRequest.toAnyEndpoint()).hasRole("MY_ADMIN")
+        ...
+```
+
+NOTE: While `health` is non sensitive in `1.x`, this has changed in `2.x` with the new
+`status` endpoint and the example above reflects those new defaults.
 
 
 ## Working with SQL databases
@@ -87,12 +110,53 @@ security.user.role
 ### Redis
 
 # Spring Boot Actuator
+Spring Boot 2 brings important changes to the actuator, both internal and user-facing.
 
 ## Endpoints
+
+### Health vs. Status
+In `1.x`, the `health` endpoint had potentially two roles:
+
+1. Provide a status-only output for anonymous users
+2. Provide a full health details output for authorized users
+
+In `2.0`, those two features have been separated in dedicated endpoints:
+
+* `health` always show the full details
+* A new `status` endpoint always shows a status-only output
+
+The `status` endpoint is enabled by default (alongside the `info` endpoint).
 
 ### Jolokia
 
 ## Monitoring and Management over HTTP
+
+### Base path
+
+Endpoints are now available from `/application` by default, i.e. the info endpoint is available at `http://localhost:8080/application/info`. If you want to restore the previous locations, you can configure the following property:
+
+```
+management.endpoints.web.base-path=/
+```
+
+### Default enablement
+
+By default, only the `info` and the `status` endpoints are available, **regardless of Spring Security being present and configured in your application**. You can enable individual endpoints or change the defaults as follows:
+
+```
+endpoints.default.web.enabled=true
+```
+
+TIP: This changes the default and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `endpoints.shutdown.enabled=true`).
+
+### Health vs. Status
+
+If you were using `/health` in a monitoring system and are not able to adapt it right the way, you can remap the `status` endpoint as follows:
+```
+endpoints.status.web.path=/health
+endpoints.health.web.path=/healthdetails
+```
+
 
 ## Metrics
 
@@ -110,10 +174,8 @@ security.user.role
 
 ### Flyway
 
-The namespace for Flyway has moved to `spring.flyway`. 
+The namespace for Flyway has moved to `spring.flyway`.
 
 ### Liquibase
 
 The namespace for Liquibase has moved to `spring.liquibase`.
-
-
