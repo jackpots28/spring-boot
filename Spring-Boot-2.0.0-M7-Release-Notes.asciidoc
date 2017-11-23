@@ -1,0 +1,27 @@
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.0.0-M1-Release-Notes[v2.0.0 M1]
+ - link:Spring-Boot-2.0.0-M2-Release-Notes[v2.0.0 M2]
+ - link:Spring-Boot-2.0.0-M3-Release-Notes[v2.0.0 M3]
+ - link:Spring-Boot-2.0.0-M4-Release-Notes[v2.0.0 M4]
+ - link:Spring-Boot-2.0.0-M5-Release-Notes[v2.0.0 M5]
+ - link:Spring-Boot-2.0.0-M6-Release-Notes[v2.0.0 M6]
+
+== Upgrading from Spring Boot 2.0.0 M6
+See instructions in the link:Spring-Boot-2.0.0-M6-Release-Notes[2.0.0.M6 release notes] for upgrading from v2.0.0.M6 and earlier.
+
+=== Actuator configuration changes
+After some feedback from the community, the default `management.endpoints.web.base-path` has been changed from `"/application"` to `"/actuator"` to avoid collision with user-defined mappings (see https://github.com/spring-projects/spring-boot/issues/10970[#10970]).
+
+=== Jackson serialization
+The default value for `spring.jackson.serialization.write-dates-as-timestamps` is now set to `false`, meaning all JSR310 date types will be serialized as ISO-8601 strings instead of array-like types.
+
+=== Duration in configuration properties
+Many configuration properties, like `server.session.cookie.max-age` expect as values the number of seconds (or milliseconds, depending on the property) to configure a duration. Those properties have been converted to Java `Duration` types, so you can configure `server.session.cookie.max-age=2d` (two days!). Note that existing, non-suffixed, values will keep on working as expected.
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.0.0-M7-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== TODOC
+
+`server.connection-timeout` is now Duration. Make sure you add `s`.
