@@ -16,11 +16,13 @@ After some feedback from the community, the default `management.endpoints.web.ba
 === Jackson serialization
 The default value for `spring.jackson.serialization.write-dates-as-timestamps` is now set to `false`, meaning all JSR310 date types will be serialized as ISO-8601 strings instead of array-like types.
 
-=== Duration in configuration properties
-Many configuration properties, like `server.session.cookie.max-age` expect as values the number of seconds (or milliseconds, depending on the property) to configure a duration. Those properties have been converted to Java `Duration` types, so you can configure `server.session.cookie.max-age=2d` (two days!). Note that existing, non-suffixed, values will keep on working as expected.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M7-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Duration in configuration properties
+Many configuration properties, like `server.session.cookie.max-age` expect as values the number of seconds (or milliseconds, depending on the property) to configure a duration. Those properties have been converted to Java `Duration` types, so you can configure `server.session.cookie.max-age=2d` (two days!). Note that existing, non-suffixed, values will keep on working as expected.
+
 
 === TODOC
 
