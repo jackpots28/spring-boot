@@ -133,7 +133,7 @@ The `status` endpoint is enabled by default (alongside the `info` endpoint).
 
 ### Base path
 
-Endpoints are now available from `/application` by default, i.e. the info endpoint is available at `http://localhost:8080/application/info`. If you want to restore the previous locations, you can configure the following property:
+Endpoints are now available from `/actuator` by default, i.e. the info endpoint is available at `http://localhost:8080/actuator/info`. If you want to restore the previous locations, you can configure the following property:
 
 ```
 management.endpoints.web.base-path=/
