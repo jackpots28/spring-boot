@@ -22,8 +22,3 @@ TIP: Check link:Spring-Boot-2.0.0-M7-Configuration-Changelog[the configuration c
 
 === Duration in configuration properties
 Many configuration properties, like `server.session.cookie.max-age` expect as values the number of seconds (or milliseconds, depending on the property) to configure a duration. Those properties have been converted to Java `Duration` types, so you can configure `server.session.cookie.max-age=2d` (two days!). Note that existing, non-suffixed, values will keep on working as expected.
-
-
-=== TODOC
-
-`server.connection-timeout` is now Duration. Make sure you add `s`.
