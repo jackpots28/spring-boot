@@ -115,17 +115,14 @@ Spring Boot 2 brings important changes to the actuator, both internal and user-f
 ## Endpoints
 
 ### Health vs. Status
-In `1.x`, the `health` endpoint had potentially two roles:
+In `1.x`, the `health` endpoint had two roles:
 
 1. Provide a status-only output for anonymous users
 2. Provide a full health details output for authorized users
 
-In `2.0`, those two features have been separated in dedicated endpoints:
+In `2.0`, this has been simplified. Status-only output is produced by default for all users. Detailed output can be enabled for all users by setting `management.endpoint.health.show-details=true`.
 
-* `health` always show the full details
-* A new `status` endpoint always shows a status-only output
-
-The `status` endpoint is enabled by default (alongside the `info` endpoint).
+The `health` endpoint is enabled by default (alongside the `info` endpoint).
 
 ### Jolokia
 
@@ -139,23 +136,15 @@ Endpoints are now available from `/actuator` by default, i.e. the info endpoint 
 management.endpoints.web.base-path=/
 ```
 
-### Default enablement
+### Default exposure
 
-By default, only the `info` and the `status` endpoints are available, **regardless of Spring Security being present and configured in your application**. You can enable individual endpoints or change the defaults as follows:
+By default, only the `info` and the `health` endpoints are exposed, **regardless of Spring Security being present and configured in your application**. You can enable expose all endpoints as follows:
 
 ```
-endpoints.default.web.enabled=true
+management.endpoints.web.expose=*
 ```
 
-TIP: This changes the default and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `endpoints.shutdown.enabled=true`).
-
-### Health vs. Status
-
-If you were using `/health` in a monitoring system and are not able to adapt it right the way, you can remap the `status` endpoint as follows:
-```
-endpoints.status.web.path=/health
-endpoints.health.web.path=/healthdetails
-```
+TIP: This changes the exposure and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `endpoints.shutdown.enabled=true`).
 
 
 ## Metrics
