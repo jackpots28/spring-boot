@@ -177,6 +177,8 @@ management.endpoints.web.expose=*
 
 TIP: This changes the exposure and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `management.endpoint.shutdown.enabled=true`).
 
+## Monitoring and management using a remote shell
+The support for CRaSH was already deprecated in `1.5` and has been removed in 2.0.
 
 ## Metrics
 
