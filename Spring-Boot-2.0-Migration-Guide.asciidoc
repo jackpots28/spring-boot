@@ -117,10 +117,12 @@ management.security.roles=MY_ADMIN
 ```
 http
     .authorizeRequests()
-        .requestMatchers(EndpointRequest.to("flyway")).permitAll()
+        .requestMatchers(EndpointRequest.to("health", "flyway")).permitAll()
         .requestMatchers(EndpointRequest.toAnyEndpoint()).hasRole("MY_ADMIN")
         ...
 ```
+
+Note that in `2.x`, `health` and `info` are enabled by default (with `health` only showing the global status of the app). To be consistent with those new defaults, `health` has been added to the first matcher.
 
 ## Working with SQL databases
 
@@ -163,13 +165,13 @@ The following endpoints have changed:
 ### Health
 Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` flag (`false` by default).
 
-By default, `/actuator/health` only shows the status.
+By default, `/actuator/health` is exposed and only shows the status.
 
 ### Jolokia
 
 ## Monitoring and Management over HTTP
 
-By default, only the `info` endpoint is exposed, **regardless of Spring Security being present and configured in your application**. You can enable expose all endpoints as follows:
+By default, the `health` and `info` endpoints are exposed, **regardless of Spring Security being present and configured in your application**. You can enable expose all endpoints as follows:
 
 ```
 management.endpoints.web.expose=*
