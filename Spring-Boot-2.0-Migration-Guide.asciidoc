@@ -1,3 +1,5 @@
+:guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle
+
 Spring Boot 2.0 Migration Guide
 
 This document is meant to help you migrate your application to Spring Boot 2 by providing a curated list of resources and thematic sections that mirror the developer guide.
@@ -17,11 +19,21 @@ TIP: The migration guide is still work in progress
 
 Spring Boot applications can now operates in more modes so `spring.main.web-environment` property is now deprecated in favour of `spring.main.web-application-type` that provides more control.
 
+If you want to make sure an application doesn't start a web server you'd have to change the property to:
+
+```properties
+spring.main.web-application-type=none
+```
+
+TIP: there is also a `setWebApplicationType` on `SpringApplication` if you want to do that programmatically.
+
 ### Using the ApplicationRunner or CommandLineRunner
 
 In `1.x`, `ApplicationRunner` and `CommandLineRunner` beans were invoked as part of the startup process. This was confusing as Spring Boot gave the full startup time only once all runners have completed. In `2.x` they are invoked _after_ the startup process has completed and the HTTP connector (if any) starts accepting requests.
 
-If you were using this callback to initialize something, please update your code to use `@PostConstruct`. If you want to invoke something as late as possible, you can implement `SmartInitializingBean`.
+If you were using this callback to initialize something before the HTTP connector starts accepting requests, please update your code to use `@PostConstruct`. If you want to invoke something as late as possible (but before the connector starts), you can implement `SmartInitializingBean`.
+
+Otherwise, there is no update necessary.
 
 ## Externalized Configuration
 
@@ -29,27 +41,32 @@ If you were using this callback to initialize something, please update your code
 
 #### Relaxed binding
 
-The rules related to relaxed binding have been tightened and are described link:Canonical-properties[in a separate WIKI page]. We now ask you to structure your configuration keys in one of those formats:
+The rules related to relaxed binding
+link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened]. Let's assume an exiting `acme.my-project.my-name` property:
 
-* Kebab-case (recommended): `spring.jpa.database-platform`
-* Camel-case: `spring.jpa.databasePlatform`
-* Snake-case: `spring.jpa.database_platform`
+. All prefixes _must be_ in kebab-case format (lower-case, hyphen separated), `acme.myProject` or `acme.my_project` are invalid
+. Property names can use kebab-case, camel-case or snake-case, `my-name`, `myName`, `my_name`
+. Environment properties (from the OS environment variables) _must use_ the usual upper case underscore format where the underscore should _only_ be used to separate parts of the key, ACME_MYPROJECT_MYNAME
 
-Environment properties _must now_ use the usual upper case underscore format, i.e. `SPRING_JPA_DATABASEPLATFORM` (please note that the lack of underscore between `database` and `platform`).
+This new relaxed bindings as several advantages:
+
+* There is no need to worry about the structure of the key in `@ConditionalOnProperty`: as long as the key is defined in the canonical format, the supported relaxed variants will work transparently. If you were using the `prefix` attribute you can now simply put the full key using the `name` or `value` attributes
+* `RelaxedPropertyResolver` is no longer available as the `Environment` takes care of that automatically: `env.getProperty("com.foo.my-bar")` will find a `com.foo.myBar` property
+
+`RelaxedDataBinder` and friends have been replaced with a new `Binder` API. The following samples binds a POJO from the `com.foo` prefix
+
+```java
+new Binder(ConfigurationPropertySources.from(propertySource))
+		.bind("com.foo", Bindable.of(target)))
+```
+
+
 
 ## Developing Web Applications
 
 ## Security
 
 Spring Boot 2 greatly simplifies the default security configuration and makes adding custom security easy. Rather than having several security-related auto-configurations, Spring Boot now has a single behaviour that backs off as soon as you add your own `WebSecurityConfigurerAdapter`.
-
-These should help you getting started:
-
-* https://spring.io/blog/2017/09/15/security-changes-in-spring-boot-2-0-m4[Security changes in Spring Boot] (blog post)
-* link:Spring-Boot-Security-2.0[Security migration use cases]
-
-### Default security
-The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible. One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login).
 
 You are affected if you were using any of the following properties:
 
@@ -71,6 +88,15 @@ security.require-ssl
 security.sessions
 ```
 
+If you are, these should help you getting started:
+
+* https://spring.io/blog/2017/09/15/security-changes-in-spring-boot-2-0-m4[Security changes in Spring Boot] (blog post)
+* link:Spring-Boot-Security-2.0[Security migration use cases]
+
+### Default security
+The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible. One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login).
+
+
 ### Default user
 Spring Boot no longer configures a user (`security.user.*` properties are gone). You will have to expose a `UserDetailsService` bean instead. https://github.com/spring-projects/spring-boot/blob/424793d806006144726796b7a656dbaf783d59c6/spring-boot-samples/spring-boot-sample-secure/src/main/java/sample/secure/SampleSecureApplication.java#L41[This sample demonstrates how to do it].
 
@@ -89,14 +115,10 @@ management.security.roles=MY_ADMIN
 ```
 http
     .authorizeRequests()
-        .requestMatchers(EndpointRequest.to("flyway", "status")).permitAll()
+        .requestMatchers(EndpointRequest.to("flyway")).permitAll()
         .requestMatchers(EndpointRequest.toAnyEndpoint()).hasRole("MY_ADMIN")
         ...
 ```
-
-NOTE: While `health` is non sensitive in `1.x`, this has changed in `2.x` with the new
-`status` endpoint and the example above reflects those new defaults.
-
 
 ## Working with SQL databases
 
