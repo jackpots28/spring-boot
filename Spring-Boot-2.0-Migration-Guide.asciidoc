@@ -1,4 +1,5 @@
 :guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle
+:actuator-api: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html
 
 Spring Boot 2.0 Migration Guide
 
@@ -100,6 +101,7 @@ The security auto-configuration no longer exposes options and uses Spring Securi
 ### Default user
 Spring Boot no longer configures a user (`security.user.*` properties are gone). You will have to expose a `UserDetailsService` bean instead. https://github.com/spring-projects/spring-boot/blob/424793d806006144726796b7a656dbaf783d59c6/spring-boot-samples/spring-boot-sample-secure/src/main/java/sample/secure/SampleSecureApplication.java#L41[This sample demonstrates how to do it].
 
+[[actuator-security]]
 ### Actuator Security
 
 There is no longer a separate security auto-configuration for the Actuator  (`management.security.*` property are gone). The `sensitive` flag of each endpoint is also gone to make things more explicit in the security configuration. If you were relying to this behaviour, you need to create or adapt your security configuration to secure endpoints with the role of your choice.
@@ -132,41 +134,48 @@ http
 ### Redis
 
 # Spring Boot Actuator
-Spring Boot 2 brings important changes to the actuator, both internal and user-facing.
+Spring Boot 2 brings important changes to the actuator, both internal and user-facing, please check the link:{guide}/#production-ready[updated section in the reference guide] and the link:{actuator-api}[new Actuator API documentation].
+
+## Base path
+
+All endpoints have moved to `/actuator` by default. If you want to restore the behaviour of 1.x (i.e. having `/health` instead of `/actuator/health`), set the following property:
+
+```properties
+management.endpoints.web.base-path=/
+```
 
 ## Endpoints
 
-### Health vs. Status
-In `1.x`, the `health` endpoint had two roles:
+Endpoint properties have changed as follows:
 
-1. Provide a status-only output for anonymous users
-2. Provide a full health details output for authorized users
+* `endpoints.<id>.enabled` has moved to `management.endpoint.<id>.enabled`
+* `endpoints.<id>.id` has no replacement (the id of an endpoint is no longer configurable)
+* `endpoints.<id>.sensitive` has no replacement (See link:#actuator-security[Actuator Security])
+* `endpoints.<id>.path` has moved to `management.endpoints.web.path-mapping.<id>`
 
-In `2.0`, this has been simplified. Status-only output is produced by default for all users. Detailed output can be enabled for all users by setting `management.endpoint.health.show-details=true`.
+The following endpoints have changed:
 
-The `health` endpoint is enabled by default (alongside the `info` endpoint).
+* The `actuator` endpoint is no longer available
+* The `autoconfig` endpoint has been renamed to `conditions` (and its URL to `/actuator/conditions` by default)
+* The `docs` endpoint is no longer available (the link:{actuator-api}[API documentation] is part of the published documentation now)
+
+
+### Health
+Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` flag (`false` by default).
+
+By default, `/actuator/health` only shows the status.
 
 ### Jolokia
 
 ## Monitoring and Management over HTTP
 
-### Base path
-
-Endpoints are now available from `/actuator` by default, i.e. the info endpoint is available at `http://localhost:8080/actuator/info`. If you want to restore the previous locations, you can configure the following property:
-
-```
-management.endpoints.web.base-path=/
-```
-
-### Default exposure
-
-By default, only the `info` and the `health` endpoints are exposed, **regardless of Spring Security being present and configured in your application**. You can enable expose all endpoints as follows:
+By default, only the `info` endpoint is exposed, **regardless of Spring Security being present and configured in your application**. You can enable expose all endpoints as follows:
 
 ```
 management.endpoints.web.expose=*
 ```
 
-TIP: This changes the exposure and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `endpoints.shutdown.enabled=true`).
+TIP: This changes the exposure and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `management.endpoint.shutdown.enabled=true`).
 
 
 ## Metrics
