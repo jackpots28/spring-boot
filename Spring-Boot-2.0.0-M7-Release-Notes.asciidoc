@@ -8,7 +8,7 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-2.0.0-M6-Release-Notes[v2.0.0 M6]
 
 == Upgrading from Spring Boot 2.0.0 M6
-See instructions in the link:Spring-Boot-2.0.0-M6-Release-Notes[2.0.0.M6 release notes] for upgrading from v2.0.0.M6 and earlier.
+See instructions in the link:Spring-Boot-2.0.0-M6-Release-Notes[2.0.0.M6 release notes] for upgrading from v2.0.0.M5 and earlier.
 
 === Actuator configuration changes
 After some feedback from the community, the default `management.endpoints.web.base-path` has been changed from `"/application"` to `"/actuator"` to avoid collision with user-defined mappings (see https://github.com/spring-projects/spring-boot/issues/10970[#10970]).
