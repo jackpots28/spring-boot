@@ -16,6 +16,8 @@ After some feedback from the community, the default `management.endpoints.web.ba
 === Jackson serialization
 The default value for `spring.jackson.serialization.write-dates-as-timestamps` is now set to `false`, meaning all JSR310 date types will be serialized as ISO-8601 strings instead of array-like types.
 
+=== Using Jackson with Kotlin
+Due to an unanticipated and unwanted side-effect, `jackson-module-kotlin` has been removed from `spring-boot-starter-json`. If you are using Jackson in a Kotlin project, you will now have to declare the `com.fasterxml.jackson.module:jackson-module-kotlin` dependency manually. https://github.com/spring-projects/spring-boot/issues/11133[(#11133)]
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M7-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
