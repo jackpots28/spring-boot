@@ -11,8 +11,13 @@ Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported).
 In order to properly run Spring-based application with Java 9, you need to use AspectJ 1.9 (in RC at the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
 
 # JAXB
+When upgrading you may face the following:
 
-If you are using Hibernate, it requires JAXB that's no longer provided by default. You either need to add a dependency to your project:
+```
+java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException
+```
+
+Hibernate typically requires JAXB that's no longer provided by default. You either need to add a dependency to your project:
 
 ```
 <dependency>
@@ -22,7 +27,7 @@ If you are using Hibernate, it requires JAXB that's no longer provided by defaul
 </dependency>
 ```
 
-Alternatively, you could add the `java.xml.bind` module.
+Or you could add the `java.xml.bind` module to restore this functionality with Java9.
 
 # Testing
 
