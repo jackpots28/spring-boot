@@ -10,6 +10,20 @@ Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported).
 
 In order to properly run Spring-based application with Java 9, you need to use AspectJ 1.9 (in RC at the moment). This should be a temporary solution as Aspect 1.9 GA is around the corner and Spring Boot will upgrade to it.
 
+# JAXB
+
+If you are using Hibernate, it requires JAXB that's no longer provided by default. You either need to add a dependency to your project:
+
+```
+<dependency>
+    <groupId>javax.xml.bind</groupId>
+    <artifactId>jaxb-api</artifactId>
+    <version>2.3.0</version>
+</dependency>
+```
+
+Alternatively, you could add the `java.xml.bind` module.
+
 # Testing
 
 The latest `maven-surefire-plugin` version (`2.20.1`) https://issues.apache.org/jira/browse/SUREFIRE-1424[introduced a regression] when running tests on Java 9. You can either downgrade to `2.20.0` or explicitly add one module to prevent it from including `java.se.ee`:
