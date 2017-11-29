@@ -14,15 +14,17 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.0.0 M6
 See instructions in the link:Spring-Boot-2.0.0-M6-Release-Notes[2.0.0.M6 release notes] for upgrading from v2.0.0.M6 and earlier.
 
+=== Actuator configuration changes
+After some feedback from the community, the default `management.endpoints.web.base-path` has been changed from `"/application"` to `"/actuator"` to avoid collision with user-defined mappings (see https://github.com/spring-projects/spring-boot/issues/10970[#10970]).
+
+The `endpoints.*` keys have moved to `management.endpoint.*`
+
 === Health vs. Status
 The `status` endpoint been removed in favour of a unique `health` endpoint that can either show the status or the full details. The `health` endpoint is now exposed by default (and only shows the status). This can be changed using the `management.endpoint.health.show-details` property:
 
 ```
 management.endpoint.health.show-details=true
 ```
-
-=== Actuator configuration changes
-After some feedback from the community, the default `management.endpoints.web.base-path` has been changed from `"/application"` to `"/actuator"` to avoid collision with user-defined mappings (see https://github.com/spring-projects/spring-boot/issues/10970[#10970]).
 
 
 === Actuator endpoint exposures
