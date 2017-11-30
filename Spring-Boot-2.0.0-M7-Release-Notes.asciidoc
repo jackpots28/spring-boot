@@ -58,6 +58,9 @@ The `CommandLineRunner` that executes batch jobs on startup has an order of 0.
 === Spring Social
 Auto-configuration and dependency management for Spring Social has been removed.
 
+=== Configuring bootRun in Gradle
+Based on user feedback, the `BootRun` task is once again a subclass of Gradle's `JavaExec` task. It can be configured in the same way as any other `JavaExec` task.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-M7-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
