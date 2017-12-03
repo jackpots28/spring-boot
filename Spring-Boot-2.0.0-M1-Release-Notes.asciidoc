@@ -88,7 +88,7 @@ The minimum supported version of SendGrid's Java client is now 3.2. In support o
 
 === Starter transitive dependencies
 Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`.
-With the new support of Spring WebFlux, `spring-boot-starter-mustache` and `spring-boot-starter-thymeleaf` aren't depending on on those anymore. It is the developer's responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux` as dependencies.
+With the new support of Spring WebFlux, `spring-boot-starter-mustache` and `spring-boot-starter-thymeleaf` aren't depending on it anymore. It is the developer's responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux` as dependencies.
 
 === Solr health indicator
 The detail of the health check for Solr no longer defines a `solrStatus` attribute. Rather a `status` property is now defined and corresponds to the integer value of the standard `status` property. 
