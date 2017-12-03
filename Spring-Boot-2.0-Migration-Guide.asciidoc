@@ -65,6 +65,10 @@ new Binder(ConfigurationPropertySources.from(propertySource))
 
 ## Developing Web Applications
 
+### Web Starter as a transitive dependency
+
+Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`. With the new support of Spring WebFlux, `spring-boot-starter-mustache`, `spring-boot-starter-freemarker` and `spring-boot-starter-thymeleaf` aren’t depending on on it anymore. It is the developer’s responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux`.
+
 ## Security
 
 Spring Boot 2 greatly simplifies the default security configuration and makes adding custom security easy. Rather than having several security-related auto-configurations, Spring Boot now has a single behaviour that backs off as soon as you add your own `WebSecurityConfigurerAdapter`.
