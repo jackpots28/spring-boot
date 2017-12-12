@@ -167,4 +167,4 @@ The current milestone has a few known problems. If you've encountered one of tho
 
 == Deprecations in Spring Boot 2.0.0 M1
 
-* The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favour of the `WebApplicationType` enum
+* The `webEnvironment` flag (`spring.main.web-environment`) is now deprecated in favour of `spring.main.web-application-type` using the `WebApplicationType` enum
