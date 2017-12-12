@@ -47,10 +47,10 @@ $ git checkout master
 Merge the changes. This should be done using `--no-ff` to ensure that a fast-forward merge is not performed and to guarantee the creation of a merge commit. The merge commit makes merged pull requests easier to identify. The title of the merge  commit should reference the pull request that's being merged and the source of the pull request as shown in the following example:
 
 ```
-$ git merge --no-ff --log -m "Merge pull request 1234 from Emma Jones" gh-1234
+$ git merge --no-ff --log -m "Merge pull request #1234 from Emma Jones" gh-1234
 ```
 
-The example above merges the branch `gh-1234`. The title of the merge commit will be `Merge pull request 1234 from Emma Jones`.
+The example above merges the branch `gh-1234`. The title of the merge commit will be `Merge pull request #1234 from Emma Jones`.
 
 The changes can now be pushed and your local workspace tidied up by deleting your local branch and the remote, as shown in the following example:
 
