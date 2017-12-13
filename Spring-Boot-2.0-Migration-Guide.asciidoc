@@ -107,9 +107,9 @@ Spring Boot configures a single user with a generated password, by default. The 
 
 ### Oauth2
 
-Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security]. Dependency management is no longer provided for that dependencyand Spring Boot 2 provides link:{guide}/#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
+Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security]. Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
 
-If you depend on Spring Security OAuth features that have not yet been migrated you will need to add `org.springframework.security.oauth:spring-security-oauth2` and configure things manually until https://github.com/spring-projects/spring-security-oauth/issues/1240[issue #1240] is resolved. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
+If you depend on Spring Security OAuth features that have not yet been migrated, you will need to add a dependency for https://github.com/spring-projects/spring-security-oauth2-boot[org.springframework.security.oauth.boot]. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
 
 [[actuator-security]]
 ### Actuator Security
