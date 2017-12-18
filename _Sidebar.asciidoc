@@ -23,6 +23,7 @@ link:Spring-Boot-2.0-Migration-Guide[**v1.5 -> v2.0**]
 
 link:Working-with-Git-branches[**Working with Git branches**]
 link:Merging-Pull-Requests[**Merging Pull Requests**]
+link:Performance-Tuning[**Performance Tuning**]
 
 ## Help
 
