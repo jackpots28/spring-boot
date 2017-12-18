@@ -9,3 +9,16 @@ public static void main(String[] args) throws Exception {
    SpringApplication.run(SampleTomcatApplication.class, args).close();
 }
 ----
+
+== GC Pauses
+Startup speed can suffer if too many GC pauses happen. This can be a pain to track down because a relatively small change might suddenly push the memory limits.
+
+Printing GC can be a useful way to see what's changed between versions:
+
+----
+java -XX:+PrintGC -XX:+PrintGCTimeStamps -XX:+PrintGCDateStamps -jar target/*.jar | grep GC
+----
+
+
+
+
