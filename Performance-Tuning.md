@@ -1,0 +1,1 @@
+Tracking down performance regressions when developing Spring Boot can be challenging. This page documents some techniques that we occasionally use.
