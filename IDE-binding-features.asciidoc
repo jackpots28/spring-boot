@@ -32,12 +32,12 @@ It's obviously much more challenging since any property can be a _single value_ 
 
 Enums are often used as a way to propose a list of value for a configuration option. When an enum is the target of the value or the type of a `Map` property, the IDE should inspect it and propose an auto-completion of values based on its definition. 
 
-Let's consider the following `Enum `
+Let's consider the following `Gender` enum:
 
 ```java
 public enum Gender { 
 
-   MALE, FEMALE, UNKNOWN
+   MALE, FEMALE, UH_OH
 }
 ```
 
@@ -46,16 +46,16 @@ and some _POJO_ that uses that `Gender`
 ```java
 public class FooProperties {
   
-  private final Map<Gender,Status> statuses = new HashMap<>();
+  private final Map<Gender, Status> statuses = new HashMap<>();
 
-  public Map<Gender,Status> getStatuses() { ... }
+  public Map<Gender, Status> getStatuses() { ... }
 
 }
 ```
 
-Let's assume now that you write `foo.statuses.`. Auto-completion should show up and display in theory a list with `MALE`, `FEMALE`, `UNKNOWN`.
+Let's assume now that you write `foo.statuses.`. Auto-completion should show up and display in theory a list with `male`, `female`, `uh-oh`.
 
-TIP: `Enums` are to be considered a special case here as well since Spring Boot binds them regardless of the case. To comply with the chosen format, auto-completed enum values may be represented in a different format (e.g. lower-case) 
+TIP: `Enums` are to be considered a special case here as well since Spring Boot binds them regardless of the case. To comply with the canonical format, auto-completed enum values may be represented in that style as well (e.g. kebab-case) 
 
 NOTE: As for any type of runtime discovery, the actual class of the `Enum` may not be available in the current project. In that case, the property should be considered as a simple `String` value with no further content assistance.
 
