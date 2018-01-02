@@ -54,7 +54,7 @@ This new relaxed bindings as several advantages:
 * There is no need to worry about the structure of the key in `@ConditionalOnProperty`: as long as the key is defined in the canonical format, the supported relaxed variants will work transparently. If you were using the `prefix` attribute you can now simply put the full key using the `name` or `value` attributes
 * `RelaxedPropertyResolver` is no longer available as the `Environment` takes care of that automatically: `env.getProperty("com.foo.my-bar")` will find a `com.foo.myBar` property
 
-`RelaxedDataBinder` and friends have been replaced with a new `Binder` API. The following samples binds a POJO from the `com.foo` prefix
+The `org.springframework.boot.bind` package is no longer available and is replaced by the link:Relaxed-Binding-2.0[new relaxed binding infrastructure]. In particular, `RelaxedDataBinder` and friends have been replaced with a new `Binder` API. The following samples binds a POJO from the `com.foo` prefix
 
 ```java
 new Binder(ConfigurationPropertySources.from(propertySource))
