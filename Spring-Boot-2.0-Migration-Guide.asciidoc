@@ -139,7 +139,9 @@ Note that in `2.x`, `health` and `info` are enabled by default (with `health` on
 ### Configuring a DataSource
 
 ### JPA and Spring Data
+In Spring Boot 1.x, some users were extending from `HibernateJpaAutoConfiguration` to apply advanced customizations to the auto-configured `EntityManagerFactory`. To prevent such faulty use case from happening, it is no longer possible to extend from it in Spring Boot 2.
 
+To support those use cases, you can now define a `HibernatePropertiesCustomizer` bean that gives you full control over Hibernate properties, including the ability to register Hibernate interceptor declared as beans in the context.
 
 ## Working with NoSQL Technologies
 
