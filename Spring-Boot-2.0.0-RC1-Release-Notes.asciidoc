@@ -14,9 +14,15 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.0.0 M7
 See instructions in the link:Spring-Boot-2.0.0-M7-Release-Notes[2.0.0.M7 release notes] for upgrading from v2.0.0.M6 and earlier.
-
 === Starter transitive dependencies
-Just like in https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0.0-M1-Release-Notes#starter-transitive-dependencies[2.0.0.M1], we're removing `spring-boot-starter-web` as a transitive dependency from `spring-boot-starter-freemarker`.
+Just like in https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0.0-M1-Release-Notes#starter-transitive-dependencies[2.0.0.M1 with other starters], we're removing `spring-boot-starter-web` as a transitive dependency from `spring-boot-starter-freemarker`.
+
+=== Spring MVC path matching default behavior change
+We've decided to change the default for suffix path matching in Spring MVC applications (see https://github.com/spring-projects/spring-boot/issues/11105[#11105]). This feature is not enabled by default anymore, following a https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-ann-requestmapping-suffix-pattern-match[best practice documented in Spring Framework].
+
+If your application expects requests like `"GET /projects/spring-boot.json"` to be mapped to `@GetMapping("/projects/spring-boot")` mappings, this change is affecting you.
+
+For more information about this and how to mitigate that change, check out https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-developing-web-applications.html#boot-features-spring-mvc-pathmatch[the reference documentation about path matching and content negotiation in Spring Boot].
 
 
 == New and Noteworthy
