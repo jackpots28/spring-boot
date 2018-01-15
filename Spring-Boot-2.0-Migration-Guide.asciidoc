@@ -69,6 +69,14 @@ new Binder(ConfigurationPropertySources.from(propertySource))
 
 Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`. With the new support of Spring WebFlux, `spring-boot-starter-mustache`, `spring-boot-starter-freemarker` and `spring-boot-starter-thymeleaf` aren’t depending on on it anymore. It is the developer’s responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux`.
 
+### Spring MVC path matching default behavior change
+We've decided to change the default for suffix path matching in Spring MVC applications (see https://github.com/spring-projects/spring-boot/issues/11105[#11105]). This feature is not enabled by default anymore, following a https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-ann-requestmapping-suffix-pattern-match[best practice documented in Spring Framework].
+
+If your application expects requests like `"GET /projects/spring-boot.json"` to be mapped to `@GetMapping("/projects/spring-boot")` mappings, this change is affecting you.
+
+For more information about this and how to mitigate that change, check out https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-developing-web-applications.html#boot-features-spring-mvc-pathmatch[the reference documentation about path matching and content negotiation in Spring Boot].
+
+
 ## Security
 
 Spring Boot 2 greatly simplifies the default security configuration and makes adding custom security easy. Rather than having several security-related auto-configurations, Spring Boot now has a single behaviour that backs off as soon as you add your own `WebSecurityConfigurerAdapter`.
