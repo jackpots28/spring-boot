@@ -24,6 +24,23 @@ If your application expects requests like `"GET /projects/spring-boot.json"` to 
 
 For more information about this and how to mitigate that change, check out https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-developing-web-applications.html#boot-features-spring-mvc-pathmatch[the reference documentation about path matching and content negotiation in Spring Boot].
 
+=== Overhaul of the "/application/mappings" Actuator Endpoint
+The JSON format has changed to now properly include information about context hierarchies, multiple `DispatcherServlets`, deployed Servlets and Servlet filters. See https://github.com/spring-projects/spring-boot/issues/9979#issuecomment-357930821[#9979] for a sample JSON document.
+
+=== Spring Boot application events changes
+We've moved back `ApplicationReadyEvent` to its former position and added a new event, `ApplicationStartedEvent`.
+
+`ApplicationStartedEvent` is sent after the context has been refreshed but before any application and command-line runners have been called. `ApplicationReadyEvent` is sent after any application and command-line runners have been called. It indicates that the application is ready to service requests.
+See the https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-spring-application.html#boot-features-application-events-and-listeners[updated reference documentation].
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Animated GIFs support for Spring Boot banners
+https://twitter.com/bclozel/status/938116061332770816[Here's live demo at SpringOne Platform 2017]. Another good reason to upgrade to Spring Boot 2.0!
+
+=== HTTP/2 support for Jetty
+After Tomcat and Undertow, we now support HTTP/2 with Jetty. No need to change you JVM boot classpath or use a Java agent: we're using here the Conscrypt library for native TLS support.
+
+=== Performance improvements
+We're always tracking performance numbers and we've recently improved the performance startup time to avoid performance regressions from Spring Boot 1.5.x. See https://github.com/spring-projects/spring-boot/issues/11226[#11226].
