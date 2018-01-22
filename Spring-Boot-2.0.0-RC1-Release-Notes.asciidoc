@@ -1,6 +1,5 @@
-:guide: https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/htmlsingle
-:actuator-api: https://docs.spring.io/spring-boot/docs/2.0.0.RC1/actuator-api/html
-
+:guide: https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html
+:issue: https://github.com/spring-projects/spring-boot/issues
 
 For changes in earlier milestones, please refer to:
 
@@ -14,24 +13,25 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.0.0 M7
 See instructions in the link:Spring-Boot-2.0.0-M7-Release-Notes[2.0.0.M7 release notes] for upgrading from v2.0.0.M6 and earlier.
+
 === Starter transitive dependencies
 Just like in https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0.0-M1-Release-Notes#starter-transitive-dependencies[2.0.0.M1 with other starters], we're removing `spring-boot-starter-web` as a transitive dependency from `spring-boot-starter-freemarker`.
 
 === Spring MVC path matching default behavior change
-We've decided to change the default for suffix path matching in Spring MVC applications (see https://github.com/spring-projects/spring-boot/issues/11105[#11105]). This feature is not enabled by default anymore, following a https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-ann-requestmapping-suffix-pattern-match[best practice documented in Spring Framework].
+We've decided to change the default for suffix path matching in Spring MVC applications (see {issue}/11105[#11105]). This feature is not enabled by default anymore, following a https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-ann-requestmapping-suffix-pattern-match[best practice documented in Spring Framework].
 
 If your application expects requests like `"GET /projects/spring-boot.json"` to be mapped to `@GetMapping("/projects/spring-boot")` mappings, this change is affecting you.
 
 For more information about this and how to mitigate that change, check out https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-developing-web-applications.html#boot-features-spring-mvc-pathmatch[the reference documentation about path matching and content negotiation in Spring Boot].
 
 === Overhaul of the "/application/mappings" Actuator Endpoint
-The JSON format has changed to now properly include information about context hierarchies, multiple `DispatcherServlets`, deployed Servlets and Servlet filters. See https://github.com/spring-projects/spring-boot/issues/9979#issuecomment-357930821[#9979] for a sample JSON document.
+The JSON format has changed to now properly include information about context hierarchies, multiple `DispatcherServlets`, deployed Servlets and Servlet filters. See {issue}/9979#issuecomment-357930821[#9979] for a sample JSON document.
 
 === Spring Boot application events changes
 We've moved back `ApplicationReadyEvent` to its former position and added a new event, `ApplicationStartedEvent`.
 
 `ApplicationStartedEvent` is sent after the context has been refreshed but before any application and command-line runners have been called. `ApplicationReadyEvent` is sent after any application and command-line runners have been called. It indicates that the application is ready to service requests.
-See the https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-spring-application.html#boot-features-application-events-and-listeners[updated reference documentation].
+See the {guide}/boot-features-spring-application.html#boot-features-application-events-and-listeners[updated reference documentation].
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
@@ -40,7 +40,7 @@ TIP: Check link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration 
 https://twitter.com/bclozel/status/938116061332770816[Here's live demo at SpringOne Platform 2017]. Another good reason to upgrade to Spring Boot 2.0!
 
 === HTTP/2 support for Jetty
-After Tomcat and Undertow, we now support HTTP/2 with Jetty. No need to change you JVM boot classpath or use a Java agent: we're using here the Conscrypt library for native TLS support.
+After Tomcat and Undertow, we now support HTTP/2 with Jetty. No need to change you JVM boot classpath or use a Java agent: we're using here the Conscrypt library for native TLS support. Check out {guide}/howto-embedded-web-servers.html#howto-configure-http2-jetty[the reference documentation for this feature].
 
 === Performance improvements
-We're always tracking performance numbers and we've recently improved the performance startup time to avoid performance regressions from Spring Boot 1.5.x. See https://github.com/spring-projects/spring-boot/issues/11226[#11226].
+We're always tracking performance numbers and we've recently improved the performance startup time to avoid performance regressions from Spring Boot 1.5.x. See {issue}/11226[#11226].
