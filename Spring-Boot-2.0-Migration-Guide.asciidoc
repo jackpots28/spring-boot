@@ -1,16 +1,25 @@
 :guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle
 :actuator-api: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html
 
-Spring Boot 2.0 Migration Guide
+This document is meant to help you migrate your application to Spring Boot 2.0 by providing thematic sections that mirror the developer guide.
 
-This document is meant to help you migrate your application to Spring Boot 2 by providing a curated list of resources and thematic sections that mirror the developer guide.
+First, *Spring Boot 2.0 requires Java 8 or later*. Java 6 and 7 are no longer supported.
 
-TIP: The migration guide is still work in progress
+With Spring Boot 2.0, many configuration properties were renamed/removed and developers need to update their `application.properties`/`application.yml` accordingly. To help you with that, Spring Boot ships a new `spring-boot-deprecated-properties-support` module. Once added as a dependency to your project, this will not only analyze your application's environment and print diagnostics at startup, but also temporarily migrate properties at runtime for you. This is a must have during your application migration: 
 
-# Useful resources
+```xml
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-deprecated-properties-support</artifactId>
+</dependency>
+```
+
+If you wish to look into specifics, here's a curated list of resources - otherwise, proceed to the next sections:
 
 - link:Spring-Boot-2.0.0-Release-Notes[Spring Boot 2.0.0 Release Notes]
 - link:Spring-Boot-with-Java-9[Running Spring Boot on Java 9]
+
+TIP: The migration guide is still work in progress
 
 # Spring Boot Features
 
@@ -18,7 +27,7 @@ TIP: The migration guide is still work in progress
 
 ### Web Environment
 
-Spring Boot applications can now operates in more modes so `spring.main.web-environment` property is now deprecated in favour of `spring.main.web-application-type` that provides more control.
+Spring Boot applications can now operates in more modes so `spring.main.web-environment` property is now deprecated in favor of `spring.main.web-application-type` that provides more control.
 
 If you want to make sure an application doesn't start a web server you'd have to change the property to:
 
@@ -34,12 +43,11 @@ TIP: there is also a `setWebApplicationType` on `SpringApplication` if you want 
 ### Type-safe Configuration Properties
 
 #### Relaxed binding
-
 The rules related to relaxed binding
-link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened]. Let's assume an exiting `acme.my-project.my-name` property:
+link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened]. Let's assume an existing `acme.my-project.my-name` property:
 
-. All prefixes _must be_ in kebab-case format (lower-case, hyphen separated), `acme.myProject` or `acme.my_project` are invalid
-. Property names can use kebab-case, camel-case or snake-case, `my-name`, `myName`, `my_name`
+. All prefixes _must be_ in kebab-case format (lower-case, hyphen separated), `acme.myProject` or `acme.my_project` are invalid - you must use `acme.my-project` here
+. Property names can use kebab-case (`my-name`), camel-case (`myName`) or snake-case (`my_name`)
 . Environment properties (from the OS environment variables) _must use_ the usual upper case underscore format where the underscore should _only_ be used to separate parts of the key, ACME_MYPROJECT_MYNAME
 
 This new relaxed bindings as several advantages:
@@ -59,8 +67,7 @@ new Binder(ConfigurationPropertySources.from(propertySource))
 ## Developing Web Applications
 
 ### Web Starter as a transitive dependency
-
-Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`. With the new support of Spring WebFlux, `spring-boot-starter-mustache`, `spring-boot-starter-freemarker` and `spring-boot-starter-thymeleaf` aren’t depending on on it anymore. It is the developer’s responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux`.
+Previously several Spring Boot starters were transitively depending on Spring MVC with `spring-boot-starter-web`. With the new support of Spring WebFlux, `spring-boot-starter-mustache`, `spring-boot-starter-freemarker` and `spring-boot-starter-thymeleaf` aren’t depending on it anymore. It is the developer’s responsibility to choose and add `spring-boot-starter-web` or `spring-boot-starter-webflux`.
 
 ### Spring MVC path matching default behavior change
 We've decided to change the default for suffix path matching in Spring MVC applications (see https://github.com/spring-projects/spring-boot/issues/11105[#11105]). This feature is not enabled by default anymore, following a https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-ann-requestmapping-suffix-pattern-match[best practice documented in Spring Framework].
@@ -76,7 +83,7 @@ Spring Boot 2 greatly simplifies the default security configuration and makes ad
 
 You are affected if you were using any of the following properties:
 
-```
+```properties
 security.basic.authorize-mode
 security.basic.enabled
 security.basic.path
@@ -107,25 +114,23 @@ The security auto-configuration no longer exposes options and uses Spring Securi
 Spring Boot configures a single user with a generated password, by default. The user can be configured using properties under `spring.security.user.*`. To customize the user further or add other users, you will have to expose a `UserDetailsService` bean instead. https://github.com/spring-projects/spring-boot/blob/424793d806006144726796b7a656dbaf783d59c6/spring-boot-samples/spring-boot-sample-secure/src/main/java/sample/secure/SampleSecureApplication.java#L41[This sample demonstrates how to do it].
 
 ### Oauth2
-
 Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security]. Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
 
 If you depend on Spring Security OAuth features that have not yet been migrated, you will need to add a dependency for https://github.com/spring-projects/spring-security-oauth2-boot[org.springframework.security.oauth.boot]. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
 
-[[actuator-security]]
-### Actuator Security
 
+### Actuator Security
 There is no longer a separate security auto-configuration for the Actuator  (`management.security.*` property are gone). The `sensitive` flag of each endpoint is also gone to make things more explicit in the security configuration. If you were relying to this behaviour, you need to create or adapt your security configuration to secure endpoints with the role of your choice.
 
 For instance, assuming the following config
 
-```
+```properties
 endpoints.flyway.sensitive=false
 endpoints.info.sensitive=true
 management.security.roles=MY_ADMIN
 ```
 
-```
+```java
 http
     .authorizeRequests()
         .requestMatchers(EndpointRequest.to("health", "flyway")).permitAll()
