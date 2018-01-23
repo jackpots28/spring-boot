@@ -24,7 +24,7 @@ If your application expects requests like `"GET /projects/spring-boot.json"` to 
 
 For more information about this and how to mitigate that change, check out https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-developing-web-applications.html#boot-features-spring-mvc-pathmatch[the reference documentation about path matching and content negotiation in Spring Boot].
 
-=== Overhaul of the "/application/mappings" Actuator Endpoint
+=== Overhaul of the "/actuator/mappings" Actuator Endpoint
 The JSON format has changed to now properly include information about context hierarchies, multiple `DispatcherServlets`, deployed Servlets and Servlet filters. See {issue}/9979#issuecomment-357930821[#9979] for a sample JSON document.
 
 === Spring Boot application events changes
