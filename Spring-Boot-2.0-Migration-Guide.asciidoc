@@ -153,7 +153,9 @@ To support those use cases, you can now define a `HibernatePropertiesCustomizer`
 
 ## Working with NoSQL Technologies
 
-### Redis
+### Elasticsearch
+
+Elasticsearch has been upgraded to 5.4+. In line with https://www.elastic.co/blog/elasticsearch-the-server[Elastic’s announcement that embedded Elasticsearch is no longer supported], auto-configuration of a `NodeClient` has been removed. A `TransportClient` can be auto-configured by using `spring.data.elasticsearch.cluster-nodes` to provide the addresses of one or more nodes to connect to.
 
 # Spring Boot Actuator
 Spring Boot 2 brings important changes to the actuator, both internal and user-facing, please check the link:{guide}/#production-ready[updated section in the reference guide] and the link:{actuator-api}[new Actuator API documentation].
