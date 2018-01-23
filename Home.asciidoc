@@ -3,7 +3,7 @@ Spring Boot takes an opinionated view of building production-ready Spring applic
 See http://projects.spring.io/spring-boot[projects.spring.io/spring-boot] for details.
 
 == Release Notes
-See the following release notes for upgrade instructions and ``new and noteworthy'' features:
+See the following release notes for upgrade instructions and _new and noteworthy_ features:
 
 - link:Spring-Boot-2.0-Release-Notes[v2.0 (work in progress)]
 - link:Spring-Boot-1.5-Release-Notes[v1.5]
