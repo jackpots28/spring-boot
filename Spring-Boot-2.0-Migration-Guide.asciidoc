@@ -28,13 +28,6 @@ spring.main.web-application-type=none
 
 TIP: there is also a `setWebApplicationType` on `SpringApplication` if you want to do that programmatically.
 
-### Using the ApplicationRunner or CommandLineRunner
-
-In `1.x`, `ApplicationRunner` and `CommandLineRunner` beans were invoked as part of the startup process. This was confusing as Spring Boot gave the full startup time only once all runners have completed. In `2.x` they are invoked _after_ the startup process has completed and the HTTP connector (if any) starts accepting requests.
-
-If you were using this callback to initialize something before the HTTP connector starts accepting requests, please update your code to use `@PostConstruct`. If you want to invoke something as late as possible (but before the connector starts), you can implement `SmartInitializingBean`.
-
-Otherwise, there is no update necessary.
 
 ## Externalized Configuration
 
