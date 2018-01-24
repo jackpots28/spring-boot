@@ -187,6 +187,23 @@ You can explicitly enable the `/shutdown` endpoint with:
 management.endpoint.shutdown.enabled=true
 ```
 
+.Endpoint changes
+|===
+|1.x Endpoint |Changes
+
+|`/actuator`
+|No longer available. There is, however, a mapping available at the root of `management.endpoints.web.base-path` that provides links to all the exposed endpoints.
+
+|`/autoconfig`
+|Renamed to `/conditions`
+
+|`/docs`
+|No longer available (the link:{actuator-api}[API documentation] is part of the published documentation now)
+
+|`/health`
+|Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` flag (`false` by default). By default, `/actuator/health` is exposed and only shows the status.
+|===
+
 Endpoint properties have changed as follows:
 
 * `endpoints.<id>.enabled` has moved to `management.endpoint.<id>.enabled`
@@ -194,19 +211,6 @@ Endpoint properties have changed as follows:
 * `endpoints.<id>.sensitive` has no replacement (See link:#actuator-security[Actuator Security])
 * `endpoints.<id>.path` has moved to `management.endpoints.web.path-mapping.<id>`
 
-The following endpoints have changed:
-
-* The `actuator` endpoint is no longer available. There is, however, a mapping available at the root of `management.endpoints.web.base-path` that provides links to all the exposed endpoints.
-* The `autoconfig` endpoint has been renamed to `conditions` (and its URL to `/actuator/conditions` by default)
-* The `docs` endpoint is no longer available (the link:{actuator-api}[API documentation] is part of the published documentation now)
-
-
-### Health
-Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` flag (`false` by default).
-
-By default, `/actuator/health` is exposed and only shows the status.
-
-### Jolokia
 
 ## Monitoring and management
 The support for CRaSH was already deprecated in `1.5` and has been removed in 2.0.
