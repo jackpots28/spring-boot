@@ -225,14 +225,6 @@ The support for CRaSH was already deprecated in `1.5` and has been removed in 2.
 
 # How-To Guides
 
-## Database Initialization
+## Hot swapping
 
-### Initialize a Database
-
-### Flyway
-
-The namespace for Flyway has moved to `spring.flyway`.
-
-### Liquibase
-
-The namespace for Liquibase has moved to `spring.liquibase`.
+As the Spring Loaded project has been moved to the attic, its support in Spring Boot has been removed. We advise to use Devtools instead.
