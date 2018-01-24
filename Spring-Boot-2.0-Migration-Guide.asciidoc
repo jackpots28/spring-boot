@@ -179,7 +179,7 @@ Endpoint properties have changed as follows:
 
 The following endpoints have changed:
 
-* The `actuator` endpoint is no longer available
+* The `actuator` endpoint is no longer available. There is, however, a mapping available at the root of `management.endpoints.web.base-path` that provides links to all the exposed endpoints.
 * The `autoconfig` endpoint has been renamed to `conditions` (and its URL to `/actuator/conditions` by default)
 * The `docs` endpoint is no longer available (the link:{actuator-api}[API documentation] is part of the published documentation now)
 
