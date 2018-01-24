@@ -170,6 +170,23 @@ management.endpoints.web.base-path=/
 
 ## Endpoints
 
+To make an actuator endpoint available via HTTP, it needs to be both *enabled* and *exposed*. By default:
+
+* only the `/health` and `/info` endpoints are exposed, **regardless of Spring Security being present and configured in your application**.
+* all endpoints but `/shutdown` are enabled.
+
+You can expose all endpoints as follows:
+
+```properties
+management.endpoints.web.expose=*
+```
+
+You can explicitly enable the `/shutdown` endpoint with:
+
+```properties
+management.endpoint.shutdown.enabled=true
+```
+
 Endpoint properties have changed as follows:
 
 * `endpoints.<id>.enabled` has moved to `management.endpoint.<id>.enabled`
@@ -191,17 +208,7 @@ By default, `/actuator/health` is exposed and only shows the status.
 
 ### Jolokia
 
-## Monitoring and Management over HTTP
-
-By default, the `health` and `info` endpoints are exposed, **regardless of Spring Security being present and configured in your application**. You can enable expose all endpoints as follows:
-
-```
-management.endpoints.web.expose=*
-```
-
-TIP: This changes the exposure and does not enable endpoints that are disabled (i.e. the `/shutdown` endpoint will not be exposed unless you explicitly enable it via `management.endpoint.shutdown.enabled=true`).
-
-## Monitoring and management using a remote shell
+## Monitoring and management
 The support for CRaSH was already deprecated in `1.5` and has been removed in 2.0.
 
 ## Metrics
