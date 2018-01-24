@@ -7,12 +7,12 @@ This document is meant to help you migrate your application to Spring Boot 2.0 b
 
 First, *Spring Boot 2.0 requires Java 8 or later*. Java 6 and 7 are no longer supported.
 
-With Spring Boot 2.0, many configuration properties were renamed/removed and developers need to update their `application.properties`/`application.yml` accordingly. To help you with that, Spring Boot ships a new `spring-boot-deprecated-properties-support` module. Once added as a dependency to your project, this will not only analyze your application's environment and print diagnostics at startup, but also temporarily migrate properties at runtime for you. This is a must have during your application migration: 
+With Spring Boot 2.0, many configuration properties were renamed/removed and developers need to update their `application.properties`/`application.yml` accordingly. To help you with that, Spring Boot ships a new `spring-boot-properties-migrator` module. Once added as a dependency to your project, this will not only analyze your application's environment and print diagnostics at startup, but also temporarily migrate properties at runtime for you. This is a must have during your application migration: 
 
 ```xml
 <dependency>
   <groupId>org.springframework.boot</groupId>
-  <artifactId>spring-boot-deprecated-properties-support</artifactId>
+  <artifactId>spring-boot-properties-migrator</artifactId>
 </dependency>
 ```
 
