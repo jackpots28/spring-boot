@@ -160,6 +160,12 @@ Elasticsearch has been upgraded to 5.4+. In line with https://www.elastic.co/blo
 # Spring Boot Actuator
 Spring Boot 2 brings important changes to the actuator, both internal and user-facing, please check the link:{guide}/#production-ready[updated section in the reference guide] and the link:{actuator-api}[new Actuator API documentation].
 
+You should expect changes in the programming model, configuration keys and the response format of some endpoints. Actuator is now natively supported on Spring MVC, Spring WebFlux and Jersey.
+
+## Build
+
+The code of the Actuator has been split in two modules: the existing `spring-boot-actuator` and a new `spring-boot-actuator-autoconfigure`. If you were importing the actuator using its original module (`spring-boot-actuator`), please consider using the `spring-boot-starter-actuator` starter instead.
+
 ## Base path
 
 All endpoints have moved to `/actuator` by default. If you want to restore the behaviour of 1.x (i.e. having `/health` instead of `/actuator/health`), set the following property:
@@ -212,10 +218,34 @@ Endpoint properties have changed as follows:
 * `endpoints.<id>.path` has moved to `management.endpoints.web.path-mapping.<id>`
 
 
+## Migrate custom endpoints
+
+If you have custom actuator endpoints, please https://spring.io/blog/2017/08/22/introducing-actuator-endpoints-in-spring-boot-2-0[check out the dedicated blog post]. The team also wrote a wiki page that describes https://github.com/spring-projects/spring-boot/wiki/Migrating-a-custom-Actuator-endpoint-to-Spring-Boot-2[how to migrate your existing Actuator endpoints] to the new infrastructure.
+
+
 ## Monitoring and management
 The support for CRaSH was already deprecated in `1.5` and has been removed in 2.0.
 
-## Metrics
+
+# Metrics
+
+Spring Boot’s own metrics have been replaced with support, including auto-configuration, for https://micrometer.io/[Micrometer] and dimensional metrics.
+
+## Setting up Micrometer
+If your Spring Boot 2.0 application already depends on Actuator, Micrometer is already here and auto-configured.
+If you wish to export metrics to an external registry like Prometheus, Atlas or Datadog, Micrometer provides dependencies for many registries; you can then configure your application with `spring.metrics.*` properties to export to a particular registry.
+
+For more on this, check out the http://micrometer.io/docs/ref/spring/2.0[Micrometer documentation about Spring Boot 2.0].
+
+## Migrating custom Counters/Gauges
+Instead of injecting `CounterService` or `GaugeService` instances in your application code, you can create various metrics by:
+* injecting a `MeterRegistry` and calling methods on it
+* directly calling static methods like `Counter featureCounter = Metrics.counter("feature");`
+
+Micrometer brings many interesting features - check out the http://micrometer.io/docs/concepts[core concepts behind Micrometer] and the {guide}#production-ready-metrics[specifics about Spring Boot integration].
+
+## Spring Boot 1.5 support
+You can plug existing Spring Boot 1.5 applications in the same metrics infrastructure by using the http://micrometer.io/docs/ref/spring/1.5[Micrometer Legacy support].
 
 # Build Tool Plugins
 
