@@ -239,6 +239,7 @@ For more on this, check out the http://micrometer.io/docs/ref/spring/2.0[Microme
 
 ## Migrating custom Counters/Gauges
 Instead of injecting `CounterService` or `GaugeService` instances in your application code, you can create various metrics by:
+
 * injecting a `MeterRegistry` and calling methods on it
 * directly calling static methods like `Counter featureCounter = Metrics.counter("feature");`
 
