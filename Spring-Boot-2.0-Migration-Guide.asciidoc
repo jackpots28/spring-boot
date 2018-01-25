@@ -78,6 +78,10 @@ If your application expects requests like `"GET /projects/spring-boot.json"` to 
 
 For more information about this and how to mitigate that change, check out https://docs.spring.io/spring-boot/docs/2.0.0.RC1/reference/html/boot-features-developing-web-applications.html#boot-features-spring-mvc-pathmatch[the reference documentation about path matching and content negotiation in Spring Boot].
 
+### Servlet filters
+The default dispatcher types for a Servlet Filter are now `DipatcherType.REQUEST`; this aligns Spring Boot’s default with the Servlet specification’s default. If you wish to map a filter to other dispatcher types, please register your Filter using a `FilterRegistrationBean`.
+
+NOTE: Spring Security and Spring Session filters are configured for `ASYNC`, `ERROR`, and `REQUEST` dispatcher types.
 
 ## Security
 
