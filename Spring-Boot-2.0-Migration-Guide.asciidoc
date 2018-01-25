@@ -25,8 +25,16 @@ TIP: The migration guide is still work in progress
 
 # Building your Spring Boot application
 
-## Spring Boot Gradle Plugin
+## Spring Boot Maven plugin
+The plugin configuration attributes that are exposed as properties now all start with a `spring-boot` prefix for consistency and to avoid clashes with other plugins.
 
+For instance, the following command enables the `foo` profile using the command line:
+
+```
+mvn spring-boot:run -Dspring-boot.run.profiles=foo
+```
+
+## Spring Boot Gradle Plugin
 Spring Boot’s Gradle plugin has been largely rewritten to enable a number of significant improvements. You can read more about the plugin’s capabilities in its https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference[reference] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/api[api] documentation.
 
 ### Dependency management
@@ -279,8 +287,10 @@ Micrometer brings many interesting features - check out the http://micrometer.io
 You can plug existing Spring Boot 1.5 applications in the same metrics infrastructure by using the http://micrometer.io/docs/ref/spring/1.5[Micrometer Legacy support].
 
 
-# How-To Guides
+# Developer tools
 
 ## Hot swapping
-
 As the Spring Loaded project has been moved to the attic, its support in Spring Boot has been removed. We advise to use Devtools instead.
+
+## Devtools Remote Debug Tunnel
+The support for tunnelling remote debugging over HTTP has been removed from Devtools. 
