@@ -258,6 +258,22 @@ You can plug existing Spring Boot 1.5 applications in the same metrics infrastru
 
 ## Spring Boot Gradle Plugin
 
+Spring Boot’s Gradle plugin has been largely rewritten to enable a number of significant improvements. You can read more about the plugin’s capabilities in its https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference[reference] and https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/api[api] documentation.
+
+### Building executable jars and wars
+The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively. 
+
+### Dependency management
+Spring Boot’s Gradle plugin no longer automatically applies the dependency management plugin. Instead, Spring Boot’s plugin now reacts to the dependency management plugin being applied by importing the correct version of the spring-boot-dependencies bom. This gives you more control over how and when dependency management is configured.
+
+For most applications applying the dependency management plugin will be sufficient:
+
+```groovy
+apply plugin: 'io.spring.dependency-management'
+```
+
+NOTE: The dependency management plugin remains a transitive dependency of spring-boot-gradle-plugin so there’s no need for it to be listed as a classpath dependency in your buildscript configuration.
+
 # How-To Guides
 
 ## Hot swapping
