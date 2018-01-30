@@ -47,6 +47,11 @@ See the {guide}/boot-features-spring-application.html#boot-features-application-
 === Spring Security default user
 We've restored the ability to auto-configure a single user via configuration keys. These can be found at `spring.security.user`.
 
+=== Spring Security Matchers
+The API for configuring Spring Security matchers has been modified to accommodate more matchers. For servlet applications, a `RequestMatcher` can be obtained via `PathRequest`. `StaticResourceRequest` is now accessible via `PathRequest.toStaticResources()`. A matcher for the configured H2console path can be obtained via `PathRequest.toH2Console()`. 
+
+`EndpointRequest` and `PathRequest` have been added for WebFlux applications for obtaining a `ServerWebExchangeMatcher`.
+
 === Audit event API change
 `AuditEventRepository` now has a single method with all optional arguments. The related endpoint does no longer require an `after` parameter.
 
