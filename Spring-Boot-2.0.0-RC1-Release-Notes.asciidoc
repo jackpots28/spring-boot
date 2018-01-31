@@ -57,7 +57,7 @@ The API for configuring Spring Security matchers has been modified to accommodat
 
 === Servlet-specific server configuration properties
 
-`+server.*+` configuration properties that are specific to Servlet-based web applications (rather than reactive web applications) have been moved to `+server.servlet.*+`. Please see the link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for further details.
+`+server.*+` configuration properties that are specific to Servlet-based web applications (rather than reactive web applications) have been moved to `+server.servlet.*+`. Please see link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for further details.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
