@@ -53,7 +53,7 @@ The API for configuring Spring Security matchers has been modified to accommodat
 `EndpointRequest` and `PathRequest` have been added for WebFlux applications for obtaining a `ServerWebExchangeMatcher`.
 
 === Audit event API change
-`AuditEventRepository` now has a single method with all optional arguments. The related endpoint does no longer require an `after` parameter.
+`AuditEventRepository` now has a single method with all optional arguments. The related endpoint no longer requires an `after` parameter.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
