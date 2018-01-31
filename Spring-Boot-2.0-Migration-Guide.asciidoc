@@ -71,9 +71,7 @@ TIP: there is also a `setWebApplicationType` on `SpringApplication` if you want 
 
 ## Externalized Configuration
 
-### Type-safe Configuration Properties
-
-#### Relaxed binding
+### Relaxed binding
 The rules related to relaxed binding
 link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened]. Let's assume an existing `acme.my-project.my-name` property:
 
@@ -93,6 +91,8 @@ new Binder(ConfigurationPropertySources.from(propertySource))
 		.bind("com.foo", Bindable.of(target)))
 ```
 
+### Configuration location
+The behavior of the `spring.config.location` configuration has been fixed; it previously added a location to the list of default ones, now it replaces the default locations. If you were relying on the way it was handled previously, you should now use `spring.config.additional-location` instead.
 
 
 ## Developing Web Applications
