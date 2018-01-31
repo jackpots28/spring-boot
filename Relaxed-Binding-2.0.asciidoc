@@ -113,7 +113,7 @@ spring.myexample.foo=bar
 spring.myexample.hello=world
 ----
 
-For map keys with `.` in them, surround the key name with `[]`. For example:
+For map keys with non-alphanumeric characters (other than `-`) in them, surround the key name with `[]`. For example:
 [source,yaml]
 ----
 spring:
