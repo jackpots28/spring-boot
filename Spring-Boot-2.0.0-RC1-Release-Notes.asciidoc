@@ -34,7 +34,7 @@ The endpoint has been renamed to `httptrace` and, as a result, can now be access
 Jolokia is now an Actuator endpoint and can be managed like any other endpoint. As a result, its namespace has moved to `management.endpoint.jolokia`.
 
 === Configuration key harmonization
-In our effort to limit the number of root namespaces that Spring Boot uses, banner-related properties have been relocated to `spring.banner.
+In our effort to limit the number of root namespaces that Spring Boot uses, banner-related properties have been relocated to `spring.banner`.
 
 Also, `spring.metrics` are now available at `management.metrics`.
 
