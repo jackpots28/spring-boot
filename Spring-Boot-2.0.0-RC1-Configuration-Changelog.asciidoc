@@ -1,12 +1,12 @@
-Configuration properties change between `2.0.0.M7` and `2.0.0.BUILD-SNAPSHOT`
+Configuration properties change between `2.0.0.M7` and `2.0.0.RC1`
 
-.Deprecated keys in `2.0.0.BUILD-SNAPSHOT`
+.Deprecated keys in `2.0.0.RC1`
 |======================
 |Key  |Replacement |Reason
 |`spring.flyway.sql-migration-suffix` | |
 |======================
 
-.New keys in `2.0.0.BUILD-SNAPSHOT`
+.New keys in `2.0.0.RC1`
 |======================
 |Key  |Default value |Description
 |`management.endpoint.jolokia.config` | |Jolokia settings.
@@ -160,7 +160,7 @@ Configuration properties change between `2.0.0.M7` and `2.0.0.BUILD-SNAPSHOT`
 |`spring.webflux.date-format` | |Date format to use.
 |======================
 
-.Removed keys in `2.0.0.BUILD-SNAPSHOT``
+.Removed keys in `2.0.0.RC1``
 |======================
 |Key  |Replacement |Reason
 |`banner.charset` |`spring.banner.charset` |
