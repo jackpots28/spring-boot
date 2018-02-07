@@ -245,7 +245,7 @@ management.endpoint.shutdown.enabled=true
 |No longer available (the link:{actuator-api}[API documentation] is part of the published documentation now)
 
 |`/health`
-|Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` flag (`false` by default). By default, `/actuator/health` is exposed and only shows the status.
+|Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` option: `never`, `always`, `when-authenticated`. By default, `/actuator/health` is exposed and details are only shown to authenticated users.
 |===
 
 Endpoint properties have changed as follows:
