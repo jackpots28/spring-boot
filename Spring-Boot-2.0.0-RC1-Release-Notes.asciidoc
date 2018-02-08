@@ -63,6 +63,10 @@ The API for configuring Spring Security matchers has been modified to accommodat
 
 `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` is now disabled by default.
 
+=== `RestTemplateBuilder`
+
+The `requestFactory(ClientHttpRequestFactory)` method has been replaced by a new `requestFactory(Supplier<ClientHttpRequestFactory> requestFactorySupplier)` method. The use of a `Supplier` allows every template produced by the builder to use its own request factory, thereby avoiding side-effects that can be caused by sharing a factory. See https://github.com/spring-projects/spring-boot/issues/11255[#11255].
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
