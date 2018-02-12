@@ -2,10 +2,10 @@
 
 When you're fixing a bug, the first thing to do is to decide where the fix needs to be made. Typically, the fix will be applied to the earliest-affected maintenance branch. However, if the fix is considered high risk, then it may be appropriate to only make the change in master.
 
-If you're fixing an issue in 1.2.x the rough sequence of commands would be:
+If you're fixing an issue in 1.5.x the rough sequence of commands would be:
 
 ----
-$ git checkout 1.2.x
+$ git checkout 1.5.x
 $ git pull
 ----
 
@@ -16,7 +16,7 @@ $ git add
 $ git commit
 $ git checkout master
 $ git pull
-$ git merge --no-ff 1.2.x
+$ git merge --no-ff 1.5.x
 $ git push
 ----
 
@@ -25,12 +25,12 @@ $ git push
 If a change has already been made on master and that change is now also wanted in a maintenance branch then you can back port it using cherry-pick
 
 ----
-$ git checkout 1.2.x
+$ git checkout 1.5.x
 $ git pull
 $ git cherry-pick <SHA>
 $ git checkout master
 $ git pull
-$ git merge --no-ff 1.2.x
+$ git merge --no-ff 1.5.x
 $ git push
 ----
 
@@ -42,11 +42,11 @@ When you're making a change in multiple branches, conflicts may occur. The best 
 ## Why not always fix in master and then back port using cherry-pick?
 The problem with cherry-picking is that you end up with two different commits with different SHAs for what should have been the same change. That doesn't happen when you merge forwards. Having a single commit for a change is important as it allows Git's standard tools to be used to, for example, find out which branches contain a change. 
 
-A change that was made in 1.1.x and then merged forwards:
+A change that was made in 1.5.x and then merged forwards:
 
 ----
 $ git branch --contains 7945b29669869f79b66b67dad420d7d9d0abb3ec
-    1.1.x
+    1.5.x
     master
 ----
 
