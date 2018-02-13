@@ -29,7 +29,7 @@ This endpoint exposes three operations:
 * A more dedicated read operation (with a `name` selector)
 * A write operation with the same selector and an additional parameter that needs to be mapped by the tech-specific infrastructure
 
-If you need to provide an optional argument, it can be annotate with `@Nullable`. By default, all parameters are mandatory.
+If you need to provide an optional argument, it can be annotated with `@Nullable`. By default, all parameters are mandatory.
 
 ## Web endpoint
 
