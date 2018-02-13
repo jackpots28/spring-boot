@@ -222,7 +222,7 @@ To make an actuator endpoint available via HTTP, it needs to be both *enabled* a
 You can expose all endpoints as follows:
 
 ```properties
-management.endpoints.web.expose=*
+management.endpoints.web.exposure.include=*
 ```
 
 You can explicitly enable the `/shutdown` endpoint with:
