@@ -1,5 +1,6 @@
 :guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle
 :actuator-api: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html
+:gradle: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/html/
 
 This document is meant to help you migrate your application to Spring Boot 2.0 by providing thematic sections that mirror the developer guide.
 
@@ -266,11 +267,22 @@ In Spring Boot 1.x, some users were extending from `HibernateJpaAutoConfiguratio
 
 To support those use cases, you can now define a `HibernatePropertiesCustomizer` bean that gives you full control over Hibernate properties, including the ability to register Hibernate interceptor declared as beans in the context.
 
-### Database initialization
-Liquibase and Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.liquibase` and `spring.flyway` respectively).
+### Flyway
+Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.flyway`)
 
+An upgrade to Spring Boot will upgrade Flyway from `3.x` to `5.x`. To make sure that the schema upgrade goes smoothly, please follow the following instructions:
+
+* First upgrade your `1.5.x` Spring Boot application to Flyway 4 (`4.2.0` at the time of writing), see the instructions for link:{guide}/#using-boot-maven-parent-pom[Maven] and link:{gradle}/#managing-dependencies-customizing[Gradle]
+* Once your schema has been upgraded to Flyway 4, upgrade to Spring Boot 2 and run the migration again to port your application to Flyway 5
+
+### Liquibase
+Liquibase configuration keys were moved to the `spring` namespace (i.e. `spring.liquibase`)
+
+### Database initialization
 Basic `DataSource` initialization is now only enabled for embedded data sources and will switch off as soon as you're using a production database. The new `spring.datasource.initialization-mode` (replacing `spring.datasource.initialize`) offers more control.
 
+### `create-drop` updated default handling
+The `spring.jpa.hibernate.ddl-auto` property defaults to `create-drop` with an embedded database only if no schema manager, such as Liquibase or Flyway, is in use. As soon as a schema manager is detected, the default changes to `none`.
 
 ## Working with NoSQL Technologies
 
