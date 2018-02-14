@@ -270,7 +270,7 @@ To support those use cases, you can now define a `HibernatePropertiesCustomizer`
 ### Flyway
 Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.flyway`)
 
-An upgrade to Spring Boot will upgrade Flyway from `3.x` to `5.x`. To make sure that the schema upgrade goes smoothly, please follow the following instructions:
+Upgrading to Spring Boot 2 will upgrade Flyway from `3.x` to `5.x`. To make sure that the schema upgrade goes smoothly, please follow the following instructions:
 
 * First upgrade your `1.5.x` Spring Boot application to Flyway 4 (`4.2.0` at the time of writing), see the instructions for link:{guide}/#using-boot-maven-parent-pom[Maven] and link:{gradle}/#managing-dependencies-customizing[Gradle]
 * Once your schema has been upgraded to Flyway 4, upgrade to Spring Boot 2 and run the migration again to port your application to Flyway 5
