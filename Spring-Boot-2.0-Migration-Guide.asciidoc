@@ -461,7 +461,7 @@ The following features are no longer available:
 
 * CRaSH support
 * Auto-configuration and dependency management for Spring Mobile
-* Auto-configuration and dependency management for Spring Social
+* Auto-configuration and dependency management for Spring Social. Please check the https://github.com/spring-projects/spring-social[Spring Social project] for more details
 * Dependency management for `commons-digester`
 
 # Dependency versions
