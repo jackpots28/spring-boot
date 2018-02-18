@@ -471,4 +471,6 @@ The minimum supported version of the following libraries has changed:
 * Gradle 4
 * Hibernate 5.2
 * Jetty 9.4
+* Spring Framework 5
+* Spring Security 5
 * Tomcat 8.5
