@@ -24,8 +24,6 @@ If you wish to look into specifics, here's a curated list of resources - otherwi
 - link:Spring-Boot-2.0.0-Release-Notes[Spring Boot 2.0.0 Release Notes]
 - link:Spring-Boot-with-Java-9[Running Spring Boot on Java 9]
 
-TIP: The migration guide is still work in progress
-
 # Building your Spring Boot application
 
 ## Spring Boot Maven plugin
