@@ -225,7 +225,7 @@ The security auto-configuration no longer exposes options and uses Spring Securi
 ### Default user
 Spring Boot configures a single user with a generated password, by default. The user can be configured using properties under `spring.security.user.*`. To customize the user further or add other users, you will have to expose a `UserDetailsService` bean instead. https://github.com/spring-projects/spring-boot/blob/424793d806006144726796b7a656dbaf783d59c6/spring-boot-samples/spring-boot-sample-secure/src/main/java/sample/secure/SampleSecureApplication.java#L41[This sample demonstrates how to do it].
 
-If you want to expose Spring Security's `AuthenticationManager` as a bean, you can do so by overriding the `authenticationManagerBean` method on your `WebSecurityConfigurerAdapter` and annotating it with `@Bean`.
+If you want to expose Spring Security's `AuthenticationManager` as a bean, override the `authenticationManagerBean` method on your `WebSecurityConfigurerAdapter` and annotate it with `@Bean`.
 
 ### Oauth2
 Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security]. Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
