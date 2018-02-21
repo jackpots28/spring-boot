@@ -2,7 +2,7 @@
 
 TIP: Check also link:Spring-Boot-2.0-Migration-Guide[the migration guide]
 
-Full release notes are link:Spring-Boot-2.0.0-RC2-Release-Notes-wip[still being worked on] and will be available when 2.0 has been released. For now you can check out release notes for the individual milestones:
+Full release notes are link:Spring-Boot-2.0.0-Release-Notes-wip[still being worked on] and will be available when 2.0 has been released. For now you can check out release notes for the individual milestones:
 
 * link:Spring-Boot-2.0.0-RC2-Release-Notes[v2.0.0 RC2]
 * link:Spring-Boot-2.0.0-RC1-Release-Notes[v2.0.0 RC1]
