@@ -19,9 +19,9 @@ See instructions in the link:Spring-Boot-2.0.0-RC1-Release-Notes[2.0.0.RC1 relea
 To reduce the confusion and provide an optimal structure, the `management.endpoints.web.expose` property has been relocated to `management.endpoints.web.exposure.include`, together with `management.endpoints.web.exposure.exclude` (formerly defined as `management.endpoints.web.exclude`). JMX-related settings have been migrated to  `management.endpoints.jmx.exposure.include` and `management.endpoints.jmx.exposure.exclude` respectively.
 
 === Micrometer
-To align with decisions in Micrometer `1.0.0`, metrics prefix for RabbitMQ, Cache and JDBC are no longer configurable (respectively `rabbitmq`, `cache` and `jdbc`)
+To align with decisions in Micrometer `1.0.0`, metrics prefix for RabbitMQ, Cache and JDBC are no longer configurable. The prefixes are now `rabbitmq`, `cache`,  and `jdbc` respectively.
 
-Also, the individual components are now dedicated auto-configurations rather than a single `MetricsAutoConfiguration`. This improves the conditions report and gives you the ability to exclude something in a more fine-graned manner if necessary.
+Also, the individual components are now dedicated auto-configurations rather than a single `MetricsAutoConfiguration`. This improves the conditions report and gives you the ability to exclude something in a more fine-grained manner if necessary.
 
 === Health endpoint
 The `health` endpoint has been revisited to allow more flexibility and align with the features in Spring Boot `1.x`. The `show-details` property is now an enum that can be `never` (default), `when-authorized` and `always`.
@@ -32,13 +32,13 @@ Check {guide}/production-ready-endpoints.html#production-ready-health[the update
 The dependency management for `webjars-locator` has changed to `webjars-locator-core`.
 
 === Repackager libraries order
-The `Repackager` has been reworked so that the order of libraries is predictable, regardless of whether it needs to be unpacked or not.
+The `Repackager` has been reworked so that the order of libraries is predictable, regardless of whether a library needs to be unpacked or not.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.0.0-RC2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Micrometer
-Spring Boot supports the GA release of Micrometer. This RC brings additional features:
+Spring Boot RC 2 supports the GA release of Micrometer. It adds the following features:
 
 * Property-based filtering of meters (see the {guide}/production-ready-metrics.html#production-ready-metrics-per-meter-properties[updated documentation])
 * `auto-create-db` flag for Influx
@@ -46,14 +46,14 @@ Spring Boot supports the GA release of Micrometer. This RC brings additional fea
 * Support for SignalFx, New Relic and Wavefront
 * `ClassLoader` and file descriptor metrics
 * Tomcat metrics
-* Hikari-specific metrics are exposed with a `hikaricp` prefix. Each metric is tagged by the name of the Pool (can be controlled with `spring.datasource.name`)
+* Hikari-specific metrics are exposed with a `hikaricp` prefix. Each metric is tagged by the name of the pool (can be controlled with `spring.datasource.name`)
 * More {guide}/production-ready-metrics.html[comprehensive documentation]
 
 === Kotlin documentation
-The reference documentation has now {guide}/boot-features-kotlin.html[a dedicated section on Kotlin].
+The reference documentation now has {guide}/boot-features-kotlin.html[a dedicated section on Kotlin].
 
 ==== CLI `encodePassword` command
-The CLI is now able to encore a password.
+The CLI is now able to encode a password.
 
 === Custom binding delimiter
 It is now possible to specify a custom delimiter when binding a collection using `@Delimiter` on the target field.
