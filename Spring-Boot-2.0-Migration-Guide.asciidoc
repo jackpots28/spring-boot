@@ -191,6 +191,10 @@ NOTE: Spring Security and Spring Session filters are configured for `ASYNC`, `ER
 ### RestTemplateBuilder
 The `requestFactory(ClientHttpRequestFactory)` method has been replaced by a new `requestFactory(Supplier<ClientHttpRequestFactory> requestFactorySupplier)` method. The use of a `Supplier` allows every template produced by the builder to use its own request factory, thereby avoiding side-effects that can be caused by sharing a factory. See https://github.com/spring-projects/spring-boot/issues/11255[#11255].
 
+### WebJars Locator
+
+Spring Boot 1.x used and provided dependency management for `org.webjars:webjars-locator`. `webjars-locator` is a https://github.com/webjars/webjars-locator/tree/ec6b793f2d6f031f6aa384a06c059ff499055652["poorly named library … that wraps the `webjars-locator-core` project"]. Dependencies on `org.webjars:webjars-locator` should be updated to use `org.webjars:webjars-locator-core` instead.
+
 ## Security
 Spring Boot 2 greatly simplifies the default security configuration and makes adding custom security easy. Rather than having several security-related auto-configurations, Spring Boot now has a single behaviour that backs off as soon as you add your own `WebSecurityConfigurerAdapter`.
 
