@@ -258,7 +258,7 @@ http
         ...
 ```
 
-Note that in `2.x`, `health` and `info` are enabled by default (with `health` details are only shown to authenticated users by default). To be consistent with those new defaults, `health` has been added to the first matcher.
+Note that in `2.x`, `health` and `info` are enabled by default (with `health` details not shown by default). To be consistent with those new defaults, `health` has been added to the first matcher.
 
 ## Working with SQL databases
 
@@ -408,7 +408,7 @@ management.endpoints.web.exposure.exclude=env
 |No longer available (the link:{actuator-api}[API documentation] is part of the published documentation now)
 
 |`/health`
-|Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` option: `never`, `always`, `when-authenticated`. By default, `/actuator/health` is exposed and details are only shown to authenticated users.
+|Rather than relying on the `sensitive` flag to figure out if the `health` endpoint had to show full details or not, there is now a `management.endpoint.health.show-details` option: `never`, `always`, `when-authenticated`. By default, `/actuator/health` is exposed and details are not shown.
 
 |`/trace`
 |Renamed to `/httptrace`
@@ -424,7 +424,9 @@ Endpoint properties have changed as follows:
 ## Endpoint format
 
 ### Overhaul of the "/actuator/mappings" Actuator Endpoint
-The JSON format has changed to now properly include information about context hierarchies, multiple `DispatcherServlets`, deployed Servlets and Servlet filters. See {issue}/9979#issuecomment-357930821[#9979] for a sample JSON document.
+The JSON format has changed to now properly include information about context hierarchies, multiple `DispatcherServlets`, deployed Servlets and Servlet filters. See {issue}/9979#issuecomment-357930821[#9979] for more details.
+
+The link:{actuator-api}/#mappings[relevant section] of the Actuator API documentation provides a sample document.
 
 ### Overhaul of the "/actuator/httptrace" Actuator Endpoint
 The structure of the response has been refined to reflect the endpoint’s focus on tracing HTTP request-response exchanges. More details about the endpoint and its response structure can be found in the link:{actuator-api}/#http-trace[relevant section] of the Actuator API documentation.
