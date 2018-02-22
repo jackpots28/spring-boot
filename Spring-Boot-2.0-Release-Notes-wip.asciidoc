@@ -6,27 +6,89 @@
 
 == Upgrading from Spring Boot 1.5
 Since this is a major release of Spring Boot upgrading existing applications can be a little more involved that usual.
-We've put together a dedicated migration guide to help you upgrade your existing Spring Boot 1.5 applications.
+We've put together a link:Spring-Boot-2.0-Migration-Guide[dedicated migration guide] to help you upgrade your existing Spring Boot 1.5 applications.
 
-If you're currently running with an earlier version of Spring Boot, we strongly recommend that you upgrade to 1.5 before migrating to 2.0.
+If you're currently running with an earlier version of Spring Boot, we strongly recommend that you link:Spring-Boot-1.5-Release-Notes[upgrade to Spring Boot 1.5] before migrating to Spring Boot 2.0.
+
+
 
 == New and Noteworthy
+TIP: Check link:Spring-Boot-2.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
 
 === Java 8 baseline and Java 9 support
+Spring Boot 2.0 requires Java 8 as a minimum version.
+Many existing APIs have been updated to take advantage of Java 8 features such as default methods on interfaces, functional callbacks and new APIs such as `javax.time`.
+If you are currently using Java 7 or earlier, you'll need to upgrade your JDK before you can develop Spring Boot 2.0 applications.
+
+Spring Boot 2.0 also works well, and has been tested with JDK 9.
+All our jars ship with automatic module name entries in the manifests for module system compatibility.
+
+
 
 === Third-party library upgrades
+Spring Boot 2.0 builds on and requires Spring Framework 5.
+You might like to read about https://github.com/spring-projects/spring-framework/wiki/What%27s-New-in-Spring-Framework-5.x[the new features available in Spring Framework 5.0], and check out their https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x[upgrade guide] before continuing.
+
+We've upgraded to the latest stable releases of other third-party jars wherever possible.
+Some notable dependency upgrades in this release include:
+
+* Tomcat 8.5
+* Flyway 5
+* Hibernate 5.2
+* Thymeleaf 3
+
+
 
 === Reactive Spring
+Many projects in the Spring portfolio are now offering first-class support for developing https://github.com/reactive-streams/reactive-streams-jvm#reactive-streams[reactive applications].
+Reactive applications are fully asynchronous and non-blocking.
+They're intended for use in an event-loop execution model vs traditional large thread pool with thread-per-request execution model.
+The https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html["Web on Reactive Stack"] section of the Spring Framework reference documentation provides an excellent primer to the subject.
+
+Spring Boot 2.0 fully supports reactive applications via auto-configuration and starter-POMs.
+The internals of Spring Boot itself have also been updated where necessary to offer reactive alernatives (the most noticeable being our embedded server support).
+
 
 ==== Spring WebFlux & WebFlux.fn
+Spring WebFlux is a fully non-blocking reactive alternative to Spring MVC.
+Spring Boot provides auto-configuration for both annotation based Spring WebFlux applications, as well as WebFlux.fn which offers a more functional style API.
+
+To get started, use the `spring-boot-starter-webflux` starter POM which will provide Spring WebFlux backed by an embedded Netty server.
+See the {docs}#boot-features-developing-web-applications[Spring Boot reference documentation] for details.
+
+
 
 ==== Reactive Spring Data
+Where the underlying enables it, Spring Data also provides support for reactive applications.
+Currently Cassandra, MongoDB, Couchbase and Redis all have reactive API support.
+
+Spring Boot includes special starter-POMs for these technologies that provide everything you need to get started.
+For example, `spring-boot-starter-data-mongodb-reactive` includes dependencies to the reactive mongo driver and project reactor.
 
 ==== Reactive Spring Security
+Spring Boot 2.0 can make use of Spring Security 5.0 to secure your reactive applications.
+Auto-configuration is provided for WebFlux applications whenever Spring Security is on the classpath.
 
-==== Embedded Netty
+Access rules for Spring Security with WebFlux can be configured via a `SecurityWebFilterChain`.
+If you've used Spring Security with Spring MVC before, this should feel quite familiar.
+See the {docs}#boot-features-security-webflux[Spring Boot reference documentation] and https://docs.spring.io/spring-security/site/docs/5.0.0.RELEASE/reference/htmlsingle/#jc-webflux[Spring Security documentation] for more details.
+
+
+
+==== Embedded Netty Server
+Since WebFlux does not rely on Servlet APIs, we're now able to offer support for Netty as an embedded server for the first time.
+The `spring-boot-starter-webflux` starter POM will pull-in Netty 4.1 and https://github.com/reactor/reactor-netty[Ractor Netty].
+
+NOTE: You can only use Netty as a reactive server. Blocking servlet API support is not provided.
+
+
 
 === HTTP/2 Support
+
+
+
 
 === Configuration Property Binding
 
@@ -39,13 +101,15 @@ If you're currently running with an earlier version of Spring Boot, we strongly 
 
 ==== Jersey & WebFlux
 
-==== @Endpoints
+==== Actuator @Endpoints
 
 ==== Micrometer
 
 
 
 === Data Support
+
+We've also switched the default datasouce connection pool from Tomcat to HikariCP.
 
 ==== Initialization
 
