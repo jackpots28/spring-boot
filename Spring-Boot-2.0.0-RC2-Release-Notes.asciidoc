@@ -35,7 +35,7 @@ The dependency management for `webjars-locator` has changed to `webjars-locator-
 The `Repackager` has been reworked so that the order of libraries is predictable, regardless of whether a library needs to be unpacked or not.
 
 === Application-related classes relocation
-`ApplicationHome, `ApplicationPid` and `ApplicationTempl` have moved to `org.springframework.boot.system`. 
+`ApplicationHome`, `ApplicationPid` and `ApplicationTemp` have moved to `org.springframework.boot.system`. 
 `ApplicationPidFileWriter` has moved to `org.springframework.boot.context`
 
 == New and Noteworthy
