@@ -36,6 +36,7 @@ The `Repackager` has been reworked so that the order of libraries is predictable
 
 === Application-related classes relocation
 `ApplicationHome`, `ApplicationPid` and `ApplicationTemp` have moved to `org.springframework.boot.system`. 
+
 `ApplicationPidFileWriter` has moved to `org.springframework.boot.context`
 
 == New and Noteworthy
