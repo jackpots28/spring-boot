@@ -4,11 +4,11 @@ The purpose of this page is to describe in detail changes to the security auto-c
 This page will also provide a migration path for users moving from 1.x to 2.0.
 
 [[security-autoconfiguration]]
-== Security Autoconfiguration
+== Security Auto-configuration
 
-Spring Boot 2.0 does not provide separate auto-configuration for user-defined endpoints and actuator endpoints. When Spring Security if on the classpath, the auto-configuration secures all endpoints by default. It adds the `@EnableWebSecurity` annotation and relies on Spring Security's content-negotiation strategy to determine whether to use `httpBasic` or `formLogin`. A user with a a default username and generated password is added, which can be used to login.
+Spring Boot 2.0 does not provide separate auto-configuration for user-defined endpoints and actuator endpoints. When Spring Security is on the classpath, the auto-configuration secures all endpoints by default. It adds the `@EnableWebSecurity` annotation and relies on Spring Security's content-negotiation strategy to determine whether to use `httpBasic` or `formLogin`. A user with a a default username and generated password is added, which can be used to login.
 
-NOTE: Most web actuator endpoints are disabled by default to prevent accidental exposure of sensitive endpoints. To enable all web actuators you can set `endpoints.default.web.enabled=true`.
+NOTE: Most web actuator endpoints are disabled by default to prevent accidental exposure of sensitive endpoints. To enable all web endpoints you can set `management.endpoints.web.exposure.include=*`.
 
 [[custom-security]]
 == Custom Security
@@ -18,19 +18,19 @@ If you want to configure custom security for your application, you will need to 
 [[custom-security-example]]
 == Custom security example
 
-* Open health actuator
-* Other actuators should require "ACTUATOR" role
+* Open env endpoint
+* Other endpoints should require `ACTUATOR` role
 * Open static resources
-* All other user-defined endpoints require "USER" role
+* All other user-defined endpoints require `USER` role
 
 In order to satisfy the above behavior, you need to add a bean of type `WebSecurityConfigurerAdapter` to your configuration:
 
 ```java
 http
     .authorizeRequests()
-        .requestMatchers(EndpointRequest.to("health")).permitAll()
+        .requestMatchers(EndpointRequest.to("env")).permitAll()
         .requestMatchers(EndpointRequest.toAnyEndpoint()).hasRole("ACTUATOR")
-        .requestMatchers(StaticResourceRequest.toCommonLocations()).permitAll()
+        .requestMatchers(PathRequest.toStaticResources().atCommonLocations).permitAll()
         .antMatchers("/**").hasRole("USER")
     .and()
         .httpBasic();
@@ -41,7 +41,7 @@ NOTE: We are using `httpBasic` as an example. You can use an authentication mech
 [[migration-path]]
 == Migrating from 1.x to 2.0
 
-NOTE: Again, we use `httpBasic` so that the example is complete. You can replace that with any other authentication mechanism, such as, `formLogin` etc.
+NOTE: Again, we use `httpBasic` so that the example is complete. You can replace that with any other authentication mechanism, such as `formLogin` for instance.
 
 === Restoring role-based access to actuators
 Previously, actuators endpoints were secured using the roles from `management.security.roles`. To restore that behavior, you can add a bean of type `WebSecurityConfigurerAdapter` to your configuration:
@@ -78,7 +78,7 @@ http
         .httpBasic();
 ```
 
-=== Disabling user defined endpoint security but not actuators
+=== Disabling user defined endpoint security but not actuator endpoints
 
 ```java
 http
@@ -89,7 +89,7 @@ http
         .httpBasic();
 ```
 
-=== Restoring sensitive/insensitive actuators
+=== Restoring sensitive/insensitive actuator endpoints
 In 1.x, you could mark endpoints as sensitive using the `endpoints.*.sensitive` flag. To restore this behavior, add a `requestMatcher` that matches all the endpoints you want to open as follows:
 
 ```java
@@ -103,7 +103,15 @@ http
 ```
 
 === Changing the username and password
-Spring Boot provides a default user with a generated password. We do not allow configuring the username and password for this anymore. If you want to configure your own user, you can define a bean of type `UserDetailsService` as follows:
+Spring Boot provides a default user with a generated password. If you want to configure that single user, note that the configuration keys have moved to `spring.security.user`:
+
+```properties
+spring.security.user.name=user
+spring.security.user.password=password
+spring.security.user.roles=USER
+```
+
+Alternatively, you can configure a `UserDetailsService` programmatically:
 
 ```java
 @Bean
@@ -113,10 +121,11 @@ public UserDetailsService userDetailsService() throws Exception {
     return manager;
 }
 ```
-As an alternative, you can also provide your own `AuthenticationManager` bean or `AuthenticationProvider` bean, which will then be used instead.
 
-=== Restoring separation of basic auth for actuators but something else for user-defined endpoints
-In 1.x, you could write custom security for your application but leave the actuators with basic authentication. You can restore this behavior by adding two `WebSecurityConfigurerAdapter` beans as follows:
+Another alternative is to provide your own `AuthenticationManager` bean or `AuthenticationProvider` bean, which will then be used instead.
+
+=== Restoring separation of basic auth for actuator endpoints but something else for user-defined endpoints
+In 1.x, you could write custom security for your application but leave the actuator endpoints with basic authentication. You can restore this behavior by adding two `WebSecurityConfigurerAdapter` beans as follows:
 
 ```
 @Configuration
