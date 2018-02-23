@@ -1,4 +1,6 @@
 :docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/reference/htmlsingle/
+:actuator-api-docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html/
+:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/gradle-plugin/reference
 :maven-docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/maven-plugin/
 :framework-docs: http://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
 
@@ -51,14 +53,13 @@ Spring Boot 2.0 fully supports reactive applications via auto-configuration and 
 The internals of Spring Boot itself have also been updated where necessary to offer reactive alernatives (the most noticeable being our embedded server support).
 
 
+
 ==== Spring WebFlux & WebFlux.fn
 Spring WebFlux is a fully non-blocking reactive alternative to Spring MVC.
 Spring Boot provides auto-configuration for both annotation based Spring WebFlux applications, as well as WebFlux.fn which offers a more functional style API.
 
 To get started, use the `spring-boot-starter-webflux` starter POM which will provide Spring WebFlux backed by an embedded Netty server.
 See the {docs}#boot-features-developing-web-applications[Spring Boot reference documentation] for details.
-
-
 
 ==== Reactive Spring Data
 Where the underlying enables it, Spring Data also provides support for reactive applications.
@@ -75,8 +76,6 @@ Access rules for Spring Security with WebFlux can be configured via a `SecurityW
 If you've used Spring Security with Spring MVC before, this should feel quite familiar.
 See the {docs}#boot-features-security-webflux[Spring Boot reference documentation] and https://docs.spring.io/spring-security/site/docs/5.0.0.RELEASE/reference/htmlsingle/#jc-webflux[Spring Security documentation] for more details.
 
-
-
 ==== Embedded Netty Server
 Since WebFlux does not rely on Servlet APIs, we're now able to offer support for Netty as an embedded server for the first time.
 The `spring-boot-starter-webflux` starter POM will pull-in Netty 4.1 and https://github.com/reactor/reactor-netty[Ractor Netty].
@@ -86,38 +85,171 @@ NOTE: You can only use Netty as a reactive server. Blocking servlet API support 
 
 
 === HTTP/2 Support
-
+HTTP/2 support is provided for Tomcat, Undertow and Jetty.
+Support depends on the chosen web server and the application environment, since that protocol is not supported out-of-the-box by JDK8.
+See {docs}#howto-configure-http2[this "how to" section] for details.
 
 
 
 === Configuration Property Binding
+The mechanism use to bind `Environment` properties to `@ConfigurationProperties` has been completely overhauled in Spring Boot 2.0.
+We've taken the opportunity to tighten the rules that govern relaxed binding and we've fixed many inconsistencies from Spring Boot 1.x.
+
+The new `Binder` API can also be used outside of `@ConfigurationProperties` directly in your own code.
+For example, the following will bind to a `List` of `PersonName` objects:
+
+[source,java]
+----
+List<PersonName> people = Binder.get(environment)
+    .bind("my.property", Bindable.listOf(PersonName.class))
+    .orElseThrow(IllegalStateException::new);
+----
+
+The source could be represented in YAML like this:
+
+[source,java]
+----
+my:
+  property:
+  - first-name: Jane
+    last-name: Doe
+  - first-name: John
+    last-name: Doe
+----
+
+For more information on the updated binding rules link:Relaxed-Binding-2.0[see this wiki page].
+
+==== Property Origins
+YAML files and properties files loaded by Spring Boot now include `Origin` information which can help you track where an item was loaded from.
+Several Spring Boot features take advantage of this information and show it when appropriate.
+
+For example, the `BindException` class thrown when binding fails is an `OriginProvider` which means origin information can be displayed nicely from a failure analyzer.
+
+Another example is the `/actuator/env` actuator endpoint which includes origin information when it's available.
+The snippet below shows that the `spring.security.user.name` property came from line `1`, column `27` of the `application.properties` file packaged in the jar:
+
+[source,json]
+----
+{
+  "name": "applicationConfig: [classpath:/application.properties]",
+  "properties": {
+    "spring.security.user.name": {
+      "value": "user",
+      "origin": "class path resource [application.properties]:1:27"
+    }
+  }
+}
+----
+
 
 === Gradle Plugin
+Spring Boot's Gradle plugin has been largely rewritten to enable a https://github.com/spring-projects/spring-boot/issues?utf8=✓&q=label%3A%22theme%3A%20gradle-plugin%22%20milestone%3A2.0.0.M1%20[number of significant improvements].
+You can read more about the plugin's capabilities in its {gradle-plugin-docs}[reference] and https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/api[api] documentation.
+
+Spring Boot now requires Gradle 4.x.
+
+==== Dependency management
+Spring Boot's Gradle plugin no longer automatically applies the https://github.com/spring-gradle-plugins/dependency-management-plugin[dependency management plugin].
+Instead, Spring Boot's plugin now reacts to the dependency management plugin being applied by importing the correct version of the `spring-boot-dependencies` bom.
+This gives you more control over how and when dependency management is configured.
+For most applications applying the dependency management plugin will be sufficient:
+
+[source,groovy]
+----
+apply plugin: 'io.spring.dependency-management'
+----
+
+Please note that the dependency management plugin remains a transitive dependency of `spring-boot-gradle-plugin` so there's no need for it to be listed as a `classpath` dependency in your `buildscript` configuration.
+
+==== Building Executable Jars and Wars
+The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively.
+Both tasks extend their equivalent standard Gradle jar or war task, giving you access to all of the usual configuration options and behavior.
+
+==== Configuration Updates
+The `BootRun`, `BootJar`, and `BootWar` tasks now all use `mainClassName` as the property to configure the name of the main class.
+This makes the three Boot-specific tasks consistent with each other, and also aligns them with Gradle’s own application plugin.
+
+
 
 === Kotlin
+Spring Boot 2.0 now includes support for Kotlin 1.2.x and provides a `runApplication` function which provides a way to run a Spring Boot application using idiomatic Kotlin.
+We also expose leverage the Kotlin support that other Spring projects such as Spring Framework, Spring Data, and Reactor have added to their recent releases.
+
+For more information, refer to the {docs}#boot-features-kotlin[Kotlin support section of the reference documentation].
+
 
 
 === Actuator Improvements
+There have been many improvements and refinements to the actuator endpoints with Spring Boot 2.0.
+All HTTP actuator endpoints are now exposed under the `/actuator` path and resulting JSON payloads provide more information and are more future proof.
 
-==== Jersey & WebFlux
+We now also don't expose so many endpoints by default.
+If you're upgrading an existing Spring Boot 1.5 application, be sure to check the link:Spring-Boot-2.0-Migration-Guide[migration guide] and pay particular attention to the `management.endpoints.web.exposure.include` property.
+
+==== Actuator JSON
+The JSON payloads returned from many endpoints have been improved with Spring Boot 2.0.
+We've also ensured that all JSON responses can be extended in future releases easily.
+
+Many endpoints now also have JSON that more accurately reflects the underlying data.
+For example, the `/actuator/conditions` endpoint (`/autoconfig` in Spring Boot 1.5) now has a top level `contexts` key to group results by `ApplicationContext`.
+
+Extensive {actuator-api-docs}[REST API documentation] is now also generated using https://projects.spring.io/spring-restdocs/[Spring REST Docs] and published with each release.
+
+==== Jersey and WebFlux Support
+In addition to the Spring MVC and JMX support available in Spring Boot 1.5, you can now access actuator endpoints when developing pure Jersey or WebFlux applications.
+Jersey support is provided via a custom Jersey `Resource` and WebFlux uses a custom `HandlerMapping`.
+
+==== Hypermedia links
+The `/actuator` endpoint now provides a HAL formatted response providing links to all active endpoints even if you don't have Spring HATEOAS on your classpath.
 
 ==== Actuator @Endpoints
+In order to support WebFlux and Jersey in addition to Spring MVC and JMX, we've developed a new programming model for actuator endpoints.
+The `@Endpoint` annotation can be used in combination with `@ReadOperation`, `@WriteOperation` and `@DeleteOperation` to develop endpoints in a technology agnostic way.
+
+You can also use `@EndpointWebExtension` or `@EndpointJmxExtension` to write technology specific enhancements to endpoints.
 
 ==== Micrometer
+Spring Boot 2.0 no longer ships with its own metrics APIs.
+Instead we rely on https://micrometer.io/[micrometer.io] for all application monitoring needs.
+
+Micrometer includes support for dimensional metrics which, when paired with a dimensional monitoring system, allows for efficient access to a particular named metric with the ability to drill down across its dimensions.
+
+Metrics can be exported to a wide range of systems and out-of-the box Spring Boot 2.0 provides support for Atlas, Datadog, Ganglia, Graphite, Influx, JMX, New Relic, Prometheus, SignalFx, StatsD and Wavefront.
+In additional Simple in-memory metrics can also be used.
+
+Integration is provided with JVM metrics (including CPU, memory, threads and GC), Logback, Tomcat, Spring MVC & `RestTemplate`.
+
+See the updated {docs}#production-ready-metrics["Metrics" section] of the reference documentation for more details.
 
 
 
 === Data Support
+In addition the "Reactive Spring Data" support mentioned above, several other updates and improvements have been made in the area of Data.
 
-We've also switched the default datasouce connection pool from Tomcat to HikariCP.
+==== HikariCP
+The default database pooling technology in Spring Boot 2.0 has been switched from Tomcat Pool to HikariCP.
+We've found that Hakari offers superior performance, and many of our users prefer it over Tomcat.
 
 ==== Initialization
+Database initialization logic has been rationalized in Spring Boot 2.0.
+Initialization for Spring Batch, Spring Integration, Spring Session and Quartz now occurs by default only when using and embedded database.
+The enabled property has been replaced with a more expressive enum.
+For example, if you want to always perform Spring Batch initialization you can set `spring.batch.initialize-schema=always`.
+
+If Flyway or Liquibase is managing the schema of your DataSource and you’re using an embedded database, Spring Boot will now automatically switch off Hibernate’s automatic DDL feature.
 
 ==== JOOQ
+Spring Boot 2.0 now detects the jOOQ dialect automatically based on the DataSource (similarly to what is done for the JPA dialect).
+A new `@JooqTest` annotation has also been introduced to ease testing where only jOOQ has to be used.
 
 ==== JdbcTemplate
+The `JdbcTemplate` that Spring Boot auto-configures can now be customized via `spring.jdbc.template` properties.
+Also, the `NamedParameterJdbcTemplate` that is auto-configured reuses the `JdbcTemplate` behind the scenes.
 
 ==== Influx DB
+Spring Boot now auto-configures the open-source time series database InfluxDB.
+To enable InfluxDB support you need to set a `spring.influx.url` property, and include `influxdb-java` on your classpath.
+
 
 === Web
 
@@ -130,7 +262,7 @@ We've also switched the default datasouce connection pool from Tomcat to HikariC
 === Quartz
 
 === Spring Security
-???
+
 === OAuth
 
 === Testing
@@ -146,3 +278,14 @@ We've also switched the default datasouce connection pool from Tomcat to HikariC
 === JSON B
 
 ==== Jackson Starter
+
+
+=== Scheduled Tasks
+Include Actuator
+
+
+=== Animated ASCII Art
+Just for fun, Spring Boot 2.0 now supports animated GIF banners.
+See https://github.com/snicoll-demos/demo-animated-banner[this project] for an example.
+
+image::images/animated-ascii-art.gif[ASCII Art]
