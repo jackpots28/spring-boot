@@ -30,7 +30,7 @@ http
     .authorizeRequests()
         .requestMatchers(EndpointRequest.to("env")).permitAll()
         .requestMatchers(EndpointRequest.toAnyEndpoint()).hasRole("ACTUATOR")
-        .requestMatchers(PathRequest.toStaticResources().atCommonLocations).permitAll()
+        .requestMatchers(PathRequest.toStaticResources().atCommonLocations()).permitAll()
         .antMatchers("/**").hasRole("USER")
     .and()
         .httpBasic();
