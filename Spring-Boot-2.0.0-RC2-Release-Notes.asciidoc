@@ -63,9 +63,6 @@ The CLI is now able to encode a password.
 === Custom binding delimiter
 It is now possible to specify a custom delimiter when binding a collection using `@Delimiter` on the target field.
 
-=== Kafka health indicator
-There is now a `HealthIndicator` for Apache Kafka.
-
 === MongoDB reactive health indicator
 There is now a `ReactiveHealthIndicator` for MongoDB.
 
