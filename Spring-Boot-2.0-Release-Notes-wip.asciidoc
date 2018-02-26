@@ -220,6 +220,7 @@ In order to support WebFlux and Jersey in addition to Spring MVC and JMX, we've 
 The `@Endpoint` annotation can be used in combination with `@ReadOperation`, `@WriteOperation` and `@DeleteOperation` to develop endpoints in a technology agnostic way.
 
 You can also use `@EndpointWebExtension` or `@EndpointJmxExtension` to write technology specific enhancements to endpoints.
+See {docs}#production-ready-endpoints-custom[the updated reference documentation] for details.
 
 ==== Micrometer
 Spring Boot 2.0 no longer ships with its own metrics APIs.
@@ -313,9 +314,9 @@ We've also introduced support for JSON-B, including testing support.
 
 === Quartz
 
+
+
 === Spring Security
-
-
 
 === OAuth
 
@@ -328,20 +329,19 @@ Converter and GenericConverter beans are automatically scanned with @WebMvcTest 
 
 ==== ApplicationContextRunner
 
-
-
-
-
-=== Scheduled Tasks
-Include Actuator
-
-=== Testing
 Auto-configuration test utilities
 
 A new ApplicationContextRunner test utility makes it very easy to test your auto-configurations. We’re moving all our test suite to this new model. A dedicated section in the reference documentation is expected for the next milestone.
 
 
+
+
+
+
+
 === Misc
+
+Scheduled Tasks Include Actuator
 
 ==== @ConditionalOnBean
 @ConditionalOnBean now uses a logical AND rather than a logical OR when determining whether or not the condition has been met.
