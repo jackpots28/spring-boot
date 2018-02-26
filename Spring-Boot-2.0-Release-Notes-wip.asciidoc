@@ -141,6 +141,19 @@ The snippet below shows that the `spring.security.user.name` property came from 
 }
 ----
 
+==== Converter Support
+Binding makes use of a new `ApplicationConversionService` class which offers some additional converters which are especially useful for property binding.
+Most noticeable are converters for `Duration` types and delimited strings.
+
+The `Duration` converter allows durations to be specified in either ISO-8601 form, or as a simple string (for example `10m` for 10 minutes).
+Existing properties have been changed to always use `Duration`.
+The `@DurationUnit` annotation ensures back-compatibility by setting the unit that is used if not is specified.
+For example, a property that expected seconds in Spring Boot 1.5 now has `@DurationUnit(ChronoUnit.SECONDS)` to ensure a simple value such as `10` actually uses `10s`.
+
+Delimited string conversion allows you to bind a simple `String` to a `Collection` or `Array` without necessarily splitting on commas.
+For example LDAP base-dn properties use `@Delimiter(Delimiter.NONE)` so that LDAP DNs (which include commas) are not misinterpreted.
+
+
 
 === Gradle Plugin
 Spring Boot's Gradle plugin has been largely rewritten to enable a https://github.com/spring-projects/spring-boot/issues?utf8=✓&q=label%3A%22theme%3A%20gradle-plugin%22%20milestone%3A2.0.0.M1%20[number of significant improvements].
@@ -246,16 +259,55 @@ A new `@JooqTest` annotation has also been introduced to ease testing where only
 The `JdbcTemplate` that Spring Boot auto-configures can now be customized via `spring.jdbc.template` properties.
 Also, the `NamedParameterJdbcTemplate` that is auto-configured reuses the `JdbcTemplate` behind the scenes.
 
+==== Spring Data Web Configuration
+Spring Boot exposes a new spring.data.web configuration namespace that allows to easily configure paging and sorting.
+
 ==== Influx DB
 Spring Boot now auto-configures the open-source time series database InfluxDB.
 To enable InfluxDB support you need to set a `spring.influx.url` property, and include `influxdb-java` on your classpath.
 
+==== Flyway/Liquibase Flexible Configuration
+If only a custom url or user is provided, the auto-configuration reuses the standard datasource properties rather than ignoring them.
+This allows you to create a custom `DataSource` for the purpose of the migration with only the required information.
+
+==== Hibernate
+Support is now offered for custom Hibernate naming strategies.
+For advanced scenarios, you can now define `ImplicitNamingStrategy` or `PhysicalNamingStrategy` to use as regular beans in the context.
+
+It is now also possible to customize the properties Hibernate uses in a more fine grained way by exposing a `HibernatePropertiesCustomizer` bean.
+
+==== MongoDB Client Customization
+It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
+
+==== Redis
+Cache defaults for Redis can now be configured using `spring.cache.redis.*`` properties.
+
+
 
 === Web
+In addition to the WebFlux and WebFlux.fn support mentioned above, the following refinements have also been made to help when developing web applications.
+
+==== Context Path Logging
+When using an embedded container, the context path is logged alongside the HTTP port when your application starts.
+For a yIt looks something like this:
+
+```
+Tomcat started on port(s): 8080 (http) with context path '/foo'
+```
+
+==== Web Filter Initialization
+Web filters are now initialized eagerly on all supported containers.
 
 ==== Thymeleaf
+The Thymeleaf starter now includes `thymeleaf-extras-java8time` which provides support for `javax.time` types.
 
-==== WebFilter Initialization
+==== JSON Support
+A new `spring-boot-starter-json` starter gathers the necessary bits to read and write JSON.
+It provides not only `jackson-databind`, but also useful modules when working with Java8: `jackson-datatype-jdk8`, `jackson-datatype-jsr310` and `jackson-module-parameter-names`.
+This new starter is now used where `jackson-databind` was previously defined.
+
+If you prefer something other than Jackson, our support for GSON has been greatly improved in Spring Boot 2.0.
+We've also introduced support for JSON-B, including testing support.
 
 
 
@@ -263,25 +315,68 @@ To enable InfluxDB support you need to set a `spring.influx.url` property, and i
 
 === Spring Security
 
+
+
 === OAuth
 
 === Testing
 
+Converter and GenericConverter beans are automatically scanned with @WebMvcTest and @WebFluxTest.
 ==== @WebFluxTest
 
 ==== WebTestClient
 
 ==== ApplicationContextRunner
 
-=== JSON
 
-=== JSON B
 
-==== Jackson Starter
 
 
 === Scheduled Tasks
 Include Actuator
+
+=== Testing
+Auto-configuration test utilities
+
+A new ApplicationContextRunner test utility makes it very easy to test your auto-configurations. We’re moving all our test suite to this new model. A dedicated section in the reference documentation is expected for the next milestone.
+
+
+=== Misc
+
+==== @ConditionalOnBean
+@ConditionalOnBean now uses a logical AND rather than a logical OR when determining whether or not the condition has been met.
+
+
+CLI encodePassword command
+
+The CLI is now able to encode a password.
+Custom binding delimiter
+
+It is now possible to specify a custom delimiter when binding a collection using @Delimiter on the target field.
+
+Auto-configuration report
+
+Unconditional classes are included in the response from the autoconfig Actuator endpoint.
+Reset logger operation
+
+The Loggers endpoint allows to reset a logger level to its default.
+
+Maven-based applications using spring-boot-starter-parent use the -parameters flag by default.
+
+Spring Boot now uses concourse.ci for continuous integration and release. The project POM files have also been restructured so that they are simpler. These changes should be transparent to most users, but if you find any issues with our published POMs please report them.
+
+JSON-B Support
+
+In addition to Jackson and Gson we now also support JSON-B for JSON binding. The JSON testing support has also been updated with a new JsonbTester class.
+Session Endpoint
+
+Spring Session users can now find and delete sessions via a /application/sessions Actuator Endpoint.
+
+
+Conditions evaluation delta on restart (M7)
+
+A new endpoint to display scheduled tasks (i.e. @EnableScheduling) is available at /actuator/scheduledtasks. It provides an entry for the cron, fixed delay and fixed rate tasks.
+
 
 
 === Animated ASCII Art
