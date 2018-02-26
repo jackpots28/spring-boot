@@ -55,7 +55,7 @@ Custom include/exclude patterns have been aligned to latest Surefire's defaults.
 </plugin>
 ```
 
-TIP: If you are using JUnit 5, you should http://junit.org/junit5/docs/5.0.0/user-guide/#running-tests-build-maven[downograde Surefire to `2.19.1`]. The `**/*Tests.java` pattern is not included in this version so if you are relying on that, make sure to add it in your configuration.
+TIP: If you are using JUnit 5, you should http://junit.org/junit5/docs/5.0.0/user-guide/#running-tests-build-maven[downgrade Surefire to `2.19.1`]. The `**/*Tests.java` pattern is not included in this version so if you are relying on that, make sure to add it in your configuration.
 
 
 ## Spring Boot Gradle Plugin
