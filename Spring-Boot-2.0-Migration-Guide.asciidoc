@@ -263,6 +263,35 @@ Note that in `2.x`, `health` and `info` are enabled by default (with `health` de
 ### Configuring a DataSource
 The default connection pool has switched from Tomcat to HikariCP. If you used `spring.datasource.type` to force the use of Hikari in a Tomcat-based application, you can now remove that override.
 
+In particular, if you had such setup:
+
+```xml
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-data-jpa</artifactId>
+	<exclusions>
+		<exclusion>
+			<groupId>org.apache.tomcat</groupId>
+			<artifactId>tomcat-jdbc</artifactId>
+		</exclusion>
+	</exclusions>
+</dependency>
+
+<dependency>
+	<groupId>com.zaxxer</groupId>
+	<artifactId>HikariCP</artifactId>
+</dependency>
+```
+
+you can now replace it with
+
+```
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+```
+
 ### WARN message for implicit `open-in-view`
 From now on, applications that don't explicitly enable `spring.jpa.open-in-view` will get a WARN message during startup. While this behavior is a friendly default, this can lead to issues if you're not fully aware of what's that doing for you. This message makes sure that you understand that database queries may be performed during view rendering. If you're fine with that, you can configure explicitly this property to silence the warning message.
 
