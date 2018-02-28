@@ -36,10 +36,10 @@ If you wish to look into specifics, here's a curated list of resources - otherwi
 == Spring Boot Maven plugin
 The plugin configuration attributes that are exposed as properties now all start with a `spring-boot` prefix for consistency and to avoid clashes with other plugins.
 
-For instance, the following command enables the `foo` profile using the command line:
+For instance, the following command enables the `prod` profile using the command line:
 
 ----
-mvn spring-boot:run -Dspring-boot.run.profiles=foo
+mvn spring-boot:run -Dspring-boot.run.profiles=prod
 ----
 
 === Surefire Defaults
@@ -91,6 +91,9 @@ NOTE: The dependency management plugin remains a transitive dependency of spring
 === Building Executable Jars and Wars
 The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively.
 
+=== Configuration Updates
+The `BootRun`, `BootJar`, and `BootWar` tasks now all use `mainClassName` as the property to configure the name of the main class.
+This makes the three Boot-specific tasks consistent with each other, and also aligns them with Gradle’s own application plugin.
 
 
 = Spring Boot Features
@@ -152,14 +155,18 @@ The following samples binds `MyProperties` from the `app.acme` prefix.
 
 [source,java]
 ----
-MyProperties target = Binder.get(environment).bind("app.acme", MyProperties.class));
+MyProperties target = Binder.get(environment)
+		.bind("app.acme", MyProperties.class)
+		.orElse(null);
 ----
 
 As relaxed binding is now built-in, you can request any property without having to care about the case as long as it's using one of the supported formats:
 
 [source,java]
 ----
-FlagType flagType = binder.bind("acme.app.my-flag", FlagType.class).orElse(FlagType.DEFAULT);
+FlagType flagType = Binder.get(environment)
+		.bind("acme.app.my-flag", FlagType.class)
+		.orElse(FlagType.DEFAULT);
 ----
 
 === `@ConfigurationProperties` Validation

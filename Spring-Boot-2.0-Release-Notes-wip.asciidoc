@@ -6,7 +6,7 @@
 
 = Upgrading from Spring Boot 1.5
 
-Since this is a major release of Spring Boot upgrading existing applications can be a little more involved that usual.
+Since this is a major release of Spring Boot, upgrading existing applications can be a little more involved that usual.
 We've put together a link:Spring-Boot-2.0-Migration-Guide[dedicated migration guide] to help you upgrade your existing Spring Boot 1.5 applications.
 
 If you're currently running with an earlier version of Spring Boot, we strongly recommend that you link:Spring-Boot-1.5-Release-Notes[upgrade to Spring Boot 1.5] before migrating to Spring Boot 2.0.
@@ -18,9 +18,9 @@ TIP: Check link:Spring-Boot-2.0-Configuration-Changelog[the configuration change
 
 
 
-== Java 8 baseline and Java 9 support
+== Java 8 Baseline and Java 9 Support
 Spring Boot 2.0 requires Java 8 as a minimum version.
-Many existing APIs have been updated to take advantage of Java 8 features such as default methods on interfaces, functional callbacks and new APIs such as `javax.time`.
+Many existing APIs have been updated to take advantage of Java 8 features such as: default methods on interfaces, functional callbacks, and new APIs such as `javax.time`.
 If you are currently using Java 7 or earlier, you'll need to upgrade your JDK before you can develop Spring Boot 2.0 applications.
 
 Spring Boot 2.0 also works well, and has been tested with JDK 9.
@@ -45,7 +45,7 @@ Some notable dependency upgrades in this release include:
 == Reactive Spring
 Many projects in the Spring portfolio are now offering first-class support for developing https://github.com/reactive-streams/reactive-streams-jvm#reactive-streams[reactive applications].
 Reactive applications are fully asynchronous and non-blocking.
-They're intended for use in an event-loop execution model vs traditional large thread pool with thread-per-request execution model.
+They're intended for use in an event-loop execution model (instead of the more traditional one thread-per-request execution model).
 The https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html["Web on Reactive Stack"] section of the Spring Framework reference documentation provides an excellent primer to the subject.
 
 Spring Boot 2.0 fully supports reactive applications via auto-configuration and starter-POMs.
@@ -61,7 +61,7 @@ To get started, use the `spring-boot-starter-webflux` starter POM which will pro
 See the {docs}#boot-features-developing-web-applications[Spring Boot reference documentation] for details.
 
 === Reactive Spring Data
-Where the underlying enables it, Spring Data also provides support for reactive applications.
+Where the underlying technology enables it, Spring Data also provides support for reactive applications.
 Currently Cassandra, MongoDB, Couchbase and Redis all have reactive API support.
 
 Spring Boot includes special starter-POMs for these technologies that provide everything you need to get started.
@@ -85,7 +85,8 @@ NOTE: You can only use Netty as a reactive server. Blocking servlet API support 
 
 == HTTP/2 Support
 HTTP/2 support is provided for Tomcat, Undertow and Jetty.
-Support depends on the chosen web server and the application environment, since that protocol is not supported out-of-the-box by JDK8.
+Support depends on the chosen web server and the application environment (since the protocol is not supported out-of-the-box by JDK 8).
+
 See {docs}#howto-configure-http2[this "how to" section] for details.
 
 
@@ -104,7 +105,7 @@ List<PersonName> people = Binder.get(environment)
     .orElseThrow(IllegalStateException::new);
 ----
 
-The source could be represented in YAML like this:
+The configuration source could be represented in YAML like this:
 
 [source,java]
 ----
@@ -119,12 +120,13 @@ my:
 For more information on the updated binding rules link:Relaxed-Binding-2.0[see this wiki page].
 
 === Property Origins
-YAML files and properties files loaded by Spring Boot now include `Origin` information which can help you track where an item was loaded from.
+YAML files and Properties files loaded by Spring Boot now include `Origin` information which can help you track where an item was loaded from.
 Several Spring Boot features take advantage of this information and show it when appropriate.
 
-For example, the `BindException` class thrown when binding fails is an `OriginProvider` which means origin information can be displayed nicely from a failure analyzer.
+For example, the `BindException` class thrown when binding fails is an `OriginProvider`.
+This means origin information can be displayed nicely from a failure analyzer.
 
-Another example is the `/actuator/env` actuator endpoint which includes origin information when it's available.
+Another example is the `env` actuator endpoint which includes origin information when it's available.
 The snippet below shows that the `spring.security.user.name` property came from line `1`, column `27` of the `application.properties` file packaged in the jar:
 
 [source,json]
@@ -150,7 +152,7 @@ The `@DurationUnit` annotation ensures back-compatibility by setting the unit th
 For example, a property that expected seconds in Spring Boot 1.5 now has `@DurationUnit(ChronoUnit.SECONDS)` to ensure a simple value such as `10` actually uses `10s`.
 
 Delimited string conversion allows you to bind a simple `String` to a `Collection` or `Array` without necessarily splitting on commas.
-For example LDAP base-dn properties use `@Delimiter(Delimiter.NONE)` so that LDAP DNs (which include commas) are not misinterpreted.
+For example, LDAP `base-dn` properties use `@Delimiter(Delimiter.NONE)` so that LDAP DNs (which typically include commas) are not misinterpreted.
 
 
 
@@ -159,33 +161,13 @@ Spring Boot's Gradle plugin has been largely rewritten to enable a https://githu
 You can read more about the plugin's capabilities in its {gradle-plugin-docs}[reference] and https://docs.spring.io/spring-boot/docs/2.0.0.BUILD-SNAPSHOT/gradle-plugin/api[api] documentation.
 
 Spring Boot now requires Gradle 4.x.
-
-=== Dependency Management
-Spring Boot's Gradle plugin no longer automatically applies the https://github.com/spring-gradle-plugins/dependency-management-plugin[dependency management plugin].
-Instead, Spring Boot's plugin now reacts to the dependency management plugin being applied by importing the correct version of the `spring-boot-dependencies` bom.
-This gives you more control over how and when dependency management is configured.
-For most applications applying the dependency management plugin will be sufficient:
-
-[source,groovy]
-----
-apply plugin: 'io.spring.dependency-management'
-----
-
-Please note that the dependency management plugin remains a transitive dependency of `spring-boot-gradle-plugin` so there's no need for it to be listed as a `classpath` dependency in your `buildscript` configuration.
-
-=== Building Executable Jars and Wars
-The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively.
-Both tasks extend their equivalent standard Gradle jar or war task, giving you access to all of the usual configuration options and behavior.
-
-=== Configuration Updates
-The `BootRun`, `BootJar`, and `BootWar` tasks now all use `mainClassName` as the property to configure the name of the main class.
-This makes the three Boot-specific tasks consistent with each other, and also aligns them with Gradle’s own application plugin.
+Please check the link:Spring-Boot-2.0-Migration-Guide[migration guide] if you're upgrading a project that uses Gradle.
 
 
 
 == Kotlin
-Spring Boot 2.0 now includes support for Kotlin 1.2.x and provides a `runApplication` function which provides a way to run a Spring Boot application using idiomatic Kotlin.
-We also expose leverage the Kotlin support that other Spring projects such as Spring Framework, Spring Data, and Reactor have added to their recent releases.
+Spring Boot 2.0 now includes support for Kotlin 1.2.x and offers a `runApplication` function which provides a way to run a Spring Boot application using idiomatic Kotlin.
+We also expose and leverage the Kotlin support that other Spring projects such as Spring Framework, Spring Data, and Reactor have added to their recent releases.
 
 For more information, refer to the {docs}#boot-features-kotlin[Kotlin support section of the reference documentation].
 
@@ -193,29 +175,28 @@ For more information, refer to the {docs}#boot-features-kotlin[Kotlin support se
 
 == Actuator Improvements
 There have been many improvements and refinements to the actuator endpoints with Spring Boot 2.0.
-All HTTP actuator endpoints are now exposed under the `/actuator` path and resulting JSON payloads provide more information and are more future proof.
+All HTTP actuator endpoints are now exposed under the `/actuator` path and resulting JSON payloads have been improved.
 
 We now also don't expose so many endpoints by default.
 If you're upgrading an existing Spring Boot 1.5 application, be sure to check the link:Spring-Boot-2.0-Migration-Guide[migration guide] and pay particular attention to the `management.endpoints.web.exposure.include` property.
 
 === Actuator JSON
 The JSON payloads returned from many endpoints have been improved with Spring Boot 2.0.
-We've also ensured that all JSON responses can be extended in future releases easily.
 
-Many endpoints now also have JSON that more accurately reflects the underlying data.
+Many endpoints now have JSON that more accurately reflects the underlying data.
 For example, the `/actuator/conditions` endpoint (`/autoconfig` in Spring Boot 1.5) now has a top level `contexts` key to group results by `ApplicationContext`.
 
 Extensive {actuator-api-docs}[REST API documentation] is now also generated using https://projects.spring.io/spring-restdocs/[Spring REST Docs] and published with each release.
 
 === Jersey and WebFlux Support
-In addition to the Spring MVC and JMX support available in Spring Boot 1.5, you can now access actuator endpoints when developing pure Jersey or WebFlux applications.
+In addition to Spring MVC and JMX support, you can now access actuator endpoints when developing pure Jersey or WebFlux applications.
 Jersey support is provided via a custom Jersey `Resource` and WebFlux uses a custom `HandlerMapping`.
 
 === Hypermedia links
-The `/actuator` endpoint now provides a HAL formatted response providing links to all active endpoints even if you don't have Spring HATEOAS on your classpath.
+The `/actuator` endpoint now provides a HAL formatted response providing links to all active endpoints (even if you don't have Spring HATEOAS on your classpath).
 
 === Actuator @Endpoints
-In order to support WebFlux and Jersey in addition to Spring MVC and JMX, we've developed a new programming model for actuator endpoints.
+In order to support Spring MVC, JMX, WebFlux and Jersey, we've developed a new programming model for actuator endpoints.
 The `@Endpoint` annotation can be used in combination with `@ReadOperation`, `@WriteOperation` and `@DeleteOperation` to develop endpoints in a technology agnostic way.
 
 You can also use `@EndpointWebExtension` or `@EndpointJmxExtension` to write technology specific enhancements to endpoints.
@@ -241,12 +222,12 @@ In addition the "Reactive Spring Data" support mentioned above, several other up
 
 === HikariCP
 The default database pooling technology in Spring Boot 2.0 has been switched from Tomcat Pool to HikariCP.
-We've found that Hakari offers superior performance, and many of our users prefer it over Tomcat.
+We've found that Hakari offers superior performance, and many of our users prefer it over Tomcat Pool.
 
 === Initialization
 Database initialization logic has been rationalized in Spring Boot 2.0.
 Initialization for Spring Batch, Spring Integration, Spring Session and Quartz now occurs by default only when using and embedded database.
-The enabled property has been replaced with a more expressive enum.
+The `enabled` property has been replaced with a more expressive enum.
 For example, if you want to always perform Spring Batch initialization you can set `spring.batch.initialize-schema=always`.
 
 If Flyway or Liquibase is managing the schema of your DataSource and you’re using an embedded database, Spring Boot will now automatically switch off Hibernate’s automatic DDL feature.
@@ -260,21 +241,21 @@ The `JdbcTemplate` that Spring Boot auto-configures can now be customized via `s
 Also, the `NamedParameterJdbcTemplate` that is auto-configured reuses the `JdbcTemplate` behind the scenes.
 
 === Spring Data Web Configuration
-Spring Boot exposes a new spring.data.web configuration namespace that allows to easily configure paging and sorting.
+Spring Boot exposes a new `spring.data.web` configuration namespace that allows to easily configure paging and sorting.
 
 === Influx DB
 Spring Boot now auto-configures the open-source time series database InfluxDB.
 To enable InfluxDB support you need to set a `spring.influx.url` property, and include `influxdb-java` on your classpath.
 
 === Flyway/Liquibase Flexible Configuration
-If only a custom url or user is provided, the auto-configuration reuses the standard datasource properties rather than ignoring them.
+If only a custom `url` or `user` property is provided, the auto-configuration for Flyway and Liquibase now reuses the standard datasource properties rather than ignoring them.
 This allows you to create a custom `DataSource` for the purpose of the migration with only the required information.
 
 === Hibernate
 Support is now offered for custom Hibernate naming strategies.
 For advanced scenarios, you can now define `ImplicitNamingStrategy` or `PhysicalNamingStrategy` to use as regular beans in the context.
 
-It is now also possible to customize the properties Hibernate uses in a more fine grained way by exposing a `HibernatePropertiesCustomizer` bean.
+It is now also possible to customize the properties Hibernate uses in a more fine-grained way by exposing a `HibernatePropertiesCustomizer` bean.
 
 === MongoDB Client Customization
 It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
@@ -289,7 +270,7 @@ In addition to the WebFlux and WebFlux.fn support mentioned above, the following
 
 === Context Path Logging
 When using an embedded container, the context path is logged alongside the HTTP port when your application starts.
-For a yIt looks something like this:
+For a example, embedded Tomcat now looks something like this:
 
 ----
 Tomcat started on port(s): 8080 (http) with context path '/foo'
@@ -307,40 +288,36 @@ It provides not only `jackson-databind`, but also useful modules when working wi
 This new starter is now used where `jackson-databind` was previously defined.
 
 If you prefer something other than Jackson, our support for GSON has been greatly improved in Spring Boot 2.0.
-We've also introduced support for JSON-B, including testing support.
+We've also introduced support for JSON-B (including JSON-B testing support).
 
 
 
 == Quartz
 Auto-configuration support is now include for the http://www.quartz-scheduler.org/[Quartz Scheduler].
-We've also added a new `spring-boot-starter-quartz` starter-POM.
-You can use in-memory `JobStores` or use a full JDBC-based store.
+We've also added a new `spring-boot-starter-quartz` starter POM.
+
+You can use in-memory `JobStores`, or a full JDBC-based store.
 All `JobDetail`, `Calendar` and `Trigger` beans from your Spring application context will be automatically registered with the `Scheduler`.
 
 For more details read the new {docs}#boot-features-quartz["Quartz Scheduler" section] of the reference documentation.
 
 
 
-== Spring Security & OAuth
-
-
-
-
 == Testing
 There have been a few additions and tweaks to the testing support provided in Spring Boot 2.0:
 
-* A new `@WebFluxTest` has been added to support "`slice`" testing of WebFlux application.
+* A new `@WebFluxTest` annotation has been added to support "`slice`" testing of WebFlux applications.
 * `Converter` and `GenericConverter` beans are now automatically scanned with `@WebMvcTest` and `@WebFluxTest`.
-* A `@AutoConfigureWebTestClient` annotation had been added to provide a `WebTestClient` bean for tests to use.
+* An `@AutoConfigureWebTestClient` annotation had been added to provide a `WebTestClient` bean for tests to use.
 The annotation is automatically applied to `@WebFluxTest` tests.
 * A new `ApplicationContextRunner` test utility has been added which makes it very easy to test your auto-configurations.
-We've moving most of our internal test suite to this new model.
+We've moved most of our internal test suite to this new model.
 See {docs}#boot-features-test-autoconfig[the updated documentation] for details.
 
 
 
 == Miscellaneous
-In addition to the major changes listed above, there have also been lots of minor tweaks and improvements including:
+As well as the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * `@ConditionalOnBean` now uses a logical `AND` rather than a logical `OR` when determining whether or not the condition has been met.
 * Unconditional classes are now included in the auto-configuration report.
@@ -349,8 +326,7 @@ In addition to the major changes listed above, there have also been lots of mino
 * The `loggers` actuator endpoint now allows you to reset a logger level to its default.
 * Spring Session users can now find and delete sessions via the `sessions` actuator endpoint.
 * Maven-based applications using `spring-boot-starter-parent` now use the `-parameters` flag by default.
-* Our build now uses http://concourse.ci[concourse] for CI and our project POM files have been restructured so that they are simpler.
-These changes should be transparent to most users, but if you find any issues with the published POMs please https://github.com/spring-projects/spring-boot/issues[report them].
+* Our build now uses http://concourse.ci[concourse] for CI and our project POM files have been restructured so that they are simpler (these changes should be transparent to most users, but if you find any issues with the published POMs please https://github.com/spring-projects/spring-boot/issues[report them]).
 
 
 
