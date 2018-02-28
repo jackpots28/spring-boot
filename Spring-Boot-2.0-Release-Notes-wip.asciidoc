@@ -5,6 +5,7 @@
 :framework-docs: http://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
 
 = Upgrading from Spring Boot 1.5
+
 Since this is a major release of Spring Boot upgrading existing applications can be a little more involved that usual.
 We've put together a link:Spring-Boot-2.0-Migration-Guide[dedicated migration guide] to help you upgrade your existing Spring Boot 1.5 applications.
 
