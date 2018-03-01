@@ -89,7 +89,7 @@ apply plugin: 'io.spring.dependency-management' // <-- add this to your build.gr
 NOTE: The dependency management plugin remains a transitive dependency of spring-boot-gradle-plugin so there’s no need for it to be listed as a classpath dependency in your buildscript configuration.
 
 === Building Executable Jars and Wars
-The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively.
+The `bootRepackage` task has been replaced with `bootJar` and `bootWar` tasks for building executable jars and wars respectively. The `jar` and `war` tasks are no longer involved.
 
 === Configuration Updates
 The `BootRun`, `BootJar`, and `BootWar` tasks now all use `mainClassName` as the property to configure the name of the main class.
