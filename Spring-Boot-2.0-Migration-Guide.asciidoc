@@ -297,7 +297,7 @@ If you want to expose Spring Security's `AuthenticationManager` as a bean, overr
 Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security].
 Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
 
-If you depend on Spring Security OAuth features that have not yet been migrated, you will need to add a dependency on an additional jar, check [the documentation](https://docs.spring.io/spring-security-oauth2-boot/docs/current/reference/htmlsingle/) for more details. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
+If you depend on Spring Security OAuth features that have not yet been migrated, you will need to add a dependency on an additional jar, check https://docs.spring.io/spring-security-oauth2-boot/docs/current/reference/htmlsingle/[the documentation] for more details. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
 
 === Actuator Security
 There is no longer a separate security auto-configuration for the Actuator (`management.security.*` property are gone).
