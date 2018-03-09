@@ -322,7 +322,7 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * `@ConditionalOnBean` now uses a logical `AND` rather than a logical `OR` when determining whether or not the condition has been met.
 * Unconditional classes are now included in the auto-configuration report.
 * The `spring` CLI application now includes an `encodepassword` command which can be used to create Spring Security compatible hashed passwords.
-* Scheduled tasks (i.e. ``@EnableScheduling`) can be be reviewed using the `scheduledtasks` actuator endpoint.
+* Scheduled tasks (i.e. `@EnableScheduling`) can be be reviewed using the `scheduledtasks` actuator endpoint.
 * The `loggers` actuator endpoint now allows you to reset a logger level to its default.
 * Spring Session users can now find and delete sessions via the `sessions` actuator endpoint.
 * Maven-based applications using `spring-boot-starter-parent` now use the `-parameters` flag by default.
