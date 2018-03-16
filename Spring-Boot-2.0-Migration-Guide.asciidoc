@@ -7,7 +7,7 @@ This document is meant to help you migrate your application to Spring Boot 2.0 b
 
 = Before You Start
 
-First, *Spring Boot 2.0 requires Java 8 or later*. Java 6 and 7 are no longer supported.
+First, *Spring Boot 2.0 requires Java 8 or later*. Java 6 and 7 are no longer supported. It also requires Spring Framework 5.0.
 
 With Spring Boot 2.0, many configuration properties were renamed/removed and developers need to update their `application.properties`/`application.yml` accordingly.
 To help you with that, Spring Boot ships a new `spring-boot-properties-migrator` module.
@@ -34,7 +34,7 @@ If you wish to look into specifics, here's a curated list of resources - otherwi
 
 - link:Spring-Boot-2.0.0-Release-Notes[Spring Boot 2.0.0 Release Notes]
 - link:Spring-Boot-with-Java-9[Running Spring Boot on Java 9]
-
+- https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-50[Upgrading to Spring Framework 5.0]
 
 
 = Building Your Spring Boot Application
