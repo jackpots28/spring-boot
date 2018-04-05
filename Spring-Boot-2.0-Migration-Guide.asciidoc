@@ -142,12 +142,7 @@ In our effort to limit the number of root namespaces that Spring Boot uses, bann
 == Externalized Configuration
 
 === Relaxed Binding
-The rules related to relaxed binding link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened].
-Let's assume an existing `acme.my-project.my-name` property:
-
-. All prefixes _must be_ in kebab-case format (lower-case, hyphen separated), `acme.myProject` or `acme.my_project` are invalid - you must use `acme.my-project` here.
-. Property names can use kebab-case (`my-name`), camel-case (`myName`) or snake-case (`my_name`).
-. Environment properties (from the OS environment variables) _must use_ the usual upper case underscore format where the underscore should _only_ be used to separate parts of the key, `ACME_MYPROJECT_MYNAME`.
+The rules related to relaxed binding link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened]
 
 This new relaxed bindings as several advantages:
 
