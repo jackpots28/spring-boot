@@ -12,7 +12,7 @@ The title should describe the new functionality that has been added.
 
 #### Dependency Upgrades
 
-The title should describe the project and the new version, for example "Upgrade to Spring Framework 4.3.15"
+The title should describe the project and the new version, for example "Upgrade to Spring Framework 4.3.15".
 
 #### Tasks
 
