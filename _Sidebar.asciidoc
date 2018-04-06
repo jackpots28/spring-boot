@@ -28,6 +28,7 @@ link:Merging-Pull-Requests[**Merging Pull Requests**]
 link:Performance-Tuning[**Performance Tuning**]
 
 link:Building-On-Spring-Boot[**Building on Spring Boot**]
+link:GitHub issues[**GitHub Issues**]
 
 ## Help
 
