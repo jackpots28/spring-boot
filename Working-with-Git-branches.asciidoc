@@ -14,9 +14,12 @@ _Make your changes_
 ----
 $ git add
 $ git commit
-$ git checkout master
+$ git checkout 2.0.x
 $ git pull
 $ git merge --no-ff 1.5.x
+$ git checkout master
+$ git pull
+$ git merge --no-ff 2.0.x
 $ git push
 ----
 
@@ -25,12 +28,12 @@ $ git push
 If a change has already been made on master and that change is now also wanted in a maintenance branch then you can back port it using cherry-pick
 
 ----
-$ git checkout 1.5.x
+$ git checkout 2.0.x
 $ git pull
 $ git cherry-pick <SHA>
 $ git checkout master
 $ git pull
-$ git merge --no-ff 1.5.x
+$ git merge --no-ff 2.0.x
 $ git push
 ----
 
