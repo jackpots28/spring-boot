@@ -8,7 +8,7 @@ Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported).
 
 # AspectJ
 
-With Java 9, if you need to weave classes from the JDK, you need to use AspectJ 1.9 (in RC at the moment). Spring AOP should work fine in most cases with AspectJ 1.8 (the default in Spring Boot 2.0).
+With Java 9, if you need to weave classes from the JDK, you need to use AspectJ 1.9. Spring AOP should work fine in most cases with AspectJ 1.8 (the default in Spring Boot 2.0).
 
 # JAXB
 When upgrading you may face the following:
