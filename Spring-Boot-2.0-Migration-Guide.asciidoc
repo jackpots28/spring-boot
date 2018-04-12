@@ -400,9 +400,10 @@ As soon as a schema manager is detected, the default changes to `none`.
 == Working with NoSQL Technologies
 
 === Redis
-https://lettuce.io/[Lettuce] is now used instead of https://github.com/xetorthio/jedis[Jedis] as the Redis driver when you use `spring-boot-starter-redis`.
-If you are using higher level Spring Data constructs you should find that the change is transparent.
-We still support Jedis. Switch dependencies if you prefer Jedis by excluding io.lettuce:lettuce-core and adding redis.clients:jedis instead.
+https://lettuce.io/[Lettuce] is now used instead of https://github.com/xetorthio/jedis[Jedis] as the Redis driver when you use `spring-boot-starter-redis`. If you are using higher level Spring Data constructs you should find that the change is transparent.
+
+We still support Jedis. Switch dependencies if you prefer Jedis by excluding `io.lettuce:lettuce-core` and adding `redis.clients:jedis` instead.
+
 Connection pooling is optional and, if you are using it, you now need to add `commons-pool2` yourself as Lettuce, contrary to Jedis, does not bring it transitively.
 
 === Elasticsearch
