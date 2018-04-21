@@ -29,20 +29,6 @@ Hibernate typically requires JAXB that's no longer provided by default. You eith
 
 Or you could add the `java.xml.bind` module to restore this functionality with Java9.
 
-# Testing
-
-The latest `maven-surefire-plugin` version (`2.20.1`) https://issues.apache.org/jira/browse/SUREFIRE-1424[introduced a regression] when running tests on Java 9. You can either downgrade to `2.20.0` or explicitly add one module to prevent it from including `java.se.ee`:
-
-```xml
-<plugin>
-	<groupId>org.apache.maven.plugins</groupId>
-	<artifactId>maven-surefire-plugin</artifactId>
-	<configuration>
-		<argLine>--add-modules java.base</argLine>
-	</configuration>
-</plugin>
-```
-
 # Known limitations
 
 These libraries do not have full support for Java 9 yet:
