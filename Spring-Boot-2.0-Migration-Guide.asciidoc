@@ -170,6 +170,9 @@ FlagType flagType = Binder.get(environment)
 		.orElse(FlagType.DEFAULT);
 ----
 
+=== Binding on static methods
+While binding on static properties (using a `static` getter and setter pair) works in Spring Boot `1.x`, we never really intended to provide such feature and it is no longer possible as of Spring Boot 2.
+
 === `@ConfigurationProperties` Validation
 It is now mandatory that your `@ConfigurationProperties` object is annotated with `@Validated` if you want to turn on validation.
 
