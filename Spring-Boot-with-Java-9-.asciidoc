@@ -1,10 +1,10 @@
-This page gathers the things that you need to know if you want to run Spring Boot apps on Java 9.
-
-NOTE: The issue tracker has https://github.com/spring-projects/spring-boot/issues?q=is%3Aopen+is%3Aissue+label%3A%22theme%3A+java9%22[a Java 9 theme] that gathers all unresolved known issues. Please look at that list before reporting a new issue.
+This page gathers the things that you need to know if you want to run Spring Boot apps on Java 9 and above.
 
 # Requirements
 
 Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported). If you are using 1.5 and wish to use Java 9 you should upgrade to 2.0 as we have no plans to support Java 9 https://github.com/spring-projects/spring-boot/issues/10646#issuecomment-336789642[on Spring Boot `1.5.x`].
+
+NOTE: Java 10 is supported as of Spring Boot `2.0.1.RELEASE`. We intend to support Java 11 as of Spring Boot `2.1.x`
 
 # AspectJ
 
