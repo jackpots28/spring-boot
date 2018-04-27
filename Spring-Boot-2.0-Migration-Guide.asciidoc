@@ -221,6 +221,9 @@ It is the developer’s responsibility to choose and add `spring-boot-starter-we
 
 === Template Engines
 
+==== Thymeleaf
+The Thymeleaf starter included the `thymeleaf-layout-dialect` dependency previously. Since Thymeleaf 3.0 now offers a [native way to implement layouts](https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf.html#template-layout), we removed that mandatory dependency and leave this choice up to you. If your application is relying on the `layout-dialect` project, please add it explicitly as a dependency.
+
 ==== Mustache Templates Default File Extension
 The default file extension for Mustache templates was `.html`, it is now `.mustache` to align with the official spec and most IDE plugins.
 You can override this new default by changing the `spring.mustache.suffix` configuration key.
@@ -383,6 +386,9 @@ In Spring Boot 1.x, some users were extending from `HibernateJpaAutoConfiguratio
 To prevent such faulty use case from happening, it is no longer possible to extend from it in Spring Boot 2.
 
 To support those use cases, you can now define a `HibernatePropertiesCustomizer` bean that gives you full control over Hibernate properties, including the ability to register Hibernate interceptor declared as beans in the context.
+
+==== Id generator
+The `spring.jpa.hibernate.use-new-id-generator-mappings` property is now `true` by default to align with the default behaviour of Hibernate. If you need to temporarily restore this now deprecated behaviour, set the property to `false`.
 
 === Flyway
 Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.flyway`)
