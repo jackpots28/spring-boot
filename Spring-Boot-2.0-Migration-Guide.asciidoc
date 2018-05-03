@@ -186,8 +186,9 @@ If you were relying on the way it was handled previously, you should now use `sp
 
 === Embedded containers package structure
 In order to support reactive use cases, the embedded containers package structure has been refactored quite extensively.
-`EmbeddedServletContainer` has been renamed to `WebServer` and the `org.springframework.boot.context.embedded` package has been relocated to `org.springframework.boot.web.embedded`.
-For instance, if you were customizing the embedded Tomcat container using the `TomcatEmbeddedServletContainerFactory` callback interface, you should now use `TomcatServletWebServerFactory`.
+`EmbeddedServletContainer` has been renamed to `WebServer` and the `org.springframework.boot.context.embedded` package has been relocated to `org.springframework.boot.web.server`. Correspondingly, `EmbeddedServletContainerCustomizer` has been renamed to `WebServerFactoryCustomizer`.
+
+For example, if you were customizing the embedded Tomcat container using the `TomcatEmbeddedServletContainerFactory` callback interface, you should now use `TomcatServletWebServerFactory` and if you were using an `EmbeddedServletContainerCustomizer` bean, you should now use a `WebServerFactoryCustomizer<TomcatServletWebServerFactory>` bean.
 
 === Servlet-specific server properties
 A number of `server.*` properties that are Servlet-specific have moved to `server.servlet`:
