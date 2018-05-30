@@ -31,6 +31,8 @@ link:Building-On-Spring-Boot[**Building on Spring Boot**]
 
 link:GitHub-Issues[**GitHub Issues**]
 
+link:Spring-Boot-Issue-Triage-Process[**Issue Triage Process**]
+
 ## Help
 
 link:Spring-Boot-Configuration-Binding[**Configuration binding**]
