@@ -23,7 +23,6 @@ Hibernate typically requires JAXB that's no longer provided by default. You eith
 <dependency>
     <groupId>javax.xml.bind</groupId>
     <artifactId>jaxb-api</artifactId>
-    <version>2.3.0</version>
 </dependency>
 ```
 
