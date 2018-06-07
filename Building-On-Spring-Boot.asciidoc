@@ -43,6 +43,7 @@ The following recommendations can help if you are building a Spring Boot extensi
 
 * Use optional dependencies in your auto-configure module and guard with `@ConditionalOnClass`
 * Do not put any code in starter-POMs
+* Do not attempt to support several Spring Boot generations (i.e. Spring Boot 1 and Spring Boot 2) in the same starter
 * Do not create starter POMs that are already covered by Spring Boot. 
   For example, do not a `my-project-starter-tomcat` Starter when `my-project-autoconfigure` + `spring-boot-starter-web` will suffice.
 * If your project is large, consider splitting auto-configuration out from general Spring support.
