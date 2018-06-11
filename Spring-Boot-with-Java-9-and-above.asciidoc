@@ -28,6 +28,9 @@ Hibernate typically requires JAXB that's no longer provided by default. You eith
 
 Or you could add the `java.xml.bind` module to restore this functionality with Java9.
 
+# Lombok
+If you are using lombok, the managed version of Spring Boot may not work with the latest JDK. Check the Lombok web site [and override its version](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-customize-dependency-versions) if necessary.
+
 # Known limitations
 
 These libraries do not have full support for Java 9 yet:
