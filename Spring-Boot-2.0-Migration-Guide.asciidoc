@@ -146,7 +146,7 @@ The rules related to relaxed binding link:{guide}/#boot-features-external-config
 
 This new relaxed bindings as several advantages:
 
-* There is no need to worry about the structure of the key in `@ConditionalOnProperty`: as long as the key is defined in the canonical format, the supported relaxed variants will work transparently.
+* There is no need to worry about the structure of the key in `@ConditionalOnProperty`: you must now use the canonical format (`acme.my-property` and not `acme.myProperty`), the supported relaxed variants will work transparently.
 If you were using the `prefix` attribute you can now simply put the full key using the `name` or `value` attributes.
 * `RelaxedPropertyResolver` is no longer available as the `Environment` takes care of that automatically: `env.getProperty("com.foo.my-bar")` will find a `com.foo.myBar` property.
 
