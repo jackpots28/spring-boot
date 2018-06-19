@@ -70,8 +70,7 @@ They used to be as follows:
 </plugin>
 ----
 
-TIP: If you are using JUnit 5, you should http://junit.org/junit5/docs/5.0.0/user-guide/#running-tests-build-maven[downgrade Surefire to `2.19.1`].
-The `**/*Tests.java` pattern is not included in this version so if you are relying on that, make sure to add it in your configuration.
+TIP: If you are using JUnit 5, you should http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit-platform.html[upgrade Surefire to `2.22.0`].
 
 
 
