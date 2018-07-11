@@ -438,6 +438,8 @@ The `CommandLineRunner` that executes batch jobs on startup has an order of 0.
 Mockito 1.x is no longer supported for `@MockBean` and `@SpyBean`.
 If you don't use `spring-boot-starter-test` to manage your dependencies you should upgrade to Mockito 2.x.
 
+NOTE: See also https://github.com/mockito/mockito/wiki/What%27s-new-in-Mockito-2[What's new in Mockito 2]
+
 == Spring Data
 
 Spring Data Kay https://spring.io/blog/2017/06/20/a-preview-on-spring-data-kay#improved-naming-for-crud-repository-methods[renamed a number of its CRUD repository methods]. Application code calling the renamed methods will have to be updated. To ease the migration, you may want to consider using a custom `CrudRepository` sub-interface that declares deprecated default methods that use the old names and delegate to the equivalent newly named method. Marking the default methods has deprecated will help to ensure that the migration is not forgotten.
@@ -627,4 +629,5 @@ The minimum supported version of the following libraries has changed:
 * Jetty 9.4
 * Spring Framework 5
 * Spring Security 5
+* Spring Integration 5 (see also https://github.com/spring-projects/spring-integration/wiki/Spring-Integration-4.3-to-5.0-Migration-Guide[their migration guide])
 * Tomcat 8.5
