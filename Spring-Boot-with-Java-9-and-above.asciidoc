@@ -31,6 +31,9 @@ Or you could add the `java.xml.bind` module to restore this functionality with J
 # Lombok
 If you are using lombok, the managed version of Spring Boot may not work with the latest JDK. Check the Lombok web site https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-customize-dependency-versions[and override its version] if necessary.
 
+# Reflection APIs and WildFly
+When deployed as a WAR application on WildFly, Spring Boot applications might require some advanced JDK reflection API for proxying, included in the `sun.reflect` package. For that, your application needs to list `jdk.unsupported` as a Dependency in its `MANIFEST.MF` file (see the [WildFly wiki about this](https://docs.jboss.org/author/display/WFLY/Class+Loading+in+WildFly)).
+
 # Known limitations
 
 These libraries do not have full support for Java 9 yet:
