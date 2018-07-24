@@ -340,6 +340,8 @@ To be consistent with those new defaults, `health` has been added to the first m
 
 == Working with SQL Databases
 
+Spring Data Kay https://spring.io/blog/2017/06/20/a-preview-on-spring-data-kay#improved-naming-for-crud-repository-methods[renamed a number of its CRUD repository methods]. Application code calling the renamed methods will have to be updated. To ease the migration, you may want to consider using a custom `CrudRepository` sub-interface that declares deprecated default methods that use the old names and delegate to the equivalent newly named method. Marking the default methods has deprecated will help to ensure that the migration is not forgotten.
+
 === Configuring a DataSource
 The default connection pool has switched from Tomcat to HikariCP.
 If you used `spring.datasource.type` to force the use of Hikari in a Tomcat-based application, you can now remove that override.
@@ -440,9 +442,32 @@ If you don't use `spring-boot-starter-test` to manage your dependencies you shou
 
 NOTE: See also https://github.com/mockito/mockito/wiki/What%27s-new-in-Mockito-2[What's new in Mockito 2]
 
-== Spring Data
+== Creating Your Own Auto-configuration
 
-Spring Data Kay https://spring.io/blog/2017/06/20/a-preview-on-spring-data-kay#improved-naming-for-crud-repository-methods[renamed a number of its CRUD repository methods]. Application code calling the renamed methods will have to be updated. To ease the migration, you may want to consider using a custom `CrudRepository` sub-interface that declares deprecated default methods that use the old names and delegate to the equivalent newly named method. Marking the default methods has deprecated will help to ensure that the migration is not forgotten.
+=== ConditionalOnBean semantic change
+`ConditionalOnBean` is now using a logical `AND` rather than an `OR` for candidate beans. If you need to keep a condition where any of the target beans are present, consider using a `AnyNestedCondition` as shown in the following example:
+
+[source,java]
+----
+class ThisOrThatCondition extends AnyNestedCondition {
+
+	ThisOrThatCondition() {
+		super(ConfigurationPhase.REGISTER_BEAN);
+	}
+
+	@ConditionalOnBean(This.class)
+	static class ThisCondition {
+
+	}
+
+	@ConditionalOnBean(That.class)
+	static class ThatCondition {
+
+	}
+
+}
+----
+
 
 = Spring Boot Actuator
 Spring Boot 2 brings important changes to the actuator, both internal and user-facing, please check the link:{guide}/#production-ready[updated section in the reference guide] and the link:{actuator-api}[new Actuator API documentation].
