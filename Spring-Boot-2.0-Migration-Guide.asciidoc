@@ -114,7 +114,7 @@ If you need proxy-based proxy, you'll need to set the `spring.aop.proxy-target-c
 == SpringApplication
 
 === Web Environment
-Spring Boot applications can now operates in more modes so `spring.main.web-environment` property is now deprecated in favor of `spring.main.web-application-type` that provides more control.
+Spring Boot applications can now operate in more modes so `spring.main.web-environment` property is now deprecated in favor of `spring.main.web-application-type` that provides more control.
 
 If you want to make sure an application doesn't start a web server you'd have to change the property to:
 
