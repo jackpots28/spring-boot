@@ -121,7 +121,7 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * JNDI lookups have been improved to enable `resourceRef` by default.
 * Customization of the `RetryTemplate` used by the Rabbit infrastructure is available via `RabbitRetryTemplateCustomizer`.
 * Auto-configuration exclusions are now applied consistently. 
-* Support http/2 with Reactor Netty.
+* Support HTTP/2 with Reactor Netty.
 
 
 == Deprecations in Spring Boot 2.0.0 M1
