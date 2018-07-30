@@ -12,7 +12,7 @@ Classes, methods and properties that were deprecated in Spring Boot 2.0 have bee
 Please ensure that you aren't calling deprecated methods before upgrading.
 
 === Bean overriding
-Bean overriding has been disabled by default to prevent a bean to be accidently overridden by name. If you are relying on this feature, you will need to set `spring.main.allow-bean-definition-overriding` to `false`. 
+Bean overriding has been disabled by default to prevent a bean being accidentally overridden. If you are relying on overriding, you will need to set `spring.main.allow-bean-definition-overriding` to `true`. 
 
 === `info` and `health` insecure by default
 If `spring-security` is on the classpath without any security configuration, `/info` and `/health` are now exposed publicly for consistency. If you have `spring-security` on your classpath and do not provide any security configuration, you will need to explicitly secure them.
