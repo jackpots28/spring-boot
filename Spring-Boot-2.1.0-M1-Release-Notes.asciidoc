@@ -120,7 +120,7 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * Error page shows stacktraces when Devtools is in use.
 * JNDI lookups have been improved to enable `resourceRef` by default.
 * Customization of the `RetryTemplate` used by the Rabbit infrastructure is available via `RabbitRetryTemplateCustomizer`.
-* Exclusions applied on auto-configurations are now consistently applied. 
+* Auto-configuration exclusions are now applied consistently. 
 * Support http/2 with Reactor Netty.
 
 
