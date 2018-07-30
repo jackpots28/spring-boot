@@ -1,5 +1,6 @@
-:docs: http://docs.spring.io/spring-boot/docs/2.1.x-SNAPSHOT/reference/htmlsingle/
-:maven-docs: http://docs.spring.io/spring-boot/docs/2.1.x-SNAPSHOT/maven-plugin/
+:docs: http://docs.spring.io/spring-boot/docs/2.1.x-SNAPSHOT/reference/htmlsingle
+:actuator-docs: http://docs.spring.io/spring-boot/docs/2.1.x-SNAPSHOT/actuator-api/html
+:maven-docs: http://docs.spring.io/spring-boot/docs/2.1.x-SNAPSHOT/maven-plugin
 
 = Spring Boot 2.1.0 M1 Release Notes
 
@@ -9,8 +10,63 @@
 Classes, methods and properties that were deprecated in Spring Boot 2.0 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
 
+=== Jersey 1
+Jersey 1 is no longer supported.
+
+=== `spring.provides`
+A starter could declare a `META-INF/spring.provides` so that an IDE can figure out what dependencies it provides. Scanning the starter POM for the immediate dependencies that it declares should be enough of an indication. If you are responsible of a third-party starter and you declare this file, it can be removed.
+
+=== Maven Plugin
+The `finalName` property is no longer customizable to align with the behaviour of standard Maven plugins.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Actuator
+
+==== Caches endpoint
+A new `/actuator/caches` endpoint lists the available `CacheManager` instances and their respective caches with basic metadata. See {actuator-docs}/#caches[the API] for more details.
+
+==== Spring Integration graph endoint
+If you are using Spring Integration, a graph representation of all Spring Integration components can be exposed at `/actuator/integrationgraph`. See {actuator-docs}/#integrationgraph[the API] for more details.
+
+==== Health endpoint
+An `HealthIndicatorRegistry` bean is now available to add and remove `HealthIndicator` at runtime. The `health` endpoint has also been improved to query a specific indicator if necessary. For instance `/actuator/health/db` executores only the "db" `HealthIndicator`.
+
+==== Micrometer
+Common tags can be applied to all meters declaratively as show in the following example:
+
+[source,properties]
+----
+management.metrics.tags.region=us-east-1
+management.metrics.tags.stack=prod
+----
+
+The example above adds a `region` and `stack` tags to all meters with a value of `us-east-1` and `prod` respectively.
+
+Metrics coverage has been improved:
+
+* Hibernate metrics
+
+=== Security
+Support for WebFlux OAuth2 login has been added.
+
+
+=== ElasticSearch REST clients
+As an alternative option to Jest, auto-configurations for `RestClient` and `RestHighLevelClient` are provided with configurable options from the `spring.elasticsearch.rest.*` namespace.
+
+=== Maven Plugin
+Specifying arguments has been improved with dedicated options for {maven-docs}/examples/run-system-properties.html[system properties] and {maven-docs}/examples/run-env-variables.html[environment variables].
+
+It is also possible to repackage and replace a `classified` artifact, see {maven-docs}/repackage-mojo.html#classifier[the updated documentation] of the `classifier` attribute.
+
+
+=== Miscellaneous
+As well as the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+* `@ConditionalOnEnabledEndpoint` can be used on any component (e.g. something that is only required by the endpoint and shouldn't be created if the endpoint is disabled).
+* `@WebMvcTest` auto-configures Spring Data REST as well (e.g. support for `Sort` and `Pageable` request arguments).
+* It is no longer necessary to export a dummy `ResourceConfig` to enable Jersey support.
+* It is easier to create a `WebServiceTemplate` via an auto-configured `WebServiceTemplateBuilder`.
 
 == Deprecations in Spring Boot 2.0.0 M1
