@@ -29,13 +29,13 @@ A starter could declare a `META-INF/spring.provides` so that an IDE can figure o
 === Servlet path
 The `server.servlet.path` property has moved to `spring.mvc.servlet.path`. If you were relying on that property programmatically to know the path of the `DispatcherServlet` please use `DispatcherServletPath` instead.
 
-=== Maven Plugin
+=== Maven plugin
 The `finalName` property is no longer customizable to align with the behaviour of standard Maven plugins.
 
-== New and Noteworthy
+== New and noteworthy
 TIP: Check link:Spring-Boot-2.1.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-=== Third-party Library Upgrades
+=== Third-party library upgrades
 Spring Boot 2.1 builds on and requires Spring Framework 5.1.
 
 We’ve upgraded to the latest stable releases of other third-party jars wherever possible. Some notable dependency upgrades in this release include:
@@ -89,7 +89,7 @@ Support for WebFlux OAuth2 login has been added.
 OpenID Connect providers are easier to configure using an `issuer-uri` which is the URI that the it asserts as its Issuer Identifier.
 
 
-=== ElasticSearch REST clients
+=== Elasticsearch REST clients
 As an alternative option to Jest, auto-configurations for `RestClient` and `RestHighLevelClient` are provided with configurable options from the `spring.elasticsearch.rest.*` namespace.
 
 === JMS `ConnectionFactory` caching
@@ -102,7 +102,7 @@ Several configuration options have been added in the `spring.quartz` namespace.
 All `@...Test` annotations are meta-annotated with `@ExtendedWith(SpringExtension.class)` so this redundant part of the setup can be removed if you're using JUnit 5. Spring Boot also uses a `maven-surefire-plugin` version that does not require any custom setup to use JUnit 5.
 
 
-=== Maven Plugin
+=== Maven plugin
 Specifying arguments has been improved with dedicated options for {maven-docs}/examples/run-system-properties.html[system properties] and {maven-docs}/examples/run-env-variables.html[environment variables].
 
 It is also possible to repackage and replace a `classified` artifact, see {maven-docs}/repackage-mojo.html#classifier[the updated documentation] of the `classifier` attribute.
