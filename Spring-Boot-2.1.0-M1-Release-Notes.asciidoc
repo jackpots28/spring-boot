@@ -60,10 +60,10 @@ Profile expression can be used as follows:
 A new `/actuator/caches` endpoint lists the available `CacheManager` instances and their respective caches with basic metadata. See {actuator-docs}/#caches[the API] for more details.
 
 ==== Spring Integration graph endpoint
-If you are using Spring Integration, a graph representation of all Spring Integration components can be exposed at `/actuator/integrationgraph`. See {actuator-docs}/#integrationgraph[the API] for more details.
+If you are using Spring Integration, a graph representation of all Spring Integration components can be exposed at `/actuator/integrationgraph`. Please see {actuator-docs}/#integrationgraph[the API] for more details.
 
 ==== Health endpoint
-An `HealthIndicatorRegistry` bean is now available to add and remove `HealthIndicator` at runtime. The `health` endpoint has also been improved to query a specific indicator if necessary. For instance `/actuator/health/db` executes only the "db" `HealthIndicator`.
+An `HealthIndicatorRegistry` bean is now available to add and remove `HealthIndicator` at runtime. The `health` endpoint has also been improved to query a specific indicator if necessary. For instance `/actuator/health/db` executes only the "db" `HealthIndicator`. Please see {actuator-docs}/#health-retrieving-component[the API] for more details.
 
 A reactive `HealthIndicator` for Apache Cassandra is available.
 
