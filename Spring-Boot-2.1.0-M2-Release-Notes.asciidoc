@@ -1,0 +1,44 @@
+:docs: http://docs.spring.io/spring-boot/docs/2.1.0.M2/reference/htmlsingle
+:framework-docs: https://docs.spring.io/spring-framework/docs/5.1.0.RC2/spring-framework-reference
+:actuator-docs: http://docs.spring.io/spring-boot/docs/2.1.0.M2/actuator-api/html
+:maven-docs: http://docs.spring.io/spring-boot/docs/2.1.0.M2/maven-plugin
+
+= Spring Boot 2.1.0 M2 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.1.0-M1-Release-Notes[v2.1.0 M1]
+
+== Upgrading from Spring Boot 2.1.0 M1
+See instructions in the link:Spring-Boot-2.1.0-M1-Release-Notes[2.1.0.M1 release notes] for upgrading from Spring Boot 2.0.
+
+=== Naryana Support
+The Naryana support has been removed in favour of the official support that is more aligned with Narayan releases. If you were using `spring-boot-starter-jta-narayana`, the new coordinates are the following:
+
+```xml
+<dependency>
+    <groupId>me.snowdrop</groupId>
+    <artifactId>narayana-spring-boot-starter</artifactId>
+    <version>2.0.1</version>
+</dependency>
+```
+Check https://github.com/snowdrop/narayana-spring-boot[the documentation] for more details.
+
+=== `HttpPutFormContentFilter`
+`HttpPutFormContentFilter` has been deprecated in favour of `FormContentFilter`. As a result the `spring.mvc.formcontent.putfilter.enabled` property is no longer defined. If you were using this feature, please update to `spring.mvc.formcontent.filter.enabled`.
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.1.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Task Execution
+Spring Boot now provides auto-configuration for `ThreadPoolTaskExecutor`. If you are using `@EnableAsync`, your custom `TaskExecutor can be removed in favour of customizations available from the `spring.task.execution` namespace. Custom `ThreadPoolTaskExecutor` can be easily created using `TaskExecutorBuilder`.
+
+=== Task Scheduling
+Similarily to the new task execution support, Spring Boot auto-configures a `ThreadPoolTaskScheduler` when `@EnableScheduling` is specified. The task scheduler can be customized using the `spring.task.scheduling` namespace. A `TaskSchedulerBuilder` is also available by default.
+
+
+=== Miscellaneous
+As well as the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+* Support for multiple `RestDocsMockMvcConfigurationCustomizer`
