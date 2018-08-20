@@ -124,10 +124,10 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * Support HTTP/2 with Reactor Netty.
 
 
-== Deprecations in Spring Boot 2.0.0 M1
+== Deprecations in Spring Boot 2.1.0 M1
 
 * `setConnectTimeout(int)` and `setReadTimeout(int)` have been deprecated in favour of similar methods that take a `Duration`.
 
-== Known Issues in Spring Boot 2.0.0.M1
+== Known Issues in Spring Boot 2.1.0.M1
 
 * The pooling implementation for ActiveMQ and Artemis is not compatible with JMS 2.0. We're considering switching to another implementation in M2, watch https://github.com/spring-projects/spring-boot/issues/13927[#13927] for more details.
