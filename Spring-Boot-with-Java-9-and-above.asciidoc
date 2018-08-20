@@ -4,7 +4,7 @@ This page gathers the things that you need to know if you want to run Spring Boo
 
 Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported). If you are using 1.5 and wish to use Java 9 you should upgrade to 2.0 as we have no plans to support Java 9 https://github.com/spring-projects/spring-boot/issues/10646#issuecomment-336789642[on Spring Boot `1.5.x`].
 
-NOTE: Java 10 is supported as of Spring Boot `2.0.1.RELEASE`. We intend to support Java 11 as of Spring Boot `2.1.x`
+NOTE: Java 10 is supported as of Spring Boot `2.0.1.RELEASE`. Java 11 is supported as of Spring Boot `2.1.0.M2`.
 
 # AspectJ
 
@@ -17,16 +17,17 @@ When upgrading you may face the following:
 java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException
 ```
 
-Hibernate typically requires JAXB that's no longer provided by default. You either need to add a dependency to your project:
+Hibernate typically requires JAXB that's no longer provided by default. You can add the `java.xml.bind` module to restore this functionality with Java9 or Java10 (even if the module is deprecated). 
 
-```
+As of Java11, the module is not available so your only option is to add the JAXB RI (you can do that as of Java9 in place of adding the `java.xml.bind` module:
+
+```xml
 <dependency>
-    <groupId>javax.xml.bind</groupId>
-    <artifactId>jaxb-api</artifactId>
+    <groupId>org.glassfish.jaxb</groupId>
+    <artifactId>jaxb-runtime</artifactId>
 </dependency>
 ```
 
-Or you could add the `java.xml.bind` module to restore this functionality with Java9.
 
 # Lombok
 If you are using lombok, the managed version of Spring Boot may not work with the latest JDK. Check the Lombok web site https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-customize-dependency-versions[and override its version] if necessary.
