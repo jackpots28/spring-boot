@@ -66,7 +66,7 @@ When setting the mode to `deferred` or `lazy`, JPA setup happens in a separate t
 
 
 === Task Execution
-Spring Boot now provides auto-configuration for `ThreadPoolTaskExecutor`. If you are using `@EnableAsync`, your custom `TaskExecutor can be removed in favour of customizations available from the `spring.task.execution` namespace. Custom `ThreadPoolTaskExecutor` can be easily created using `TaskExecutorBuilder`.
+Spring Boot now provides auto-configuration for `ThreadPoolTaskExecutor`. If you are using `@EnableAsync`, your custom `TaskExecutor` can be removed in favour of customizations available from the `spring.task.execution` namespace. Custom `ThreadPoolTaskExecutor` can be easily created using `TaskExecutorBuilder`.
 
 === Task Scheduling
 Similarily to the new task execution support, Spring Boot auto-configures a `ThreadPoolTaskScheduler` when `@EnableScheduling` is specified. The task scheduler can be customized using the `spring.task.scheduling` namespace. A `TaskSchedulerBuilder` is also available by default.
