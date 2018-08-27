@@ -107,7 +107,7 @@ This makes the three Boot-specific tasks consistent with each other, and also al
 
 == Default Proxying Strategy
 Spring Boot now uses CGLIB proxying by default, including for the AOP support.
-If you need proxy-based proxy, you'll need to set the `spring.aop.proxy-target-class` to `false`.
+If you need interface-based proxy, you'll need to set the `spring.aop.proxy-target-class` to `false`.
 
 
 
