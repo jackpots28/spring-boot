@@ -32,6 +32,9 @@ The `server.servlet.path` property has moved to `spring.mvc.servlet.path`. If yo
 === Maven Plugin
 The `finalName` property is no longer customizable to align with the behaviour of standard Maven plugins.
 
+=== Hibernate EhCache support
+If you are using `hibernate-ehcache` to use EhCache 2 as a second-level cache provider with Hibernate, it is deprecated as of Hibernate 5.3. 
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
