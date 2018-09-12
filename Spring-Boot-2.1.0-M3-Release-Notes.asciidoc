@@ -13,12 +13,14 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.1.0 M2
 See instructions in the link:Spring-Boot-2.1.0-M1-Release-Notes[2.1.0.M1 release notes] for upgrading from Spring Boot 2.0.
 
+
 === Application Insights
 FIXME Changed name and rolled back debug logging devtools
 
 == New and Noteworthy
 It's easier to write non-web OAuth Apps as we now provide a `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type.
 
+== Kafka Streams Support
 
 
 
@@ -29,7 +31,19 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `withDetails` method on `Health.Builder` now also accepts a `Map`.
 * The `BackgroundPreinitializer` can be disabled for if a `spring.backgroundpreinitializer.ignore` system property is set
 * The JAP starter POM now works out-of-the-box on Java 9+
+* Kafka auto-configuation now supports `errorHandler` `transactionManager` and `afterRollbackProcessor` beans.
+* A reactive `ReactiveJwtDecoder` is now auto-configured when you have an issuer url defined.
+* MongoDB auto-configuration will now back-off when a `com.mongodb.client.MongoClient` bean is defined.
+* You can now optionally use Jetty RS as HTTP driver for WebClient
+* Security configuration is now applied to `WebTestClient`
+* WebExceptionHandlers are now supported by `@WebFluxTest`
 
 
 == Deprecations in Spring Boot 2.1.0 M3
 The `secure` attribute on `@AutoConfigureMockMvc` has been deprecated in favor of using Spring Security's `@WithMockUser` annotation.
+
+== Configuration Property Changes
+* The `spring.security.oauth2.client.registration.login.*.redirect-uri-template` property is deprecated in favor of `spring.security.oauth2.client.registration.login.*.redirect-uri`
+* The `spring.security.oauth2.resource.jwt.jwk.set-uri` property has been renamed to `spring.security.oauth2.resourceserver.jwt.jwk-set-uri`
+* The `spring.cloud.enabled` property has been removed (exclude `CloudServiceConnectorsAutoConfiguration` if you need to disable cloud connectors)
+* All `management.metrics.binders.*.enabled` properties have been removed in favor of directly excluding the auto-configuration.
