@@ -14,12 +14,22 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-2.1.0-M1-Release-Notes[2.1.0.M1 release notes] for upgrading from Spring Boot 2.0.
 
 === Application Insights
+FIXME Changed name and rolled back debug logging devtools
+
+== New and Noteworthy
+It's easier to write non-web OAuth Apps as we now provide a `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type.
+
 
 
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
+* Configuration property meta-data is now ordered, with deprecated items appearing last.
+* The `withDetails` method on `Health.Builder` now also accepts a `Map`.
+* The `BackgroundPreinitializer` can be disabled for if a `spring.backgroundpreinitializer.ignore` system property is set
+* The JAP starter POM now works out-of-the-box on Java 9+
+
 
 == Deprecations in Spring Boot 2.1.0 M3
-
+The `secure` attribute on `@AutoConfigureMockMvc` has been deprecated in favor of using Spring Security's `@WithMockUser` annotation.
