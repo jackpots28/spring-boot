@@ -13,16 +13,25 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.1.0 M2
 See instructions in the link:Spring-Boot-2.1.0-M1-Release-Notes[2.1.0.M1 release notes] for upgrading from Spring Boot 2.0.
 
-
 === Application Insights
 FIXME Changed name and rolled back debug logging devtools
+
+=== Spring Version POM property
+The `spring.version` property defined in the `spring-boot-dependencies` POM has been renamed. To override the Spring Framework version you should now use the `spring-framework.version` property.
 
 == New and Noteworthy
 It's easier to write non-web OAuth Apps as we now provide a `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type.
 
-== Kafka Streams Support
+=== Kafka Streams Support
 
+=== Context ApplicationConversionService support
+The `ApplicationConversionService` is now registered by default with the `Environment` and `BeanFactory` created by `SpringApplication`. This allows you to use application converters directly with Spring. For example:
 
+[source,java]
+----
+@Value("${my.duration:10s}")
+private Duration duration;
+----
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
