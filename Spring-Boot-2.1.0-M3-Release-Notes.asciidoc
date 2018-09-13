@@ -14,10 +14,10 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-2.1.0-M1-Release-Notes[2.1.0.M1 release notes] for upgrading from Spring Boot 2.0.
 
 === Application Insights
-The 'spring.insights.web.log-request-details' configuration property introduced in M2 has been relacted to 'spring.http.log-request-details'. If you defined the older property, you should rename it with this release.
+The `spring.insights.web.log-request-details` configuration property introduced in M2 has been relocated to `spring.http.log-request-details`. If you defined the older property, you should rename it with this release.
 
 === Spring Version POM property
-The `spring.version` property defined in the `spring-boot-dependencies` POM has been renamed. To override the Spring Framework version you should now use the `spring-framework.version` property.
+The `spring.version` property defined in the `spring-boot-dependencies` POM has been renamed. To override the Spring Framework version you should now use the `spring-framework.version` property instead. We generally recommend that you stick with the managed framework version unless absolutely necessary.
 
 
 
@@ -25,12 +25,12 @@ The `spring.version` property defined in the `spring-boot-dependencies` POM has 
 
 
 === Kafka Streams Support
-Auto-configuration is now provided for https://kafka.apache.org/documentation/streams/[Kafa Streams] when a `org.apache.kafka:kafka-streams` dependency is declared. See {docs}#boot-features-kafka-streams[the updated documentation] for details.
+Auto-configuration is now provided for https://kafka.apache.org/documentation/streams/[Kafa Streams] when a `org.apache.kafka:kafka-streams` dependency is declared. See {docs}#boot-features-kafka-streams[the updated Spring Boot documentation] and the [Spring Kafka documentation](https://docs.spring.io/spring-kafka/reference/htmlsingle/#kafka-streams) for details.
 
-=== Non-web OAuth applications
-It's now easier to write non-web OAuth Apps as we now provide a `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type. If you're writing an application that doesn't use an embedded web server (such as a CLI application) you can now inject and use the configured registration repository.
+=== Non-web OAuth Applications
+It's now easier to write non-web OAuth applications as we provide an auto-configured `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type. If you're writing an application that doesn't use an embedded web server (such as a CLI application) you can now inject and use the configured registration repository directly.
 
-=== Context ApplicationConversionService support
+=== Context ApplicationConversionService Support
 The `ApplicationConversionService` is now registered by default with the `Environment` and `BeanFactory` created by `SpringApplication`. This allows you to use application converters directly with Spring. For example:
 
 [source,java]
