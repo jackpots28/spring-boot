@@ -75,4 +75,4 @@ The `secure` attribute on `@AutoConfigureMockMvc` has been deprecated in favor o
 * The `++spring.security.oauth2.client.registration.login.*.redirect-uri-template++` property is deprecated in favor of `++spring.security.oauth2.client.registration.login.*.redirect-uri++`
 * The `spring.security.oauth2.resource.jwt.jwk.set-uri` property has been renamed to `spring.security.oauth2.resourceserver.jwt.jwk-set-uri`
 * The `spring.cloud.enabled` property has been removed (exclude `CloudServiceConnectorsAutoConfiguration` if you need to disable cloud connectors)
-* All `management.metrics.binders.*.enabled` properties have been removed in favor of directly excluding the auto-configuration.
+* All `++management.metrics.binders.*.enabled++` properties have been removed in favor of directly excluding the auto-configuration.
