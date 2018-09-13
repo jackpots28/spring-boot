@@ -62,10 +62,10 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The JAP starter POM now works out-of-the-box on Java 9+
 * Kafka auto-configuation now supports `errorHandler` `transactionManager` and `afterRollbackProcessor` beans.
 * A reactive `ReactiveJwtDecoder` is now auto-configured when you have an issuer url defined.
-* MongoDB auto-configuration will now back-off when a `com.mongodb.client.MongoClient` bean is defined.
+* MongoDB auto-configuration will now back-off when a `com.mongodb.client.MongoClient` bean is defined (as well as the more usual `com.mongodb.MongoClient`).
 * You can now optionally use Jetty RS as HTTP driver for WebClient
 * Security configuration is now applied to `WebTestClient`
-* WebExceptionHandlers are now supported by `@WebFluxTest`
+* `WebExceptionHandlers` are now supported by `@WebFluxTest`
 
 
 == Deprecations in Spring Boot 2.1.0 M3
