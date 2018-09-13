@@ -14,15 +14,21 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-2.1.0-M1-Release-Notes[2.1.0.M1 release notes] for upgrading from Spring Boot 2.0.
 
 === Application Insights
-FIXME Changed name and rolled back debug logging devtools
+The 'spring.insights.web.log-request-details' configuration property introduced in M2 has been relacted to 'spring.http.log-request-details'. If you defined the older property, you should rename it with this release.
 
 === Spring Version POM property
 The `spring.version` property defined in the `spring-boot-dependencies` POM has been renamed. To override the Spring Framework version you should now use the `spring-framework.version` property.
 
+
+
 == New and Noteworthy
-It's easier to write non-web OAuth Apps as we now provide a `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type.
+
 
 === Kafka Streams Support
+Auto-configuration is now provided for https://kafka.apache.org/documentation/streams/[Kafa Streams] when a `org.apache.kafka:kafka-streams` dependency is declared. See {docs}#boot-features-kafka-streams[the updated documentation] for details.
+
+=== Non-web OAuth applications
+It's now easier to write non-web OAuth Apps as we now provide a `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type. If you're writing an application that doesn't use an embedded web server (such as a CLI application) you can now inject and use the configured registration repository.
 
 === Context ApplicationConversionService support
 The `ApplicationConversionService` is now registered by default with the `Environment` and `BeanFactory` created by `SpringApplication`. This allows you to use application converters directly with Spring. For example:
@@ -32,6 +38,18 @@ The `ApplicationConversionService` is now registered by default with the `Enviro
 @Value("${my.duration:10s}")
 private Duration duration;
 ----
+
+=== Logging Groups
+Logger groups can now be defined so that related loggers can be configured as a single entity. For example, you could declare a `tomcat` group that allows you to configure `org.apache.catalina`, `org.apache.coyote` and `org.apache.tomcat` loggers with a single key:
+
+----
+# define the group
+logging.group.tomcat=org.apache.catalina, org.apache.coyote, org.apache.tomcat
+# use the group (possibly in a different configuration file)
+logging.level.tomcat=TRACE
+----
+
+Convenient `web` and `sql` groups are provided out-of-the-box. See the {docs}#boot-features-custom-log-groups[reference guide] for details.
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
