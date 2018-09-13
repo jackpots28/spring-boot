@@ -31,7 +31,7 @@ Auto-configuration is now provided for https://kafka.apache.org/documentation/st
 It's now easier to write non-web OAuth applications as we provide an auto-configured `InMemoryReactiveClientRegistrationRepository` bean regardless of the application type. If you're writing an application that doesn't use an embedded web server (such as a CLI application) you can now inject and use the configured registration repository directly.
 
 === Context ApplicationConversionService Support
-The `ApplicationConversionService` is now registered by default with the `Environment` and `BeanFactory` created by `SpringApplication`. This allows you to use application converters directly with Spring. For example:
+The `ApplicationConversionService` is now registered by default with the `Environment` and `BeanFactory` created by `SpringApplication`. This allows you to use application converters directly with core Spring Framework items such as the `@Value` annotation:
 
 [source,java]
 ----
@@ -40,11 +40,13 @@ private Duration duration;
 ----
 
 === Logging Groups
-Logger groups can now be defined so that related loggers can be configured as a single entity. For example, you could declare a `tomcat` group that allows you to configure `org.apache.catalina`, `org.apache.coyote` and `org.apache.tomcat` loggers with a single key:
+Logger groups can be defined to allow related loggers to be configured in one go. For example, you could declare a `tomcat` group that allows you to configure `org.apache.catalina`, `org.apache.coyote` and `org.apache.tomcat` loggers with a single key:
 
+[source,properties]
 ----
 # define the group
 logging.group.tomcat=org.apache.catalina, org.apache.coyote, org.apache.tomcat
+
 # use the group (possibly in a different configuration file)
 logging.level.tomcat=TRACE
 ----
