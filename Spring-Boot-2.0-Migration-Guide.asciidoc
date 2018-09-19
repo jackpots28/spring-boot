@@ -444,6 +444,16 @@ If you don't use `spring-boot-starter-test` to manage your dependencies you shou
 
 NOTE: See also https://github.com/mockito/mockito/wiki/What%27s-new-in-Mockito-2[What's new in Mockito 2]
 
+=== EnvironmentTestUtils
+`EnvironmentTestUtils` is deprecated in favour of `TestPropertyValues` that offers a similar, yet more powerful API as demonstrated in the following example:
+
+[source,java]
+----
+TestPropertyValues.of("acme.first=1", "acme.second=2")
+        .and("acme.third=3")
+        .applyTo(this.environment);
+----
+
 == Creating Your Own Auto-configuration
 
 === ConditionalOnBean semantic change
