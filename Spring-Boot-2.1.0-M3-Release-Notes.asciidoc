@@ -22,7 +22,7 @@ The `spring.version` property defined in the `spring-boot-dependencies` POM has 
 
 
 == New and Noteworthy
-
+TIP: Check link:Spring-Boot-2.1.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Kafka Streams Support
 Auto-configuration is now provided for https://kafka.apache.org/documentation/streams/[Kafa Streams] when a `org.apache.kafka:kafka-streams` dependency is declared. See {docs}#boot-features-kafka-streams[the updated Spring Boot documentation] and the [Spring Kafka documentation](https://docs.spring.io/spring-kafka/reference/htmlsingle/#kafka-streams) for details.
