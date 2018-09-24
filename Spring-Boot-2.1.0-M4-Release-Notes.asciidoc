@@ -15,7 +15,7 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-2.1.0-M3-Release-Notes[2.1.0.M3 release notes] for upgrading from v2.1.0.M3 and earlier.
 
 === Logging HTTP request details
-The `spring.http.log-request-details` configuration property introduced in M3 has been removed in favour of the new logging groups support. If you defined the older property, you should use `loggers.level.web=DEBUG` instead.
+The `spring.http.log-request-details` configuration property introduced in M3 has been removed in favour of the new logging groups support. If you defined the older property, you should use `logging.level.web=DEBUG` instead.
 
 
 == New and Noteworthy
