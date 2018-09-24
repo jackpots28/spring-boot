@@ -21,10 +21,24 @@ The `spring.http.log-request-details` configuration property introduced in M3 ha
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Support for Spring Data JDBC
+
+Spring Data includes repository support for JDBC and will automatically generate SQL for
+the methods on `CrudRepository`. Spring Boot will auto-configure Spring Data's JDBC repositories when the necessary dependencies are on the classpath. They can be added to your project with a single
+dependency on `spring-boot-starter-data-jdbc`. For complete details of Spring Data JDBC, please refer to the
+https://projects.spring.io/spring-data-jdbc/[reference documentation]. 
+
+=== Auto-configuration support for new Micrometer metrics
+
+The following metrics are now available as core metrics when applicable:
+
+* Kafka consumer metrics
+* Log4j2 metrics
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-
+* `@SpringBootTest`(randomPort = true) can now generate a separate random port for the management server.
+* 
 == Deprecations in Spring Boot 2.1.0 M4
 
