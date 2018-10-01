@@ -146,8 +146,14 @@ The snippet below shows that the `spring.security.user.name` property came from 
 Binding makes use of a new `ApplicationConversionService` class which offers some additional converters which are especially useful for property binding.
 Most noticeable are converters for `Duration` types and delimited strings.
 
-The `Duration` converter allows durations to be specified in either ISO-8601 form, or as a simple string (for example `10m` for 10 minutes).
-Existing properties have been changed to always use `Duration`.
+The `Duration` converter allows durations to be specified in either ISO-8601 form, or as a simple string (for example `10m` for 10 minutes with {docs}#boot-features-external-config-conversion-duration[support of other units]).
+Existing properties have been changed to always use `Duration`. For instance, the session timeout can be configured to 180 seconds in `application.properties` as follows:
+
+[source,java]
+----
+server.servlet.session.timeout=180s
+----
+
 The `@DurationUnit` annotation ensures back-compatibility by setting the unit that is used if not is specified.
 For example, a property that expected seconds in Spring Boot 1.5 now has `@DurationUnit(ChronoUnit.SECONDS)` to ensure a simple value such as `10` actually uses `10s`.
 
