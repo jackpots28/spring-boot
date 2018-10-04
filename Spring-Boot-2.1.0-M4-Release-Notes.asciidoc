@@ -38,7 +38,6 @@ The following metrics are now available as core metrics when applicable:
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* `@SpringBootTest(randomPort = true)` can now generate a separate random port for the management server.
+* `@SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)` can now generate a separate random port for the management server.
 
 == Deprecations in Spring Boot 2.1.0 M4
-
