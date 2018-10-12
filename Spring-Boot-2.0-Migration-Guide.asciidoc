@@ -294,7 +294,7 @@ TIP: If you are or if you want to know more about those changes, refer to the li
 The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible.
 One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login). 
 
-Spring Boot 2.0 doesn't deviate too much from Spring Security's defaults, as a result of which some of the endpoints that bypassed Spring Security in Spring Boot 1.5 are now secure by default. These include the error endpoint and paths to static resources such as `++/css/**++`, `++/js/**++`, `++/images/**++`, `++/webjars/**++`, `++/**/favicon.ico++`. If you want to open these up, you need to explicitly configure that.
+Spring Boot 2.0 doesn't deviate too much from Spring Security's defaults, as a result of which some of the endpoints that bypassed Spring Security in Spring Boot 1.5 are now secure by default. These include the error endpoint and paths to static resources such as `++/css/**++`, `++/js/**++`, `++/images/**++`, `++/webjars/**++`, `++/**/favicon.ico++`. If you want to open these up, you need to {guide}#boot-features-security-mvc[explicitly configure that].
 
 === Default User
 Spring Boot configures a single user with a generated password, by default.
