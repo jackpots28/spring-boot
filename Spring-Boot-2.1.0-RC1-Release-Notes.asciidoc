@@ -1,0 +1,33 @@
+:docs: http://docs.spring.io/spring-boot/docs/2.1.0.BUILD-SNAPSHOT/reference/htmlsingle
+:framework-docs: https://docs.spring.io/spring-framework/docs/5.1.1.BUILD-SNAPSHOT/spring-framework-reference
+:actuator-docs: http://docs.spring.io/spring-boot/docs/2.1.0.BUILD-SNAPSHOT/actuator-api/html
+:maven-docs: http://docs.spring.io/spring-boot/docs/2.1.0.BUILD-SNAPSHOT/maven-plugin
+
+= Spring Boot 2.1.0 RC1 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.1.0-M4-Release-Notes[v2.1.0 M4]
+ - link:Spring-Boot-2.1.0-M3-Release-Notes[v2.1.0 M3]
+ - link:Spring-Boot-2.1.0-M2-Release-Notes[v2.1.0 M2]
+ - link:Spring-Boot-2.1.0-M1-Release-Notes[v2.1.0 M1]
+
+== Upgrading from Spring Boot 2.1.0 M4
+See instructions in the link:Spring-Boot-2.1.0-M4-Release-Notes[2.1.0.M4 release notes] for upgrading from v2.1.0.M3 and earlier.
+
+=== Thymeleaf Spring Security Extras
+Dependency management and auto-configuration for Thymeleaf's Spring Security Extras module has switched from `thymeleaf-extras-springsecurity4` to `thymeleaf-extras-springsecurity5`. If you were using the module, you should update your pom.xml or build.gradle to depend upon `thymeleaf-extras-springsecurity5`.
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.1.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Auto-configuration support for new Micrometer metrics
+
+The following metrics are now available as core metrics when applicable:
+
+* Jetty server thread pool metrics
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+== Deprecations in Spring Boot 2.1.0 RC1
