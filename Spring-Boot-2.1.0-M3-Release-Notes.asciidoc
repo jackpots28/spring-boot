@@ -11,7 +11,7 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-2.1.0-M1-Release-Notes[v2.1.0 M1]
 
 == Upgrading from Spring Boot 2.1.0 M2
-See instructions in the link:Spring-Boot-2.1.0-M2-Release-Notes[2.1.0.M2 release notes] for upgrading from v2.1.0.M2 and earlier.
+See instructions in the link:Spring-Boot-2.1.0-M2-Release-Notes[2.1.0.M2 release notes] for upgrading from v2.1.0.M1.
 
 === Application Insights
 The `spring.insights.web.log-request-details` configuration property introduced in M2 has been relocated to `spring.http.log-request-details`. If you defined the older property, you should rename it with this release.
