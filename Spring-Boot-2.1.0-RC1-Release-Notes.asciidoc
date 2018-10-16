@@ -39,7 +39,7 @@ The following metrics are now available as core metrics when applicable:
 
 ==== Additional histogram configuration properties
 
-New `management.metrics.distribution.maximum-expected-value.*` and `management.metrics.distribution.minimum-expected-value.*` properties can be used to control the maximum and minimum expected values on a per-meter basis.
+New `+management.metrics.distribution.maximum-expected-value.*+` and `+management.metrics.distribution.minimum-expected-value.*+` properties can be used to control the maximum and minimum expected values on a per-meter basis.
 
 
 ==== WebFlux.Fn
@@ -53,7 +53,7 @@ Spring Boot now registers a `BeanContainer` implementation that uses the `BeanFa
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-- A configuration property, `spring.webflux.hiddenmethod.filter.enable` can be used to enable or disable the `HiddenHttpMethodFilter` when using WebFlux.
+- A configuration property, `spring.webflux.hiddenmethod.filter.enable`, can be used to enable or disable the `HiddenHttpMethodFilter` when using WebFlux.
 - Flyway's configuration can now be customized programatically using a `FlywayConfigurationCustomizer` bean.
 - DevTools now sets `spring.messages.reloadable` to `true` by default.
 - When using Neo4J and a Caffeine cache, a `BookmarkManager` will be auto-configured.
