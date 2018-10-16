@@ -21,13 +21,44 @@ Dependency management and auto-configuration for Thymeleaf's Spring Security Ext
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-=== Auto-configuration support for new Micrometer metrics
+=== Micrometer
+
+==== Auto-configuration support for new registries
+
+The following metrics registries are now auto-configured when on the classpath:
+
+* Humio
+* KariosDB
+
+==== Auto-configuration support for new metrics
 
 The following metrics are now available as core metrics when applicable:
 
 * Jetty server thread pool metrics
+* Server-side Jersey HTTP request metrics
+
+==== Additional histogram configuration properties
+
+New `management.metrics.distribution.maximum-expected-value.*` and `management.metrics.distribution.minimum-expected-value.*` properties can be used to control the maximum and minimum expected values on a per-meter basis.
+
+
+==== WebFlux.Fn
+
+`http.server.request` metrics are now tagged with a `uri` tag based on the router function's matching pattern.
+
+=== Hibernate
+
+Spring Boot now registers a `BeanContainer` implementation that uses the `BeanFactory` so that converters and entity listeners can use regular dependency injection.
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
+- A configuration property, `spring.webflux.hiddenmethod.filter.enable` can be used to enable or disable the `HiddenHttpMethodFilter` when using WebFlux.
+- Flyway's configuration can now be customized programatically using a `FlywayConfigurationCustomizer` bean.
+- DevTools now sets `spring.messages.reloadable` to `true` by default.
+- When using Neo4J and a Caffeine cache, a `BookmarkManager` will be auto-configured.
+
 == Deprecations in Spring Boot 2.1.0 RC1
+
+- Customization of InfluxDB's HTTP client via an `OkHttpClient.Builder` bean has been deprecated. An `InfluxDbOkHttpClientBuilderProvider` bean should be used instead.
+- Properties for configuring Cassandra's retry, reconnection, and load balancing policies have been deprecated. A `ClusterBuilderCustomizer` bean should be used instead.
