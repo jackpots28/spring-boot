@@ -11,7 +11,6 @@ Configuration properties change between `2.1.0.M4` and `2.1.0.RC1`
 .New keys in `2.1.0.RC1`
 |======================
 |Key  |Default value |Description
-|`flyway.encoding` | |Encoding of SQL migrations.
 |`management.metrics.distribution.maximum-expected-value` | |Maximum value that meter IDs starting-with the specified name are expected to observe.
 |`management.metrics.distribution.minimum-expected-value` | |Minimum value that meter IDs starting-with the specified name are expected to observe.
 |`management.metrics.export.appoptics.api-token` | |AppOptics API token.
@@ -49,30 +48,9 @@ Configuration properties change between `2.1.0.M4` and `2.1.0.RC1`
 |`management.metrics.export.prometheus.pushgateway.job` | |Job identifier for this application instance.
 |`management.metrics.export.prometheus.pushgateway.push-rate` |`1m` |Frequency with which to push metrics.
 |`management.metrics.export.prometheus.pushgateway.shutdown-operation` | |Operation that should be performed on shutdown.
-|`spring.activemq.pool.create-connection-on-startup` |`true` |Whether to create a connection on startup.
-|`spring.activemq.pool.expiry-timeout` |`0ms` |Connection expiration timeout.
-|`spring.activemq.pool.reconnect-on-exception` |`true` |Reset the connection when a "JMSException" occurs.
-|`spring.couchbase.env.endpoints.query` | |Number of sockets per node against the query (N1QL) service.
-|`spring.couchbase.env.endpoints.view` | |Number of sockets per node against the view service.
 |`spring.data.cassandra.jmx-enabled` |`false` |Whether to enable JMX reporting.
-|`spring.flyway.connect-retries` |`0` |Maximum number of retries when attempting to connect to the database.
-|`spring.flyway.encoding` |`UTF-8` |Encoding of SQL migrations.
-|`spring.flyway.ignore-pending-migrations` |`false` |Whether to ignore pending migrations when reading the schema history table.
 |`spring.info.build.encoding` |`UTF-8` |File encoding.
 |`spring.info.git.encoding` |`UTF-8` |File encoding.
-|`spring.jta.narayana.default-timeout` |`60s` |Transaction timeout.
-|`spring.jta.narayana.expiry-scanners` |`com.arjuna.ats.internal.arjuna.recovery.ExpiredTransactionStatusManagerScanner` |Comma-separated list of expiry scanners.
-|`spring.jta.narayana.log-dir` | |Transaction object store directory.
-|`spring.jta.narayana.one-phase-commit` |`true` |Whether to enable one phase commit optimization.
-|`spring.jta.narayana.periodic-recovery-period` |`120s` |Interval in which periodic recovery scans are performed.
-|`spring.jta.narayana.recovery-backoff-period` |`10s` |Back off period between first and second phases of the recovery scan.
-|`spring.jta.narayana.recovery-db-pass` | |Database password to be used by the recovery manager.
-|`spring.jta.narayana.recovery-db-user` | |Database username to be used by the recovery manager.
-|`spring.jta.narayana.recovery-jms-pass` | |JMS password to be used by the recovery manager.
-|`spring.jta.narayana.recovery-jms-user` | |JMS username to be used by the recovery manager.
-|`spring.jta.narayana.recovery-modules` | |Comma-separated list of recovery modules.
-|`spring.jta.narayana.transaction-manager-id` |`1` |Unique transaction manager id.
-|`spring.jta.narayana.xa-resource-orphan-filters` | |Comma-separated list of orphan filters.
 |`spring.messages.reloadable` |`false` |Whether to use a "ReloadableResourceBundleMessageSource" rather than the default "ResourceBundleMessageSource".
 |`spring.thymeleaf.render-hidden-markers-before-checkboxes` |`false` |Whether hidden form inputs acting as markers for checkboxes should be rendered before the checkbox element itself.
 |`spring.thymeleaf.servlet.produce-partial-output-while-processing` |`true` |Whether Thymeleaf should start writing partial output as soon as possible or buffer until template processing is finished.
