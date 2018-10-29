@@ -1,7 +1,7 @@
-:docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/reference/htmlsingle/
-:actuator-api-docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html/
-:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/gradle-plugin/reference
-:maven-docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/maven-plugin/
+:docs: http://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/
+:actuator-api-docs: https://docs.spring.io/spring-boot/docs/2.0.x/actuator-api/html/
+:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/2.0.x/gradle-plugin/reference
+:maven-docs: http://docs.spring.io/spring-boot/docs/2.0.x/maven-plugin/
 :framework-docs: http://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
 
 = Upgrading from Spring Boot 1.5
