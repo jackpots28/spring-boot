@@ -154,6 +154,7 @@ If you use `-` or `.` characters Spring Boot 2.1 will log a warning and ask you 
 
 
 == New and Noteworthy
+TIP: Check link:Spring-Boot-2.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
