@@ -145,7 +145,7 @@ Please upgrade to Jersey 2.
 If you are using `hibernate-ehcache` to use EhCache 2 as a second-level cache provider with Hibernate, it is deprecated as of Hibernate 5.3.
 
 
-==== Endpoint ID names
+=== Endpoint ID names
 If you have developed your own actuator `@Endpoint` beans you should ensure that they following the tighter naming rules introduced in Spring Boot 2.1.
 Specifically, IDs should be alpha-numeric only and must start with a letter (see the `EndpointId` class documentation for full details).
 
@@ -330,13 +330,13 @@ If you're writing an application that doesn't use an embedded web server (such a
 
 ==== Caches Endpoint
 A new `/actuator/caches` endpoint lists the available `CacheManager` instances and their respective caches with basic metadata.
-See {actuator-docs}/#caches[the API] for more details.
+See {actuator-api-docs}/#caches[the API] for more details.
 
 
 
 ==== Spring Integration Graph Endpoint
 If you are using Spring Integration, a graph representation of all Spring Integration components can be exposed at `/actuator/integrationgraph`.
-Please see {actuator-docs}/#integrationgraph[the API] for more details.
+Please see {actuator-api-docs}/#integrationgraph[the API] for more details.
 
 
 
@@ -344,7 +344,7 @@ Please see {actuator-docs}/#integrationgraph[the API] for more details.
 An `HealthIndicatorRegistry` bean is now available to add and remove `HealthIndicator` at runtime.
 The `health` endpoint has also been improved to query a specific indicator if necessary.
 For instance `/actuator/health/db` executes only the "db" `HealthIndicator`.
-Please see {actuator-docs}/#health-retrieving-component[the API] for more details.
+Please see {actuator-api-docs}/#health-retrieving-component[the API] for more details.
 
 A reactive `HealthIndicator` for Apache Cassandra is available.
 
@@ -405,7 +405,7 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * Customization of the `RetryTemplate` used by the Rabbit infrastructure is available via `RabbitRetryTemplateCustomizer`.
 * The receive queue of the default `RabbitTemplate` is now configurable
 * Tomcat's max swallow size is now configurable using a property
-* HTTP/2 with Reactor Netty is now supported.
+* HTTP/2 with Reactor Netty Server is now supported.
 * Kafka auto-configuation now supports `errorHandler` `transactionManager` and `afterRollbackProcessor` beans.
 * Support has been added for generating unique JMX ObjectNames globally (rather than limiting this feature to Actuator Endpoints)
 * Configuration property meta-data is now ordered, with deprecated items appearing last.
