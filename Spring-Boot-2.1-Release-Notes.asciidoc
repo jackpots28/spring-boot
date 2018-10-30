@@ -1,8 +1,8 @@
-:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
-:actuator-api-docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html/
-:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference
-:maven-docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/
-:framework-docs: http://docs.spring.io/spring-framework/docs/5.1.x/spring-framework-reference/htmlsingle/
+:docs: http://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/reference/htmlsingle/
+:actuator-api-docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/actuator-api/html/
+:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/gradle-plugin/reference
+:maven-docs: http://docs.spring.io/spring-boot/docs/current/maven-plugin/
+:framework-docs: https://docs.spring.io/spring-framework/docs/5.1.2.RELEASE/spring-framework-reference
 
 = Spring Boot 2.1 Release Notes
 
@@ -197,7 +197,7 @@ private Duration duration;
 
 
 === Profile Expression
-Profile matching has been improved to support {framework-docs}/core.html#beans-definition-profiles[an expression format].
+Profile matching has been improved to support {framework-docs}/core.html#beans-definition-profiles-java[an expression format].
 For instance `production & (us-east | eu-central)` indicates a match if the `production` profile is active _and_ either the `us-east` _or_ `eu-central` profiles are active.
 
 Profile expression can be used as follows:
