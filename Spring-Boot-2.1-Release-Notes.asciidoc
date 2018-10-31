@@ -42,7 +42,7 @@ If you are trying to debug an application and you want to restore Spring Boot 2.
 
 [source,properties]
 ----
-logging.group.web=debug
+logging.level.web=debug
 ----
 
 You might also want to set `spring.http.log-request-details` to `true` to log actual request details.
