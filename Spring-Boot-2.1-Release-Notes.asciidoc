@@ -286,7 +286,7 @@ As an alternative option to Jest, auto-configurations for `RestClient` and `Rest
 
 
 === JUnit 5
-All `@...Test` annotations are meta-annotated with `@ExtendedWith(SpringExtension.class)` so this redundant part of the setup can be removed if you're using JUnit 5.
+All `@...Test` annotations are meta-annotated with `@ExtendWith(SpringExtension.class)` so this redundant part of the setup can be removed if you're using JUnit 5.
 Spring Boot also uses a `maven-surefire-plugin` version that does not require any custom setup to use JUnit 5.
 
 
