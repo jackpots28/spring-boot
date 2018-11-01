@@ -108,6 +108,8 @@ To make sure such customizations are isolated, please define a `InfluxDbOkHttpCl
 === Maven Plugin
 The `finalName` property is no longer customizable to align with the behavior of standard Maven plugins.
 
+If you were customizing the `repackage` goal, the main execution has now an id of `repackage` that must be specified, see {maven-docs}/examples/repackage-classifier.html[the updated sample].
+
 
 
 === Spring Version POM Property
