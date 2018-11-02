@@ -155,6 +155,11 @@ If you use `-` or `.` characters Spring Boot 2.1 will log a warning and ask you 
 
 
 
+=== Lombok
+Spring Boot 2.1 has upgraded to Lombok 1.18.x from 1.16.x. In 1.18, Lombok will no longer generate a private, no-args constructor by default. It can be enabled by setting `lombok.noArgsConstructor.extraPrivate=true` in a https://projectlombok.org/features/configuration[`lombok.config` configuration file]. For further information about changes in Lombok,  please refer to its https://projectlombok.org/changelog[changelog].
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
