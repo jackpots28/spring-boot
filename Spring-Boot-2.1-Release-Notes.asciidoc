@@ -429,7 +429,7 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * `@WebMvcTest` auto-configures Spring Data REST as well (e.g. support for `Sort` and `Pageable` request arguments).
 * Slice tests now all have a `properties` attribute to consistently customize the environment if necessary
 * Support has been added for multiple `RestDocsMockMvcConfigurationCustomizer`
-* Security configuration is now applied to `WebTestClient`
+* Security configuration is now applied to `WebTestClient`. For more information on testing secured endpoints, please refer to the https://docs.spring.io/spring-security/site/docs/5.1.x/reference/html5/#test-method-setup[relevant section] of Spring Security's reference documentation.
 * `WebExceptionHandlers` are now supported by `@WebFluxTest`
 * `@SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)` can now generate a separate random port for the management server.
 * Auto-configuration exclusions are now applied consistently.
