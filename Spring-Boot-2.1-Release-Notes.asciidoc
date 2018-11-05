@@ -160,6 +160,11 @@ Spring Boot 2.1 has upgraded to Lombok 1.18.x from 1.16.x. In 1.18, Lombok will 
 
 
 
+=== Java Persistence API dependency
+As part of upgrading to Hibernate 5.3, the managed Java Persistence API dependency has changed from `org.hibernate.javax.persistence:hibernate-jpa-2.1-api` to `javax.persistence:javax.persistence-api`. If you are using `spring-boot-starter-data-jpa` or depending on the API transitively via Hibernate, you will be unaffected by this change.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
