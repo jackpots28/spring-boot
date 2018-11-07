@@ -19,7 +19,7 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 === Spring Framework 5.1
-Spring Boot 2.1 uses Spring Framework 5.1. Please refer to its [upgrade guide](https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-51) for any changes that may affect your application.
+Spring Boot 2.1 uses Spring Framework 5.1. Please refer to its https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-51[upgrade guide] for any changes that may affect your application.
 
 
 
