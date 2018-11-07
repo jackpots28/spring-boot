@@ -18,6 +18,11 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== Spring Framework 5.1
+Spring Boot 2.1 uses Spring Framework 5.1. Please refer to its [upgrade guide](https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-51) for any changes that may affect your application.
+
+
+
 === Bean Overriding
 Bean overriding has been disabled by default to prevent a bean being accidentally overridden.
 If you are relying on overriding, you will need to set `spring.main.allow-bean-definition-overriding` to `true`.
