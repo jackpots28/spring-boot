@@ -21,7 +21,16 @@ link:Spring-Boot-1.1-Release-Notes[**v1.1**]
 ## Migration Guides
 link:Spring-Boot-2.0-Migration-Guide[**v1.5 -> v2.0**]
 
-## Development
+## Help
+
+link:Spring-Boot-Configuration-Binding[**Configuration binding**]
+
+link:IDE-binding-features[**IDE binding features**]
+
+link:Building-On-Spring-Boot[**Building on Spring Boot**]
+
+
+## Development Process
 
 link:Working-with-Git-branches[**Working with Git branches**]
 
@@ -29,14 +38,7 @@ link:Merging-Pull-Requests[**Merging Pull Requests**]
 
 link:Performance-Tuning[**Performance Tuning**]
 
-link:Building-On-Spring-Boot[**Building on Spring Boot**]
-
 link:GitHub-Issues[**GitHub Issues**]
 
 link:Spring-Boot-Issue-Triage-Process[**Issue Triage Process**]
 
-## Help
-
-link:Spring-Boot-Configuration-Binding[**Configuration binding**]
-
-link:IDE-binding-features[**IDE binding features**]
