@@ -1,4 +1,4 @@
-## Fetching PRs
+== Fetching PRs
 To ensure consistent and clean history, pull requests should never be merged using GitHub's user interface.
 Instead you should always fetch a pull-request to your local machine to merge it.
 
@@ -8,7 +8,7 @@ There are few ways to fetch PRs
 
 
 
-### Adding Remote Repos
+=== Adding Remote Repos
 If you have a regular contributor, you might want to add them as a remote repository so that you can easily fetch any branch that they create.
 
 Do do this, you can use the following command:
@@ -35,7 +35,7 @@ The example above creates a local branch named `gh-1234` that will track the `so
 
 
 
-### Fetching a Single PR
+=== Fetching a Single PR
 Adding a new remote for each pull-request can be annoying, so alternatively you can directly fetch a remote branch:
 
 ----
@@ -79,7 +79,7 @@ $ git checkout -b gh-15144 pr/15144
 
 
 
-## Rebasing PRs
+== Rebasing PRs
 Once you have fetch a PR locally, you'll need to rebase it.
 First, fetch from `<upstream>` to ensure that you have an up-to-date via of the origin repository, as shown in the following example:
 
