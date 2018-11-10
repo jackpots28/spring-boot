@@ -38,4 +38,6 @@ link:Merging-Pull-Requests[**Merging Pull Requests**]
 
 link:GitHub-Issues[**GitHub Issues**]
 
+link:Maven-POM-Files[**Maven POM Files**]
+
 link:Performance-Tuning[**Performance Tuning**]
