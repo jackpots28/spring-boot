@@ -36,9 +36,6 @@ link:Working-with-Git-branches[**Working with Git branches**]
 
 link:Merging-Pull-Requests[**Merging Pull Requests**]
 
-link:Performance-Tuning[**Performance Tuning**]
-
 link:GitHub-Issues[**GitHub Issues**]
 
-link:Spring-Boot-Issue-Triage-Process[**Issue Triage Process**]
-
+link:Performance-Tuning[**Performance Tuning**]
