@@ -40,6 +40,10 @@ The `server.servlet.path` property has moved to `spring.mvc.servlet.path`.
 If you were relying on that property programmatically to know the path of the `DispatcherServlet` please use `DispatcherServletPath` instead.
 
 
+=== @WebMvcTest and @WebFluxTest Security Configuration
+User configuration is now included automatically with web slice tests. `@WebMvcTest` looks for a `WebSecurityConfigurer` bean while `@WebFluxTest` looks for a `ServerHttpSecurity` bean.
+
+
 
 === Logging Refinements
 Spring Framework 5.1 revisited the `debug` logging output while working on web applications (Spring MVC or Spring WebFlux).
