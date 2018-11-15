@@ -28,10 +28,10 @@ In both cases, a new remote named `example` is created that points to `https://g
 To check out the branch used for the pull request, creating a local branch named after the pull request as shown in the following example:
 
 ----
-$ git checkout -b gh-1234 example/some-new-feature
+$ git checkout -b pr/1234 example/some-new-feature
 ----
 
-The example above creates a local branch named `gh-1234` that will track the `some-new-feature` branch of the `example` remote.
+The example above creates a local branch named `pr/1234` that will track the `some-new-feature` branch of the `example` remote.
 
 
 
@@ -40,10 +40,10 @@ Adding a new remote for each pull-request can be annoying, so alternatively you 
 
 ----
 git fetch https://github.com/example/spring-boot.git some-new-feature
-git checkout -b gh-1234 FETCH_HEAD
+git checkout -b pr/1234 FETCH_HEAD
 ----
 
-The example above creates a local branch named `gh-1234` directly from the `some-new-feature` branch of the `example` remote.
+The example above creates a local branch named `pr/1234` directly from the `some-new-feature` branch of the `example` remote.
 
 ### Fetching All PRs
 
@@ -74,7 +74,7 @@ Now whenever you do `git fetch <upstream>` you'll also get all pull-requests.
 To checkout a pull request, you can do:
 
 ----
-$ git checkout -b gh-15144 pr/15144
+$ git checkout pr/15144
 ----
 
 
@@ -112,14 +112,14 @@ $ git checkout master
 Merge the changes. This should be done using `--no-ff` to ensure that a fast-forward merge is not performed and to guarantee the creation of a merge commit. The merge commit makes merged pull requests easier to identify. The title of the merge  commit should reference the pull request that's being merged and the source of the pull request as shown in the following example:
 
 ```
-$ git merge --no-ff --log -m "Merge pull request #1234 from emmajones" gh-1234
+$ git merge --no-ff --log -m "Merge pull request #1234 from emmajones" pr/1234
 ```
 
-The example above merges the branch `gh-1234`. The title of the merge commit will be `Merge pull request #1234 from emmajones`.
+The example above merges the branch `pr/1234`. The title of the merge commit will be `Merge pull request #1234 from emmajones`.
 
 The changes can now be pushed and your local workspace tidied up by deleting your local branch and the remote (if used), as shown in the following example:
 
 ```
-$ git branch -d gh-1234
+$ git branch -d pr/1234
 $ git remote remove example
 ```
