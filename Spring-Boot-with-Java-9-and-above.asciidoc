@@ -4,7 +4,7 @@ This page gathers the things that you need to know if you want to run Spring Boo
 
 Spring Boot 2 is the first version to support Java 9 (Java 8 is also supported). If you are using 1.5 and wish to use Java 9 you should upgrade to 2.0 as we have no plans to support Java 9 https://github.com/spring-projects/spring-boot/issues/10646#issuecomment-336789642[on Spring Boot `1.5.x`].
 
-NOTE: Java 10 is supported as of Spring Boot `2.0.1.RELEASE`. Java 11 is supported as of Spring Boot `2.1.0.M2`.
+NOTE: Java 10 is supported as of Spring Boot `2.0.1.RELEASE`. Java 11 is supported as of Spring Boot `2.1.0.M2`. The plan is to officially support Java 12 as of Spring Boot 2.2
 
 # AspectJ
 
