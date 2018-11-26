@@ -174,6 +174,19 @@ As part of upgrading to Hibernate 5.3, the managed Java Persistence API dependen
 
 
 
+=== `JpaProperties`
+
+Hibernate-specific properties have been moved from `JpaProperties` into a separate class named `HibernateProperties`. If you were using `JpaProperties.getHibernateProperties(HibernateSettings)` you
+should now inject both `HibernateProperties` and `JpaProperties` to determine the properties:
+
+[source,java]
+----
+Map<String, Object> properties = hibernateProperties.determineHibernateProperties(
+        jpaProperties.getProperties(), new HibernateSettings());
+----
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
