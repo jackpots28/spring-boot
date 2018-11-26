@@ -135,12 +135,12 @@ public static class ActuatorWebSecurityConfigurationAdapter extends WebSecurityC
     @Override
     protected void configure(HttpSecurity http) throws Exception {
         http
+            .requestMatcher(EndpointRequest.toAnyEndpoint())
             .authorizeRequests()
                 .requestMatchers(EndpointRequest.to("info")).permitAll()
-                .requestMatchers(EndpointRequest.toAnyEndpoint()).hasRole("ACTUATOR")
-                .antMatchers("/**").hasRole("USER")
-            .and()
-                .httpBasic();
+                .anyRequest().hasRole("ACTUATOR") // Any other endpoint
+                .and()
+            .httpBasic();
     }
 }
 
