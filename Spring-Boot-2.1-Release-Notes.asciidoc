@@ -41,7 +41,7 @@ If you were relying on that property programmatically to know the path of the `D
 
 
 === @WebMvcTest and @WebFluxTest Security Configuration
-User configuration is now included automatically with web slice tests. `@WebMvcTest` looks for a `WebSecurityConfigurer` bean while `@WebFluxTest` looks for a `ServerHttpSecurity` bean.
+User configuration is now included automatically with web slice tests. `@WebMvcTest` looks for `WebSecurityConfigurer` beans while `@WebFluxTest` looks for `ServerHttpSecurity` beans.
 
 
 
