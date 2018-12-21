@@ -119,6 +119,7 @@ For map keys with non-alphanumeric characters (other than `-`) in them, surround
 spring:
   my-example:
     '[foo.baz]': bar
+    '[abc xyz]': def
 ----
 
 ### Environment Variables
