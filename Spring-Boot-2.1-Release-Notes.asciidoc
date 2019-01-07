@@ -29,6 +29,11 @@ If you are relying on overriding, you will need to set `spring.main.allow-bean-d
 
 
 
+=== Auto-Configuration Exclusion
+Exclusions are now applied consistently rather than only being applied locally. This applies to any exclusion defined on `@EnableAutoConfiguration`, `@SpringBootApplication`, `@ImportAutoConfiguration` or the `spring.autoconfigure.exclude` property.
+
+
+
 === Actuator 'info' and 'health' Endpoint Security
 If `spring-security` is on the classpath without any security configuration, `/info` and `/health` are now exposed publicly for consistency.
 If you have `spring-security` on your classpath and do not provide any security configuration, you will need to explicitly secure them.
