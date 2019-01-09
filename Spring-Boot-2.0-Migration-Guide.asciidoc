@@ -1,4 +1,4 @@
-:guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle
+:guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/html
 :actuator-api: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html
 :gradle: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/html/
 :issue: https://github.com/spring-projects/spring-boot/issues
@@ -131,7 +131,7 @@ We've added a new event, `ApplicationStartedEvent`.
 `ApplicationReadyEvent` is sent after any application and command-line runners have been called.
 It indicates that the application is ready to service requests.
 
-See the link:{guide}/#boot-features-application-events-and-listeners[updated reference documentation].
+See the link:{guide}/spring-boot-features.html#boot-features-application-events-and-listeners[updated reference documentation].
 
 === Banner
 In our effort to limit the number of root namespaces that Spring Boot uses, banner-related properties have been relocated to `spring.banner`.
@@ -141,7 +141,7 @@ In our effort to limit the number of root namespaces that Spring Boot uses, bann
 == Externalized Configuration
 
 === Relaxed Binding
-The rules related to relaxed binding link:{guide}/#boot-features-external-config-relaxed-binding[have been tightened]
+The rules related to relaxed binding link:{guide}/spring-boot-features.html#boot-features-external-config-relaxed-binding[have been tightened]
 
 This new relaxed bindings as several advantages:
 
@@ -294,7 +294,7 @@ TIP: If you are or if you want to know more about those changes, refer to the li
 The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible.
 One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login). 
 
-Spring Boot 2.0 doesn't deviate too much from Spring Security's defaults, as a result of which some of the endpoints that bypassed Spring Security in Spring Boot 1.5 are now secure by default. These include the error endpoint and paths to static resources such as `++/css/**++`, `++/js/**++`, `++/images/**++`, `++/webjars/**++`, `++/**/favicon.ico++`. If you want to open these up, you need to {guide}#boot-features-security-mvc[explicitly configure that].
+Spring Boot 2.0 doesn't deviate too much from Spring Security's defaults, as a result of which some of the endpoints that bypassed Spring Security in Spring Boot 1.5 are now secure by default. These include the error endpoint and paths to static resources such as `++/css/**++`, `++/js/**++`, `++/images/**++`, `++/webjars/**++`, `++/**/favicon.ico++`. If you want to open these up, you need to {guide}/spring-boot-features.html#boot-features-security-mvc[explicitly configure that].
 
 === Default User
 Spring Boot configures a single user with a generated password, by default.
@@ -310,7 +310,7 @@ If you want to expose Spring Security's `AuthenticationManager` as a bean, overr
 
 === OAuth2
 Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security].
-Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
+Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/spring-boot-features.html#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
 
 If you depend on Spring Security OAuth features that have not yet been migrated, you will need to add a dependency on an additional jar, check https://docs.spring.io/spring-security-oauth2-boot/docs/current/reference/htmlsingle/[the documentation] for more details. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
 
@@ -402,7 +402,7 @@ Flyway configuration keys were moved to the `spring` namespace (i.e. `spring.fly
 Upgrading to Spring Boot 2 will upgrade Flyway from `3.x` to `5.x`.
 To make sure that the schema upgrade goes smoothly, please follow the following instructions:
 
-* First upgrade your `1.5.x` Spring Boot application to Flyway 4 (`4.2.0` at the time of writing), see the instructions for link:{guide}/#using-boot-maven-parent-pom[Maven] and link:{gradle}/#managing-dependencies-customizing[Gradle].
+* First upgrade your `1.5.x` Spring Boot application to Flyway 4 (`4.2.0` at the time of writing), see the instructions for link:{guide}/using-spring-boot.html#using-boot-maven-parent-pom[Maven] and link:{gradle}/#managing-dependencies-customizing[Gradle].
 * Once your schema has been upgraded to Flyway 4, upgrade to Spring Boot 2 and run the migration again to port your application to Flyway 5.
 
 TIP: Alternatively, https://wimdeblauwe.wordpress.com/2018/08/30/tip-on-migration-to-spring-boot-2-when-using-flyway/[this blog post] by https://github.com/wimdeblauwe[@wimdeblauwe] provides a different approach that saves the two step upgrade.
@@ -486,7 +486,7 @@ class ThisOrThatCondition extends AnyNestedCondition {
 
 
 = Spring Boot Actuator
-Spring Boot 2 brings important changes to the actuator, both internal and user-facing, please check the link:{guide}/#production-ready[updated section in the reference guide] and the link:{actuator-api}[new Actuator API documentation].
+Spring Boot 2 brings important changes to the actuator, both internal and user-facing, please check the link:{guide}/production-ready-features.html#production-ready[updated section in the reference guide] and the link:{actuator-api}[new Actuator API documentation].
 
 You should expect changes in the programming model, configuration keys and the response format of some endpoints.
 Actuator is now natively supported on Spring MVC, Spring WebFlux and Jersey.
@@ -633,7 +633,7 @@ Instead of injecting `CounterService` or `GaugeService` instances in your applic
 * Injecting a `MeterRegistry` and calling methods on it.
 * Directly calling static methods like `Counter featureCounter = Metrics.counter("feature");`.
 
-Micrometer brings many interesting features - check out the http://micrometer.io/docs/concepts[core concepts behind Micrometer] and the {guide}#production-ready-metrics[specifics about Spring Boot integration].
+Micrometer brings many interesting features - check out the http://micrometer.io/docs/concepts[core concepts behind Micrometer] and the {guide}/production-ready-features.html#production-ready-metrics[specifics about Spring Boot integration].
 
 == Spring Boot 1.5 Support
 You can plug existing Spring Boot 1.5 applications in the same metrics infrastructure by using the http://micrometer.io/docs/ref/spring/1.5[Micrometer Legacy support].
