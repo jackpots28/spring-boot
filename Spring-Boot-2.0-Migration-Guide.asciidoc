@@ -261,6 +261,8 @@ See https://github.com/spring-projects/spring-boot/issues/11255[#11255].
 Spring Boot 1.x used and provided dependency management for `org.webjars:webjars-locator`. `webjars-locator` is a https://github.com/webjars/webjars-locator/tree/ec6b793f2d6f031f6aa384a06c059ff499055652["poorly named library … that wraps the `webjars-locator-core` project"].
 Dependencies on `org.webjars:webjars-locator` should be updated to use `org.webjars:webjars-locator-core` instead.
 
+=== Custom `DispatcherServlet` registration
+If you have customised the registration of the `DispatcherServlet`, by providing a `ServletRegistrationBean` named `dispatcherServletRegistration`, you must also provide a `DispatcherServletPath` bean so that other components can be aware of the dispatcher servlet's path. One way to do so is to provide a `DispatcherServletRegistrationBean`, which implements `DispatcherServletPath` rather than a `ServletRegistrationBean` when customizing the registration.
 
 
 == Security
