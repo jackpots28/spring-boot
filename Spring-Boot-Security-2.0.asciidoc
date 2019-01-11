@@ -13,7 +13,7 @@ NOTE: Most web actuator endpoints are disabled by default to prevent accidental 
 [[custom-security]]
 == Custom Security
 
-If you want to configure custom security for your application, you will need to add a `WebSecurityConfigurerAdapter` that adds all the bits that you want to configure. In order to avoid ordering issues with the `WebSecurityConfigurerAdapter`, Spring Boot auto-configuration will back off completely.
+If you want to configure custom security for your application, you will need to add a `WebSecurityConfigurerAdapter` that adds all the bits that you want to configure. In order to avoid ordering issues with the `WebSecurityConfigurerAdapter`, Spring Boot auto-configuration will back off completely. As the auto-configuration backs of completely, there is no longer a need to order your own `WebSecurityConfigurerAdapter` correctly relative to Spring Boot's. As a result the `ACCESS_OVERRIDE_ORDER` constant is no longer required and has been removed.
 
 [[custom-security-example]]
 == Custom security example
