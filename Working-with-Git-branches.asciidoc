@@ -74,4 +74,4 @@ $ git branch --contains 13ee41d04d10e8e66a503dbd69b77858ee8264c2
 You may have arrived at the commit SHA using a tool like git bisect.
 In the latter case, you now have to rely on some other mechanism (such as looking for a common subject line) to find out if the commit's in any other branches.
 
-http://dan.bravender.us/2011/10/20/Why_cherry-picking_should_not_be_part_of_a_normal_git_workflow.html[Why cherry-picking should not be part of a normal Git workflow] provides some further reading, although it is rather hyperbolic.
+The https://yastgithubio.readthedocs.io/en/latest/maintenance-branches/[Yast Documentation] provides some further reading which might be helpful.
