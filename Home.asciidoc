@@ -5,6 +5,7 @@ See http://projects.spring.io/spring-boot[projects.spring.io/spring-boot] for de
 == Release Notes
 See the following release notes for upgrade instructions and _new and noteworthy_ features:
 
+- link:Spring-Boot-2.2-Release-Notes[v2.2]
 - link:Spring-Boot-2.1-Release-Notes[v2.1]
 - link:Spring-Boot-2.0-Release-Notes[v2.0]
 - link:Spring-Boot-1.5-Release-Notes[v1.5]
