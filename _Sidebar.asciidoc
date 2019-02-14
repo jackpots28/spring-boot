@@ -3,6 +3,8 @@
 https://github.com/spring-projects/spring-boot/wiki[**Home**]
 
 ## Release Notes
+link:Spring-Boot-2.2-Release-Notes[**v2.2**]
+
 link:Spring-Boot-2.1-Release-Notes[**v2.1**]
 
 link:Spring-Boot-2.0-Release-Notes[**v2.0**]
