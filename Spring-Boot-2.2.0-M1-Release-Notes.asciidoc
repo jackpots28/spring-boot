@@ -8,6 +8,9 @@
 Classes, methods and properties that were deprecated in Spring Boot 2.1 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
 
+=== JMX now disabled by default
+As of https://github.com/spring-projects/spring-boot/issues/16090[#16090], JMX is not enabled by default anymore. This feature can be enabled with the configuration property `spring.jmx.enabled=true`.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
