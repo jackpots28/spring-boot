@@ -11,6 +11,11 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 === JMX now disabled by default
 As of https://github.com/spring-projects/spring-boot/issues/16090[#16090], JMX is not enabled by default anymore. This feature can be enabled with the configuration property `spring.jmx.enabled=true`.
 
+=== Jakarta EE dependencies
+Where possible, we have moved from Java EE dependencies with a `javax.*` group ID to the equivalent Jakarta EE dependencies with a `jakarta.*` group ID in Spring Boot's starters. Dependency management for the Jakarta EE API dependencies has been added alongside the existing dependency management for the Java EE API dependencies. The dependency management for the Java EE API dependencies will be removed in the future and all users are encouraged to move to the Jakarta EE API dependencies.
+
+As part of the Java EE to Jakarta EE migration, two dependencies have changed artifact ID in their latest maintenance releases. `com.sun.mail:javax.mail` is now `com.sun.mail:jakarta.mail` and `org.glassfish:javax.el` is now `org.glassfish:jakarta.el`. In the unlikely event that you were using either of these dependencies directly, please update your `pom.xml` or `build.gradle` accordingly.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
