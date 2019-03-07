@@ -19,6 +19,9 @@ As part of the Java EE to Jakarta EE migration, two dependencies have changed ar
 === AssertJ 3.12
 This release upgrades to AssertJ 3.12 that contains a breaking API change for assertions related to `Iterator`. Please see the https://assertj.github.io/doc/#assertj-core-3-12-0-release-notes[AssertJ release notes] for details.
 
+=== Spring HATEOAS 1.0
+This release upgrades to Spring HATEOAS 1.0 M1 which contains some breaking API changes. Please see the https://spring.io/blog/2019/03/05/spring-hateoas-1-0-m1-released#overhaul[blog post that announced the release] for details and a script that can be used to ease the migration.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
