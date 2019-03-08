@@ -37,6 +37,7 @@ Several performance improvements have been added in this release:
 * Time taken to bind large numbers of configuration properties has been significantly reduced 
 * As Spring Boot fully prepares a `PersistenceUnit` by scanning JPA entities, Hibernate's own entity scanning has been disabled as it is redundant
 * Injection points in auto-configurations have been refined to only apply when a bean has to be created
+* Beans related to Actuator endpoints are now only created if the endpoint is both enabled and exposed (via JMX or HTTP)
 
 === Lazy initialization
 It is now possible to enable global lazy initialization to reduce startup time via the `spring.main.lazy-initialization` property. Please note that using that feature comes at a cost:
