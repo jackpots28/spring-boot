@@ -41,13 +41,13 @@ Several performance improvements have been added in this release:
 * Injection points in auto-configurations have been refined to only apply when a `Bean` has to be created
 
 === Lazy initialization
-It is now possible to enable global lazy initialization to fasten startup time via the `spring.main.lazy-initialization` property. Please note that using that feature comes at a cost:
+It is now possible to enable global lazy initialization to reduce startup time via the `spring.main.lazy-initialization` property. Please note that using that feature comes at a cost:
 
 * Handling of HTTP requests may take longer while any deferred initialisation occurs
 * Failures that would normally occur at startup will now not occur until later
 
 === Spring Data Moore
-Spring Boot 2.2 will ship with Spring Data Moore and this release upgrades to Spring Data Moore M2. Please see the https://spring.io/blog/2018/12/11/spring-data-moore-m1-released[blog post announcing Spring Data Moore M1] to learn about what's new.
+Spring Boot 2.2 will ship with Spring Data Moore and this release upgrades to Spring Data Moore M2. Please see the blog posts https://spring.io/blog/2018/12/11/spring-data-moore-m1-released[announcing Spring Data Moore M1] and https://spring.io/blog/2019/03/07/spring-data-moore-m2-released[Spring Data Moore M2] to learn about what's new.
 
 === Shutdown configuration of Task execution and scheduling
 The behaviour on shutdown for both the auto-configured `TaskExecutor` and `TaskScheduler` is now configurable, see the `spring.task.execution.shutdown` and `spring.task.scheduling.shutdown` namespaces for more details.
@@ -67,6 +67,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Add support for Jaybird 4 (`jdbc:firebird` prefix).
 * Add opt-in support for Neo4j-OGM native types.
 * Client-side HTTP-metrics have an `outcome` tag.
+* Numerous upgrades of third-party dependencies
 
 == Deprecations in Spring Boot 2.2.0 M1
 
