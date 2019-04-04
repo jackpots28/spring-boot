@@ -1,3 +1,27 @@
+## Setup
+
+We use a Git commit hook to automatically create issues when merging fixes forwards. The hook can be found in the root of the repository at https://github.com/spring-projects/spring-boot/tree/master/git/hooks/forward-merge[`git/hooks/forward-merge`]. To be able to use the hook it needs to be symlinked into `.git/hooks`:
+
+----
+$ cd .git/hooks
+$ ln -s ../../git/hooks/forward-merge commit-msg
+----
+
+NOTE: To allow Git to find the hook, the symlink must be created from the `.git/hooks` directory using a relative path.
+
+The hook uses a file, `forward-merge.yml`, as the source of the GitHub credentials used to create new issues. In the root of the repository, create the file `git/hooks/forward-merge.yml` with contents similar to the following:
+
+----
+github:
+  credentials:
+    username: your-user-id
+    password: your-access-token
+----
+
+When first configuring the hook, you may also want to set `dry_run: yes`. When performing a dry run, the hook will output information to standard out about the issue that it would have created, without actually creating it.
+
+You're now ready to use the hook when merging changes forward.
+
 ## Fixing Bugs
 When you're fixing a bug, the first thing to do is to decide where the fix needs to be made.
 Typically, the fix will be applied to the earliest-affected maintenance branch.
@@ -17,14 +41,38 @@ $ git add
 $ git commit
 $ git checkout 2.0.x
 $ git pull
+----
+
+You're now ready to merge the changes forward from 1.5.x into 2.0.x:
+
+----
 $ git merge --no-ff 1.5.x
+----
+
+When prompted for the message for the merge commit, the commit hook can be triggered by including a line in a particular format in the body of the message. Lines are detected using a regular expression:
+
+----
+/^(?:Fixes|Closes) gh-(\d+) in ([\d\.]+(?:(?:M|RC)\d)?)$/
+----
+
+For example, if your commit in 1.5.x fixed issue gh-8219 and the forward merge into 2.0.x will be released in milestone 2.0.9, you would add the following line to the commit message to trigger automatic creation of an issue:
+
+----
+Fixes gh-8219 in 2.0.9
+----
+
+This will result in the creation of a new issue assigned to the 2.0.9 milestone, with the same title and labels as gh-8219. The commit message that you have provided will be automatically re-written to close the newly created issue.
+
+You are now ready to proceed with the forward merge.
+
+----
 $ git checkout master
 $ git pull
 $ git merge --no-ff 2.0.x
 $ git push
 ----
 
-
+If you don't want an issue to be automatically created when forward merging, for example because the change isn't applicable to the branch into which you are merging, leave the commit message in its default form.
 
 ## Backporting a Fix
 If a change has already been made on master and that change is now also wanted in a maintenance branch then you can back port it using cherry-pick:
