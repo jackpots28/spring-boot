@@ -9,7 +9,7 @@ $ ln -s ../../git/hooks/forward-merge commit-msg
 
 NOTE: To allow Git to find the hook, the symlink must be created from the `.git/hooks` directory using a relative path.
 
-The hook uses a file, `forward-merge.yml`, as the source of the GitHub credentials used to create new issues. In the root of the repository, create the file `git/hooks/forward-merge.yml` with contents similar to the following:
+The hook uses a file, `~/.spring-boot/forward-merge.yml`, as the source of the GitHub credentials used to create new issues. Create the file with contents similar to the following:
 
 ----
 github:
