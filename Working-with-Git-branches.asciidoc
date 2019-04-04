@@ -18,6 +18,8 @@ github:
     password: your-access-token
 ----
 
+NOTE: The provided credentials should have the https://developer.github.com/apps/building-oauth-apps/understanding-scopes-for-oauth-apps/#available-scopes[`public_repo` scope].
+
 When first configuring the hook, you may also want to set `dry_run: yes`. When performing a dry run, the hook will output information to standard out about the issue that it would have created, without actually creating it.
 
 You're now ready to use the hook when merging changes forward.
