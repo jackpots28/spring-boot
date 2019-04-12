@@ -10,6 +10,8 @@ The form that an issue title should take depends on the type of issue.
 The following guidelines apply to both issues and pull requests.
 If necessary, the title of an issue or pull request should be updated to meet these guidelines as part of working on it.
 
+=== Markdown formatting
+Markdown formatting doesn't work well in issue titles and should be avoided. This is especially true for backticks which won't render correctly and may make the release notes look odd. 
 
 
 === Bugs including regressions and blockers
