@@ -1,0 +1,25 @@
+:docs: https://docs.spring.io/spring-boot/docs/2.2.x-SNAPSHOT/reference/html/
+
+= Spring Boot 2.2.0 M2 Release Notes
+
+== Upgrading from Spring Boot 2.1
+
+
+
+=== Elasticsearch
+This release upgrades to Elasticsearch 6.7 which contains some breaking API changes. Please see the https://www.elastic.co/guide/en/elasticsearch/reference/6.7/breaking-changes-6.7.html[breaking changes list] for details.
+
+As of Spring Boot 2.2.0, both Elasticsearch transport and Jest clients are deprecated in favor of other options, such as `RestHighLevelClient`. The {docs}/spring-boot-features.html#boot-features-elasticsearch[reference docs on Elasticsearch support] have been updated.
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== RSocket server support
+A new Spring Boot starter has been added in this release, `spring-boot-starter-rsocket`.
+This starter brings the required dependencies for building an application with RSocket support.
+
+For more on that, check out the {docs}/spring-boot-features.html#boot-features-rsocket[reference docs on RSocket support].
+
+== Deprecations in Spring Boot 2.2.0 M2
+
