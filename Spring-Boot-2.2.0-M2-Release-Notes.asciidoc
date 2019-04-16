@@ -30,6 +30,9 @@ Spring Boot now lets Hibernate chose the dialect to use rather than applying a d
 
 
 
+=== Configuration property scanning
+The https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.2.0-M2-Release-Notes/_edit#configuration-property-scanning[new support for `@ConfigurationProperties` scanning] means that two beans may be created for a class that is annotated with both `@Component` and `@ConfigurationProperties`. In such cases, `@Component` should be removed. Please see the note at the end of https://docs.spring.io/spring-boot/docs/2.2.0.M2/reference/html/spring-boot-features.html#boot-features-external-config-enabling[the relevant section] in the reference documentation for further details.
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
