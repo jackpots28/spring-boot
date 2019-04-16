@@ -15,6 +15,12 @@ As of Spring Boot 2.2.0, both Elasticsearch transport and Jest clients are depre
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== `@ConfigurationProperties` scanning
+Classes annotated with `@ConfigurationProperties` can now be found via classpath scanning as an alternative
+to using `@EnableConfigurationProperties` or a `@Bean` definition. If you use `@SpringBootApplication`,
+scanning is enabled by default for the package that contains the `@SpringBootApplication`-annotated class.
+Scanning can be enabled manually, and the scanned packages can be customized, using `@ConfigurationPropertiesScan`.
+
 === RSocket Server Support
 A new Spring Boot starter has been added in this release, `spring-boot-starter-rsocket`.
 This starter brings the required dependencies for building an application with RSocket support.
