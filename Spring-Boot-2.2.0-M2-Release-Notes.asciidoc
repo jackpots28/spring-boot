@@ -2,7 +2,14 @@
 
 = Spring Boot 2.2.0 M2 Release Notes
 
-== Upgrading from Spring Boot 2.1
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.2.0-M1-Release-Notes[v2.2.0 M1]
+
+
+
+== Upgrading from Spring Boot 2.2.0 M1
+See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release notes] for upgrading from Spring Boot 2.1.
 
 
 
@@ -17,27 +24,30 @@ This release upgrades to Elasticsearch 6.7 which contains some breaking API chan
 As of Spring Boot 2.2.0, both Elasticsearch transport and Jest clients are deprecated in favor of other options, such as `RestHighLevelClient`. The {docs}/spring-boot-features.html#boot-features-elasticsearch[reference docs on Elasticsearch support] have been updated.
 
 
+
+=== Hibernate Dialect
+Spring Boot now lets Hibernate chose the dialect to use rather than applying a default dialect based on the detected database. If you had a dialect configured previously, you may want to remove your customization.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
 === `@ConfigurationProperties` scanning
-Classes annotated with `@ConfigurationProperties` can now be found via classpath scanning as an alternative
-to using `@EnableConfigurationProperties` or a `@Bean` definition. If you use `@SpringBootApplication`,
-scanning is enabled by default for the package that contains the `@SpringBootApplication`-annotated class.
+Classes annotated with `@ConfigurationProperties` can now be found via classpath scanning as an alternative to using `@EnableConfigurationProperties` or `@Component`. If you use `@SpringBootApplication`, scanning is enabled by default for the package that contains the `@SpringBootApplication`-annotated class.
 Scanning can be enabled manually, and the scanned packages can be customized, using `@ConfigurationPropertiesScan`.
 
 
 
 === Immutable `@ConfigurationProperties` binding
-Configuration properties now support contractor-based binding. This allows a `@ConfigurationProperties` class to be immutable. Please see {docs}spring-boot-features.html#boot-features-external-config-constructor-binding[the relevant section] of the reference documentation for further details.
+Configuration properties now support constructor-based binding, which allows a `@ConfigurationProperties`-annotated class to be immutable. Please see {docs}spring-boot-features.html#boot-features-external-config-constructor-binding[the relevant section] of the reference documentation for further details.
 
 
 
 === RSocket Server Support
-A new Spring Boot starter has been added in this release, `spring-boot-starter-rsocket`.
-This starter brings the required dependencies for building an application with RSocket support.
+A new Spring Boot starter has been added in this release, `spring-boot-starter-rsocket`. This starter brings the required dependencies for building an application with RSocket support.
 
 For more on that, check out the {docs}/spring-boot-features.html#boot-features-rsocket[reference docs on RSocket support].
 
@@ -52,6 +62,9 @@ The support for lazy initialization that was introduced in 2.2.0.M1 has been imp
 Startup time and memory usage have been reduced by making use of `proxyBeanMethods=false` in Spring Boot's `@Configuration` classes. `proxyBeanMethods` is a new attribute on `@Configuration` introduced in Spring Framework 5.2 M1. `proxyBeanMethods` is also available as an attribute on `@SpringBootApplication` and `@SpringBootConfiguration`.
 
 
+
+=== ApplicationContextRunner simple bean registration
+The `ApplicationContextRunner` test utility now allows to register bean inline, see `withBean` for more details.
 
 === Dependency Upgrades
 Spring Boot 2.2.0.M2 moves to new versions of several Spring projects:
@@ -73,6 +86,11 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - Hazelcast 3.12
 - Solr 8.0
 
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+* Prometheus push gateway can now be configured using `https`
+* The actuator and gradle plugin documentation use the same styling as the main reference guide
 
 
 == Deprecations in Spring Boot 2.2.0 M2
