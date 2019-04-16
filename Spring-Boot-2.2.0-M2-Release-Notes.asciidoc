@@ -21,6 +21,9 @@ to using `@EnableConfigurationProperties` or a `@Bean` definition. If you use `@
 scanning is enabled by default for the package that contains the `@SpringBootApplication`-annotated class.
 Scanning can be enabled manually, and the scanned packages can be customized, using `@ConfigurationPropertiesScan`.
 
+=== Immutable `@ConfigurationProperties` binding
+Configuration properties now support contractor-based binding. This allows a `@ConfigurationProperties` class to be immutable. Please see {docs}spring-boot-features.html#boot-features-external-config-constructor-binding[the relevant section] of the reference documentation for further details.
+
 === RSocket Server Support
 A new Spring Boot starter has been added in this release, `spring-boot-starter-rsocket`.
 This starter brings the required dependencies for building an application with RSocket support.
