@@ -15,11 +15,13 @@ As of Spring Boot 2.2.0, both Elasticsearch transport and Jest clients are depre
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-=== RSocket server support
+=== RSocket Server Support
 A new Spring Boot starter has been added in this release, `spring-boot-starter-rsocket`.
 This starter brings the required dependencies for building an application with RSocket support.
 
 For more on that, check out the {docs}/spring-boot-features.html#boot-features-rsocket[reference docs on RSocket support].
 
-== Deprecations in Spring Boot 2.2.0 M2
+=== Lazy Initialization Improvements
+The support for lazy initialization that was introduced in 2.2.0.M1 has been improved. It is now possible to force a bean to be initialised eagerly by annotating its definition with `@Lazy(false)`.
 
+== Deprecations in Spring Boot 2.2.0 M2
