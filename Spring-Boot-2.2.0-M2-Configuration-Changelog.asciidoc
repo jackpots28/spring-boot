@@ -1,25 +1,18 @@
-Configuration properties change between `2.1.4.RELEASE` and `2.2.0.M2`
+Configuration properties change between `2.2.0.M1` and `2.2.0.M2`
 
 .Deprecated keys in `2.2.0.M2`
 |======================
 |Key  |Replacement |Reason
-|`logging.file` |`logging.file.name` |
-|`logging.path` |`logging.file.path` |
 |`server.use-forward-headers` | |
 |`spring.data.elasticsearch.cluster-name` | |The transport client support is deprecated.
 |`spring.data.elasticsearch.cluster-nodes` | |The transport client support is deprecated.
 |`spring.data.elasticsearch.properties` | |The transport client support is deprecated.
-|`spring.datasource.dbcp2.enable-auto-commit-on-return` | |
 |`spring.elasticsearch.jest.uris` | |The Jest client support is deprecated.
 |======================
 
 .New keys in `2.2.0.M2`
 |======================
 |Key  |Default value |Description
-|`logging.file.clean-history-on-start` |`false` |Whether to clean the archive log files on startup.
-|`logging.file.name` | |Log file name (for instance, `myapp.log`).
-|`logging.file.path` | |Location of the log file.
-|`logging.file.total-size-cap` |`0B` |Total size of log backups to be kept.
 |`server.forward-headers-strategy` | |Strategy for handling X-Forwarded-* headers.
 |`server.tomcat.accesslog.check-exists` |`false` |Whether to check for log file existence so it can be recreated it if an external process has renamed it.
 |`server.tomcat.accesslog.condition-if` | |Whether logging of the request will only be enabled if "ServletRequest.getAttribute(conditionIf)" does not yield null.
@@ -27,32 +20,15 @@ Configuration properties change between `2.1.4.RELEASE` and `2.2.0.M2`
 |`server.tomcat.accesslog.encoding` | |Character set used by the log file.
 |`server.tomcat.accesslog.ipv6-canonical` |`false` |Whether to use IPv6 canonical representation format as defined by RFC 5952.
 |`server.tomcat.accesslog.locale` | |Locale used to format timestamps in log entries and in log file name suffix.
-|`server.tomcat.accesslog.max-days` |`-1` |Number of days to retain the access log files before they are removed.
-|`server.tomcat.processor-cache` |`200` |Maximum number of idle processors that will be retained in the cache and reused with a subsequent request.
 |`spring.data.mongodb.auto-index-creation` | |Whether to enable auto-index creation.
-|`spring.data.neo4j.use-native-types` |`false` |Whether to use Neo4j native types wherever possible.
-|`spring.datasource.dbcp2.auto-commit-on-return` | |
-|`spring.main.lazy-initialization` |`false` |Whether initialization should be performed lazily.
 |`spring.rsocket.server.address` | |Network address to which the server should bind.
 |`spring.rsocket.server.mapping-path` | |Path under which RSocket handles requests (only works with websocket transport).
 |`spring.rsocket.server.port` | |Server port.
 |`spring.rsocket.server.transport` | |RSocket transport protocol.
-|`spring.security.oauth2.resourceserver.jwt.jws-algorithm` |`RS256` |JSON Web Algorithm used for verifying the digital signatures.
 |`spring.security.oauth2.resourceserver.jwt.public-key-location` | |Location of the file containing the public key used to verify a JWT.
-|`spring.task.execution.shutdown.await-termination` |`false` |Whether the executor should wait for scheduled tasks to complete on shutdown.
-|`spring.task.execution.shutdown.await-termination-period` | |Maximum time the executor should wait for remaining tasks to complete.
-|`spring.task.scheduling.shutdown.await-termination` |`false` |Whether the executor should wait for scheduled tasks to complete on shutdown.
-|`spring.task.scheduling.shutdown.await-termination-period` | |Maximum time the executor should wait for remaining tasks to complete.
 |======================
 
 .Removed keys in `2.2.0.M2`
 |======================
 |Key  |Replacement |Reason
-|`management.endpoints.jmx.unique-names` | |Whether unique runtime object names should be ensured.
-|`server.tomcat.max-http-header-size` |`0B` |Maximum size of the HTTP message header.
-|`spring.data.cassandra.load-balancing-policy` | |Class name of the load balancing policy.
-|`spring.data.cassandra.reconnection-policy` | |Class name of the reconnection policy.
-|`spring.data.cassandra.retry-policy` | |Class name of the retry policy.
-|`spring.kafka.streams.cache-max-bytes-buffering` | |
-|`spring.rabbitmq.template.queue` | |
 |======================
