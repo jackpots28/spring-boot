@@ -33,4 +33,7 @@ For more on that, check out the {docs}/spring-boot-features.html#boot-features-r
 === Lazy Initialization Improvements
 The support for lazy initialization that was introduced in 2.2.0.M1 has been improved. It is now possible to force a bean to be initialised eagerly by annotating its definition with `@Lazy(false)`.
 
+=== Performance Improvements
+Startup time and memory usage have been reduced by making use of `proxyBeanMethods=false` in Spring Boot's `@Configuration` classes. `proxyBeanMethods` is a new attribute on `@Configuration` introduced in Spring Framework 5.2 M1. `proxyBeanMethods` is also available as an attribute on `@SpringBootApplication` and `@SpringBootConfiguration`.
+
 == Deprecations in Spring Boot 2.2.0 M2
