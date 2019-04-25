@@ -17,7 +17,7 @@ Do do this, you can use the following command:
 $ git remote add example https://github.com/example/spring-boot
 ----
 
-If you're using [Hub](https://github.com/github/hub), this is even easier:
+If you're using https://github.com/github/hub[Hub], this is even easier:
 
 ----
 $ hub remote add example
