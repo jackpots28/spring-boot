@@ -190,6 +190,10 @@ Map<String, Object> properties = hibernateProperties.determineHibernatePropertie
         jpaProperties.getProperties(), new HibernateSettings());
 ----
 
+=== Consistent max HTTP header size across all embedded web servers
+
+The default max HTTP header size is now consistent across the four supported embedded web servers (Jetty, Netty, Tomcat, and Undertow) and is 8KB. The size can be customized using the `server.max-http-header-size` property.
+
 
 
 == New and Noteworthy
