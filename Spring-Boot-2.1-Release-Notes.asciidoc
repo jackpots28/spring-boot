@@ -304,7 +304,7 @@ When setting the mode to `deferred` or `lazy`, JPA setup happens in a separate t
 
 === Kafka Streams Support
 Auto-configuration is now provided for https://kafka.apache.org/documentation/streams/[Kafa Streams] when a `org.apache.kafka:kafka-streams` dependency is declared.
-See {docs}#boot-features-kafka-streams[the updated Spring Boot documentation] and the [Spring Kafka documentation](https://docs.spring.io/spring-kafka/reference/htmlsingle/#kafka-streams) for details.
+See {docs}#boot-features-kafka-streams[the updated Spring Boot documentation] and the https://docs.spring.io/spring-kafka/reference/htmlsingle/#kafka-streams[Spring Kafka documentation] for details.
 
 
 
