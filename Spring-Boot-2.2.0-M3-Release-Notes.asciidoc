@@ -1,0 +1,44 @@
+:docs: https://docs.spring.io/spring-boot/docs/2.2.x-SNAPSHOT/reference/html/
+
+= Spring Boot 2.2.0 M3 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.2.0-M2-Release-Notes[v2.2.0 M2]
+ - link:Spring-Boot-2.2.0-M1-Release-Notes[v2.2.0 M1]
+
+
+
+== Upgrading from Spring Boot 2.2.0 M2
+See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release notes] for upgrading from Spring Boot 2.1.
+
+
+
+=== Spring Framework 5.2
+This release upgrades to Spring Framework 5.2 M2. Please refer to https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-52[Spring Framework's upgrade documentation] for further details.
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.2.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+=== Dependency Upgrades
+Spring Boot 2.2.0.M2 moves to new versions of several Spring projects:
+
+- Spring AMQP 2.2.0.M2
+- Spring Batch 4.2.0.M2
+- Spring Data Moore-M4
+- https://spring.io/blog/2019/05/10/spring-framework-5-2-0-m2-5-1-7-5-0-14-and-4-3-24-available-now[Spring Framework 5.2.0.M2]
+- Spring Kafka 2.3.0.M2
+- Reactor Dysprosium-M1
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+- Tomcat 9.0.19
+- Lombok 1.18.8
+- Elasticsearch 6.7.2
+- Kotlin 1.3.31
+- Netty 4.1.36
+
+
+== Deprecations in Spring Boot 2.2.0 M3
