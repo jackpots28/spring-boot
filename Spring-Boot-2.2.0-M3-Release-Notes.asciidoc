@@ -12,7 +12,8 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.2.0 M2
 See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release notes] for upgrading from Spring Boot 2.1.
 
-
+=== Actuator HTTP Trace is disabled by default
+The Actuator HTTP Trace feature is not enabled by default anymore, since the default `HttpTraceRepository` implementation is in-memory and might consume too much resources when actually not needed. With this change, applications need to contribute a bean implementing `HttpTraceRepository` to turn this feature back on.
 
 === Spring Framework 5.2
 This release upgrades to Spring Framework 5.2 M2. Please refer to https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-52[Spring Framework's upgrade documentation] for further details.
