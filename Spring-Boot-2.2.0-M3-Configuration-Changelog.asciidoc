@@ -6,6 +6,7 @@ Configuration properties change between `2.2.0.M2` and `2.2.0.M3`
 |`management.health.elasticsearch.indices` | |Upstream elasticsearch transport is deprected
 |`management.health.elasticsearch.response-timeout` | |Upstream elasticsearch transport is deprected
 |`management.metrics.web.client.requests-metric-name` |`management.metrics.web.client.request.metric-name` |
+|`management.metrics.web.server.auto-time-requests` |`management.metrics.web.server.request.autotime.enabled` |
 |`management.metrics.web.server.requests-metric-name` |`management.metrics.web.server.request.metric-name` |
 |======================
 
@@ -45,7 +46,6 @@ Configuration properties change between `2.2.0.M2` and `2.2.0.M3`
 .Removed keys in `2.2.0.M3`
 |======================
 |Key  |Replacement |Reason
-|`management.metrics.web.server.auto-time-requests` |`true` |Whether requests handled by Spring MVC, WebFlux or Jersey should be automatically timed.
 |`server.jetty.accesslog.date-format` |`server.jetty.accesslog.custom-format` |
 |`server.jetty.accesslog.extended-format` |`server.jetty.accesslog.format` |
 |`server.jetty.accesslog.locale` |`server.jetty.accesslog.custom-format` |
