@@ -37,6 +37,9 @@ Unsupported options now translate to defining a custom log format and using opti
 TIP: Check link:Spring-Boot-2.2.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== RSocket improvements
+Following the new RSocket features introduced in M2, this release adds auto-configuration for `RSocketRequester.Builder` components, allowing you to send requests to remote RSocket services (see https://docs.spring.io/spring-boot/docs/2.2.0.BUILD-SNAPSHOT/reference/html/spring-boot-features.html#boot-features-rsocket-requester[reference docs]). Jackson http://cbor.io/[CBOR] is also now the codec of choice for encoding/decoding binary payloads efficiently.  
+
 === Dependency Upgrades
 Spring Boot 2.2.0.M2 moves to new versions of several Spring projects:
 
