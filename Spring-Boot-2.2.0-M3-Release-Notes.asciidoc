@@ -9,7 +9,7 @@ For changes in earlier milestones, please refer to:
 
 
 
-== Upgrading from Spring Boot 2.2.0 M2
+== Upgrading from Spring Boot 2.1
 See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release notes] for upgrading from Spring Boot 2.1.
 
 === Spring Framework 5.2
