@@ -47,7 +47,7 @@ Following the new RSocket features introduced in M2, this release adds auto-conf
 Spring Boot 2.2.0.M2 moves to new versions of several Spring projects:
 
 - https://spring.io/blog/2019/05/13/spring-amqp-spring-for-rabbitmq-2-2-milestone-2[Spring AMQP 2.2.0.M2]
-- Spring Batch 4.2.0.M2
+- https://spring.io/blog/2019/05/13/spring-batch-4-2-0-m2-available-now[Spring Batch 4.2.0.M2]
 - https://spring.io/blog/2019/05/14/spring-data-moore-m4-lovelace-sr8-and-ingalls-sr22-released[Spring Data Moore-M4]
 - https://spring.io/blog/2019/05/10/spring-framework-5-2-0-m2-5-1-7-5-0-14-and-4-3-24-available-now[Spring Framework 5.2.0.M2]
 - https://spring.io/blog/2019/05/13/spring-for-apache-kafka-2-3-milestone-2[Spring Kafka 2.3.0.M2]
