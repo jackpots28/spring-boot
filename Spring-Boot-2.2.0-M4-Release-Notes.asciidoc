@@ -1,0 +1,36 @@
+:docs: https://docs.spring.io/spring-boot/docs/2.2.x-SNAPSHOT/reference/html/
+
+= Spring Boot 2.2.0 M4 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.2.0-M2-Release-Notes[v2.2.0 M3]
+ - link:Spring-Boot-2.2.0-M2-Release-Notes[v2.2.0 M2]
+ - link:Spring-Boot-2.2.0-M1-Release-Notes[v2.2.0 M1]
+
+
+
+== Upgrading from Spring Boot 2.1
+See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release notes] for upgrading from Spring Boot 2.1.
+
+=== Hamcrest 2.1
+
+This release upgrades to Hamcrest 2.1. This should be a drop-in replacement for most users. If you have a direct dependency on `org.hamcrest:hamcrest-core` or `org.hamcrest:hamcrest-library`, please use the new combined module, `org.hamcrest:hamcrest`, instead. If you depend on Hamcrest via `spring-boot-starter-test` no action is required.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.2.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration. 
+
+=== Dependency Upgrades
+Spring Boot 2.2.0.M3 moves to new versions of several Spring projects:
+
+- TBD
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+- TBD
+
+== Deprecations in Spring Boot 2.2.0 M4
+
+- TBD
