@@ -105,20 +105,26 @@ For example, if the original commit's title is `Add support for some new feature
 
 Check out the branch into which the changes will be merged, as shown in the following example:
 
-```
+----
 $ git checkout master
-```
+----
 
 Merge the changes. This should be done using `--no-ff` and `--log` to ensure that a fast-forward merge is not performed and to guarantee the creation of a useful merge commit. The merge commit makes merged pull requests easier to identify. The title of the merge commit should reference the pull request that's being merged and the source of the pull request. It should also include "Closes gh-1234" so that the pull-request is closed. Here's an example:
 
-```
+----
 $ git merge --no-ff --log -m "Merge pull request #1234 from emmajones" pr/1234
 $ git commit --amend -m"$(git log --format=%B -n1)$(echo -e "\n\nCloses gh-1234")"
-```
+----
+
+If you merge a lot of PRs you can optionally use https://github.com/spring-projects/spring-boot/wiki/Useful-git-aliases#merge-prs[this alias] and then type:
+
+----
+$ git mergepr pr/1234
+----
 
 The example above merges the branch `pr/1234`. The title of the merge commit will be:
 
-```
+----
 Merge pull request #1234 from emmajones
 
 * gh-17002:
@@ -126,11 +132,11 @@ Merge pull request #1234 from emmajones
   Polish "Check for null in SpringApplication constructor"
 
 Closes gh-1234
-```
+----
 
 The changes can now be pushed and your local workspace tidied up by deleting your local branch and the remote (if used), as shown in the following example:
 
-```
+----
 $ git branch -d pr/1234
 $ git remote remove example
-```
+----
