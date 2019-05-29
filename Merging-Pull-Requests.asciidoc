@@ -97,11 +97,11 @@ TIP: Some users send multiple commits for a single pull request
 You can use `git rebase -i spring-projects/master` to do an interactive rebase.
 Use `F` to squash commits together
 
-Fix any conflicts that result from the rebase and amend the commit so that its message matches the project's style and references the pull request (`See gh-1234` or `Closes gh-1234` depending on whether or not a polish commit is in order).
+Fix any conflicts that result from the rebase and amend the commit so that its message matches the project's style and references the pull request (Always use `See gh-1234` and not `Closes gh-1234`).
 
 Make any changes that are necessary to polish the contributed code and commit them separately.
 The title of this commit's message should reference the title of the commit that's being polished.
-For example, if the original commit's title is `Add support for some new feature` the polishing commit's title should be `Polish "Add support for some new feature"`. Its message should also close the pull request (`Closes gh-1234`, for example).
+For example, if the original commit's title is `Add support for some new feature` the polishing commit's title should be `Polish "Add support for some new feature"`. Its message should also reference the pull request (`See gh-1234`, for example).
 
 Check out the branch into which the changes will be merged, as shown in the following example:
 
@@ -109,13 +109,24 @@ Check out the branch into which the changes will be merged, as shown in the foll
 $ git checkout master
 ```
 
-Merge the changes. This should be done using `--no-ff` to ensure that a fast-forward merge is not performed and to guarantee the creation of a merge commit. The merge commit makes merged pull requests easier to identify. The title of the merge  commit should reference the pull request that's being merged and the source of the pull request as shown in the following example:
+Merge the changes. This should be done using `--no-ff` and `--log` to ensure that a fast-forward merge is not performed and to guarantee the creation of a useful merge commit. The merge commit makes merged pull requests easier to identify. The title of the merge commit should reference the pull request that's being merged and the source of the pull request. It should also include "Closes gh-1234" so that the pull-request is closed. Here's an example:
 
 ```
 $ git merge --no-ff --log -m "Merge pull request #1234 from emmajones" pr/1234
+$ git commit --amend -m"$(git log --format=%B -n1)$(echo -e "\n\nCloses gh-1234")"
 ```
 
-The example above merges the branch `pr/1234`. The title of the merge commit will be `Merge pull request #1234 from emmajones`.
+The example above merges the branch `pr/1234`. The title of the merge commit will be:
+
+```
+Merge pull request #1234 from emmajones
+
+* gh-17002:
+  Check for null in SpringApplication constructor
+  Polish "Check for null in SpringApplication constructor"
+
+Closes gh-1234
+```
 
 The changes can now be pushed and your local workspace tidied up by deleting your local branch and the remote (if used), as shown in the following example:
 
