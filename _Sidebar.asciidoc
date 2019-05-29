@@ -38,7 +38,7 @@ link:Working-with-Git-branches[**Working with Git branches**]
 
 link:Merging-Pull-Requests[**Merging Pull Requests**]
 
-line:Useful-git-aliases[**Useful Git Aliases**]
+link:Useful-git-aliases[**Useful Git Aliases**]
 
 link:GitHub-Issues[**GitHub Issues**]
 
