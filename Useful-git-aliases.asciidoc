@@ -18,3 +18,5 @@ mergepr = "!f() { \
 	echo \"Merged PR #${pullrequest} from ${pullauthor}\"; \
 }; f"
 ----
+
+Note that this requires `jq` to be installed on the path. This can be installed via Homebrew.
