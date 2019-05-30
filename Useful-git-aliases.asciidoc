@@ -19,4 +19,4 @@ mergepr = "!f() { \
 }; f"
 ----
 
-Note that this requires `jq` to be installed on the path. This can be installed via Homebrew.
+Note that this requires `jq` to be available on the command line. This can be installed via Homebrew.
