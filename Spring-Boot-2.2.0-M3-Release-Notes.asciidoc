@@ -16,7 +16,9 @@ See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release
 This release upgrades to Spring Framework 5.2 M2. Please refer to https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-52[Spring Framework's upgrade documentation] for further details.
 
 === Actuator HTTP Trace and Auditing are disabled by default
-The Actuator HTTP Trace and Auditing features are not enabled by default anymore, since the default repositories implementations are in-memory and might consume too much resources and are not cluster friendly. With this change, applications need to contribute a bean implementing `HttpTraceRepository` or `AuditEventRepository` to turn those features back on. Configuration properties are available to turn those features off even in the presence of beans (see `management.auditevents.enabled` and `management.trace.http.enabled`)
+The Actuator HTTP Trace and Auditing features are not enabled by default anymore, since the default repositories implementations are in-memory and may consume too many resources and are not cluster friendly. For robust, production-grade HTTP tracing we recommend the use of https://spring.io/projects/spring-cloud-sleuth[Spring Cloud Sleuth] or similar.
+
+To enable HTTP tracing, contribute a bean implementing `HttpTraceRepository` or `AuditEventRepository` to turn those features back on. Configuration properties are available to turn those features off even in the presence of beans (see `management.auditevents.enabled` and `management.trace.http.enabled`)
 
 === Gradle requirements
 The minimum requirements for Gradle have changed - Spring Boot now requires Gradle 4.10+. Please upgrade accordingly.
