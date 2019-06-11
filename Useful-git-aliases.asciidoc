@@ -24,7 +24,7 @@ Note that this requires `jq` to be available on the command line. This can be in
 
 == Update copyright headers
 
-This alias will look at every file with staged changes and update the copyright header to use the current year.
+This alias will look at every changed file and update the copyright header to use the current year.
 
 ----
 $ git update-copyright
@@ -32,6 +32,6 @@ $ git update-copyright
 
 ----
 update-copyright = "!f() { \
-        git diff --name-only --cached | xargs sed -i '' \"s/Copyright 2012-20[0-9][0-9]/Copyright 2012-$(date +'%Y')/g\"; \
+        git diff --name-only HEAD | xargs sed -i '' \"s/Copyright 2012-20[0-9][0-9]/Copyright 2012-$(date +'%Y')/g\"; \
 }; f"
 ----
