@@ -19,8 +19,7 @@ This release upgrades to Hamcrest 2.1. This should be a drop-in replacement for 
 
 === Freemarker templates configuration
 
-This release changes the default template file extension for Freemarker templates. This has been done in https://github.com/spring-projects/spring-boot/issues/15131[#15131] to align Spring Boot with safe configuration
-defaults for web applications. Please rename existing templates from `*.ftl` to `*.ftlh` when upgrading.
+This release changes the default template file extension for Freemarker templates. This aligns Spring Boot with safe configuration defaults for web applications. Please rename existing templates from `+*.ftl+` to `*.ftlh` when upgrading. https://github.com/spring-projects/spring-boot/issues/15131[(#15131)]
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration. 
