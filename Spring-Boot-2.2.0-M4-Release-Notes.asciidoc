@@ -25,13 +25,21 @@ This release changes the default template file extension for Freemarker template
 TIP: Check link:Spring-Boot-2.2.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration. 
 
 === Dependency Upgrades
-Spring Boot 2.2.0.M3 moves to new versions of several Spring projects:
+Spring Boot 2.2.0.M4 moves to new versions of several Spring projects:
 
-- TBD
+- Spring AMQP 2.2.0.M3
+- https://spring.io/blog/2019/06/17/spring-data-moore-rc1-and-lovelace-sr9-released[Spring Data Moore-RC1]
+- https://spring.io/blog/2019/06/13/spring-framework-5-2-0-m3-and-5-1-8-available-now[Spring Framework 5.2.0.M3]
+- Spring HATEOAS 1.0.0.M3
+- Spring Integration 5.2.0.M3
+- Spring Kafka 2.3.0.M3
+- https://spring.io/blog/2019/06/17/spring-security-5-2-0-m3-released[Spring Security 5.2.0.M3]
+- https://spring.io/blog/2019/06/18/spring-session-corn-m2-and-spring-session-bean-sr6-released[Spring Session Corn-M2]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-- TBD
+- Artemis 2.9
+- HSQLDB 2.5
 
 == Deprecations in Spring Boot 2.2.0 M4
 
