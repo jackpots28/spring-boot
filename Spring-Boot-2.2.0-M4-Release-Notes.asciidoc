@@ -43,4 +43,4 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 == Deprecations in Spring Boot 2.2.0 M4
 
-- TBD
+- None
