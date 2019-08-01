@@ -407,6 +407,19 @@ To make sure that the schema upgrade goes smoothly, please follow the following 
 * First upgrade your `1.5.x` Spring Boot application to Flyway 4 (`4.2.0` at the time of writing), see the instructions for link:{guide}/using-spring-boot.html#using-boot-maven-parent-pom[Maven] and link:{gradle}/#managing-dependencies-customizing[Gradle].
 * Once your schema has been upgraded to Flyway 4, upgrade to Spring Boot 2 and run the migration again to port your application to Flyway 5.
 
+If you experience a checksum error on upgrading the schema (i.e. `FlywayException: Validate failed. Migration Checksum mismatch`), invoking `repair` could help as show in the following example
+
+[source,java]
+----
+@Bean
+public FlywayMigrationStrategy repairStrategy() {
+    return flyway -> {
+        flyway.repair();
+        flyway.migrate();
+    };
+}
+----
+
 TIP: Alternatively, https://wimdeblauwe.wordpress.com/2018/08/30/tip-on-migration-to-spring-boot-2-when-using-flyway/[this blog post] by https://github.com/wimdeblauwe[@wimdeblauwe] provides a different approach that saves the two step upgrade.
 
 === Liquibase
