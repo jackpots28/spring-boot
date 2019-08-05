@@ -7,8 +7,27 @@ This document is meant to help you migrate your application to Spring Boot 2.0 b
 
 = Before You Start
 
-First, *Spring Boot 2.0 requires Java 8 or later*. Java 6 and 7 are no longer supported. It also requires Spring Framework 5.0.
+== Upgrade to the latest `1.5.x` version
+Before you start the upgrade, make sure to upgrade to the latest `1.5.x` available version. This will make sure that you are building against the most recent dependencies of that line.
 
+== Review dependencies
+The move to Spring Boot 2 will upgrade a number of dependencies and might require work on your end. You can review https://docs.spring.io/spring-boot/docs/1.5.x/reference/html/appendix-dependency-versions.html[dependency management for `1.5.x`] with https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/appendix-dependency-versions.html[dependency management for `2.0.x`] to asses how your project is affected.
+
+You may also use dependencies that are not managed by Spring Boot (e.g. Spring Cloud). As your project defines an explicit version for those, you need first to identify the compatible version before upgrading.
+
+== Review custom configuration
+Any user-configuration that your project defines might need to be reviewed on upgrade. If this can be replaced by use of standard auto-configuration, do it so before upgrading.
+
+== Review system requirements
+*Spring Boot 2.0 requires Java 8 or later*. Java 6 and 7 are no longer supported. It also requires Spring Framework 5.0.
+
+
+= Upgrade to Spring Boot 2
+Once you have reviewed the state of your project and its dependencies, upgrade to the latest maintenance release of Spring Boot 2.0. In particular, do not upgrade to Spring Boot `2.0.0.RELEASE` as a number of issues have been reported and fixed. 
+
+We also recommend to upgrade in phases and not in one jump to the latest GA: first upgrade to `2.0`, then `2.1`, etc.
+
+== Configuration properties migration
 With Spring Boot 2.0, many configuration properties were renamed/removed and developers need to update their `application.properties`/`application.yml` accordingly.
 To help you with that, Spring Boot ships a new `spring-boot-properties-migrator` module.
 Once added as a dependency to your project, this will not only analyze your application's environment and print diagnostics at startup, but also temporarily migrate properties at runtime for you.
@@ -30,6 +49,7 @@ runtime("org.springframework.boot:spring-boot-properties-migrator")
 
 NOTE: Once you're done with the migration, please make sure to remove this module from your project's dependencies.
 
+== Next steps
 If you wish to look into specifics, here's a curated list of resources - otherwise, proceed to the next sections:
 
 - link:Spring-Boot-2.0.0-Release-Notes[Spring Boot 2.0.0 Release Notes]
