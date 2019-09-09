@@ -1,6 +1,6 @@
-:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
-:maven-docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/
-:framework-docs: http://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+:maven-docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/
+:framework-docs: https://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/htmlsingle/
 
 = Spring Boot 1.4.0 Release Notes
 
@@ -379,7 +379,7 @@ Full details are provided in the {docs}#boot-features-neo4j[Neo4J section] of th
 
 === Redis Spring Data repositories
 Redis can now be used to back Spring Data repositories.
-See the http://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
+See the https://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
 
 
 
@@ -689,7 +689,7 @@ Please see the {docs}#boot-features-testing-spring-boot-applications-testing-aut
 
 
 ==== Test utilities
-`spring-boot-starter-test` now brings the http://joel-costigliola.github.io/assertj[`Assert4J` assertions library].
+`spring-boot-starter-test` now brings the https://joel-costigliola.github.io/assertj[`Assert4J` assertions library].
 
 Test utilities from the `org.springframework.boot.test` package have been moved to a `spring-boot-test` dedicated artifact.
 

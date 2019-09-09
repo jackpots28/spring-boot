@@ -1,8 +1,8 @@
-:docs: http://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/
 :actuator-api-docs: https://docs.spring.io/spring-boot/docs/2.0.x/actuator-api/html/
-:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/2.0.x/gradle-plugin/reference
-:maven-docs: http://docs.spring.io/spring-boot/docs/2.0.x/maven-plugin/
-:framework-docs: http://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/2.0.x/gradle-plugin/reference
+:maven-docs: https://docs.spring.io/spring-boot/docs/2.0.x/maven-plugin/
+:framework-docs: https://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
 
 = Upgrading from Spring Boot 1.5
 
@@ -299,7 +299,7 @@ We've also introduced support for JSON-B (including JSON-B testing support).
 
 
 == Quartz
-Auto-configuration support is now include for the http://www.quartz-scheduler.org/[Quartz Scheduler].
+Auto-configuration support is now include for the https://www.quartz-scheduler.org/[Quartz Scheduler].
 We've also added a new `spring-boot-starter-quartz` starter POM.
 
 You can use in-memory `JobStores`, or a full JDBC-based store.
@@ -332,7 +332,7 @@ As well as the changes listed above, there have also been lots of minor tweaks a
 * The `loggers` actuator endpoint now allows you to reset a logger level to its default.
 * Spring Session users can now find and delete sessions via the `sessions` actuator endpoint.
 * Maven-based applications using `spring-boot-starter-parent` now use the `-parameters` flag by default.
-* Our build now uses http://concourse.ci[concourse] for CI and our project POM files have been restructured so that they are simpler (these changes should be transparent to most users, but if you find any issues with the published POMs please https://github.com/spring-projects/spring-boot/issues[report them]).
+* Our build now uses https://concourse-ci.org[concourse] for CI and our project POM files have been restructured so that they are simpler (these changes should be transparent to most users, but if you find any issues with the published POMs please https://github.com/spring-projects/spring-boot/issues[report them]).
 
 
 

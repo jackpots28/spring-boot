@@ -1,6 +1,6 @@
 Spring Boot takes an opinionated view of building production-ready Spring applications. Favors convention over configuration and is designed to get you up and running as quickly as possible.
 
-See http://projects.spring.io/spring-boot[projects.spring.io/spring-boot] for details.
+See https://spring.io/projects/spring-boot[spring.io/projects/spring-boot] for details.
 
 == Release Notes
 See the following release notes for upgrade instructions and _new and noteworthy_ features:

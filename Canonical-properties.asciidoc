@@ -11,7 +11,7 @@ Names are alpha-numeric (`a-z` `0-9`) and must be lowercase, the only other char
 A property name cannot start with a number.
 
 A typical Spring Boot canonical property would be something like `spring.jpa.databaseplatform=mysql`.
-An indexed property would be `spring.myexample.url[0]=http://example.com`.
+An indexed property would be `spring.myexample.url[0]=https://example.com`.
 
 ## Input Sources
 
@@ -35,15 +35,15 @@ List types in properties files should be referenced using `[ ]` notation:
 
 [source,properties]
 ----
-spring.my-example.url[0]=http://example.com
-spring.my-example.url[1]=http://spring.io
+spring.my-example.url[0]=https://example.com
+spring.my-example.url[1]=https://spring.io
 ----
 
 An abbreviated form is also supported:
 
 [source,properties]
 ----
-spring.my-example.url[]=http://example.com,http://spring.io
+spring.my-example.url[]=https://example.com,https://spring.io
 ----
 
 NOTE: The `[]` indicator is required for list types.
@@ -55,8 +55,8 @@ Both of the mappings above result in the following properties:
 
 [source,properties]
 ----
-spring.myexample.url[0]=http://example.com
-spring.myexample.url[1]=http://spring.io
+spring.myexample.url[0]=https://example.com
+spring.myexample.url[1]=https://spring.io
 ----
 
 ### YAML Files
@@ -85,23 +85,23 @@ YAML list type may be specified in the standard or abbreviated form:
 spring:
   my-example:
     url:
-      - http://example.com
-      - http://spring.io
+      - https://example.com
+      - https://spring.io
 ----
 
 [source,yaml]
 ----
 spring:
   my-example:
-    url: [http://example.com, http://spring.io]
+    url: [https://example.com, http:s//spring.io]
 ----
 
 Both are mapped as follows:
 
 [source,properties]
 ----
-spring.myexample.url[0]=http://example.com
-spring.myexample.url[1]=http://spring.io
+spring.myexample.url[0]=https://example.com
+spring.myexample.url[1]=https://spring.io
 ----
 
 NOTE: Simple comma-separated types should not be used to represent lists.
@@ -149,23 +149,23 @@ List types in system properties should be referenced using `[ ]` notation:
 
 [source,properties]
 ----
--D"spring.my-example.url[0]=http://example.com"
--D"spring.my-example.url[1]=http://spring.io"
+-D"spring.my-example.url[0]=https://example.com"
+-D"spring.my-example.url[1]=https://spring.io"
 ----
 
 An abbreviated form is also supported:
 
 [source,properties]
 ----
--Dspring.my-example.url[]=http://example.com,http://spring.io
+-Dspring.my-example.url[]=https://example.com,https://spring.io
 ----
 
 Both of the mappings above result in the following properties:
 
 [source,properties]
 ----
-spring.myexample.url[0]=http://example.com
-spring.myexample.url[1]=http://spring.io
+spring.myexample.url[0]=https://example.com
+spring.myexample.url[1]=https://spring.io
 ----
 
 NOTE: The `[]` indicator is required for list types.

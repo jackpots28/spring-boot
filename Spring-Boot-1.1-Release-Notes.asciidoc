@@ -13,7 +13,7 @@ Spring Boot 1.0 used the Lettuce Redis driver. Spring Boot 1.1 instead uses the 
 === HealthIndicators
 The `HealthIndicator` interface has changed to have a more explicit API: it now always returns a `Health` instance that has a customisable `Status` as well as additional contextual information. `Health` instances returned from all `HealthIndicators` registered in the `ApplicationContext` will be aggregated by an implementation of the newly introduced interface `HealthAggregator`. The default `HealthAggregator` implementation has a priority order for all the build-in `Status` types like `Status.UP`, `Status.DOWN` or `Status.OUT_OF_SERVICE`. The order can be configured and extended to support newly introduced custom `Status` codes.
 
-The `/health` MVC endpoint can now be configured to return different HTTP status codes for the different `Status` codes. By default `Status.DOWN` will create a 503; `Status.UP` will return 200. The mapping from `Status` to `HttpStatus` can also be configured and extended to suit your needs. 
+The `/health` MVC endpoint can now be configured to return different HTTP status codes for the different `Status` codes. By default `Status.DOWN` will create a 503; `Status.UP` will return 200. The mapping from `Status` to `HttpStatus` can also be configured and extended to suit your needs.
 
 The `SimpleHealthIndicator` class has been renamed to `DataSourceHealthIndicator`. Additionally we've added basic health check support for Mongo, Redis, Rabbit and Apache Solr. When using Spring Boot Actuator those health checks will automatically be added when a data store or messaging system is auto detected. Certainly the creation of health checks can be disabled.
 
@@ -35,12 +35,12 @@ Spring Boot now provides Reactor 1.1.2 by default (1.0.x provided Reactor 1.0.1)
 
 === Running your app using Maven
 
-Spring Boot now forks a process to run your app (i.e. using `mvn spring-boot:run`). This concretely means that command line arguments are no longer available to the application. Check http://docs.spring.io/spring-boot/docs/current/maven-plugin/examples/run-debug.html[this example] for more details.
+Spring Boot now forks a process to run your app (i.e. using `mvn spring-boot:run`). This concretely means that command line arguments are no longer available to the application. Check https://docs.spring.io/spring-boot/docs/current/maven-plugin/examples/run-debug.html[this example] for more details.
 
 == New and Noteworthy
 
 === Version Updates
-Several third-party dependencies have been upgraded to align versions with those defined in the upcoming http://spring.io/platform[Spring IO Platform] release. It is now also possible to use a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
+Several third-party dependencies have been upgraded to align versions with those defined in the upcoming https://spring.io/platform[Spring IO Platform] release. It is now also possible to use a https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#build-tool-plugins-gradle-custom-version-management[custom version meta-data file] with the Spring Boot Gradle plugin.
 
 === Additional Templating Support
 There is now support for Freemarker, Groovy and Velocity templates alongside the existing Thymeleaf and JSP support.
@@ -51,19 +51,19 @@ The `/metrics` actuator endpoint now includes more information, including heap d
 The `HealthIndicator` interface has been improved so that you can register multiple beans. We've also added out of the box support for Redis, Mongo and RabbitMQ indicators (alongside the existing JDBC indicator).
 
 === Maven Plugin
-The Spring Boot Maven plugin now supports `excludes` which can be used to filter the libraries that bundled as part of your ``fat'' jar. Plugin documentation is now also published as a http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/[maven site].
+The Spring Boot Maven plugin now supports `excludes` which can be used to filter the libraries that bundled as part of your ``fat'' jar. Plugin documentation is now also published as a https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/[maven site].
 
 === Gradle Plugin
-The Spring Boot Gradle plugin now automatically applies exclusion rules based on the `spring-boot-dependencies` POM. See the http://docs.spring.io/spring-boot/docs/1.1.x/reference/htmlsingle/#build-tool-plugins-gradle-exclude-rules[reference documentation] for details.
+The Spring Boot Gradle plugin now automatically applies exclusion rules based on the `spring-boot-dependencies` POM. See the https://docs.spring.io/spring-boot/docs/1.1.x/reference/htmlsingle/#build-tool-plugins-gradle-exclude-rules[reference documentation] for details.
 
 === Custom Banner
 You can now add a custom banner by adding a `banner.txt` file to your classpath or by setting a `banner.location` property.
 
 === Flyway database migrations
-Auto-configuration is now provided for `Flyway` database migrations. 
+Auto-configuration is now provided for `Flyway` database migrations.
 
 === Liquibase database migrations
-Auto-configuration is now provided for `Liquibase` database migrations. 
+Auto-configuration is now provided for `Liquibase` database migrations.
 
 === Mongo
 Mongo auto-configuration has been improved so that you can now inject `Mongo`, `MongoDbFactory` or `MongoTemplate` beans. GridFS support has also been added via an auto-configured `GridFsTemplate` bean.
@@ -72,7 +72,7 @@ Mongo auto-configuration has been improved so that you can now inject `Mongo`, `
 A new `spring-boot-starter-data-gemfire` module is available for Spring Data GemFire support.
 
 === HornetQ
-Auto-configuration support is now available for the HornetQ JMS broker, along with a new `spring-boot-starter-hornetq` starter POM. When `org.hornetq:hornetq-jms-server` is available in the classpath, an embedded HornetQ broker is auto-configured by default. Check http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-hornetq[the documentation] for more details.
+Auto-configuration support is now available for the HornetQ JMS broker, along with a new `spring-boot-starter-hornetq` starter POM. When `org.hornetq:hornetq-jms-server` is available in the classpath, an embedded HornetQ broker is auto-configured by default. Check https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-hornetq[the documentation] for more details.
 
 === Elasticsearch
 Auto-configuration support is now available for Elasticseach, along with a new `spring-boot-starter-data-elasticsearch` starter POM.
@@ -81,7 +81,7 @@ Auto-configuration support is now available for Elasticseach, along with a new `
 Auto-configuration support is now available for Apache Solr, along with a new `spring-boot-starter-data-solr` starter POM.
 
 === Web Improvements
-Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default. 
+Auto-configuration classes for ``Spring HATEOAS'' and ``Spring Data Rest MVC'' have now been added to Spring Boot. Multi-part file upload support has been changed to be enabled by default.
 
 === Spring Social
 Auto-configuration is now available for Facebook, Twitter and LinkedIn connectors from Spring Social.

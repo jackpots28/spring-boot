@@ -1,7 +1,7 @@
-:docs: http://docs.spring.io/spring-boot/docs/2.1.0.M1/reference/htmlsingle
+:docs: https://docs.spring.io/spring-boot/docs/2.1.0.M1/reference/htmlsingle
 :framework-docs: https://docs.spring.io/spring-framework/docs/5.1.0.RC1/spring-framework-reference
-:actuator-docs: http://docs.spring.io/spring-boot/docs/2.1.0.M1/actuator-api/html
-:maven-docs: http://docs.spring.io/spring-boot/docs/2.1.0.M1/maven-plugin
+:actuator-docs: https://docs.spring.io/spring-boot/docs/2.1.0.M1/actuator-api/html
+:maven-docs: https://docs.spring.io/spring-boot/docs/2.1.0.M1/maven-plugin
 
 = Spring Boot 2.1.0 M1 Release Notes
 

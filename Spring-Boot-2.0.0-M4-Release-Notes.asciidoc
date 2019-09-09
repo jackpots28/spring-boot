@@ -18,7 +18,7 @@ The code of the Actuator has been split in two modules: the existing `spring-boo
 ==== User-facing changes
 Important user-facing changes include:
 
-* Spring Boot's own metrics have been replaced with support, including auto-configuration, for https://micrometer.io[Micrometer] and dimensional metrics. You can learn more about Micrometer in its http://micrometer.io/docs[user manual] and Spring Boot's https://docs.spring.io/spring-boot/docs/2.0.0.M4/reference/htmlsingle/#production-ready-metrics[reference guide] (https://github.com/spring-projects/spring-boot/pull/9970[#9970])
+* Spring Boot's own metrics have been replaced with support, including auto-configuration, for https://micrometer.io[Micrometer] and dimensional metrics. You can learn more about Micrometer in its https://micrometer.io/docs[user manual] and Spring Boot's https://docs.spring.io/spring-boot/docs/2.0.0.M4/reference/htmlsingle/#production-ready-metrics[reference guide] (https://github.com/spring-projects/spring-boot/pull/9970[#9970])
 * Endpoint's path are no longer configurable (i.e. `endpoints.<id>.path`)
 * The Hypermedia support has been simplified (link:https://github.com/spring-projects/spring-boot/issues/9901[#9901])
 * Regex-based matching now uses query parameters rather than path variables (link:https://github.com/spring-projects/spring-boot/issues/9796[#9796])
@@ -66,7 +66,7 @@ The default value of `@AutoConfigureOrder` has changed from `Ordered.LOWEST_PREC
 TIP: Check link:Spring-Boot-2.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Actuator
-Already covered at large in the migration part, Actuator now runs natively on Spring MVC, Spring WebFlux and Jersey. Adding the dependency and enabling web endpoints (using for instance `endpoints.default.web.enabled`) is all that's required. 
+Already covered at large in the migration part, Actuator now runs natively on Spring MVC, Spring WebFlux and Jersey. Adding the dependency and enabling web endpoints (using for instance `endpoints.default.web.enabled`) is all that's required.
 
 === Configuration migration assistance
 As Spring Boot 2 brings important configuration keys changes, we did our best to assist you with the migration of your configuration. Spring Boot now ships with deprecation metadata for configuration keys that were removed or relocated. Check out your favourite IDE auto-completion for extra help! (link:https://github.com/spring-projects/spring-boot/issues/10076[#10076])

@@ -1,4 +1,4 @@
-:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 
 
 = Spring Boot 1.4.0 RC1 Release Notes

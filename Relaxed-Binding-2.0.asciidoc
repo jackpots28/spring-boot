@@ -30,23 +30,23 @@ List types in properties files should be referenced using `[ ]` notation:
 
 [source,properties]
 ----
-spring.my-example.url[0]=http://example.com
-spring.my-example.url[1]=http://spring.io
+spring.my-example.url[0]=https://example.com
+spring.my-example.url[1]=https://spring.io
 ----
 
 Comma-separated values are also supported.
 
 [source,properties]
 ----
-spring.my-example.urls=http://example.com,http://spring.io
+spring.my-example.urls=https://example.com,https://spring.io
 ----
 
 Both of the mappings above result in the following properties:
 
 [source,properties]
 ----
-spring.myexample.url[0]=http://example.com
-spring.myexample.url[1]=http://spring.io
+spring.myexample.url[0]=https://example.com
+spring.myexample.url[1]=https://spring.io
 ----
 
 ### YAML Files
@@ -75,23 +75,23 @@ YAML list type may be specified in the standard or abbreviated form:
 spring:
   my-example:
     url:
-      - http://example.com
-      - http://spring.io
+      - https://example.com
+      - https://spring.io
 ----
 
 [source,yaml]
 ----
 spring:
   my-example:
-    url: http://example.com, http://spring.io
+    url: https://example.com, https://spring.io
 ----
 
 Both are mapped as follows:
 
 [source,properties]
 ----
-spring.myexample.url[0]=http://example.com
-spring.myexample.url[1]=http://spring.io
+spring.myexample.url[0]=https://example.com
+spring.myexample.url[1]=https://spring.io
 ----
 
 #### Maps
@@ -162,23 +162,23 @@ List types in system properties should be referenced using `[ ]` notation:
 
 [source,properties]
 ----
--D"spring.my-example.url[0]=http://example.com"
--D"spring.my-example.url[1]=http://spring.io"
+-D"spring.my-example.url[0]=https://example.com"
+-D"spring.my-example.url[1]=https://spring.io"
 ----
 
 Comma-separated values are also supported:
 
 [source,properties]
 ----
--Dspring.my-example.url=http://example.com,http://spring.io
+-Dspring.my-example.url=https://example.com,https://spring.io
 ----
 
 Both of the mappings above result in the following properties:
 
 [source,properties]
 ----
-spring.myexample.url[0]=http://example.com
-spring.myexample.url[1]=http://spring.io
+spring.myexample.url[0]=https://example.com
+spring.myexample.url[1]=https://spring.io
 ----
 
 [[reading-properties]]
@@ -246,5 +246,3 @@ foo[2] = b
 - Properties from non-enumerable property sources cannot be bound in a relaxed manner.
 
 - If a class annotated with `@ConfigurationProperties` needs to be validated, it must be annotated with `@Validated`.
-
-

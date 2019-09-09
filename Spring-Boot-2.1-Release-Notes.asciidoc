@@ -1,7 +1,7 @@
-:docs: http://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/reference/htmlsingle/
 :actuator-api-docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/actuator-api/html/
-:gradle-plugin-docs: http://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/gradle-plugin/reference
-:maven-docs: http://docs.spring.io/spring-boot/docs/current/maven-plugin/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/gradle-plugin/reference
+:maven-docs: https://docs.spring.io/spring-boot/docs/current/maven-plugin/
 :framework-docs: https://docs.spring.io/spring-framework/docs/5.1.2.RELEASE/spring-framework-reference
 
 = Spring Boot 2.1 Release Notes

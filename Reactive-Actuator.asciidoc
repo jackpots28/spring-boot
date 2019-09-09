@@ -8,7 +8,7 @@ NOTE: We do have a `reactor` theme with a https://github.com/spring-projects/spr
 Endpoints in the Actuator are defined by the `Endpoint` interface that has a simple `invoke` method that returns `T`. The purpose of such endpoint is to return some data that is then exposed higher in the stack to a client:
 
 * `MvcEndpoint` exposes an endpoint to HTTP using Spring MVC
-* `JmxEndpoint` exposes an endpoint to JMX using Spring's JMX facility 
+* `JmxEndpoint` exposes an endpoint to JMX using Spring's JMX facility
 
 Both of those have a generic implementation that takes the endpoint and expose its data. While the JMX endpoint isn't going to use any of the reactive feature, the HTTP endpoint in a reactive web application shouldn't use MVC (simply as MVC isn't expected to be on the classpath).
 
@@ -16,7 +16,7 @@ Also, most endpoints have additional features that are then exposed directly in 
 
 
 ### Implementation
-The list of endpoints is http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#production-ready-endpoints[available in the documentation].
+The list of endpoints is https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#production-ready-endpoints[available in the documentation].
 
 Let's have a look to each endpoint and figure out what it would take to make them reactive:
 
@@ -44,7 +44,7 @@ The actuator documentation is probably out of scope of this?
 The `environment` is available in memory so there isn't a great need for a reactive based API for this. This of course completely eludes `PropertySource` implementation that may use the network.
 
 #### flyway
-`Flyway.info()` builds a `MigrationInfoService` and call `refresh()` on it and that is a blocking API that is using JDBC behind the scenes. 
+`Flyway.info()` builds a `MigrationInfoService` and call `refresh()` on it and that is a blocking API that is using JDBC behind the scenes.
 
 #### health
 The health endpoint is a perfect candidate for a reactive API. At the moment, an `HealthIndicator` has to implement the following API:
@@ -60,7 +60,7 @@ An alternative would be something along the lines of
 
 ```java
 public interface ReactiveHealthIndicator {
-	
+
 	Mono<Health> health();
 }
 ```
@@ -116,7 +116,7 @@ But we'd need to improve that endpoint to extract information of a router that h
 This is a POST operation only
 
 #### trace
-`TraceRepository` has only a `findAll()` method which indicates that no streaming is really possible. Maybe we should improve that interface? Offer a reactive equivalent? 
+`TraceRepository` has only a `findAll()` method which indicates that no streaming is really possible. Maybe we should improve that interface? Offer a reactive equivalent?
 
 Also, the HTTP endpoint could produce JSON stream or Server Sent Events with the latest trace information.
 

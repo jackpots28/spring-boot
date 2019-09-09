@@ -19,7 +19,7 @@ spring.mvc.ignore-default-model-on-redirect=false
 ```
 
 === Jackson defaults
-The auto-configured Jackson `ObjectMapper` now has `MapperFeature.DEFAULT_VIEW_INCLUSION` and 
+The auto-configured Jackson `ObjectMapper` now has `MapperFeature.DEFAULT_VIEW_INCLUSION` and
 `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` disabled. If you need to revert to the previous settings you can add the following to your `application.properties`:
 
 ```
@@ -28,7 +28,7 @@ spring.jackson.deserialization.fail-on-unknown-properties=true
 ```
 
 === Mongo and MongoDbFactory Beans
-The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Mongo` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.  
+The `MongoAutoConfiguration` class will no longer register a `Mongo` bean if you define your own `MongoDbFactory` bean. Ensure that you either register a `Mongo` bean whenever you declare your own `MongoDbFactory` bean, or that you only use the `MongoDbFactory` interface to access Mongo databases.
 
 === Moved health.* properties to management.health.*
 
@@ -38,7 +38,7 @@ Health-related configuration keys have been moved from `health` to `management.h
 The `VanillaHealthIndicator` class has been renamed to `ApplicationHealthIndicator`. Most users will not interact with the class directly, however, if you previously imported `org.springframework.boot.actuate.health.VanillaHealthIndicator` in your code you will need to change it to `org.springframework.boot.actuate.health.ApplicationHealthIndicator`.
 
 === Hibernate
-The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa.hibernate` package. The old `org.springframework.boot.orm.jpa.SpringNamingStrategy` remains but is deprecated and will be removed in a future release. 
+The `SpringNamingStrategy` class has been moved to the `org.springframework.boot.orm.jpa.hibernate` package. The old `org.springframework.boot.orm.jpa.SpringNamingStrategy` remains but is deprecated and will be removed in a future release.
 
 Managed dependencies are now provided for `hibernate-envers`, `hibernate-jpamodelgen` and `hibernate-ehcache`.
 
@@ -76,17 +76,17 @@ Spring Boot 1.2 builds on and requires Spring Framework 4.1. Several 3rd party d
 A new `@SpringBootApplication` convenience annotation has been added which is equivalent to `@Configuration` + `@EnableAutoConfiguration` + `@ComponentScan`. If you find you use frequently use those three annotations, you might want to consider swapping.
 
 === JTA Support
-Spring Boot 1.2 now supports distributed JTA transactions across multiple XA resources using either an Atomkos or Bitronix embedded transaction manager. JTA transactions are also supported when deploying to a suitable Java EE Application Server. 
+Spring Boot 1.2 now supports distributed JTA transactions across multiple XA resources using either an Atomkos or Bitronix embedded transaction manager. JTA transactions are also supported when deploying to a suitable Java EE Application Server.
 
 When a JTA environment is detected, Spring's `JtaTransactionManager` will be used to manage transactions. Auto-configured JMS, DataSource and JPA beans will be upgraded to support XA transactions. You can use standard Spring idioms such as `@Transactional` to participate in a distributed transaction.
 
-Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#boot-features-jta[JTA section] of the reference manual for details.
+Additionally, general support classes are provided to make Atomkos and Bitronix easier to configure, even if you are not using `@EnableAutoConfiguration`. See the https://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#boot-features-jta[JTA section] of the reference manual for details.
 
 === JNDI Lookups
 If you are using a full Java EE Application Server you can now lookup both `DataSource` and JMS `ConnectionFactory` beans from JNDI. Use the `spring.datasource.jndi-name` and `spring.jms.jndi-name` properties in your `application.properties` or `application.yml` file.
 
 === Jackson customization
-It is now possible to http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#howto-customize-the-jackson-objectmapper[customize the Jackson `ObjectMapper`] using `spring.jackson` properties. Jackson's `SerializationFeature`, `DeserializationFeature`, `MapperFeature`, `JsonParser.Feature` and `JsonGenerator.Feature` objects can be customized using `serialization`, `deserialization`, `mapper`, `parser` and `generator` properties. For example to enable `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` you could add the following to your `application.properties`:
+It is now possible to https://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#howto-customize-the-jackson-objectmapper[customize the Jackson `ObjectMapper`] using `spring.jackson` properties. Jackson's `SerializationFeature`, `DeserializationFeature`, `MapperFeature`, `JsonParser.Feature` and `JsonGenerator.Feature` objects can be customized using `serialization`, `deserialization`, `mapper`, `parser` and `generator` properties. For example to enable `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` you could add the following to your `application.properties`:
 
 ```
 spring.jackson.deserialization.fail-on-unknown-properties=true
@@ -110,14 +110,14 @@ Similarly, auto-configuration is now provided for Spring AMQP 1.4's `@RabbitList
 Auto-configuration has been added for `spring-cloud-connectors` and a new `spring-boot-starter-cloud-connectors` POM has also been included with this release. Auto-configuration provides equivalent functionality to the `@CloudScan` annotation.
 
 === Email Support
-A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#boot-features-email[send emails]. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
+A new `spring-boot-starter-mail` ``starter POM'' has been added along with auto-configuration support. You can inject a `JavaMailSender` bean into your services to https://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#boot-features-email[send emails]. The `spring.mail.*` properties can be used to customize items such as the SMTP host.
 
 === Undertow Embedded Servlet Container
-In addition to Tomcat and Jetty, Spring Boot now supports http://undertow.io[Undertow] as an embedded Servlet container. See the reference documentation for details of how to switch.
+In addition to Tomcat and Jetty, Spring Boot now supports https://undertow.io[Undertow] as an embedded Servlet container. See the reference documentation for details of how to switch.
 
 === CLI Updates
 ==== Creating a new project
-The `spring` CLI command line tool includes a new `init` option which can be used to create a project from http://start.spring.io[start.spring.io]. For example, to create a new web application you can type:
+The `spring` CLI command line tool includes a new `init` option which can be used to create a project from https://start.spring.io[start.spring.io]. For example, to create a new web application you can type:
 
 ```
 $ spring init -d=web myapp.zip
@@ -130,7 +130,7 @@ CLI extensions can now be installed and uninstalled using the CLI itself. The `s
 The CLI now detects and support Spring's `@Cacheable` annotation.
 
 === Declarative SSL with Jetty and Tomcat
-SSL can now be http://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#howto-configure-ssl[configured declaratively] by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
+SSL can now be https://docs.spring.io/spring-boot/docs/1.2.x/reference/htmlsingle/#howto-configure-ssl[configured declaratively] by setting the various `server.ssl.*` properties. Support is provided for both Tomcat and Jetty. See the reference documentation for more details.
 
 === Actuator Endpoints
 A global `endpoints.enabled` property has been added to configure if endpoints should be enabled or disabled by default. This allows you to witch from the current ``opt-out'' model to an ``opt-in'' model. For example, to disable all endpoints _except_ `health` you can use the following `application.properties`:
@@ -181,13 +181,13 @@ Auto-configuration support is now provided for Jersey. Refer to reference docume
 === Apache-Commons DBCP2 Support
 The Apache `commons-dbcp2` database connection pool library is now supported in addition to Tomcat, Hikari and DBCP (v1).
 
-=== Maven Plugin 
+=== Maven Plugin
 The `repackage` task of the `spring-boot-maven-plugin` can now be disabled. This can be useful if you want to use `spring-boot:run` but you don't need ``Fat Jars''.
 
 === Configuration meta-data
 The `spring-boot`, `spring-boot-autoconfigure` and `spring-boot-actuator` jars now include additional meta-data files which can be used by tools developers to provide ``code completion'' support in `application.properties` files. An annotation processor is also provided to allow you to generate your own files automatically from `@ConfigurationProperties` classes.
 
-=== Miscellaneous 
+=== Miscellaneous
 The following miscellaneous updates are also include with Spring Boot 1.2:
 
 * The `RedisProperties` class now includes a `database` field.

@@ -11,7 +11,7 @@ The following guidelines apply to both issues and pull requests.
 If necessary, the title of an issue or pull request should be updated to meet these guidelines as part of working on it.
 
 === Markdown formatting
-Markdown formatting doesn't work well in issue titles and should be avoided. This is especially true for backticks which won't render correctly and may make the release notes look odd. 
+Markdown formatting doesn't work well in issue titles and should be avoided. This is especially true for backticks which won't render correctly and may make the release notes look odd.
 
 
 === Bugs including regressions and blockers
@@ -75,7 +75,7 @@ Spring Boot receives too many issues to effectively field questions in the issue
 If questions arrive, add the `for: stackoverflow` label and close the issue with the following comment:
 
 ----
-Thanks for getting in touch, but it feels like this is a question that would be better suited to [Stack Overflow](http://stackoverflow.com/). As mentioned in [the guidelines for contributing](https://github.com/spring-projects/spring-boot/blob/master/CONTRIBUTING.adoc#using-github-issues), we prefer to use GitHub issues only for bugs and enhancements. Feel free to update this issue with a link to the re-posted question (so that
+Thanks for getting in touch, but it feels like this is a question that would be better suited to [Stack Overflow](https://stackoverflow.com/). As mentioned in [the guidelines for contributing](https://github.com/spring-projects/spring-boot/blob/master/CONTRIBUTING.adoc#using-github-issues), we prefer to use GitHub issues only for bugs and enhancements. Feel free to update this issue with a link to the re-posted question (so that
 other people can find it) or add some more details if you feel this is a genuine bug.
 ----
 

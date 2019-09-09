@@ -345,7 +345,7 @@ Details about relaxed binding as per property source can be found link:https://g
 
 This section describes how meta-data is concretely discovered and some of the limitations around it.
 
-NOTE: If you haven't done so, you should first read http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#configuration-metadata[the configuration meta-data section of the developer guide] as it defines the base concepts used in this section.
+NOTE: If you haven't done so, you should first read https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#configuration-metadata[the configuration meta-data section of the developer guide] as it defines the base concepts used in this section.
 
 The purpose of the meta-data is to provide a _static_ model of the configuration keys so that tools can benefit from it and offer content assistance to the users. Meta-data is generated automatically during the compilation when the `spring-boot-configuration-processor` is available.
 

@@ -1,5 +1,5 @@
-:docs: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
-:framework-docs: http://docs.spring.io/spring-framework/docs/4.3.0.RC1/spring-framework-reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+:framework-docs: https://docs.spring.io/spring-framework/docs/4.3.0.RC1/spring-framework-reference/htmlsingle/
 
 
 = Spring Boot 1.4.0 M2 Release Notes
@@ -154,7 +154,7 @@ Full details are provided in the {docs}#boot-features-neo4j[Neo4J section] of th
 
 
 === Redis Spring Data repositories
-Redis can now be used to back Spring Data repositories. See the http://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
+Redis can now be used to back Spring Data repositories. See the https://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
 
 
 

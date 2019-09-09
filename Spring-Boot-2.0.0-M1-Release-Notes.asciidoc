@@ -1,6 +1,6 @@
-:docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/reference/htmlsingle/
-:maven-docs: http://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/maven-plugin/
-:framework-docs: http://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/reference/htmlsingle/
+:maven-docs: https://docs.spring.io/spring-boot/docs/2.0.x-SNAPSHOT/maven-plugin/
+:framework-docs: https://docs.spring.io/spring-framework/docs/5.0.x/spring-framework-reference/htmlsingle/
 
 = Spring Boot 2.0.0 M1 Release Notes
 

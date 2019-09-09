@@ -24,14 +24,14 @@ To enable HTTP tracing, contribute a bean implementing `HttpTraceRepository` or 
 The minimum requirements for Gradle have changed - Spring Boot now requires Gradle 4.10+. Please upgrade accordingly.
 
 === Jetty logging configuration
-As of https://github.com/spring-projects/spring-boot/issues/16416[#16416], `server.jetty.accesslog.` configuration properties related to log formatting are no longer available (the ones related to log files are still there). 
+As of https://github.com/spring-projects/spring-boot/issues/16416[#16416], `server.jetty.accesslog.` configuration properties related to log formatting are no longer available (the ones related to log files are still there).
 
 If your application is making use of those properties, two new keys have been introduced, `format` and `custom-format`; `format` allows you to choose amongst existing formats, `custom-format` allows you to use your own format:
 
 [source, properties]
 ----
 server.jetty.accesslog.format=NCSA # enum with predefined formats: NCSA, EXTENDED_NCSA
-server.jetty.accesslog.custom-format= # String, custom format overriding the former if defined 
+server.jetty.accesslog.custom-format= # String, custom format overriding the former if defined
 ----
 
 Unsupported options now translate to defining a custom log format and using options as defined in Jetty's https://github.com/eclipse/jetty.project/blob/jetty-9.4.x/jetty-server/src/main/java/org/eclipse/jetty/server/CustomRequestLog.java[CustomRequestLog].
@@ -43,7 +43,7 @@ TIP: Check link:Spring-Boot-2.2.0-M3-Configuration-Changelog[the configuration c
 
 
 === RSocket improvements
-Following the new RSocket features introduced in M2, this release adds auto-configuration for `RSocketRequester.Builder` components, allowing you to send requests to remote RSocket services (see https://docs.spring.io/spring-boot/docs/2.2.0.BUILD-SNAPSHOT/reference/html/spring-boot-features.html#boot-features-rsocket-requester[reference docs]). Jackson http://cbor.io/[CBOR] is also now the codec of choice for encoding/decoding binary payloads efficiently.  
+Following the new RSocket features introduced in M2, this release adds auto-configuration for `RSocketRequester.Builder` components, allowing you to send requests to remote RSocket services (see https://docs.spring.io/spring-boot/docs/2.2.0.BUILD-SNAPSHOT/reference/html/spring-boot-features.html#boot-features-rsocket-requester[reference docs]). Jackson https://cbor.io/[CBOR] is also now the codec of choice for encoding/decoding binary payloads efficiently.
 
 === Dependency Upgrades
 Spring Boot 2.2.0.M2 moves to new versions of several Spring projects:

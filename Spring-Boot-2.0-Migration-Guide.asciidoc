@@ -23,7 +23,7 @@ Any user-configuration that your project defines might need to be reviewed on up
 
 
 = Upgrade to Spring Boot 2
-Once you have reviewed the state of your project and its dependencies, upgrade to the latest maintenance release of Spring Boot 2.0. In particular, do not upgrade to Spring Boot `2.0.0.RELEASE` as a number of issues have been reported and fixed. 
+Once you have reviewed the state of your project and its dependencies, upgrade to the latest maintenance release of Spring Boot 2.0. In particular, do not upgrade to Spring Boot `2.0.0.RELEASE` as a number of issues have been reported and fixed.
 
 We also recommend to upgrade in phases and not in one jump to the latest GA: first upgrade to `2.0`, then `2.1`, etc.
 
@@ -90,7 +90,7 @@ They used to be as follows:
 </plugin>
 ----
 
-TIP: If you are using JUnit 5, you should http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit-platform.html[upgrade Surefire to `2.22.0`].
+TIP: If you are using JUnit 5, you should https://maven.apache.org/surefire/maven-surefire-plugin/examples/junit-platform.html[upgrade Surefire to `2.22.0`].
 
 
 
@@ -314,7 +314,7 @@ TIP: If you are or if you want to know more about those changes, refer to the li
 
 === Default Security
 The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible.
-One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login). 
+One noticeable side effect of that is the use of Spring Security's content negotiation for authorization (form login).
 
 Spring Boot 2.0 doesn't deviate too much from Spring Security's defaults, as a result of which some of the endpoints that bypassed Spring Security in Spring Boot 1.5 are now secure by default. These include the error endpoint and paths to static resources such as `++/css/**++`, `++/js/**++`, `++/images/**++`, `++/webjars/**++`, `++/**/favicon.ico++`. If you want to open these up, you need to {guide}/spring-boot-features.html#boot-features-security-mvc[explicitly configure that].
 
@@ -331,7 +331,7 @@ NOTE: Autowiring an `AuthenticationManagerBuilder` into a method in a configurat
 If you want to expose Spring Security's `AuthenticationManager` as a bean, override the `authenticationManagerBean` method on your `WebSecurityConfigurerAdapter` and annotate it with `@Bean`.
 
 === OAuth2
-Functionality from the http://projects.spring.io/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security].
+Functionality from the https://spring.io/projects/spring-security-oauth/[Spring Security OAuth project] is being migrated to core https://projects.spring.io/spring-security/[Spring Security].
 Dependency management is no longer provided for that dependency and Spring Boot 2 provides link:{guide}/spring-boot-features.html#boot-features-security-oauth2[OAuth 2.0 client support] via Spring Security 5.
 
 If you depend on Spring Security OAuth features that have not yet been migrated, you will need to add a dependency on an additional jar, check https://docs.spring.io/spring-security-oauth2-boot/docs/current/reference/htmlsingle/[the documentation] for more details. We're also continuing to support Spring Boot 1.5 so older applications can continue to use that until an upgrade path is provided.
@@ -671,10 +671,10 @@ Instead of injecting `CounterService` or `GaugeService` instances in your applic
 * Injecting a `MeterRegistry` and calling methods on it.
 * Directly calling static methods like `Counter featureCounter = Metrics.counter("feature");`.
 
-Micrometer brings many interesting features - check out the http://micrometer.io/docs/concepts[core concepts behind Micrometer] and the {guide}/production-ready-features.html#production-ready-metrics[specifics about Spring Boot integration].
+Micrometer brings many interesting features - check out the https://micrometer.io/docs/concepts[core concepts behind Micrometer] and the {guide}/production-ready-features.html#production-ready-metrics[specifics about Spring Boot integration].
 
 == Spring Boot 1.5 Support
-You can plug existing Spring Boot 1.5 applications in the same metrics infrastructure by using the http://micrometer.io/docs/ref/spring/1.5[Micrometer Legacy support].
+You can plug existing Spring Boot 1.5 applications in the same metrics infrastructure by using the https://micrometer.io/docs/ref/spring/1.5[Micrometer Legacy support].
 
 
 

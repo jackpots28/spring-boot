@@ -1,6 +1,6 @@
-:docs: http://docs.spring.io/spring-boot/docs/1.4.x/reference/htmlsingle/
-:maven-docs: http://docs.spring.io/spring-boot/docs/1.4.x/maven-plugin/
-:framework-docs: http://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/htmlsingle/
+:docs: https://docs.spring.io/spring-boot/docs/1.4.x/reference/htmlsingle/
+:maven-docs: https://docs.spring.io/spring-boot/docs/1.4.x/maven-plugin/
+:framework-docs: https://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/htmlsingle/
 
 = Spring Boot 1.4.0 Release Notes
 
@@ -315,7 +315,7 @@ The auto-configuration for Embedded MongoDB has also been updated to use 3.2.2 a
 === Thymeleaf 3
 
 By default, Spring Boot uses Thymeleaf 2.1 but it is now compatible with Thymeleaf 3 as well, check the
-http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-use-thymeleaf-3[updated documentation] for more details.
+https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-use-thymeleaf-3[updated documentation] for more details.
 
 === Executable jar layout
 The layout of executable jars has changed. If you are using Spring Boot's Maven, Gradle, or Ant support to build your application this change will not affect you.
@@ -324,7 +324,7 @@ If you are building an executable archive yourself, please be aware that an appl
 ==== Jersey classpath scanning limitations
 
 The change to the layout of executable jars means that a https://java.net/jira/browse/JERSEY-2085[limitation in Jersey's classpath scanning] now affects executable jar files
-as well as executable war files. To work around the problem, classes that you wish to be scanned by Jersey should be packaged in a jar and included as a dependency in `BOOT-INF/lib`. The Spring Boot launcher should then be http://docs.spring.io/spring-boot/docs/1.4.x/reference/htmlsingle/#howto-extract-specific-libraries-when-an-executable-jar-runs[configured to unpack those jars on start up] so that Jersey can scan their contents.
+as well as executable war files. To work around the problem, classes that you wish to be scanned by Jersey should be packaged in a jar and included as a dependency in `BOOT-INF/lib`. The Spring Boot launcher should then be https://docs.spring.io/spring-boot/docs/1.4.x/reference/htmlsingle/#howto-extract-specific-libraries-when-an-executable-jar-runs[configured to unpack those jars on start up] so that Jersey can scan their contents.
 
 === Integration tests with the `maven-failsafe-plugin`
 
@@ -426,7 +426,7 @@ Full details are provided in the {docs}#boot-features-neo4j[Neo4J section] of th
 
 === Redis Spring Data repositories
 Redis can now be used to back Spring Data repositories.
-See the http://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
+See the https://docs.spring.io/spring-data/redis/docs/current/reference/html/#redis.repositories[Spring Data Redis] documentation for more details.
 
 
 
@@ -737,7 +737,7 @@ Please see the {docs}#boot-features-testing-spring-boot-applications-testing-aut
 
 
 ==== Test utilities
-`spring-boot-starter-test` now brings the http://joel-costigliola.github.io/assertj[`AssertJ` assertions library].
+`spring-boot-starter-test` now brings the https://joel-costigliola.github.io/assertj[`AssertJ` assertions library].
 
 Test utilities from the `org.springframework.boot.test` package have been moved to a `spring-boot-test` dedicated artifact.
 
