@@ -75,6 +75,7 @@ In addition to the changes listed above, there have also been lots of minor twea
 - Configurable timeout for JMS listener container's receive
 - Support for Spring Session's flush mode
 - Support for Spring AMQP's `confirm-type`
+- Application properties for configuring Jetty's thread pool
 
 
 == Deprecations in Spring Boot 2.2.0 M6
