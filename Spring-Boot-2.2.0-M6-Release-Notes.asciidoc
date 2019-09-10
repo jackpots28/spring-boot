@@ -45,6 +45,10 @@ Check the {docs}/production-ready-features.html#health-groups[updated reference 
 
 Flyway will be auto-configured to use any `JavaMigration` beans that are found in the application context.
 
+=== Sanitization of URI Properties in Actuator Endpoints
+
+The sanitization performed by the `configprops` and `env` endpoints has been improved to include URI properties. Any password found in the URI's user information will now be sanitized.
+
 === Dependency Upgrades
 Spring Boot 2.2.0.M6 moves to new versions of several Spring projects:
 
