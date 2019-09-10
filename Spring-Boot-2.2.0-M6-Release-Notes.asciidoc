@@ -66,7 +66,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 In addition to the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-- Configurable timout for JMS listener container's receive
+- Configurable timeout for JMS listener container's receive
 - Support for Spring Session's flush mode
 - Support for Spring AMQP's `confirm-type`
 
