@@ -76,6 +76,7 @@ In addition to the changes listed above, there have also been lots of minor twea
 - Support for Spring Session's flush mode
 - Support for Spring AMQP's `confirm-type`
 - Application properties for configuring Jetty's thread pool
+- Support for parallel test execution when using @AutoConfigureMockMvc with JUnit 5
 
 
 == Deprecations in Spring Boot 2.2.0 M6
