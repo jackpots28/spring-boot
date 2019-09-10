@@ -27,7 +27,7 @@ A number of classes have been deprecated to implement the new health indicator g
 TIP: Check link:Spring-Boot-2.2.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration. 
 
 
-=== Health indicator groups
+=== Health Indicator Groups
 It is now possible to organize health indicators into groups. A typical example if you deploy your application to Kubernetes, you may want one different sets of health indicators for your “liveness” and “readiness” probes.
 
 Groups can be configured via configuration properties. The following create a `custom` group with only the `DataSource` indicator:
