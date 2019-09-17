@@ -472,8 +472,10 @@ A `TransportClient` can be auto-configured by using `spring.data.elasticsearch.c
 It is no longer possible to auto-configure both a general `HazelcastInstance` and a dedicated `HazelcastInstance` for caching. As a result, the `spring.cache.hazelcast.config` property is no longer available.
 
 === `GuavaCacheManager`
-
 Support for Guava has been https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#dropped-support[dropped] in Spring Framework 5. If you were are using `GuavaCacheManager`, https://github.com/ben-manes/caffeine[Caffeine] (`com.github.ben-manes.caffeine:caffeine`) and `CaffeineCacheManager` should be used instead.
+
+=== `RedisCacheManager`
+The Redis `CacheManager` implementation has been reworked significantly, make sure to review the https://docs.spring.io/spring-data/data-redis/docs/2.0.9.RELEASE/reference/html/#redis:support:cache-abstraction[reference documentation].
 
 == Batch
 The `CommandLineRunner` that executes batch jobs on startup has an order of 0.
