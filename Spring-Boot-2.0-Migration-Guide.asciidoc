@@ -1,6 +1,6 @@
-:guide: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/html
-:actuator-api: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/actuator-api/html
-:gradle: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/html/
+:guide: https://docs.spring.io/spring-boot/docs/2.0.9.RELEASE/reference/html
+:actuator-api: https://docs.spring.io/spring-boot/docs/2.0.9.RELEASE/actuator-api/html
+:gradle: https://docs.spring.io/spring-boot/docs/2.0.9.RELEASE/gradle-plugin/reference/html/
 :issue: https://github.com/spring-projects/spring-boot/issues
 
 This document is meant to help you migrate your application to Spring Boot 2.0 by providing thematic sections that mirror the developer guide.
