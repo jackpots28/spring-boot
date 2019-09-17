@@ -473,7 +473,7 @@ It is no longer possible to auto-configure both a general `HazelcastInstance` an
 
 === `GuavaCacheManager`
 
-Support for Guava has been https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#dropped-support[dropped] in Spring Framework 5. If you were are using `GuavaCacheManager`, https://github.com/ben-manes/caffeine[Caffiene] (`com.github.ben-manes.caffeine:caffeine`) and `CaffeineCacheManager` should be used instead.
+Support for Guava has been https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#dropped-support[dropped] in Spring Framework 5. If you were are using `GuavaCacheManager`, https://github.com/ben-manes/caffeine[Caffeine] (`com.github.ben-manes.caffeine:caffeine`) and `CaffeineCacheManager` should be used instead.
 
 == Batch
 The `CommandLineRunner` that executes batch jobs on startup has an order of 0.
