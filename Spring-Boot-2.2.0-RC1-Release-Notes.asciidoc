@@ -17,7 +17,7 @@ See instructions in the link:Spring-Boot-2.2.0-M1-Release-Notes[2.2.0.M1 release
 === Constructor Binding for @ConfigurationProperties
 Contructor binding for `@ConfigurationProperties` now needs to be explicitly declared using either `@ImmutableConfigurationProperties` or `@ConstructorBinding`.
 
-In earlier milestone we attempted to deduce when constructor binding was requred vs regular bean injection.
+In earlier milestone we attempted to deduce when constructor binding was required vs regular bean injection.
 Unfortuantely this turned out to be quite brittle and very hard to always get right so we've decided an explicit signal is required.
 
 === Micrometer 'New Relic' eventType
