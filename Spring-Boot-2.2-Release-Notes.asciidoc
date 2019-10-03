@@ -1,4 +1,4 @@
-Full release notes will be available when 2.2 has been released. For now you can check out the release notes for the individual milestones:
+Release notes will be finalized when 2.2 has been released. For now you can check out the link:Spring-Boot-2.2.0-Draft-Release-Notes[draft release] notes, or those for the individual milestones:
 
 * link:Spring-Boot-2.2.0-RC1-Release-Notes[v2.2.0 RC1]
 * link:Spring-Boot-2.2.0-M6-Release-Notes[v2.2.0 M6]
