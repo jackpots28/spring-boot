@@ -100,6 +100,31 @@ management.endpoint.health.show-details=never
 
 The same property can also be set on a health indicator group.
 
+
+=== Dependency Upgrades
+Spring Boot 2.2.0.RC1 moves to new versions of several Spring projects:
+
+- Reactor Dysprosium-RELEASE
+- https://spring.io/blog/2019/10/02/spring-for-rabbitmq-spring-amqp-2-2-is-now-available[Spring AMQP 2.2.0]
+- https://spring.io/blog/2019/10/02/spring-batch-4-2-in-now-ga[Spring Batch 4.2.0]
+- https://spring.io/blog/2019/10/01/spring-data-moore-goes-ga[Spring Data Moore-RELEASE]
+- https://spring.io/blog/2019/09/30/spring-framework-5-2-goes-ga[Spring Framework 5.2.0]
+- https://spring.io/blog/2019/09/30/spring-hateoas-1-0-0-release-is-released[Spring HATEOAS 1.0.0]
+- https://spring.io/blog/2019/10/02/spring-integration-5-2-ga-available[Spring Integration 5.2.0]
+- https://spring.io/blog/2019/10/02/spring-for-apache-kafka-2-3-is-now-available[Spring Kafka 2.3.0]
+- https://spring.io/blog/2019/09/30/spring-rest-docs-2-0-4-release[Spring REST Docs 2.0.4]
+- https://spring.io/blog/2019/10/01/spring-security-5-2-goes-ga[Spring Security 5.2.0]
+- Spring Session Corn-RC1
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+- Jackson 2.10
+- Lettuce 5.2
+- Micrometer 1.3
+- Mockito 3.1
+
+
+
 === Miscellaneous
 - Zip64 files are now supported inside "Far Jars".
 - The `ROLLING_FILE_LOG_PATTERN` is now exposed for use in logback configurations.
