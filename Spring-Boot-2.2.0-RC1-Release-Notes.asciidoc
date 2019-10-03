@@ -1,6 +1,6 @@
 :docs: https://docs.spring.io/spring-boot/docs/2.2.0.RC1/reference/html
 
-= Spring Boot 2.2.0 M6 Release Notes
+= Spring Boot 2.2.0 RC1 Release Notes
 
 For changes in earlier milestones, please refer to:
 
