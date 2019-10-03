@@ -35,10 +35,10 @@ This helps to differentiate the actual details retuned from a `HealthIndicator` 
 
 As a result of the change, the actuator media type has been bumped from `application/vnd.spring-boot.actuator.v2+json` to `application/vnd.spring-boot.actuator.v3+json`.
 
-If you have tools that need to consume the older format, you can use an HTTP `Accept:` header with the V2 media type.
+If you have tools that need to consume the older format, you can use an HTTP `Accept:` header with the V2 media type, `application/vnd.spring-boot.actuator.v2+json`.
 
-=== Devtools config directory
-If you are using `~/.config/` for your devtools properties you no longer need to prefix the file with `.`.
+=== DevTools config directory
+If you are using `~/.config/` for your DevTools properties you no longer need to prefix the file with `.`.
 You should now use `~/.config/spring-boot-devtools.properties` or `~/.config/spring-boot-devtools.yml`.
 
 
@@ -62,11 +62,11 @@ image::images/animated-ascii-art-256.gif[]
 
 
 === RSocket Support
-RSocket securirty + LocalRSocketServerPort
+RSocket security + LocalRSocketServerPort
 
 === Lazy-init Programmatic Exclusions
 If you set the new `spring.main.lazy-initialization` poperty to `true` you may face a situation where you needed it to back off for certain beans.
-This was previously only possible if you could change the `@Bean` method to add `@Lazy` to it.
+This was previously only possible if you could change the `@Bean` method to add `@Lazy(false)` to it.
 
 With RC1 it's now possible to apply exclusions programatically by register a `LazyInitializationExcludeFilter` bean.
 
@@ -82,7 +82,7 @@ public static LazyInitializationExcludeFilter integrationLazyInitializationExclu
 
 
 === Health Endpoint
-Component details returned from `/actuator/health` can now be configured to be shown indipendently of the details.
+Component details returned from `/actuator/health` can now be configured to be shown independently of the details.
 The `management.endpoint.health.show-components` property works in a similar way to `show-details` and can be set to `never`, `when-authorized` or `always`.
 
 For example, if you want to always show the individal health indicators composed to create the system health, but you don't want to show their details you can use:
