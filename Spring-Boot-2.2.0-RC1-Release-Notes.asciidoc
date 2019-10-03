@@ -80,8 +80,8 @@ For example, to never set `IntegrationFlow` beans to lazy, you can use the follo
 [source,java]
 ----
 @Bean
-public static LazyInitializationExcludeFilter integrationLazyInitializationExcludeFilter() {
-	return LazyInitializationExcludeFilter.forBeanTypes(IntegrationFlow.class);
+static LazyInitializationExcludeFilter integrationLazyInitExcludeFilter() {
+    return LazyInitializationExcludeFilter.forBeanTypes(IntegrationFlow.class);
 }
 ----
 
