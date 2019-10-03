@@ -1,1 +1,60 @@
-WIP
+:docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/reference/htmlsingle/
+:actuator-api-docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/actuator-api/html/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/2.1.0.RELEASE/gradle-plugin/reference
+:maven-docs: https://docs.spring.io/spring-boot/docs/current/maven-plugin/
+:framework-docs: https://docs.spring.io/spring-framework/docs/5.1.2.RELEASE/spring-framework-reference
+
+= Spring Boot 2.2 Release Notes
+
+
+
+== Upgrading from Spring Boot 2.1
+
+
+
+=== Deprecations from Spring Boot 2.1
+Classes, methods and properties that were deprecated in Spring Boot 2.1 have been removed in this release.
+Please ensure that you aren't calling deprecated methods before upgrading.
+
+
+
+=== Spring Framework 5.2
+Spring Boot 2.2 uses Spring Framework 5.2. Please refer to its https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-52[upgrade guide] for any changes that may affect your application.
+
+
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.2.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Third-party Library Upgrades
+Spring Boot 2.2 builds on and requires Spring Framework 5.2.
+
+We’ve upgraded to the latest stable releases of other third-party jars wherever possible. Some notable dependency upgrades in this release include:
+
+* Tomcat 9
+* Undertow 2
+* Hibernate 5.3
+* JUnit 5.2
+* Micrometer 1.3
+
+
+
+=== Java 8 - 13 Support
+Spring Boot 2.2 remains compatible with Java 8 but now also supports Java 11 and Java 13.
+We have continuous integration configured to build and test Spring Boot against the latest Java 8, 11 and 12 releases.
+
+
+
+
+=== Miscellaneous
+As well as the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+
+
+== Deprecations in Spring Boot 2.1
+
+== Configuration Property Changes
