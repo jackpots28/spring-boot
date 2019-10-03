@@ -64,7 +64,10 @@ Auto-configuration for Spring Security's SAML 2.0 Relying Party is now available
 
 
 === RSocket Support
-RSocket security + LocalRSocketServerPort
+Auto-configuration for Spring Security's RSocket integration is now available when its `spring-security-rsocket` module is on the classpath. The auto-configuration will enable RSocket security and configure the server RSocket factory with Spring Security's interceptor.
+
+When testing an RSocket server application, the `local.rsocket.server.port` property is now set to the port that the RSocket server is listening on. It can be injected into test classes using `@LocalRSocketServerPort`.
+
 
 === Lazy-init Programmatic Exclusions
 If you set the new `spring.main.lazy-initialization` poperty to `true` you may face a situation where you needed it to back off for certain beans.
