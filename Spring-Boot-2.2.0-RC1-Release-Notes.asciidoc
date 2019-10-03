@@ -104,7 +104,8 @@ The same property can also be set on a health indicator group.
 - Zip64 files are now supported inside "Far Jars".
 - The `ROLLING_FILE_LOG_PATTERN` is now exposed for use in logback configurations.
 - You can now inject and use a customized `WebTestClient` in any `@SpringBootTest`.
-- Dependency Management for Oracle's JDBC driver has been added.
+- Dependency management for Oracle's JDBC driver has been added.
+- Dependency management for Awaitility has been added.
 
 
 
