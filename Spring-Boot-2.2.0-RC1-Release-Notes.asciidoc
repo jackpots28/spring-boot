@@ -44,7 +44,7 @@ You should now use `~/.config/spring-boot-devtools.properties` or `~/.config/spr
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-2.2.0-M6-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-2.2.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 === Banners
