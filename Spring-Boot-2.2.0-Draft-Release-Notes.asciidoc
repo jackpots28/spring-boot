@@ -215,6 +215,11 @@ You should now use `~/.config/spring-boot-devtools.properties` or `~/.config/spr
 
 
 
+== Sample projects renamed and relocated
+The sample projects have been renamed to smoke tests to better reflect their intended purpose. They have also been relocated in the source repository and can now be found https://github.com/spring-projects/spring-boot/tree/master/spring-boot-tests/spring-boot-smoke-tests[here].
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.2.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
