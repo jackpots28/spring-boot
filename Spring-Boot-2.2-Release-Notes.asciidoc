@@ -1,4 +1,4 @@
-:docs: https://docs.spring.io/spring-boot/docs/2.2.x-SNAPSHOT/reference/html/
+:docs: https://docs.spring.io/spring-boot/docs/2.2.0.RELEASE/reference/html/
 
 = Spring Boot 2.2 Release Notes
 
