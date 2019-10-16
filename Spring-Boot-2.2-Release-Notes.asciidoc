@@ -37,7 +37,7 @@ In the unlikely event that you were using either of these dependencies directly,
 
 
 
-=== JUnit 5.0
+=== JUnit 5
 `spring-boot-starter-test` now provides JUnit 5 by default.
 JUnit 5's vintage engine is included by default to support existing JUnit 4-based test classes so that you can migrate to JUnit 5 when you are ready to do so.
 It is also possible to use a mixture of JUnit 4- and JUnit 5-based test classes in the same module.
