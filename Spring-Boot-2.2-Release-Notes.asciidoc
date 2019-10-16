@@ -476,6 +476,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 - The `logging.file` property has been renamed to `logging.file.name`.
 - The `logging.path` property has been renamed to `logging.file.path`.
+- The `server.connection-timeout` property has been deprecated in favor of server-specific properties since their behaviors are not strictly the same.
 - `ReactiveWebServerApplicationContext#getWebServerFactory`.
 - The `agent` property of the Maven plugin has been renamed to `agents`.
 - Joda time support is deprecated in favour of `java.time`.
