@@ -1,6 +1,6 @@
-Configuration properties change between `2.1.9.RELEASE` and `2.2.0.BUILD-SNAPSHOT`
+Configuration properties change between `2.1.9.RELEASE` and `2.2.0.RELEASE`
 
-.Deprecated keys in `2.2.0.BUILD-SNAPSHOT`
+.Deprecated keys in `2.2.0.RELEASE`
 |======================
 |Key  |Replacement |Reason
 |`logging.file` |`logging.file.name` |
@@ -25,7 +25,7 @@ Configuration properties change between `2.1.9.RELEASE` and `2.2.0.BUILD-SNAPSHO
 |`spring.reactor.stacktrace-mode.enabled` |`spring.reactor.debug-agent.enabled` |
 |======================
 
-.New keys in `2.2.0.BUILD-SNAPSHOT`
+.New keys in `2.2.0.RELEASE`
 |======================
 |Key  |Default value |Description
 |`logging.file.clean-history-on-start` |`false` |Whether to clean the archive log files on startup.
@@ -40,6 +40,8 @@ Configuration properties change between `2.1.9.RELEASE` and `2.2.0.BUILD-SNAPSHO
 |`management.endpoint.health.status.order` |`DOWN,OUT_OF_SERVICE,UP,UNKNOWN` |Comma-separated list of health statuses in order of severity.
 |`management.endpoints.migrate-legacy-ids` |`false` |Whether to transparently migrate legacy endpoint IDs.
 |`management.health.ping.enabled` |`true` |Whether to enable ping health check.
+|`management.metrics.export.newrelic.event-type` |`SpringBootSample` |The event type that should be published.
+|`management.metrics.export.newrelic.meter-name-event-type-enabled` |`false` |Whether to send the meter name as the event type instead of using the 'event-type' configuration property value.
 |`management.metrics.web.client.request.autotime.enabled` |`true` |Whether to automatically time web client requests.
 |`management.metrics.web.client.request.autotime.percentiles` | |Computed non-aggregable percentiles to publish.
 |`management.metrics.web.client.request.autotime.percentiles-histogram` |`false` |Whether percentile histograms should be published.
@@ -103,6 +105,7 @@ Configuration properties change between `2.1.9.RELEASE` and `2.2.0.BUILD-SNAPSHO
 |`spring.kafka.consumer.isolation-level` | |Isolation level for reading messages that have been written transactionally.
 |`spring.kafka.listener.missing-topics-fatal` |`true` |Whether the container should fail to start if at least one of the configured topics are not present on the broker.
 |`spring.main.lazy-initialization` |`false` |Whether initialization should be performed lazily.
+|`spring.main.register-shutdown-hook` |`true` |Whether the application should have a shutdown hook registered.
 |`spring.mvc.publish-request-handled-events` |`true` |Whether to publish a ServletRequestHandledEvent at the end of each request.
 |`spring.profiles` | |Comma-separated list of profile expressions that at least one should match for the document to be included.
 |`spring.rabbitmq.listener.simple.batch-size` | |Batch size, expressed as the number of physical messages, to be used by the container.
@@ -130,10 +133,10 @@ Configuration properties change between `2.1.9.RELEASE` and `2.2.0.BUILD-SNAPSHO
 |`spring.task.scheduling.shutdown.await-termination-period` | |Maximum time the executor should wait for remaining tasks to complete.
 |======================
 
-.Removed keys in `2.2.0.BUILD-SNAPSHOT`
+.Removed keys in `2.2.0.RELEASE`
 |======================
 |Key  |Replacement |Reason
-|`management.endpoints.jmx.unique-names` | |Whether unique runtime object names should be ensured.
+|`management.endpoints.jmx.unique-names` | |
 |`server.jetty.accesslog.date-format` |`server.jetty.accesslog.custom-format` |
 |`server.jetty.accesslog.extended-format` |`server.jetty.accesslog.format` |
 |`server.jetty.accesslog.locale` |`server.jetty.accesslog.custom-format` |
@@ -141,12 +144,12 @@ Configuration properties change between `2.1.9.RELEASE` and `2.2.0.BUILD-SNAPSHO
 |`server.jetty.accesslog.log-latency` |`server.jetty.accesslog.custom-format` |
 |`server.jetty.accesslog.log-server` |`server.jetty.accesslog.custom-format` |
 |`server.jetty.accesslog.time-zone` |`server.jetty.accesslog.custom-format` |
-|`server.tomcat.max-http-header-size` |`0B` |Maximum size of the HTTP message header.
-|`spring.data.cassandra.load-balancing-policy` | |Class name of the load balancing policy.
-|`spring.data.cassandra.reconnection-policy` | |Class name of the reconnection policy.
-|`spring.data.cassandra.retry-policy` | |Class name of the retry policy.
+|`server.tomcat.max-http-header-size` |`0B` |
+|`spring.data.cassandra.load-balancing-policy` | |
+|`spring.data.cassandra.reconnection-policy` | |
+|`spring.data.cassandra.retry-policy` | |
 |`spring.datasource.jmx-enabled` |`spring.datasource.tomcat.jmx-enabled` |
 |`spring.kafka.streams.cache-max-bytes-buffering` | |
-|`spring.mvc.favicon.enabled` |`true` |Whether to enable resolution of favicon.ico.
+|`spring.mvc.favicon.enabled` |`true` |
 |`spring.rabbitmq.template.queue` | |
 |======================
