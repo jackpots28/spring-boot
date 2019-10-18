@@ -464,7 +464,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Support for Spring AMQP's `confirm-type`.
 - Application properties for configuring Jetty's thread pool.
 - Support for parallel test execution when using @AutoConfigureMockMvc with JUnit 5.
-- Zip64 files are now supported inside "Far Jars".
+- Zip64 files are now supported inside "Fat Jars".
 - The `ROLLING_FILE_LOG_PATTERN` is now exposed for use in logback configurations.
 - You can now inject and use a customized `WebTestClient` in any `@SpringBootTest`.
 - Dependency management for Oracle's JDBC driver has been added.
