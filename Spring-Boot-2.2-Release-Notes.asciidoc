@@ -1,4 +1,5 @@
 :docs: https://docs.spring.io/spring-boot/docs/2.2.0.RELEASE/reference/html/
+:maven-docs: https://docs.spring.io/spring-boot/docs/current/maven-plugin/
 
 = Spring Boot 2.2 Release Notes
 
@@ -24,6 +25,9 @@ Please refer to https://github.com/spring-projects/spring-framework/wiki/Upgradi
 As of https://github.com/spring-projects/spring-boot/issues/16090[#16090], JMX is not enabled by default anymore. This feature can be enabled with the configuration property `spring.jmx.enabled=true`.
 If you're using IDE features to administer your applications, you may want to enable that flag there as well.
 
+
+=== Fork enabled by default in Maven Plugin
+Spring Boot applications that are ran by the Maven plugin are now forked by default. If you were customizing properties using `-D`, these are no longer passed to the Spring Boot application. Such properties can be specified using `-Dspring-boot.run.jvmArguments` and dedicated options exist, such as for enabling a profile. Refer to {maven-docs}[the reference documentation] for more details.
 
 
 === Jakarta EE dependencies
