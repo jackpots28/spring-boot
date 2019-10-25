@@ -141,6 +141,16 @@ foo.items.bar.baz=1
 foo.nested[bar.baz].bling=2
 ```
 
+For YAML files, the brackets need to be surrounded by quotes for the key to be parsed properly.
+
+[source,yaml]
+----
+foo:
+  nested: 
+    "[bar.baz]":
+      bling: 2
+----
+
 [[binding-use-cases-nested]]
 === Nested property
 
