@@ -82,7 +82,7 @@ The {docs}/spring-boot-features.html#boot-features-elasticsearch[reference docs 
 
 
 === Hibernate Dialect
-Spring Boot now lets Hibernate chose the dialect to use rather than applying a default dialect based on the detected database. If you are interested by this feature, please make sure you don't specify the database platform explicitly (i.e. via `spring.jpa.database` or spring.jpa.database-platform`).
+Spring Boot now lets Hibernate chose the dialect to use rather than applying a default dialect based on the detected database. If you are interested by this feature, please make sure you don't specify the database platform explicitly (i.e. via `spring.jpa.database` or `spring.jpa.database-platform`).
 
 If you had a dialect configured previously, you may want to remove your customization.
 
