@@ -53,12 +53,12 @@ If you have a Maven configuration similar to the following:
 [source, xml]
 ----
 <configuration>
-		<properties>
-				<property>
-						<name>listener</name>
-						<value>com.example.CustomRunListener</value>
-				</property>
-		</properties>
+	<properties>
+		<property>
+			<name>listener</name>
+			<value>com.example.CustomRunListener</value>
+		</property>
+	</properties>
 </configuration>
 ----
 
@@ -261,7 +261,7 @@ When running on JDK 13 `-Xverify:none` is not specified as it has been deprecate
 
 Several other performance improvements have also been made in this release:
 
-* Time taken to bind large numbers of configuration properties has been significantly reduced 
+* Time taken to bind large numbers of configuration properties has been significantly reduced
 * As Spring Boot fully prepares a `PersistenceUnit` by scanning JPA entities, Hibernate's own entity scanning has been disabled as it is redundant
 * Injection points in auto-configurations have been refined to only apply when a bean has to be created
 * Beans related to Actuator endpoints are now only created if the endpoint is both enabled and exposed (via JMX or HTTP)
@@ -348,7 +348,7 @@ The `ApplicationContextRunner` test utility now allows to register bean inline, 
 
 
 === `RestTemplateBuilder` request customisation
-Methods have been added to `RestTemplateBuilder` to add default headers to all requests and to enable general request customization. 
+Methods have been added to `RestTemplateBuilder` to add default headers to all requests and to enable general request customization.
 
 
 
@@ -368,8 +368,8 @@ The `threaddump` actuator endpoint can now return a thread dump in plain text th
 Input parameters of an Actuator `@Endpoint` can be managed using custom `@EndpointConverter`-annotated converters.
 
 
-=== Callback for Redis cache configuration 
-The `RedisCacheManager` configuration has been improved recently and a `RedisCacheManagerBuilderCustomizer` bean allows you to get a handle to the builder before it is used to configure an immutable `RedisCacheManager`. 
+=== Callback for Redis cache configuration
+The `RedisCacheManager` configuration has been improved recently and a `RedisCacheManagerBuilderCustomizer` bean allows you to get a handle to the builder before it is used to configure an immutable `RedisCacheManager`.
 
 
 
