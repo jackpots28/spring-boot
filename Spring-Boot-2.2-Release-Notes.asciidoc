@@ -47,7 +47,7 @@ JUnit 5's vintage engine is included by default to support existing JUnit 4-base
 It is also possible to use a mixture of JUnit 4- and JUnit 5-based test classes in the same module.
 This allows you to migrate to JUnit 5 gradually if you wish.
 
-Note that the Maven Surefire pluigin for JUnit 4 does not support the `listener` property.
+Note that the Maven Surefire plugin for JUnit 4 does not support the `listener` property.
 If you have a Maven configuration similar to the following:
 
 [source, xml]
@@ -62,7 +62,7 @@ If you have a Maven configuration similar to the following:
 </configuration>
 ----
 
-You'll can't use the `junit-vintage-engine` and you'll need to explicitly rollback JUnit 4:
+You can't use the `junit-vintage-engine` and you'll need to explicitly roll back to JUnit 4:
 
 [source, xml]
 ----
