@@ -313,10 +313,9 @@ The behaviour on shutdown for both the auto-configured `TaskExecutor` and `TaskS
 
 
 === `@ConfigurationProperties` scanning
-Classes annotated with `@ConfigurationProperties` can now be found via classpath scanning as an alternative to using `@EnableConfigurationProperties` or `@Component`.
-If you use `@SpringBootApplication`, scanning is enabled by default for the package that contains the `@SpringBootApplication`-annotated class.
-Scanning can be enabled manually, and the scanned packages can be customized, using `@ConfigurationPropertiesScan`.
+Classes annotated with `@ConfigurationProperties` can now be found via classpath scanning as an alternative to using `@EnableConfigurationProperties` or `@Component`. Add `@ConfigurationPropertiesScan` to your application to enable scanning.
 
+NOTE: Configuration properties scanning was enabled by default in Spring Boot 2.2.0 but as of Spring Boot 2.2.1 you must opt-in using `@ConfigurationPropertiesScan`.
 
 
 === Immutable `@ConfigurationProperties` binding
