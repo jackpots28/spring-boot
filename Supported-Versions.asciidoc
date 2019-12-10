@@ -19,7 +19,7 @@ The following Spring Boot releases are available:
 == Third-party dependencies
 Spring Boot provides managed dependencies for many third-party libraries.
 These libraries are upgraded only at the patch level for any given Spring Boot release.
-Since we don't upgrade minor or major versions of third-party libraries, you should check the EOL policies of projects that you depend on since you may find that you're using a supported version of Spring Boot against an unsupported third-party library.
+Since we don't upgrade minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on since you may find that you're using a supported version of Spring Boot against an unsupported third-party library.
 
 == Commercial Support
 Commercial support for Spring Boot is available from Pivotal.
