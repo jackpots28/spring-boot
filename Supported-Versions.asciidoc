@@ -1,5 +1,5 @@
 == Spring Boot Support Policy
-Spring Boot follows the https://pivotal.io/support/oss[Pivotal OSS support policy] and supports major versions for 3 years from the release date and minor versions for 12 months from the release date.
+Spring Boot follows the https://pivotal.io/support/oss[Pivotal OSS support policy] and supports major versions for 3 years from the release date.
 
 In addition, upon release of a major or minor version of Spring Boot, the previous version will be supported for a 12 month period for critical bugs and security issues.
 
