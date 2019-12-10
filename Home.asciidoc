@@ -4,7 +4,7 @@ See https://spring.io/projects/spring-boot[spring.io/projects/spring-boot] for d
 
 == Supported Versions
 Spring Boot v2.2 is the actively maintained version.
-See the https://github.com/spring-projects/spring-boot/wiki/Supported-Versions["Support Versions"] page for further details and EOL dates.
+See the link:Supported-Versions["Supported Versions"] page for further details and EOL dates.
 
 == Release Notes
 See the following release notes for upgrade instructions and _new and noteworthy_ features:
