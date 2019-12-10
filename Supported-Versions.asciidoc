@@ -14,7 +14,7 @@ The following Spring Boot releases are available:
 
 === End of Life Releases
 * `2.0.x` was release March 2018 and entered EOL on November 1st 2019
-* `1.5.x` was released January 2017 and is the last in the `1.x1 line. It entered EOL on August 1st 2019
+* `1.5.x` was released January 2017 and is the last in the `1.x` line. It entered EOL on August 1st 2019
 
 == Third-party dependencies
 Spring Boot provides managed dependencies for many third-party libraries.
