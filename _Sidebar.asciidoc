@@ -2,6 +2,8 @@
 
 https://github.com/spring-projects/spring-boot/wiki[**Home**]
 
+link:Supported-Versions["Supported Versions"]
+
 ## Release Notes
 link:Spring-Boot-2.2-Release-Notes[**v2.2**]
 
