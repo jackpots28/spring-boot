@@ -16,7 +16,7 @@ server:
     max-threads: 20
 ```
 
-This file contributes two keys: `server.port` and `server.tomcat.port.max-threads`. The latter belongs to the `server.tomcat` "group". Configuration items sharing a same concept are regrouped within the same _prefix_. Larger concepts have sub-concepts (for instance, the Apache Tomcat specific configuration is defined within the `server.tomcat` prefix).
+This file contributes two keys: `server.port` and `server.tomcat.max-threads`. The latter belongs to the `server.tomcat` "group". Configuration items sharing a same concept are regrouped within the same _prefix_. Larger concepts have sub-concepts (for instance, the Apache Tomcat specific configuration is defined within the `server.tomcat` prefix).
 
 [[binding-use-cases]]
 == Binding use cases
