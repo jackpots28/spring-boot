@@ -40,6 +40,3 @@ The following command runs all the tests in the current module that start with `
 | `m test -Dtest='Cassandra*'`
 |===
 
-== Run a specific test
-The following command runs all the test that starts with `Cassandra`:
-
