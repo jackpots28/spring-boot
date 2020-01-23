@@ -48,7 +48,6 @@ As of https://github.com/spring-projects/spring-boot/issues/17886[#17886], the `
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Configuration defaults were updated in our JPA support to improve the testing experience, see https://github.com/spring-projects/spring-boot/issues/16230[#16230] and https://github.com/spring-projects/spring-boot/issues/16747[#16747].
-* Using `@ActiveProfiles` in `@SpringBootTest` now adds profiles to the list instead of overriding them, see https://github.com/spring-projects/spring-boot/issues/19822[#19822].
 
 == Deprecations in Spring Boot 2.3.0 M1
 
