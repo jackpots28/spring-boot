@@ -31,13 +31,6 @@ Spring Boot is now using Elasticsearch 7.5+ by default.
 
 
 
-=== Predicatable classpath ordering when exploding fat jars
-
-Fat jars built with Maven and Gradle now include an index file.
-When the jar is exploded, this index file is used to ensure that the ordering of the classpath is the same as when executing the jar directly.
-
-
-
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.3.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -51,6 +44,12 @@ As of https://github.com/spring-projects/spring-boot/issues/17886[#17886], the `
   "value": "Spring Boot"
 },
 ```
+
+
+=== Predicatable classpath ordering when exploding fat jars
+
+Fat jars built with Maven and Gradle now include an index file.
+When the jar is exploded, this index file is used to ensure that the ordering of the classpath is the same as when executing the jar directly.
 
 === Dependency Upgrades
 
