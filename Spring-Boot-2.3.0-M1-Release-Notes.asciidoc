@@ -29,13 +29,10 @@ Also, Elasticsearch provides now an official HTTP client, which is also supporte
 
 Spring Boot is now using Elasticsearch 7.5+ by default.
 
-
-
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.3.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === End to end traceability for configuration properties
-
 As of https://github.com/spring-projects/spring-boot/issues/17886[#17886], the `/actuator/configprops` endpoint provides end-to-end information about configuration properties, aligning its behavior with the environment endpoint. For example, after adding `server.server-header=Spring Boot` in your `application.properties`, the endpoint will show you the following:
 
 ```
@@ -47,12 +44,10 @@ As of https://github.com/spring-projects/spring-boot/issues/17886[#17886], the `
 
 
 === Predicatable classpath ordering when exploding fat jars
-
 Fat jars built with Maven and Gradle now include an index file.
 When the jar is exploded, this index file is used to ensure that the ordering of the classpath is the same as when executing the jar directly.
 
 === Dependency Upgrades
-
 Spring Boot 2.3 upgrades to new versions of several Spring projects:
 
 - Spring Data Neumann
@@ -75,7 +70,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Configuration defaults were updated in our JPA support to improve the testing experience, see https://github.com/spring-projects/spring-boot/issues/16230[#16230] and https://github.com/spring-projects/spring-boot/issues/16747[#16747].
+* The output from `spring-boot-autoconfigure-processor` is now repeatable, making it work better with Gradle's build cache.
 
 == Deprecations in Spring Boot 2.3.0 M1
-
 * The `spring.http.*` properties have been moved to `server.servlet.encoding.*`, `spring.mvc.*` and `spring.codec.*`, see https://github.com/spring-projects/spring-boot/issues/18827[#18827].
