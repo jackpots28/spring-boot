@@ -32,7 +32,7 @@ Spring Boot is now using Elasticsearch 7.5+ by default.
 TIP: Check link:Spring-Boot-2.3.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 === Build Docker images with Cloud Native Buildpacks
-Support for building Docker images using https://buildpacks.io[Cloud Native Buildpacks] has been added to the Maven and Gradle plugins via the `spring-boot:buildImage` goal and the `bootBuildImage` task.
+Support for building Docker images using https://buildpacks.io[Cloud Native Buildpacks] has been added to the Maven and Gradle plugins via the `spring-boot:build-image` goal and the `bootBuildImage` task.
 
 === Build layered jars for inclusion in a Docker image
 Support for building jar files that separate their contents into layers has been added to the Maven and Gradle plugins. The layering separates the jar's contents based on how frequently they will change. This separation allows more efficient Docker images to be built. Existing layers that have not changed can be reused with the layers that have changed being placed on top.
