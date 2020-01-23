@@ -28,6 +28,19 @@ Also, Elasticsearch now provides an official HTTP client, which is supported by 
 
 Spring Boot is now using Elasticsearch 7.5+ by default.
 
+=== Cassandra driver upgrade
+Spring Boot is now using Cassandra 4.3+ by default. This new driver has a number of breaking changes and we are still in the process of upgrading the configuration.
+
+If you were relying on `ClusterBuilderCustomizer` to customize the `Cluster`, this concept no longer exists in v4 and has been replaced by two more specific customizers:
+
+* `DriverConfigLoaderBuilderCustomizer` customizes the properties of the driver. Please use this for any property that is not exposed yet.
+* `CqlSessionBuilderCustomizer` customizes the `CqlSession` (former `Session`).
+
+Also, the Cassandra v4 driver does no longer have automatic local DC inference from contact points. As a result, the "local-datacenter" property must be set with the default load balancing policy and the contact points must be of that data center.
+A new `spring.data.cassandra.local-datacenter` property has been added to easily set the local datacenter.
+
+Finally, contact points are now in the form of `host:port`. Make sure to update your configuration to specify the port to use for each contact point.
+
 == New and noteworthy
 TIP: Check link:Spring-Boot-2.3.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
