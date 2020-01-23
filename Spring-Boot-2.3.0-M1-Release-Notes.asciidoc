@@ -44,6 +44,26 @@ As of https://github.com/spring-projects/spring-boot/issues/17886[#17886], the `
 },
 ```
 
+=== Dependency Upgrades
+
+Spring Boot 2.3 upgrades to new versions of several Spring projects:
+
+- Spring Data Neumann
+- Spring HATEOAS 1.1
+- Spring Integration 5.3
+- Spring Kafka 2.4
+- Spring Security 
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+- AssertJ 3.14
+- Elasticsearch 7.5
+- Flyway 6.1
+- Hibernate Validator 6.1
+- Infinispan 10.1
+- Kafka 2.4
+- Mockito 3.2
+
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
