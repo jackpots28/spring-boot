@@ -24,7 +24,7 @@ As of https://github.com/spring-projects/spring-boot/issues/19550[#19550], Web a
 === Elasticsearch transports changes
 The Native Elasticsearch transport was deprecated in previous Spring Boot versions, because Elasticsearch and Spring Data themselves won't support it in their next releases. This support has been removed in Spring Boot as of https://github.com/spring-projects/spring-boot/issues/19668[#19668].
 
-Also, Elasticsearch provides now an official HTTP client, which is also supported by Spring Data as a transport. As a result, support for the Jest library has been removed from Spring Boot in https://github.com/spring-projects/spring-boot/pull/19681[#19681].
+Also, Elasticsearch now provides an official HTTP client, which is also supported by Spring Data as a transport. Support for the Jest library had been deprecated in 2.2.0 and has been removed from Spring Boot in https://github.com/spring-projects/spring-boot/pull/19681[#19681].
 
 Spring Boot is now using Elasticsearch 7.5+ by default.
 
