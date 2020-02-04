@@ -16,7 +16,7 @@ Spring Boot now requires:
 * Jetty 9.4.22+ (if you are using Jetty as the embedded container)
 
 === Spring Cloud Connectors starter has been removed
-The Spring Cloud Connectors starter was https://github.com/spring-projects/spring-boot/issues/17877[deprecated in 2.2 in favor of Java CFEnv]. This starter has been removed.
+The Spring Cloud Connectors starter was https://github.com/spring-projects/spring-boot/issues/17877[deprecated in 2.2 in favor of Java CFEnv]. This starter has been removed, and Spring Cloud Connectors dependencies are no longer included in Spring Boot's managed dependencies.
 
 === Validation Starter no longer included in web starters
 As of https://github.com/spring-projects/spring-boot/issues/19550[#19550], Web and WebFlux starters do not depend on the validation starter by default anymore. If your application is using validation features, you'll need to manually add back a dependency on `spring-boot-starter-validation` in your build file.
