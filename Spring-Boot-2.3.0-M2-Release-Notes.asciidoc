@@ -57,5 +57,5 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * OAuth2 parameter binding is now available with `@WebMvcTest`
 
 
-== Deprecations in Spring Boot 2.3.0 M1
+== Deprecations in Spring Boot 2.3.0 M2
 * `SpringApplication#refresh(ApplicationContext)` has been deprecated in favour of `SpringApplication#refresh(ConfigurableApplicationContext)`
