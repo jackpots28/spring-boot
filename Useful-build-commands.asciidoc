@@ -40,3 +40,13 @@ The following command runs all the tests in the current module that start with `
 | `m test -Dtest='Cassandra*'`
 |===
 
+== Run bomr
+We use `bomr` to check for new dependency versions. Maven requires `bomr.jar` to be available on the path while Gradle does not. This command should be ran at the root of the repository. Here is an example targeting Spring Boot `2.3.0.M4`:
+
+|===
+| Gradle | Maven
+
+| `g --no-scan bomrUpgrade --milestone=2.3.0.M4`
+| `bomr.jar upgrade --milestone=2.3.0.M4`
+|===
+
