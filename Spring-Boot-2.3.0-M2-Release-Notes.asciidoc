@@ -31,23 +31,35 @@ This is useful in an environment such as Kubernetes when there are multiple sour
 For instance, if you have separate mysql and redis configurations, they can be picked automatically if you place them in `/config`, i.e. `/config/mysql/application.properties` and `/config/redis/application.properties`.
 
 === Improvements to OCI image generation feature
-We've improved the OCI image generation feature https://spring.io/blog/2020/01/27/creating-docker-images-with-spring-boot-2-3-0-m1[introduced in Spring Boot 2.3.0.M1].
-Support of Microsoft Windows has been added.
-We've also changed the Docker API version requirement (2.14+) so that older version can be used too.
-Documentation has been improved for the {gradle-plugin}/#build-image[Gradle] and {maven-plugin}/#build-image[Maven] plugins.
-We've also fixed a number of issues raised by early testers.
+We've improved the OCI image generation feature https://spring.io/blog/2020/01/27/creating-docker-images-with-spring-boot-2-3-0-m1[introduced in Spring Boot 2.3.0.M1]:
+
+- Added support for generating images on Microsoft Windows
+- Changed the Docker API version requirement (2.14+) so that older version can be used too.
+- Improved the documentation for generating images with the {gradle-plugin}/#build-image[Gradle] and {maven-plugin}/#build-image[Maven] plugins.
+- Fixed a number of issues raised by early testers. Thank you for the feedback.
 
 === Names in metrics endpoint are ordered alphabetically
 Metrics names available at `/actuator/metrics/` are now ordered alphabetically which makes it easier to find what you are looking for.
 
 === Dependency Upgrades
+Spring Boot 2.3 M2 upgrades to the latest milestone of several Spring projects:
+
+- Spring Data Neumann-M3
+- Spring HATEOAS 1.1.0.M2
+- Spring Integration 5.3.0.M2
+- Spring Security Security 5.3.0.RC1
+- Spring Session Dragonfruit-M2
+
 Numerous third-party dependencies have been upgraded, some of the more noteworthy of which are the following:
 
-- MongoDB 4.0.0-beta1
-- Flyway 6.2
-- JUnit Jupiter 5.6
 - Artemis 2.11
+- Cassandra Drive 4.4
+- Flyway 6.2
 - HtmlUnit 2.37
+- JUnit Jupiter 5.6
+- Log4j 2.13
+- MongoDB 4.0.0-beta1
+- Solr 8.4
 
 
 === Miscellaneous
