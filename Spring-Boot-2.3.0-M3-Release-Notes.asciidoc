@@ -13,7 +13,7 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-2.3.0-M1-Release-Notes[v2.3.0 M1]
 
 == Upgrading from Spring Boot 2.2
-See instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1 release notes] for upgrading from Spring Boot 2.2.
+In addition to the below, please see the instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1] and link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M2] release notes for upgrading from Spring Boot 2.2.
 
 === Neo4j health indicator
 The details of the Neo4j health indicator now contains the version and edition of the server:
