@@ -16,7 +16,7 @@ For changes in earlier milestones, please refer to:
 See instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1 release notes] for upgrading from Spring Boot 2.2.
 
 === Maven layered configuration
-The configuration for layers in the Maven Plugin was renamed from `layered` to `layers`.
+The configuration for layers in the Maven Plugin has been renamed from `layered` to `layers`.
 
 === Neo4j health indicator
 The details of the Neo4j health indicator now contains the version and edition of the server:
@@ -75,6 +75,7 @@ Numerous third-party dependencies have been upgraded, some of the more noteworth
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
+* Jetty's backing queue can be configured using `server.jetty.max-queue-capacity`.
 * Liquibase's tag support can be configured using `spring.liquibase.tag`. Clearing all checksums in the current changelog is now available via the `spring.liquibase.clear-checksums` property.
 * The build plugins offer an option to not include the layers tools jar in a layered archive.
 * Gradle metadata is now published.
