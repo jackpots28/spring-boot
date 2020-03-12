@@ -62,7 +62,7 @@ Spring Boot 2.3 M3 upgrades to the latest milestone of several Spring projects:
 
 - Spring Data Neumann-M4
 - Spring Integration 5.3.0.M3
-- Spring Security Security 5.3.0.RELEASE
+- Spring Security 5.3.0.RELEASE
 
 Numerous third-party dependencies have been upgraded, some of the more noteworthy of which are the following:
 
