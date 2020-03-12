@@ -15,9 +15,6 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.2
 See instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1 release notes] for upgrading from Spring Boot 2.2.
 
-=== Maven layered configuration
-The configuration for layers in the Maven Plugin has been renamed from `layered` to `layers`.
-
 === Neo4j health indicator
 The details of the Neo4j health indicator now contains the version and edition of the server:
 
@@ -30,6 +27,11 @@ neo4j: {
   }
 }
 ```
+
+== Upgrading from Spring Boot 2.3.0.M2
+
+=== Maven layered configuration
+The configuration for layers in the Maven Plugin has been renamed from `layered` to `layers`.
 
 == New and noteworthy
 TIP: Check link:Spring-Boot-2.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
