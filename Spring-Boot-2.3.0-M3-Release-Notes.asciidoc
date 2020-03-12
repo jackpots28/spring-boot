@@ -57,6 +57,11 @@ Spring Boot now provides auto-configuration for Spring Integration's RSocket sup
 If `spring-integration-rsocket` is available, developers can configure an RSocket server using `"spring.rsocket.server.*"` properties and let it use `IntegrationRSocketEndpoint` or `RSocketOutboundGateway` components to handle incoming RSocket messages.
 
 
+
+=== Actuator-specific ObjectMapper support
+The support for the Actuator-specific `ObjectMapper` that was introduced in M2 has been reverted as it introduced a https://github.com/spring-projects/spring-boot/issues/20211[regression]. The feature is now being tracked by https://github.com/spring-projects/spring-boot/issues/20291[this issue].
+
+
 === Dependency Upgrades
 Spring Boot 2.3 M3 upgrades to the latest milestone of several Spring projects:
 
