@@ -448,7 +448,7 @@ image::images/animated-ascii-art-256.gif[]
 
 
 === SAML Auto-configuration
-Auto-configuration for Spring Security's SAML 2.0 Relying Party is now available when its `spring-security-saml2-server-provider` module is on the classpath.
+Auto-configuration for Spring Security's SAML 2.0 Relying Party is now available when its `spring-security-saml2-service-provider` module is on the classpath.
 Relying parties can be registered using the `spring.security.saml2.relyingparty.registration.*` properties.
 
 
