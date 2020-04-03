@@ -69,5 +69,5 @@
 |`spring.couchbase.env.endpoints.viewservice.max-endpoints` |`spring.couchbase.env.io.max-endpoints` |
 |`spring.couchbase.env.endpoints.viewservice.min-endpoints` |`spring.couchbase.env.io.min-endpoints` |
 |`spring.couchbase.env.timeouts.socket-connect` | |
-|`spring.data.couchbase.consistency` |`spring.data.cassandra.read-timeout` |
+|`spring.data.couchbase.consistency` | |
 |======================
