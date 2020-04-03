@@ -1,6 +1,6 @@
-:docs: https://docs.spring.io/spring-boot/docs/2.3.x-SNAPSHOT
+:docs: https://docs.spring.io/spring-boot/docs/2.3.0.M4
 :reference: {docs}/reference/html
-:maven-plugin: {docs}/maven-plugin/html
+:maven-plugin: {docs}/maven-plugin/reference/html
 :gradle-plugin: {docs}/gradle-plugin/reference/html
 
 
