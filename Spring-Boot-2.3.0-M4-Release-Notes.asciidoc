@@ -33,6 +33,15 @@ The XML schema for customizing layers jars with Maven has been renamed and impro
 
 
 === Couchbase 3
+Spring Boot upgraded to the Couchbase SDK v3 which brings a number of breaking changes:
+
+* To connect to a cluster, you should now use `spring.couchbase.connection-string` instead of the former `bootstrap-hosts`.
+* Role-based access controls have now been generalized.
+* Spring Boot no longer auto-configures a `Bucket` but you can easily do so using the `Cluster` API.
+* Endpoints IO configuration has been harmonized in `spring.couchbase.env.io`.
+* If you were extending `CouchbaseConfiguration` to customize the environment, please use `ClusterEnvironmentBuilderCustomizer` to do so in a more idiomatic fashion.
+
+A bucket name needs to be provided if you're using Couchbase with Spring Data.
 
 
 
