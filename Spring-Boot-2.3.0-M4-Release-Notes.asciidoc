@@ -119,7 +119,7 @@ Numerous third-party dependencies have been upgraded, some of the more noteworth
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Auto-detection of the cloud platform can be overridden using `spring.main.cloud-platform`.
-* Caching of responses from Acuator's HTTP endpoints is now supported when the request has a principal
+* Caching of responses from Acuator's HTTP endpoints is now supported when the request has a principal.
 * Maven support for creating a fat jar now honors the `project.build.outputTimestamp` property, allowing its output to be https://maven.apache.org/guides/mini/guide-reproducible-builds.html[reproducible].
 * The Javadoc of the Maven plugin is {docs}/maven-plugin/api/[now published].
 
