@@ -1,5 +1,7 @@
 Full release notes will be available when 2.3 has been released. For now you can check out the release notes for the individual milestones:
 
+* link:Spring-Boot-2.3.0-M4-Release-Notes[v2.3.0 M4]
+
 * link:Spring-Boot-2.3.0-M3-Release-Notes[v2.3.0 M3]
 
 * link:Spring-Boot-2.3.0-M2-Release-Notes[v2.3.0 M2]
