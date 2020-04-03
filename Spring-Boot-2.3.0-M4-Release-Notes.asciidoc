@@ -28,7 +28,7 @@ The layers that are created by default have been changed from those in M3. Appli
 
 
 ==== Customizing layers with Maven
-The XML schema for customizing layers jars with Maven has been renamed and improved. The schema is now located at https://www.springframework.org/schema/boot/layers/layers-2.3.xsd.
+The XML schema for customizing layers jars with Maven has been renamed and improved. The schema is now located at https://www.springframework.org/schema/boot/layers/layers-2.3.xsd. Please refer to the {maven-plugin}/#repackage-layers-configuration[updated reference documentation] for details.
 
 
 
@@ -85,7 +85,7 @@ The name of the image and the builder that is used to build it can now be contro
 
 
 ==== Custom layers with Gradle
-Support for customizing layers when using Gradle has been added to the `bootJar` DSL.
+Support for customizing layers when using Gradle has been added to the `bootJar` DSL. Please refer to the {gradle-plugin}/#packaging-layered-jars[updated reference documentation] for details.
 
 
 
