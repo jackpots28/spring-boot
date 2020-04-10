@@ -39,11 +39,17 @@ The example above creates a local branch named `pr/1234` that will track the `so
 Adding a new remote for each pull-request can be annoying, so alternatively you can directly fetch a remote branch:
 
 ----
-git fetch https://github.com/example/spring-boot.git some-new-feature
-git checkout -b pr/1234 FETCH_HEAD
+$ git fetch https://github.com/example/spring-boot.git some-new-feature
+$ git checkout -b pr/1234 FETCH_HEAD
 ----
 
 The example above creates a local branch named `pr/1234` directly from the `some-new-feature` branch of the `example` remote.
+
+With https://github.com/github/hub[Hub], you can fetch the PR with one command: 
+
+----
+$ hub pr checkout 1234 pr/1234
+----
 
 ### Fetching All PRs
 
@@ -80,7 +86,7 @@ $ git checkout pr/15144
 
 
 == Rebasing PRs
-Once you have fetch a PR locally, you'll need to rebase it.
+Once you have fetched a PR locally, you'll need to rebase it.
 First, fetch from `<upstream>` to ensure that you have an up-to-date via of the origin repository, as shown in the following example:
 
 ----
@@ -97,12 +103,21 @@ TIP: Some users send multiple commits for a single pull request
 You can use `git rebase -i spring-projects/master` to do an interactive rebase.
 Use `F` to squash commits together
 
-Fix any conflicts that result from the rebase and amend the commit so that its message matches the project's style and references the pull request (Always use `See gh-1234` and not `Closes gh-1234`).
+Fix any conflicts that result from the rebase and commit the changes. 
+
+
+
+== Polishing PRs
+
+Amend the commit message so that it matches the project's style and references the pull request using `See gh-1234` (not `Closes gh-1234`).
 
 Make any changes that are necessary to polish the contributed code and commit them separately.
-The title of this commit's message should reference the title of the commit that's being polished.
-For example, if the original commit's title is `Add support for some new feature` the polishing commit's title should be `Polish "Add support for some new feature"`. Its message should also reference the pull request (`See gh-1234`, for example).
+The title of the polishing commit's message should reference the title of the commit that's being polished.
+For example, if the original commit's title is `Add support for some new feature` the polishing commit's title should be `Polish "Add support for some new feature"`. Its message should also reference the pull request using `See gh-1234`.
 
+
+
+== Merging PRs
 Check out the branch into which the changes will be merged, as shown in the following example:
 
 ----
