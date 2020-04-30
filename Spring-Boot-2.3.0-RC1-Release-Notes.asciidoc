@@ -1,0 +1,56 @@
+:docs: https://docs.spring.io/spring-boot/docs/2.3.0.BUILD-SNAPSHOT
+:reference: {docs}/reference/html
+:maven-plugin: {docs}/maven-plugin/reference/html
+:gradle-plugin: {docs}/gradle-plugin/reference/html
+
+
+= Spring Boot 2.3.0 RC1 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+ - link:Spring-Boot-2.3.0-M4-Release-Notes[v2.3.0 M4]
+
+ - link:Spring-Boot-2.3.0-M3-Release-Notes[v2.3.0 M3]
+
+ - link:Spring-Boot-2.3.0-M2-Release-Notes[v2.3.0 M2]
+
+ - link:Spring-Boot-2.3.0-M1-Release-Notes[v2.3.0 M1]
+
+== Upgrading from Spring Boot 2.2
+In addition to the below, please see the instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1], link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M2], link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M3], and link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M4] release notes for upgrading from Spring Boot 2.2.
+
+
+
+== Upgrading from Spring Boot 2.3.0.M4
+
+
+
+== New and noteworthy
+TIP: Check link:Spring-Boot-2.3.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Dependency Upgrades
+Spring Boot 2.3 RC1 upgrades to the latest milestone of several Spring projects:
+
+- Spring Data Neumann-RC2
+- Spring HATEOAS 1.1.0.RC1
+- Spring Integration 5.3.0.RC1
+- Spring Kafka 2.5.0.RC1
+
+Numerous third-party dependencies have been upgraded, some of the more noteworthy of which are the following:
+
+- Flyway 6.4
+- Jackson 2.11
+- Lettuce 5.3
+- Micrometer 1.5
+- Solr 8.5
+- Testcontainers 1.14
+
+
+
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+== Deprecations in Spring Boot 2.3.0 RC1
