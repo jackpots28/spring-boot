@@ -62,6 +62,10 @@ In addition to taking a typical formatting pattern, the properties for configuri
 The auto-configuration for Wavefront has been updated to define a `WavefrontSender` bean. This allows publishing of both metrics and traces to Wavefront over a single connection.
 
 
+=== Image creation now uses Paketo Buildpacks
+The `build-image` Maven goal and the `bootBuildImage` Gradle task now usees the [Paketo](https://paketo.io/) Java buildpack to create images.
+
+
 === Dependency Upgrades
 Spring Boot 2.3 RC1 upgrades to the latest milestone of several Spring projects:
 
