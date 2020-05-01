@@ -63,7 +63,7 @@ The auto-configuration for Wavefront has been updated to define a `WavefrontSend
 
 
 === Image creation now uses Paketo Buildpacks
-The `build-image` Maven goal and the `bootBuildImage` Gradle task now uses the https://paketo.io/[Paketo] Java buildpack to create images.
+The `build-image` Maven goal and the `bootBuildImage` Gradle task now use the https://paketo.io/[Paketo] Java buildpack to create images.
 
 
 === Dependency Upgrades
