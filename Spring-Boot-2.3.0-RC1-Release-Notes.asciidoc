@@ -91,4 +91,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - A new condition, `@ConditionalOnWarDeployment` has been added. It can be used to detect when an application has been deployed as a war to a Servlet container or application server.
 
 == Deprecations in Spring Boot 2.3.0 RC1
-- The `ON_TRACE_PARAM` used with the `server.error.include-stacktrace` has been renamed to `ON_PARAM`
+- The `ON_TRACE_PARAM` used with the `server.error.include-stacktrace` property has been renamed to `ON_PARAM`
