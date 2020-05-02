@@ -39,6 +39,9 @@ Configuration properties change between `2.3.0.M4` and `2.3.0.RC1`
 .New keys in `2.3.0.RC1`
 |======================
 |Key  |Default value |Description
+|`management.endpoints.jmx.unique-names` | |Whether unique runtime object names should be ensured.
+|`management.health.elasticsearch.indices` | |Comma-separated index names.
+|`management.health.elasticsearch.response-timeout` | |Time to wait for a response from the cluster.
 |`management.metrics.distribution.slo` | |Specific service-level objective boundaries for meter IDs starting with the specified name.
 |`management.metrics.export.appoptics.floor-times` |`false` |Whether to ship a floored time, useful when sending measurements from multiple hosts to align them on a given time boundary.
 |`management.metrics.export.elastic.index-date-separator` |`-` |Prefix to separate the index name from the date format used for rolling indices.
@@ -52,6 +55,9 @@ Configuration properties change between `2.3.0.M4` and `2.3.0.RC1`
 |`management.metrics.web.client.requests-metric-name` | |
 |`management.metrics.web.server.auto-time-requests` | |
 |`management.metrics.web.server.requests-metric-name` | |
+|`server.error.include-binding-errors` |`never` |When to include "errors" attribute.
+|`server.error.include-message` |`never` |When to include "message" attribute.
+|`server.servlet.register-default-servlet` |`true` |Whether to register the default Servlet with the container.
 |`spring.data.cassandra.connection.connect-timeout` |`5s` |Timeout to use when establishing driver connections.
 |`spring.data.cassandra.connection.init-query-timeout` |`500ms` |Timeout to use for internal queries that run as part of the initialization process, just after a connection is opened.
 |`spring.data.cassandra.load-balancing-policy` | |Class name of the load balancing policy.
@@ -66,9 +72,21 @@ Configuration properties change between `2.3.0.M4` and `2.3.0.RC1`
 |`spring.data.cassandra.request.throttler.type` |`none` |Request throttling type.
 |`spring.data.cassandra.request.timeout` |`2s` |How long the driver waits for a request to complete.
 |`spring.data.cassandra.retry-policy` | |Class name of the retry policy.
+|`spring.data.elasticsearch.cluster-name` | |Elasticsearch cluster name.
+|`spring.data.elasticsearch.cluster-nodes` | |Comma-separated list of cluster node addresses.
+|`spring.data.elasticsearch.properties` | |Additional properties used to configure the client.
 |`spring.datasource.hikari.exception-override-class-name` | |
+|`spring.elasticsearch.jest.connection-timeout` | |Connection timeout.
+|`spring.elasticsearch.jest.multi-threaded` | |Whether to enable connection requests from multiple execution threads.
+|`spring.elasticsearch.jest.password` | |Login password.
+|`spring.elasticsearch.jest.proxy.host` | |Proxy host the HTTP client should use.
+|`spring.elasticsearch.jest.proxy.port` | |Proxy port the HTTP client should use.
+|`spring.elasticsearch.jest.read-timeout` | |Read timeout.
+|`spring.elasticsearch.jest.uris` | |Comma-separated list of the Elasticsearch instances to use.
+|`spring.elasticsearch.jest.username` | |Login username.
 |`spring.jackson.joda-date-time-format` | |Joda date time format string.
 |`spring.kafka.streams.cache-max-bytes-buffering` | |
+|`spring.mvc.favicon.enabled` | |Whether to enable resolution of favicon.ico.
 |`spring.mvc.format.date` | |Date format to use, for example `dd/MM/yyyy`.
 |`spring.mvc.format.date-time` | |Date-time format to use, for example `yyyy-MM-dd HH:mm:ss`.
 |`spring.mvc.format.time` | |Time format to use, for example `HH:mm:ss`.
@@ -96,8 +114,6 @@ Configuration properties change between `2.3.0.M4` and `2.3.0.RC1`
 |`management.metrics.export.wavefront.connect-timeout` | |
 |`management.metrics.export.wavefront.num-threads` | |
 |`management.metrics.export.wavefront.read-timeout` | |
-|`spring.data.cassandra.connect-timeout-millis` | |Socket option: connection time out.
 |`spring.data.cassandra.page-size` |`5000` |Queries default page size.
 |`spring.data.cassandra.pool.max-queue-size` |`spring.data.cassandra.request.throttler.max-queue-size` |
-|`spring.data.cassandra.read-timeout-millis` | |Socket option: read time out.
 |======================
