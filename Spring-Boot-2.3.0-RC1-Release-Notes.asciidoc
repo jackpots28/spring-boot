@@ -17,7 +17,7 @@ For changes in earlier milestones, please refer to:
  - link:Spring-Boot-2.3.0-M1-Release-Notes[v2.3.0 M1]
 
 == Upgrading from Spring Boot 2.2
-In addition to the below, please see the instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1], link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M2], link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M3], and link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M4] release notes for upgrading from Spring Boot 2.2.
+In addition to the below, please see the instructions in the link:Spring-Boot-2.3.0-M1-Release-Notes[2.3.0.M1], link:Spring-Boot-2.3.0-M2-Release-Notes[2.3.0.M2], link:Spring-Boot-2.3.0-M3-Release-Notes[2.3.0.M3], and link:Spring-Boot-2.3.0-M4-Release-Notes[2.3.0.M4] release notes for upgrading from Spring Boot 2.2.
 
 === Changes to the Default Error Page's Content
 The error message and any binding errors are no longer included in the default error page by default. This reduces the risk of leaking information to a client. `server.error.include-message` and `server.error.include-binding-errors` can be used to control the inclusion of the message and binding errors respectively. Supported values are `always`, `on-param`, and `never`.
