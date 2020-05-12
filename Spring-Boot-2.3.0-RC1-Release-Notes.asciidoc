@@ -34,6 +34,15 @@ Spring Boot's build no longer makes use of Maven's exec plugin and plugin manage
 
 
 
+=== Micrometer
+This release upgrades to Micrometer 1.5 which brings a number of deprecations:
+
+* Service Level Agreements have been renamed to Service Level Objectives and the boundary is expressed as a `double` rather than a `long`.
+* Wavefront metrics are now exported via `WavefrontSender`.
+As a result the read and connection timeout properties are no longer honoured.
+
+
+
 == Upgrading from Spring Boot 2.3.0.M4
 
 
