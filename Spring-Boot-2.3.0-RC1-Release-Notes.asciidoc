@@ -40,6 +40,7 @@ This release upgrades to Micrometer 1.5 which brings a number of deprecations:
 * Service Level Agreements have been renamed to Service Level Objectives and the boundary is expressed as a `double` rather than a `long`.
 * Wavefront metrics are now exported via `WavefrontSender`.
 As a result the read and connection timeout properties are no longer honoured.
+* Kafka metrics are published natively so that it is no longer required to enable JMX
 
 
 
@@ -67,8 +68,14 @@ In addition to taking a typical formatting pattern, the properties for configuri
 
 
 
-=== Auto-configuration of Wavefront's Sender
-The auto-configuration for Wavefront has been updated to define a `WavefrontSender` bean. This allows publishing of both metrics and traces to Wavefront over a single connection.
+=== Micrometer 1.5
+The upgrade to Micrometer 1.5 brings a number of new features:
+
+* The auto-configuration for Wavefront has been updated to define a `WavefrontSender` bean. This allows publishing of both metrics and traces to Wavefront over a single connection.
+* Native support for tags has been added for Graphite.
+* New Relic can be configured to use HTTP or a Java agent.
+* Histogram type for backing DistributionSummary and Timer to prometheus can be configured.
+
 
 
 === Image creation now uses Paketo Buildpacks
