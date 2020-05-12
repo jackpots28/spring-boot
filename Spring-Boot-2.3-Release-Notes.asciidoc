@@ -128,6 +128,15 @@ If your application is using validation features, you'll need to manually add ba
 
 
 
+=== Micrometer
+This release upgrades to Micrometer 1.5 which brings a number of deprecations:
+
+* Service Level Agreements have been renamed to Service Level Objectives and the boundary is expressed as a `double` rather than a `long`.
+* Wavefront metrics are now exported via `WavefrontSender`.
+As a result the read and connection timeout properties are no longer honoured.
+
+
+
 === Spring Cloud Connectors starter has been removed
 The Spring Cloud Connectors starter was https://github.com/spring-projects/spring-boot/issues/17877[deprecated in 2.2 in favor of Java CFEnv].
 This starter has been removed, and Spring Cloud Connectors dependencies are no longer included in Spring Boot's managed dependencies.
