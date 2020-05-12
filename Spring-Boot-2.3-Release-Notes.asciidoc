@@ -99,6 +99,8 @@ Spring Boot is now using Elasticsearch 7.5+ by default.
 
 
 ==== MongoDB
+This release switches to MongoDB 4 and harmonizes the reactive and imperative drivers.
+This should be pretty transparent to you if you're using the starter.
 
 
 
