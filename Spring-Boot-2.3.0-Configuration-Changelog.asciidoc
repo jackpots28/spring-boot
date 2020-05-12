@@ -187,7 +187,6 @@
 |`spring.data.cassandra.jmx-enabled` | |Cassandra no longer providers JMX metrics.
 |`spring.data.cassandra.pool.max-queue-size` |`spring.data.cassandra.request.throttler.max-queue-size` |
 |`spring.data.cassandra.pool.pool-timeout` | |No longer available.
-|`spring.data.cassandra.port` | |each contact point must be of the form 'host:port'.
 |`spring.data.couchbase.consistency` | |
 |`spring.elasticsearch.jest.connection-timeout` | |
 |`spring.elasticsearch.jest.multi-threaded` | |
