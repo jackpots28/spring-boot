@@ -1,4 +1,9 @@
-Full release notes will be available when 2.3 has been released. For now you can check out the release notes for the individual milestones:
+:docs: https://docs.spring.io/spring-boot/docs/2.3.0.RELEASE/reference/html/
+:maven-docs: https://docs.spring.io/spring-boot/docs/2.3.0.RELEASE/maven-plugin/reference/html
+
+= Spring Boot 2.3 Release Notes
+
+This page is a work in progress. In the meantime, please  check out the release notes for the individual milestones:
 
 * link:Spring-Boot-2.3.0-RC1-Release-Notes[v2.3.0 RC1]
 
@@ -9,3 +14,167 @@ Full release notes will be available when 2.3 has been released. For now you can
 * link:Spring-Boot-2.3.0-M2-Release-Notes[v2.3.0 M2]
 
 * link:Spring-Boot-2.3.0-M1-Release-Notes[v2.3.0 M1]
+
+
+== Upgrading from Spring Boot 2.2
+
+
+
+=== Deprecations from Spring Boot 2.2
+Most classes, methods and properties that were deprecated in Spring Boot 2.2 have been removed in this release.
+Please ensure that you aren't calling deprecated methods before upgrading.
+
+
+==== Configuration properties
+A number of properties have been renamed or deprecated.
+You can use the `spring-boot-properties-migrator` module to identify those properties.
+Once added as a dependency to your project, this will not only analyze your application's environment and print diagnostics on startup, but also temporarily migrate properties at runtime for you.
+
+[source,xml]
+----
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-properties-migrator</artifactId>
+	<scope>runtime</scope>
+</dependency>
+----
+
+[source]
+----
+runtime("org.springframework.boot:spring-boot-properties-migrator")
+----
+
+NOTE: Once you're done with the migration, please make sure to remove this module from your project's dependencies.
+
+
+
+=== Changes to minimum requirements
+Spring Boot now requires:
+
+* Gradle 6.3+ (if you are building with Gradle).
+5.6.x is also supported but in a deprecated form.
+* Jetty 9.4.22+ (if you are using Jetty as the embedded container)
+
+
+
+=== Spring Data `Neumann`
+Spring Boot 2.3 ships with a major release of Spring Data.
+Some extra care is required if you are using Cassandra, Couchbase, Elasticsearch or MongoDB.
+
+
+
+==== Cassandra
+This release switches to Cassandra v4 that brings a number of backward incompatible changes.
+If you were relying on `ClusterBuilderCustomizer` to customize the `Cluster`, this concept no longer exists in v4 and has been replaced by two more specific customizers:
+
+* `DriverConfigLoaderBuilderCustomizer` customizes the properties of the driver. Please use this for any property that is not exposed yet.
+* `CqlSessionBuilderCustomizer` customizes the `CqlSession` (former `Session`).
+
+The Cassandra v4 driver no longer has automatic local DC inference from contact points.
+As a result, the "local-datacenter" property must be set with the default load balancing policy and the contact points must be of that data center.
+A new `spring.data.cassandra.local-datacenter` property has been added to easily set the local datacenter.
+
+
+
+==== Couchbase
+This release switches to Couchbase SDK v3 that brings a number of backward incompatible changes.
+
+* To connect to a cluster, you should now use `spring.couchbase.connection-string` instead of the former `spring.couchbase.bootstrap-hosts`.
+* Role-based access controls have now been generalized.
+* Spring Boot no longer auto-configures a `Bucket` but you can easily do so using the `Cluster` API.
+* Endpoints IO configuration has been harmonized in `spring.couchbase.env.io`.
+* If you were extending `CouchbaseConfiguration` to customize the environment, please use `ClusterEnvironmentBuilderCustomizer` to do so in a more idiomatic fashion.
+
+A bucket name needs to be provided if you're using Couchbase with Spring Data.
+
+
+
+
+==== Elasticsearch
+The deprecated Native Elasticsearch transport has been removed as both Elasticsearch and Spring Data themselves won't support it in their next releases.
+Support for the Jest library has also been removed in this release.
+
+Spring Boot is now using Elasticsearch 7.5+ by default.
+
+
+
+==== MongoDB
+
+
+
+==== Neo4j
+The open session in view interceptor for Neo4j is now disabled by default.
+If you need to enable it again, use the standard `spring.data.neo4j.open-in-view` property.
+
+The details of the Neo4j health indicator now contains the `version` and `edition` of the server, as shown in the following example:
+
+```xml
+neo4j: {
+  status: "UP",
+  details: {
+    edition: "community",
+    version: "4.0.0"
+  }
+}
+```
+
+
+
+=== Validation Starter no longer included in web starters
+As of https://github.com/spring-projects/spring-boot/issues/19550[#19550], Web and WebFlux starters do not depend on the validation starter by default anymore.
+If your application is using validation features, you'll need to manually add back a dependency on `spring-boot-starter-validation` in your build file.
+
+
+
+=== Spring Cloud Connectors starter has been removed
+The Spring Cloud Connectors starter was https://github.com/spring-projects/spring-boot/issues/17877[deprecated in 2.2 in favor of Java CFEnv].
+This starter has been removed, and Spring Cloud Connectors dependencies are no longer included in Spring Boot's managed dependencies.
+
+
+
+=== Embedded Servlet web server threading configuration
+The configuration properties for configuring the threads used by embedded Servlet web servers (Jetty, Tomcat, and Undertow) have moved to dedicated `threads` groups.
+The properties can now be found in `server.jetty.threads`, `server.tomcat.threads`, and `server.undertow.threads`.
+The old properties remain in a deprecated form to ease migration.
+
+
+
+=== Changes to the Default Error Page's Content
+The error message and any binding errors are no longer included in the default error page by default.
+This reduces the risk of leaking information to a client.
+`server.error.include-message` and `server.error.include-binding-errors` can be used to control the inclusion of the message and binding errors respectively.
+Supported values are `always`, `on-param`, and `never`.
+
+
+
+=== Disk space health indicator
+The auto-configured disk space health indicator no longer requires the path that is monitored to exist when the application starts.
+A non-existent path will be detected as having zero usable space resulting in a down response from the indicator.
+
+
+
+=== Automatic creation of `developmentOnly` configuration
+The `developmentOnly` configuration, primarily intended for use when declaring a dependency on Spring Boot's DevTools, is now created automatically by Spring Boot's Gradle plugin.
+Any manual configuration of `developmentOnly` can be removed from your Gradle build scripts.
+
+
+
+=== Removal of the Plugin Management for exec-maven-plugin
+Spring Boot's build no longer makes use of Maven's exec plugin and plugin management for it has been removed. If you were relying on Spring Boot's managed version, you should add your own plugin management.
+
+
+
+=== ApplicationContextRunner disables bean overriding by default
+For consistency with `SpringApplication`, `ApplicationContextRunner` now disables bean overriding by default.
+If you need to use bean overriding for a test, `withAllowBeanDefinitionOverriding` can be used to enable it.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.3.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Java 14 support
+Spring Boot 2.3 adds support for Java 14. Java 8 and 11 are also supported.
+
