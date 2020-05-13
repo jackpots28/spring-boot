@@ -197,7 +197,7 @@ Existing layers that have not changed can be reused with the layers that have ch
 Depending on your application, you may want to tune how layers are created and add new ones.
 This can be done using configuration that describes how the jar can be separated into layers, and the order of those layers.
 
-When you create a layered jar, the `spring-boot-jarmode-layertools` jar will be added as a dependency to your jar.
+When you create a layered jar, the `spring-boot-jarmode-layertools` jar will be added as a dependency to your jar by default (this can be disabled with build configuration).
 With this jar on the classpath, you can launch your application in a special mode which allows the bootstrap code to run something entirely different from your application, for example, something that extracts the layers.
 To see the options available, launch a fat jar with `-Djarmode=layertools` as shown in the following example:
 
@@ -390,7 +390,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Jetty's backing queue can be configured using `server.jetty.max-queue-capacity`.
 - Liquibase's tag support can be configured using `spring.liquibase.tag`.
 Clearing all checksums in the current changelog is now available via the `spring.liquibase.clear-checksums` property.
-- The build plugins offer an option to not include the layers tools jar in a layered archive.
 - Gradle metadata is now published.
 - `DataSourceBuilder` can be used to configure a `SimpleDriverDataSource`.
 - `DataSource` metrics have now a description.
