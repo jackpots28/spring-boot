@@ -5,17 +5,6 @@
 
 = Spring Boot 2.3 Release Notes
 
-This page is a work in progress. In the meantime, please  check out the release notes for the individual milestones:
-
-* link:Spring-Boot-2.3.0-RC1-Release-Notes[v2.3.0 RC1]
-
-* link:Spring-Boot-2.3.0-M4-Release-Notes[v2.3.0 M4]
-
-* link:Spring-Boot-2.3.0-M3-Release-Notes[v2.3.0 M3]
-
-* link:Spring-Boot-2.3.0-M2-Release-Notes[v2.3.0 M2]
-
-* link:Spring-Boot-2.3.0-M1-Release-Notes[v2.3.0 M1]
 
 
 == Upgrading from Spring Boot 2.2
@@ -136,7 +125,6 @@ This release upgrades to Micrometer 1.5 which brings a number of deprecations:
 * Service Level Agreements have been renamed to Service Level Objectives and the boundary is expressed as a `double` rather than a `long`.
 * Wavefront metrics are now exported via `WavefrontSender`.
 As a result the read and connection timeout properties are no longer honoured.
-* Kafka metrics are published natively so that it is no longer required to enable JMX.
 
 
 
@@ -335,10 +323,27 @@ This allows publishing of both metrics and traces to Wavefront over a single con
 
 
 
+==== Native Kafka metrics
+Kafka metrics are published natively for the consumers and producers created by the auto-configured `ConsumerFactory` and `ProducerFactory`.
+To produce metrics for components created by a custom factory, you should add a listener as shown in the following example:
+
+```java
+factory.addListener(new MicrometerConsumerListener<>(meterRegistry));
+```
+
+NOTE: If you were enabling JMX support for the sole purpose of collecting Kafka metrics this is no longer necessary.
+
+
 === RSocket support for Spring Integration
 Spring Boot now provides auto-configuration for Spring Integration's RSocket support.
 
 If `spring-integration-rsocket` is available, developers can configure an RSocket server using `"spring.rsocket.server.*"` properties and let it use `IntegrationRSocketEndpoint` or `RSocketOutboundGateway` components to handle incoming RSocket messages.
+
+
+
+=== Binding to `Period`
+If a property needs to express a period of time, you can do so using a `java.time.Period` property.
+Similar to the Duration support, an easy format is supported (i.e. 10w for 10 weeks) as well as metadata support.
 
 
 
@@ -375,7 +380,6 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 
-
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
@@ -400,7 +404,6 @@ Clearing all checksums in the current changelog is now available via the `spring
 - Auto-configuration of the default servlet can now be disabled by setting `server.servlet.register-default-servlet` to `false`.
 - A new condition, `@ConditionalOnWarDeployment` has been added.
 It can be used to detect when an application has been deployed as a war to a Servlet container or application server.
-
 
 
 
