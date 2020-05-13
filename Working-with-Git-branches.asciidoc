@@ -57,6 +57,20 @@ When prompted for the message for the merge commit, the commit hook can be trigg
 /^(?:Fixes|Closes) gh-(\d+) in ([\d\.]+(?:(?:M|RC)\d)?)$/
 ----
 
+If you are merging into maser, your commit message should be of the form:
+
+---
+Merge branch '2.2.x'
+---
+
+If you are merging into a maintenance branch, the message should be of the form:
+
+---
+Merge branch '2.1.x' into 2.2.x
+---
+
+NOTE: Make sure that you remove `origin/` (or whatever your remote is called) from the message.
+
 For example, if your commit in 1.5.x fixed issue gh-8219 and the forward merge into 2.0.x will be released in milestone 2.0.9, you would edit the commit message to add a line that triggers automatic creation of an issue:
 
 ----
