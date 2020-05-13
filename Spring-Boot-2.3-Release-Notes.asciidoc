@@ -392,7 +392,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 Clearing all checksums in the current changelog is now available via the `spring.liquibase.clear-checksums` property.
 - The build plugins offer an option to not include the layers tools jar in a layered archive.
 - Gradle metadata is now published.
-- The Java version used to build is used to set the Java version the buildpack should use.
 - `DataSourceBuilder` can be used to configure a `SimpleDriverDataSource`.
 - `DataSource` metrics have now a description.
 - Auto-detection of the cloud platform can be overridden using `spring.main.cloud-platform`.
