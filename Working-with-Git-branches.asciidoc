@@ -59,15 +59,15 @@ When prompted for the message for the merge commit, the commit hook can be trigg
 
 If you are merging into maser, your commit message should be of the form:
 
----
+----
 Merge branch '2.2.x'
----
+----
 
 If you are merging into a maintenance branch, the message should be of the form:
 
----
+----
 Merge branch '2.1.x' into 2.2.x
----
+----
 
 NOTE: Make sure that you remove `origin/` (or whatever your remote is called) from the message.
 
