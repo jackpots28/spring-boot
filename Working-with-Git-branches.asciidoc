@@ -74,7 +74,7 @@ NOTE: Make sure that you remove `origin/` (or whatever your remote is called) fr
 For example, if your commit in 1.5.x fixed issue gh-8219 and the forward merge into 2.0.x will be released in milestone 2.0.9, you would edit the commit message to add a line that triggers automatic creation of an issue:
 
 ----
-Merge branch '1.5.x'
+Merge branch '1.5.x' into 2.0.x
 
 Fixes gh-8219 in 2.0.9
 ----
