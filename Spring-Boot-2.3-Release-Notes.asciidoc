@@ -347,6 +347,11 @@ Similar to the Duration support, an easy format is supported (i.e. 10w for 10 we
 
 
 
+=== Slice test for Web Services
+A new `@WebServiceClientTest` annotation has been added to support “slice” testing of Web Services.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.3 moves to new versions of several Spring projects:
 
@@ -402,7 +407,9 @@ Clearing all checksums in the current changelog is now available via the `spring
 - Auto-configuration of the default servlet can now be disabled by setting `server.servlet.register-default-servlet` to `false`.
 - A new condition, `@ConditionalOnWarDeployment` has been added.
 It can be used to detect when an application has been deployed as a war to a Servlet container or application server.
-
+- The properties migrator handles all deprecated properties, not only those with error levels.
+- JDBC drivers are deregistered when destroying the war's ServletContext.
+- Redis's sentinel password can be configured using `spring.redis.sentinel.password`.
 
 
 == Deprecations in Spring Boot 2.3
