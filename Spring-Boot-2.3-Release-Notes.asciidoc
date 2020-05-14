@@ -235,7 +235,7 @@ When a grace period is configured using `server.shutdown.grace-period`, upon shu
 
 
 === Liveness and Readiness probes
-Spring Boot now has in-built knowledge of the availability of your application, tracking whether it is alive and whether it is ready to handle traffic.
+Spring Boot now has built-in knowledge of the availability of your application, tracking whether it is alive and whether it is ready to handle traffic.
 The health endpoint can be configured to expose the liveness (`/actuator/health/liveness`) and readiness (`/actuator/health/readiness`) of you application with the `management.health.probes.enabled=true` configuration property.
 When running on Kubernetes this is done automatically.
 
