@@ -1,3 +1,5 @@
+Configuration properties change between `2.2.7.RELEASE` and `2.3.0.RELEASE`
+
 .Deprecated keys in `2.3.0.RELEASE`
 |======================
 |Key  |Replacement |Reason
@@ -87,9 +89,9 @@
 |`server.servlet.encoding.force-response` | |
 |`server.servlet.encoding.mapping` | |
 |`server.servlet.register-default-servlet` |`true` |Whether to register the default Servlet with the container.
-|`server.shutdown.grace-period` | |
+|`server.shutdown` | |Type of shutdown that the server will support.
 |`server.tomcat.remoteip.host-header` |`X-Forwarded-Host` |Name of the HTTP header from which the remote host is extracted.
-|`server.tomcat.remoteip.internal-proxies` | |Regular expression that matches proxies that are to be trusted.
+|`server.tomcat.remoteip.internal-proxies` |`10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|169\.254\.\d{1,3}\.\d{1,3}|127\.\d{1,3}\.\d{1,3}\.\d{1,3}|172\.1[6-9]{1}\.\d{1,3}\.\d{1,3}|172\.2[0-9]{1}\.\d{1,3}\.\d{1,3}|172\.3[0-1]{1}\.\d{1,3}\.\d{1,3}|0:0:0:0:0:0:0:1|::1` |Regular expression that matches proxies that are to be trusted.
 |`server.tomcat.remoteip.port-header` |`X-Forwarded-Port` |Name of the HTTP header used to override the original port value.
 |`server.tomcat.remoteip.protocol-header` | |Header that holds the incoming protocol, usually named "X-Forwarded-Proto".
 |`server.tomcat.remoteip.protocol-header-https-value` |`https` |Value of the protocol header indicating whether the incoming request uses SSL.
@@ -140,6 +142,7 @@
 |`spring.kafka.producer.security.protocol` | |Security protocol used to communicate with brokers.
 |`spring.kafka.security.protocol` | |Security protocol used to communicate with brokers.
 |`spring.kafka.streams.security.protocol` | |Security protocol used to communicate with brokers.
+|`spring.lifecycle.timeout-per-shutdown-phase` |`30s` |Timeout for the shutdown of any phase (group of SmartLifecycle beans with the same 'phase' value).
 |`spring.liquibase.clear-checksums` |`false` |Whether to clear all checksums in the current changelog, so they will be recalculated upon the next update.
 |`spring.liquibase.tag` | |Tag name to use when applying database changes.
 |`spring.main.cloud-platform` | |Override the Cloud Platform auto-detection.
@@ -162,6 +165,7 @@
 |`spring.rabbitmq.requested-channel-max` |`2047` |Number of channels per connection requested by the client.
 |`spring.redis.lettuce.cluster.refresh.adaptive` |`false` |Whether adaptive topology refreshing using all available refresh triggers should be used.
 |`spring.redis.lettuce.cluster.refresh.period` | |Cluster topology refresh period.
+|`spring.redis.sentinel.password` | |Password for authenticating with sentinel(s).
 |`spring.webflux.base-path` | |Base path for all web handlers.
 |`spring.webflux.format.date` | |Date format to use, for example `dd/MM/yyyy`.
 |`spring.webflux.format.date-time` | |Date-time format to use, for example `yyyy-MM-dd HH:mm:ss`.
@@ -184,7 +188,7 @@
 |`spring.couchbase.env.endpoints.viewservice.max-endpoints` |`spring.couchbase.env.io.max-endpoints` |
 |`spring.couchbase.env.endpoints.viewservice.min-endpoints` |`spring.couchbase.env.io.min-endpoints` |
 |`spring.couchbase.env.timeouts.socket-connect` | |
-|`spring.data.cassandra.jmx-enabled` | |Cassandra no longer providers JMX metrics.
+|`spring.data.cassandra.jmx-enabled` | |Cassandra no longer provides JMX metrics.
 |`spring.data.cassandra.pool.max-queue-size` |`spring.data.cassandra.request.throttler.max-queue-size` |
 |`spring.data.cassandra.pool.pool-timeout` | |No longer available.
 |`spring.data.couchbase.consistency` | |
