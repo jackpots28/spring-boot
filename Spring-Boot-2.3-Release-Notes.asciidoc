@@ -263,7 +263,7 @@ The base path of all web handlers a WebFlux application can now be configured. U
 
 
 
-=== Data time conversion in web applications
+=== Date-Time conversion in web applications
 The conversion of time and date-time values in web applications is now configurable via application properties.
 This complements that existing support for formatting date values.
 For MVC, the properties are `spring.mvc.format.time` and `spring.mvc.format.date-time` respectively.
