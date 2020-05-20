@@ -175,6 +175,7 @@ Configuration properties change between `2.2.7.RELEASE` and `2.3.0.RELEASE`
 .Removed keys in `2.3.0.RELEASE`
 |======================
 |Key  |Replacement |Reason
+|`logging.file` |`logging.file.name` |
 |`management.metrics.export.wavefront.connect-timeout` | |
 |`management.metrics.export.wavefront.read-timeout` | |
 |`spring.couchbase.bootstrap-hosts` |`spring.couchbase.connection-string` |
