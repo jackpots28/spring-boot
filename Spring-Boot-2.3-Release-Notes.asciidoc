@@ -53,7 +53,7 @@ Spring Boot 2.3 ships with a major release of Spring Data.
 Some extra care is required if you are using Cassandra, Couchbase, Elasticsearch or MongoDB.
 
 ==== `BootstrapMode` for JPA repositories
-As of https://github.com/spring-projects/spring-boot/issues/16230[#16230], the default `BootstrapMode` for JPA repositories is no "deferred" so as to improve startup time. You can revert that new default with the `spring.data.jpa.repositories.bootstrap-mode=default` configuration property.
+As of https://github.com/spring-projects/spring-boot/issues/16230[#16230], the default `BootstrapMode` for JPA repositories is now "deferred" so as to improve startup time. You can revert that new default with the `spring.data.jpa.repositories.bootstrap-mode=default` configuration property.
 
 ==== Cassandra
 This release switches to Cassandra v4 that brings a number of backward incompatible changes.
