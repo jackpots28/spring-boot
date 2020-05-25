@@ -94,6 +94,8 @@ Spring Boot is now using Elasticsearch 7.5+ by default.
 This release switches to MongoDB 4 and harmonizes the reactive and imperative drivers.
 This should be pretty transparent to you if you're using the starter.
 
+With this harmonization, the non reactive infrastructure is no longer provided if you use `spring-boot-starter-data-mongodb-reactive`.
+If you need to use the imperative infrastructure on startup (e.g. `MongoOperations`), consider adding `spring-boot-starter-data-mongodb`.
 
 
 ==== Neo4j
