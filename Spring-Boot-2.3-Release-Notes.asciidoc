@@ -233,7 +233,7 @@ For instance, if you have separate mysql and redis configurations, they can be p
 
 === Graceful shutdown
 Graceful shutdown is supported with all four embedded web servers (Jetty, Reactor Netty, Tomcat, and Undertow) and with both reactive and Servlet-based web applications.
-When enabled using `server.shutdown=graceful`, upon shutdown, the web server will no longer permit new requests and will wait for a grace period for active requests to complete. The grace period can be configured using `spring.lifecycle.timeout-per-shutdown-phase`.
+When enabled using `server.shutdown=graceful`, upon shutdown, the web server will no longer permit new requests and will wait for a grace period for active requests to complete. The grace period can be configured using `spring.lifecycle.timeout-per-shutdown-phase`. Please see the {docs}/spring-boot-features.html#boot-features-graceful-shutdown[reference documentation] for further details.
 
 
 
