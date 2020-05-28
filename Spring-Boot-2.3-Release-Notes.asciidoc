@@ -48,6 +48,12 @@ Spring Boot now requires:
 
 
 
+=== Validation Starter no longer included in web starters
+As of https://github.com/spring-projects/spring-boot/issues/19550[#19550], Web and WebFlux starters do not depend on the validation starter by default anymore.
+If your application is using validation features, you'll need to manually add back a dependency on `spring-boot-starter-validation` in your build file.
+
+
+
 === Spring Data `Neumann`
 Spring Boot 2.3 ships with a major release of Spring Data.
 Some extra care is required if you are using Cassandra, Couchbase, Elasticsearch or MongoDB.
@@ -113,12 +119,6 @@ neo4j: {
   }
 }
 ```
-
-
-
-=== Validation Starter no longer included in web starters
-As of https://github.com/spring-projects/spring-boot/issues/19550[#19550], Web and WebFlux starters do not depend on the validation starter by default anymore.
-If your application is using validation features, you'll need to manually add back a dependency on `spring-boot-starter-validation` in your build file.
 
 
 
