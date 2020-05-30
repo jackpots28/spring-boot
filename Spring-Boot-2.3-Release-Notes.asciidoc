@@ -22,7 +22,27 @@ Spring Boot now requires:
 
 === Validation Starter no longer included in web starters
 As of https://github.com/spring-projects/spring-boot/issues/19550[#19550], Web and WebFlux starters do not depend on the validation starter by default anymore.
-If your application is using validation features, you'll need to manually add back a dependency on `spring-boot-starter-validation` in your build file.
+If your application is using validation features, for example you find that `javax.validation.*` imports are not being resolved, you'll need to add the starter yourself.
+
+For Maven builds, you can do that with the following:
+
+[source,xml]
+----
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-validation</artifactId>
+</dependency>
+----
+
+For Gradle, you will need to add something like this:
+
+[source,gradle]
+----
+dependencies {
+  ...
+  implementation 'org.springframework.boot:spring-boot-starter-validation'
+}
+----
 
 
 
@@ -82,7 +102,8 @@ If you need to enable it again, use the standard `spring.data.neo4j.open-in-view
 
 The details of the Neo4j health indicator now contains the `version` and `edition` of the server, as shown in the following example:
 
-```xml
+[source,xml]
+----
 neo4j: {
   status: "UP",
   details: {
@@ -90,7 +111,7 @@ neo4j: {
     version: "4.0.0"
   }
 }
-```
+----
 
 
 
