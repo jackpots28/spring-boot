@@ -3,7 +3,7 @@ Spring Boot takes an opinionated view of building production-ready Spring applic
 See https://spring.io/projects/spring-boot[spring.io/projects/spring-boot] for details. 
 
 == Supported Versions
-Spring Boot v2.2 is the actively maintained version.
+Spring Boot v2.3 is the actively maintained version.
 See the link:Supported-Versions["Supported Versions"] page for further details and EOL dates.
 
 == Release Notes
