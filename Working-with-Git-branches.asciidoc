@@ -30,10 +30,10 @@ When you're fixing a bug, the first thing to do is to decide where the fix needs
 Typically, the fix will be applied to the earliest-affected maintenance branch.
 However, if the fix is considered high risk, then it may be appropriate to only make the change in master.
 
-If you're fixing an issue in 1.5.x the rough sequence of commands would be:
+If you're fixing an issue in 2.1.x the rough sequence of commands would be:
 
 ----
-$ git checkout 1.5.x
+$ git checkout 2.1.x
 $ git pull
 ----
 
@@ -42,26 +42,26 @@ _Make your changes_
 ----
 $ git add
 $ git commit
-$ git checkout 2.0.x
+$ git checkout 2.2.x
 $ git pull
 ----
 
-You're now ready to merge the changes forward from 1.5.x into 2.0.x:
+You're now ready to merge the changes forward from 2.1.x into 2.2.x:
 
 ----
-$ git merge --no-ff 1.5.x
+$ git merge --no-ff 2.1.x
 ----
 
 When prompted for the message for the merge commit, the commit hook can be triggered by including a line in a particular format in the body of the message. Lines are detected using a regular expression:
 
 ----
-/^(?:Fixes|Closes) gh-(\d+) in ([\d\.]+(?:(?:M|RC)\d)?)$/
+/^(?:Fixes|Closes) gh-(\d+) in (\d\.\d\.[\dx](?:[\.\-](?:M|RC)\d)?)$/
 ----
 
-If you are merging into maser, your commit message should be of the form:
+If you are merging into master, your commit message should be of the form:
 
 ----
-Merge branch '2.2.x'
+Merge branch '2.3.x'
 ----
 
 If you are merging into a maintenance branch, the message should be of the form:
@@ -72,22 +72,22 @@ Merge branch '2.1.x' into 2.2.x
 
 NOTE: Make sure that you remove `origin/` (or whatever your remote is called) from the message.
 
-For example, if your commit in 1.5.x fixed issue gh-8219 and the forward merge into 2.0.x will be released in milestone 2.0.9, you would edit the commit message to add a line that triggers automatic creation of an issue:
+For example, if your commit in 2.1.x fixed issue gh-8219 and the forward merge into 2.2.x will be released in milestone 2.2.9, you would edit the commit message to add a line that triggers automatic creation of an issue:
 
 ----
-Merge branch '1.5.x' into 2.0.x
+Merge branch '2.1.x' into 2.2.x
 
-Fixes gh-8219 in 2.0.9
+Fixes gh-8219 in 2.2.9
 ----
 
-This will result in the creation of a new issue assigned to the 2.0.9 milestone, with the same title and labels as gh-8219. The commit message that you have provided will be automatically re-written to close the newly created issue.
+This will result in the creation of a new issue assigned to the 2.2.9 milestone, with the same title and labels as gh-8219. The commit message that you have provided will be automatically re-written to close the newly created issue.
 
-You are now ready to proceed with the forward merge.
+You are now ready to proceed with the forward merge to any additional release branches.
 
 ----
 $ git checkout master
 $ git pull
-$ git merge --no-ff 2.0.x
+$ git merge --no-ff 2.3.x
 $ git push
 ----
 
@@ -97,12 +97,12 @@ If you don't want an issue to be automatically created when forward merging, for
 If a change has already been made on master and that change is now also wanted in a maintenance branch then you can back port it using cherry-pick:
 
 ----
-$ git checkout 2.0.x
+$ git checkout 2.1.x
 $ git pull
 $ git cherry-pick <SHA>
 $ git checkout master
 $ git pull
-$ git merge --no-ff 2.0.x
+$ git merge --no-ff 2.1.x
 $ git push
 ----
 
