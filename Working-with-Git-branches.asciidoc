@@ -1,10 +1,11 @@
 ## Setup
 
-We use a Git commit hook to automatically create issues when merging fixes forwards. The hook can be found in the root of the repository at https://github.com/spring-projects/spring-boot/tree/master/git/hooks/forward-merge[`git/hooks/forward-merge`]. To be able to use the hook it needs to be symlinked into `.git/hooks`:
+We use a couple of Git commit hooks to automatically create issues when merging fixes forwards. The hooks can be found in the root of the repository at https://github.com/spring-projects/spring-boot/tree/master/git/hooks/[`git/hooks/`]. To be able to use the hook it needs to be symlinked into `.git/hooks`:
 
 ----
 $ cd .git/hooks
 $ ln -s ../../git/hooks/forward-merge commit-msg
+$ ln -s ../../git/hooks/prepare-forward-merge prepare-commit-msg
 ----
 
 NOTE: To allow Git to find the hook, the symlink must be created from the `.git/hooks` directory using a relative path.
