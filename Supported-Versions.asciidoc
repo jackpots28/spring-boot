@@ -9,6 +9,7 @@ As much as possible, we recommend that all users migrate to the latest GA releas
 The following Spring Boot releases are available:
 
 === Supported Releases
+* `2.3.x` was released May 2020 and is actively maintained
 * `2.2.x` was released October 2019 and is actively maintained
 * `2.1.x` was released October 2018 and remains supported until the end of October 2020
 
