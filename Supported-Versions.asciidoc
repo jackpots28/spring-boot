@@ -17,10 +17,21 @@ The following Spring Boot releases are available:
 * `2.0.x` was released March 2018 and entered EOL on April 3rd 2019
 * `1.5.x` was released January 2017 and is the last in the `1.x` line. It entered EOL on August 1st 2019
 
+== Release Compatibility
+As much possible, Spring Boot patch releases should be back-compatible with previous releases. 
+
+Minor and major releases might contain back-incompatible API changes. 
+When feasible, a back-compatible API will be left in place and marked as deprecated to inform API clients that the API is no longer recommended for use.
+Deprecation comments will usually include the version in which the API was first deprecated and the suggested replacement.
+Once an API is marked as deprecated, it will be left in place for at least two minor releases. 
+For example, an API marked `@deprecated since 2.2.0` would be subject for removal in a 2.4.0 release. 
+
 == Third-party dependencies
 Spring Boot provides managed dependencies for many third-party libraries.
-These libraries are upgraded only at the patch level for any given Spring Boot release.
-Since we don't upgrade minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on since you may find that you're using a supported version of Spring Boot against an unsupported third-party library.
+These libraries are upgraded only at the patch level for any given Spring Boot patch release.
+Minor and major version upgrades of third-party libraries are only applied in Spring Boot minor or major releases. 
+You should check the EOL policies of projects that you depend on since you may find that you're using a supported version of Spring Boot against an unsupported third-party library.
+
 
 == Commercial Support
 Commercial support for Spring Boot is available from Pivotal.
