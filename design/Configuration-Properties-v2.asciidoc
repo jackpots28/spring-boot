@@ -6,7 +6,7 @@ This document attempts to list the current shortcomings with the way that config
 There are a number of issues with the existing `ConfigFileApplicationListener` that make it very hard to change:
 
 - The order that files are imported is hard to define, especially when working with profiles
-- Whenever we change the file we seem to introduce a regression for someone
+- Whenever we change the code we seem to introduce a regression for someone
 - The `spring.profile` property became confusing when we introduced profile logic operators
 - The class is quite large and hard to understand
 - We will struggle to extend it to support Kuberntes volume mounted properties
@@ -28,12 +28,13 @@ There are a number of issues with the existing `ConfigFileApplicationListener` t
 In order to simplify property loading we should start by treating all configuration files as one logic item.
 The documentation for https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-external-config[external configuration] could then be simplified to:
 
-Java System properties (System.getProperties()).
-
-- OS environment variables.
-- A `RandomValuePropertySource` that has properties only in `random.*``.
-- Application configuration files.
 - `@PropertySource` annotations on your ``@Configuration` classes.
+- Application configuration files.
+- A `RandomValuePropertySource` that has properties only in `random.*``.
+- OS environment variables.
+- Java System properties (System.getProperties()).
+
+_(order changed to lowest wins)_
 
 Application configuration files would then have its own section with rules defined.
 
@@ -110,6 +111,7 @@ spring.properties.conditional.on-file=~/my-config.properties
 NOTE: it's hard to come up with a good prefix and `spring.properties` is perhaps not quite right.
 Config may come from a properties file, a yaml file, a git repo, a volume.
 Other options might be `spring.config` or `spring.configfile`.
+Perhaps even a new top-level key would be wise.
 
 For `spring.profiles.active` and `spring.profiles.include` we should fail hard if they are used in combination with `conditional.on-profile`.
 This will help keep the loading logic much simpler.
@@ -164,7 +166,7 @@ We could also make it pluggable so that other projects could offer implementatio
 Some examples:
 ----
 spring.properties.import=/etc/config/
-spring.properties.import=http://remotehost/global/config.yml
+spring.properties.import=https://remotehost/global/config.yml
 spring.properties.import=configserver:localhost
 ----
 
@@ -206,7 +208,7 @@ To do as requested is probably something like this:
 ----
 # application.properties
 spring.profiles.group.dev=dev,local
-spring.profiles.order=?,local
+spring.profiles.order=*,local
 ----
 
 ----
