@@ -55,6 +55,11 @@ TIP: Check link:Spring-Boot-2.4.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Configuration property for H2 Console's web admin password
+A new configuration property, `spring.h2.console.settings.webAdminPassword`, for configuring H2 Console's web admin password has been introduced. The password controls access to the console's preferences and tools.
+
+
+
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
