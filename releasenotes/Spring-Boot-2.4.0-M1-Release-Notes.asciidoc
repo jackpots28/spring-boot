@@ -1,3 +1,4 @@
+:actuator-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/actuator-api/html/
 :docs: https://docs.spring.io/spring-boot/docs/2.4.x-SNAPSHOT/reference/html/
 
 = Spring Boot 2.4.0 M1 Release Notes
@@ -63,6 +64,10 @@ A new configuration property, `spring.h2.console.settings.webAdminPassword`, for
 === CqlSession-Based Health Indicators for Apache Cassandra
 New `CqlSession` based health indicators, `CassandraDriverHealthIndicator` and `CassandraDriverReactiveHealthIndicator`, have been introduced. One of these indicators will be auto-configured when Cassandra's Java Driver is on the classpath but Spring Data Cassandra is not. When Spring Data Cassandra is present on the classpath, the existing Spring Data Cassandra-based health indicators are used as before.
 
+
+
+=== Filtered Scraping with Prometheus
+The Actuator's Prometheus endpoint, `/actuator/prometheus`, now supports an `includedNames` query parameter that can be used to filter the samples that are included in the response. See the {actuator-docs}#prometheus-retrieving-names[Actuator API documentation] for further details.
 
 
 === Miscellaneous
