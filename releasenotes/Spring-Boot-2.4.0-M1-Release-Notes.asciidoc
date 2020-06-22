@@ -37,6 +37,10 @@ testImplementation("org.junit.vintage:junit-vintage-engine") {
 ----
 
 
+=== Removal of Plugin Management for Flatten Maven Plugin
+Spring Boot's build no longer makes use of the Flatten Maven Plugin (`flatten-maven-plugin`) and plugin management for it has been removed. If you were relying on Spring Boot's managed version, you should add your own plugin management.
+
+
 
 === Deprecations from Spring Boot 2.3
 
