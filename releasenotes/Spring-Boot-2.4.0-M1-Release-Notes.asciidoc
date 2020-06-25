@@ -56,6 +56,16 @@ TIP: Check link:Spring-Boot-2.4.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Spring Framework 5.3-M1
+Spring Boot 2.4 will include Spring Framework 5.3, and this milestone includes Spring Framework 5.3.0-M1. Please refer to https://spring.io/blog/2020/06/25/first-spring-framework-5-3-milestone-released[this blog post] to learn more.
+
+
+
+=== Spring Data 2020.0-M1
+Spring Boot 2.4 will include version 2020.0 (code-named Ockham) of the Spring Data release train, and this milestone includes M1. Please see https://spring.io/blog/2020/06/25/first-milestone-of-spring-data-2020-0-available[this blog post] to learn more.
+
+
+
 === Configuration property for H2 Console's web admin password
 A new configuration property, `spring.h2.console.settings.webAdminPassword`, for configuring H2 Console's web admin password has been introduced. The password controls access to the console's preferences and tools.
 
