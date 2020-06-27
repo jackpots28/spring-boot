@@ -66,6 +66,10 @@ Spring Boot 2.4 will include version 2020.0 (code-named Ockham) of the Spring Da
 
 
 
+=== Preliminary support for JDK 15
+Spring Boot 2.4 is https://ci.spring.io/teams/spring-boot/pipelines/spring-boot-2.4.x/jobs/jdk15-build/builds/51[tested] against JDK 15 Early-Access builds. Full support will be provided once JDK 15 reaches general availability. At this point, official support for JDK 14 will be dropped.
+
+
 === Configuration property for H2 Console's web admin password
 A new configuration property, `spring.h2.console.settings.webAdminPassword`, for configuring H2 Console's web admin password has been introduced. The password controls access to the console's preferences and tools.
 
