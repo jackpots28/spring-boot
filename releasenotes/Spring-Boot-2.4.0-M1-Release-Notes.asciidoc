@@ -88,6 +88,7 @@ The Actuator's Prometheus endpoint, `/actuator/prometheus`, now supports an `inc
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 - Version of the JVM on which the application is running is now logged on startup
+- Trailing whitespace is automatically trimmed from the value of `logging.config`.
 
 
 
