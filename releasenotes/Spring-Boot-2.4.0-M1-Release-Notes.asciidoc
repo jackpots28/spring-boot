@@ -44,10 +44,12 @@ Spring Boot's build no longer makes use of the Flatten Maven Plugin (`flatten-ma
 
 
 === Deprecations from Spring Boot 2.3
+None.
 
 
 
 === Minimum requirements changes
+None.
 
 
 
