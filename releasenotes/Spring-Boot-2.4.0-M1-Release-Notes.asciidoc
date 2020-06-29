@@ -74,7 +74,7 @@ Spring Boot will include Spring Batch 4.3, and this milestone upgrades to Spring
 
 
 === Preliminary support for JDK 15
-Spring Boot 2.4 is https://ci.spring.io/teams/spring-boot/pipelines/spring-boot-2.4.x/jobs/jdk15-build/builds/51[tested] against JDK 15 Early-Access builds. Full support will be provided once JDK 15 reaches general availability. At this point, official support for JDK 14 will be dropped.
+Spring Boot 2.4 is https://ci.spring.io/teams/spring-boot/pipelines/spring-boot-2.4.x/jobs/jdk15-build/builds/51[tested] against JDK 15 early-access builds. Full support will be provided once JDK 15 reaches general availability, at which point official support for JDK 14 will be dropped.
 
 
 === Configuration property for H2 Console's web admin password
