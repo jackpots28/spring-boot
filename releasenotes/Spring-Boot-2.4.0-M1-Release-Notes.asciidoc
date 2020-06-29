@@ -44,7 +44,7 @@ Spring Boot's build no longer makes use of the Flatten Maven Plugin (`flatten-ma
 
 
 === Deprecations from Spring Boot 2.3
-None.
+Reflecting Spring Boot 2.4's move to a 6-month release cadence, code deprecated in Spring Boot 2.3 will not be removed until Spring Boot 2.5.
 
 
 
