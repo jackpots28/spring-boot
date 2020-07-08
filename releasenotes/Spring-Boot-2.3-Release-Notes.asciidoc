@@ -124,6 +124,11 @@ As a result the read and connection timeout properties are no longer honoured.
 
 
 
+=== Jackson
+This release upgrades to Jackson 2.11 which includes a change to the default formatting of `java.util.Date` and `java.util.Calendar`. Please see https://github.com/FasterXML/jackson-databind/issues/2643[FasterXML/jackson-databind#2643] for details.
+
+
+
 === Spring Cloud Connectors starter has been removed
 The Spring Cloud Connectors starter was https://github.com/spring-projects/spring-boot/issues/17877[deprecated in 2.2 in favor of Java CFEnv].
 This starter has been removed, and Spring Cloud Connectors dependencies are no longer included in Spring Boot's managed dependencies.
