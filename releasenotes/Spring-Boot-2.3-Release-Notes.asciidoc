@@ -179,6 +179,10 @@ This means that an annotation like `@ActiveProfiles("p1,p2")` will treat the pro
 To activate multiple profiles, provide each profile name as a separate value as in `@ActiveProfiles({"p1","p2"})`.
 
 
+=== WebServerInitializedEvent and ContextRefreshedEvent
+As part of introducing support for <<graceful_shutdown, graceful shutdown>>, web server initialisation is now performed at the end of application context refresh processed rather than immediately after refresh processing has completed. As a result, the `WebServerInitializedEvent` is now published before the `ContextRefreshedEvent`.
+
+
 === Deprecations from Spring Boot 2.2
 Most classes, methods and properties that were deprecated in Spring Boot 2.2 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
