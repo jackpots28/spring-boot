@@ -180,7 +180,7 @@ To activate multiple profiles, provide each profile name as a separate value as 
 
 
 === WebServerInitializedEvent and ContextRefreshedEvent
-As part of introducing support for <<graceful_shutdown, graceful shutdown>>, web server initialisation is now performed at the end of application context refresh processed rather than immediately after refresh processing has completed. As a result, the `WebServerInitializedEvent` is now published before the `ContextRefreshedEvent`.
+As part of introducing support for <<graceful-shutdown, graceful shutdown>>, web server initialisation is now performed at the end of application context refresh processed rather than immediately after refresh processing has completed. As a result, the `WebServerInitializedEvent` is now published before the `ContextRefreshedEvent`.
 
 
 === Deprecations from Spring Boot 2.2
