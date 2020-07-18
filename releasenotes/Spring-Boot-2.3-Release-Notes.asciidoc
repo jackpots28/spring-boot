@@ -162,8 +162,24 @@ Any manual configuration of `developmentOnly` can be removed from your Gradle bu
 
 
 
-=== Removal of some Maven Plugin Management
-Spring Boot's build no longer makes use of Maven's exec plugin (`exec-maven-plugin`) or site plugin (`maven-site-plugin`) and plugin management for them has been removed. If you were relying on Spring Boot's managed versions, you should add your own plugin management.
+=== Removal of Maven Site Plugin management
+Spring Boot's build no longer makes use of site plugin (`maven-site-plugin`) and plugin management for it has been removed. If you were relying on Spring Boot's managed versions, you should add your own plugin management.
+
+
+
+=== Removal of Maven Exec Plugin custom configuration
+If you inherit from `spring-boot-starter-parent`, it no longer configures Maven's exec plugin (`exec-maven-plugin`) to set the main class using `start-class`. If you were relying on that, you can restore that behaviour as follows:
+
+[source,xml]
+----
+<plugin>
+   <groupId>org.codehaus.mojo</groupId>
+   <artifactId>exec-maven-plugin</artifactId>
+   <configuration>
+       <mainClass>${start-class}</mainClass>
+   </configuration>
+</plugin>
+---- 
 
 
 
