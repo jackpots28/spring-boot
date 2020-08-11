@@ -49,7 +49,7 @@ Spring Boot 2.4 M2 moves to new versions of several Spring projects:
 
 - Reactor 2020.0.0-M2
 - Spring AMQP 2.3.0-M2
-- Spring Batch 4.3
+- Spring Batch 4.3.0-M2
 - Spring Data 2020.0.0-M2
 - Spring Framework 5.3.0-M2
 - Spring Integration 5.4.0-M2
