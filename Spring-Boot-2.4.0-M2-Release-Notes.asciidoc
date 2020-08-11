@@ -1,6 +1,7 @@
 :actuator-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/actuator-api/html/
 :docs: https://docs.spring.io/spring-boot/docs/2.4.x-SNAPSHOT/reference/html/
 
+= Spring Boot 2.4.0 M2 Release Notes
 
 For changes in earlier milestones, please refer to:
 
