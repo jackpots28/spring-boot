@@ -13,6 +13,12 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== HTTP traces no longer include cookie headers by default
+`Cookie` request headers and `Set-Cookie` response headers are no longer included in HTTP traces by default. 
+To restore Spring Boot 2.3's behaviour, set `management.trace.http.include` to `cookies, errors, request-headers, response-headers`.
+
+
+
 === Deprecations from Spring Boot 2.3
 Reflecting Spring Boot 2.4's move to a 6-month release cadence, code deprecated in Spring Boot 2.3 will not be removed until Spring Boot 2.5.
 
