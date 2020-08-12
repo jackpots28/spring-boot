@@ -7,7 +7,7 @@ Configuration properties change between `2.4.0-M1` and `2.4.0-M2`
 |`spring.data.neo4j.password` |`spring.neo4j.authentication.password` |
 |`spring.data.neo4j.uri` |`spring.neo4j.uri` |
 |`spring.data.neo4j.username` |`spring.neo4j.authentication.password` |
-|`spring.profiles` |`spring.config.import.on-profile` |
+|`spring.profiles` |`spring.config.activate.on-profile` |
 |======================
 
 .New keys in `2.4.0-M2`
@@ -26,8 +26,8 @@ Configuration properties change between `2.4.0-M1` and `2.4.0-M2`
 |`server.netty.max-initial-line-length` |`4KB` |Maximum length that can be decoded for an HTTP request's initial line.
 |`server.netty.validate-headers` |`true` |Whether to validate headers when decoding requests.
 |`spring.config.activate.on-cloud-platform` | |The cloud platform that required for the document to be included
+|`spring.config.activate.on-profile` | |Profile expressions that should match for the document to be included
 |`spring.config.import` | |Import additional config data.
-|`spring.config.import.on-profile` | |Profile expressions that should match for the document to be included
 |`spring.data.neo4j.database` | |Database name to use.
 |`spring.data.neo4j.repositories.type` |`auto` |Type of Neo4j repositories to enable.
 |`spring.ldap.template.ignore-name-not-found-exception` |`false` |Whether NameNotFoundException should be ignored in searches via the LdapTemplate.
