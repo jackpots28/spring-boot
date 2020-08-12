@@ -22,6 +22,11 @@ For more details about this change and what Spring Data Neo4j 6 brings, https://
 
 
 
+=== R2DBC
+The core infrastructure of R2DBC has moved to Spring Framework with a new `spring-r2dbc` module.
+If you are using this infrastructure, make sure to migrate deprecated access to the new core support.
+
+
 === HTTP traces no longer include cookie headers by default
 `Cookie` request headers and `Set-Cookie` response headers are no longer included in HTTP traces by default.
 To restore Spring Boot 2.3's behaviour, set `management.trace.http.include` to `cookies, errors, request-headers, response-headers`.
@@ -72,9 +77,10 @@ As a result, it is now possible to use Neo4j with or without Spring Data.
 Health checks for Neo4j use the Driver and are available as long as the Neo4j driver is configured.
 
 
-=== R2DBC
-The core infrastructure of R2DBC has moved to Spring Framework with a new `spring-r2dbc` module.
-Th
+
+==== R2DBC
+A `R2dbcEntityTemplate` is available to simplify the use of Reactive R2DBC usage through entities
+
 
 === Custom property name support
 If the name of a property uses a reserved keyword, `@Name` can be used to tune the property name, something like:
