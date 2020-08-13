@@ -76,6 +76,19 @@ As a result, it is now possible to use Neo4j with or without Spring Data.
 
 Health checks for Neo4j use the Driver and are available as long as the Neo4j driver is configured.
 
+If you want to use `@Transactional` with reactive access, you'd need to configure the `Neo4jReactiveTransactionManager` bean yourself for now.
+
+[source,java,indent=0]
+----
+@Bean(ReactiveNeo4jRepositoryConfigurationExtension.DEFAULT_TRANSACTION_MANAGER_BEAN_NAME)
+public ReactiveTransactionManager reactiveTransactionManager(Driver driver,
+      ReactiveDatabaseSelectionProvider databaseNameProvider) {
+    return new ReactiveNeo4jTransactionManager(driver, databaseNameProvider);
+}
+----
+
+We expect to alleviate this limitation in a future milestone
+
 
 
 ==== R2DBC
