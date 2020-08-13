@@ -12,6 +12,15 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.3
 
 
+=== Config File Processing (application.properties and application.yml)
+Spring Boot 2.4 has changed the way that `application.properties` and `application.yml` files are processed.
+If you only have a simple `application.properties` or `application.yml` file, your upgrade should be seamless.
+If, however, you've have a more complex setup (with profile specific properties, or profile activation properties) you may need to make some changes if you want to use the new features.
+
+If you just want Spring Boot 2.3 compatible logic, you can set a `spring.config.use-legacy-processing` property to `true` in your `application.properties` or `application.yml` file.
+
+
+
 === Neo4j
 This release brings a significant overhaul of the Neo4j support.
 A number of properties in `spring.data.neo4j.*` have been removed and the support of Neo4j OGM has been removed as well.
@@ -69,7 +78,6 @@ Spring Boot 2.4 will include version 2020.0 (code-named Ockham) of the Spring Da
 
 
 
-
 ==== Neo4j
 This release brings support of reactive repositories and rely on a separate auto-configuration for the Neo4j driver.
 As a result, it is now possible to use Neo4j with or without Spring Data.
@@ -93,6 +101,22 @@ We expect to alleviate this limitation in a future milestone
 
 ==== R2DBC
 A `R2dbcEntityTemplate` is available to simplify the use of Reactive R2DBC usage through entities
+
+
+=== Importing Additional Application Config
+As long as you haven't set `spring.config.use-legacy-processing` to `true`, you can now import additional properties and yaml files directly from your main `application.properties` or `application.yml`.
+
+You can use the `spring.config.import` property to specify one or more additional config files that should be imported into the Spring `Environment`. See {docs}spring-boot-features.html#boot-features-external-config-files-importing[this section] of the reference guide for more details.
+
+
+
+=== Volume Mounted Config Directory Trees
+The `spring.config.import` property can also be used to import configuration trees that are commonly used with Kubernetes.
+A configuration tree is an alternative way of providing key/value pairs.
+Each pair is declared in its own file, with the filename forming the property key, and the file contents providing the value.
+
+For a complete example, see the {docs}spring-boot-features.html#boot-features-external-config-files-configtree[updated reference documentation].
+
 
 
 === Custom property name support
