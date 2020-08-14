@@ -56,7 +56,7 @@ If you use configuration outside of your jar, and you make use of profile specif
 In earlier versions of Spring Boot, an `application.properties` file outside of your jar would not override a `application-<profile>.properties` file inside your jar.
 
 As of Spring Boot 2.4, external file always override packaged files (profile specific or not).
-You can read more about the rationale for this change in https://github.com/spring-projects/spring-boot/issues/3845[GitHub Issue 3845].
+You can read more about the rationale for this change in https://github.com/spring-projects/spring-boot/issues/3845[Issue 3845 on GitHub].
 You can also check the {guide}/spring-boot-features.html#boot-features-external-config-files[update documentation] which describes the new ordering.
 
 

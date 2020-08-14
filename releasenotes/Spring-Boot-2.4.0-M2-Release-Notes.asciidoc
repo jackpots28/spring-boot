@@ -15,7 +15,7 @@ For changes in earlier milestones, please refer to:
 === Config File Processing (application properties and yml files)
 Spring Boot 2.4 has changed the way that `application.properties` and `application.yml` files are processed.
 If you only have a simple `application.properties` or `application.yml` file, your upgrade should be seamless.
-If, however, you've have a more complex setup (with profile specific properties, or profile activation properties) you may need to make some changes if you want to use the new features.
+If, however, you've have a more complex setup (with profile specific properties, or profile activation properties) you may need to make link:Spring-Boot-Config-Data-Migration-Guide[some changes] if you want to use the new features.
 
 If you just want Spring Boot 2.3 compatible logic, you can set a `spring.config.use-legacy-processing` property to `true` in your `application.properties` or `application.yml` file.
 
