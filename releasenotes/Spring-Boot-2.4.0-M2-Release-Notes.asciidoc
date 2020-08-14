@@ -108,6 +108,7 @@ As long as you haven't set `spring.config.use-legacy-processing` to `true`, you 
 
 You can use the `spring.config.import` property to specify one or more additional config files that should be imported into the Spring `Environment`.
 See {docs}spring-boot-features.html#boot-features-external-config-files-importing[this section] of the reference guide for more details.
+
 We've also published https://spring.io/blog/2020/08/14/config-file-processing-in-spring-boot-2-4[a short blog] explaining why we've made these changes.
 
 
