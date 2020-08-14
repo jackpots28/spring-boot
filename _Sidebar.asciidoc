@@ -16,6 +16,7 @@ link:Spring-Boot-2.0-Release-Notes[**v2.0**]
 
 ## Migration Guides
 link:Spring-Boot-2.0-Migration-Guide[**v1.5 -> v2.0**]
+link:Spring-Boot-Config-Data-Migration-Guide[**v2.4+ Config Data**]
 
 ## Help
 
