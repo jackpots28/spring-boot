@@ -5,6 +5,8 @@ https://github.com/spring-projects/spring-boot/wiki[**Home**]
 link:Supported-Versions[**Supported Versions**]
 
 ## Release Notes
+link:Spring-Boot-2.4-Release-Notes.asciidoc[**v2.4 (preview)**]
+
 link:Spring-Boot-2.3-Release-Notes[**v2.3**]
 
 link:Spring-Boot-2.2-Release-Notes[**v2.2**]
