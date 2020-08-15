@@ -217,4 +217,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Allow disabling Redis Cluster dynamic sources refresh using `spring.redis.lettuce.cluster.refresh.dynamic-sources`.
 
 == Deprecations in Spring Boot 2.4.0 M2
-None.
+
+* `ConfigFileApplicationListener` has been deprecated in favor of `ConfigDataEnvironmentPostProcessor`.
+* `SpringApplicationBuilder` and `SpringApplication` methods relating to the `contextClass` have been deprecated in favor of alternatives that use a `contextFactory`.
+* Some methods of `CloudFoundryVcapEnvironmentPostProcessor` have been deprecated to work with `EnvironmentPostProcessor` updates (these should affect most users).
+* The `BuildLog` build pack support class has deprecated a few methods and replaced them with alternatives that provide more details.
