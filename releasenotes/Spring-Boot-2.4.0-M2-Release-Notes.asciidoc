@@ -123,17 +123,20 @@ For a complete example, see the {docs}spring-boot-features.html#boot-features-ex
 
 
 === Custom property name support
-If the name of a property uses a reserved keyword, `@Name` can be used to tune the property name, something like:
+When using constructor binding the name of the property is derived from the parameter name.
+This can be a problem if you want to use a java reserved keyword.
+For such situations, you can now use the `@Name` annotation, something like:
 
 [source,java,indent=0]
 ----
-@ConfigurationProperties(sample)
+@ConfigurationProperties(prefix = "sample")
 public class SampleConfigurationProperties {
 
-	@Name("import")
-	private String importName = "test";
+  private final String importValue;
 
-	// getter - setter
+  public SampleConfigurationProperties(@Named("import") String importValue) {
+    this.importValue = importValue;
+  }
 
 }
 ----
