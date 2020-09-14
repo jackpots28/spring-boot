@@ -34,9 +34,3 @@ If you are using lombok, the managed version of Spring Boot may not work with th
 
 # Reflection APIs and WildFly
 When deployed as a WAR application on WildFly, Spring Boot applications might require some advanced JDK reflection API for proxying, included in the `sun.reflect` package. For that, your application needs to list `jdk.unsupported` as a Dependency in its `MANIFEST.MF` file (see the https://docs.jboss.org/author/display/WFLY/Class+Loading+in+WildFly[WildFly wiki about this]).
-
-# Known limitations
-
-These libraries do not have full support for Java 9 yet:
-
-* Apache Cassandra, see https://github.com/spring-projects/spring-boot/issues/10453[#10453]
