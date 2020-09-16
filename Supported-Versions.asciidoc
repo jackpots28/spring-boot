@@ -34,6 +34,6 @@ You should check the EOL policies of projects that you depend on since you may f
 
 
 == Commercial Support
-Commercial support for Spring Boot is available from Pivotal.
-Please see https://pivotal.io/pivotal-spring-runtime for details.
+Commercial support for Spring Boot is available from VMware.
+Please see https://tanzu.vmware.com/spring-runtime for details.
 
