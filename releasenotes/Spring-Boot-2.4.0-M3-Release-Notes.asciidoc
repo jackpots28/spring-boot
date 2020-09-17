@@ -10,7 +10,21 @@ For changes in earlier milestones, please refer to:
 
 
 
-== Upgrading from Spring Boot 2.3
+== Upgrading from Spring Boot 2.4.0-M2
+
+=== Config Data Imports
+Config locations specified via `spring.config.location` (introduced in M2) will no longer fail silently if the file or folder does not exist.
+If you want to import a location, but you don't mind skipping it if it cannot be found you should now prefix it with "optional:".
+
+For example, `spring.config.import=optional:configtree:/etc/config/myvolume` will import `/etc/config/myvolume` as a config tree if the folder exists and skip it if it does not.
+
+If you want to treat all locations as optional you can set `spring.config.on-location-not-found=ignore` in SpringApplication.setDefaultProperties(…​) or with a system/environment variable.
+
+
+
+=== Elasticsearch RestClient
+The low-level Elasticsearch `RestClient` bean will no longer be auto-configured by Spring Boot.
+A `RestHighLevelClient` bean is still auto-configured.
 
 
 
@@ -21,6 +35,60 @@ None.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+=== Java 15
+Spring Boot 2.4 now fully supports and is tested against Java 15 whilst still remaining compatible with Java 8.
+
+
+
+=== Startup Endpoint
+A new `startup` actuator endpoint is now available that shows information about your applications startup.
+The endpoint can be help you identify beans that are taking longer than expected to start.
+
+The work builds on the application startup tracking feature that was recently added to Spring Framwork 5.3.
+You can read more about the feature https://docs.spring.io/spring-framework/docs/5.3.0-RC1/reference/html/core.html#context-functionality-startup[in the Spring Framework reference documentation].
+
+The new actuator API is https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/actuator-api/htmlsingle/#startup[documented here].
+
+
+=== Docker Authentication
+When using Spring Boot's buildpack support, you can now use a private authenticated Docker registry for your builder or run image.
+Both username/password and token based authentication are supported.
+
+The https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image-docker-registry[Maven] and https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image-docker-registry[Gradle] documentation has been updated to show the new configuration.
+
+
+
+=== @ConfigurationProperties Constructor Binding
+You can now create constructor bound `@ConfigurationProperties` beans for classes that do not contain any Spring annotations.
+This can be useful if you define shared configuration classes that you don't want to tie directly to Spring.
+You can also use it to bind to third-party object (although we generally recommend that you only use @ConfigurationProperties with classes under your control)
+
+To use the new feature, add a `@ImportAsConfigurationPropertiesBean` annotation to your `@Configuration` or `@SpringApplication` class.
+
+
+
+=== Imported config data improvements
+The `spring.config.import` support introduced in M2 has been improved with a few minor tweaks.
+
+* Imports will now fail if the referenced file or folder does not exist (see "Upgrading" details above).
+
+* The `Origin` of an import now includes a full chain so you can exactly how it was imported.
+The `actuator/env` and `actuator/configprops` endpoints have been updated to show the new details.
+
+* It's now possible to import a file that has no file extension providing a hint to Spring Boot about the content type.
+For example, `spring.config.import=/etc/myconfig[.yaml]` will load `/etc/myconfig` as YAML.
+
+* The `spring.profiles.include` property can be used again, although it cannot be combined with `spring.config.activate.on-profile`.
+
+
+
+=== Jar optimizations
+When generating Spring Boot fat jars, empty starter dependencies will now be automatically removed.
+Since most starters only provide transitive dependencies, there is little point in packaging them in the final jar.
+
+If you have your own starter POMs that contain no code, you can add a `Spring-Boot-Jar-Type` entry to its MANIFEST.MF with the value "dependencies-starter".
+
 
 
 
@@ -34,30 +102,29 @@ Spring Boot 2.4 will include version 2020.0 (code-named Ockham) of the Spring Da
 
 
 
-
-
 === Dependency Upgrades
-Spring Boot 2.4 M2 moves to new versions of several Spring projects:
+Spring Boot 2.4 M3 moves to new versions of several Spring projects:
 
-- Reactor 2020.0.0-M2
-- Spring AMQP 2.3.0-M2
-- Spring Batch 4.3.0-M2
-- Spring Data 2020.0.0-M2
-- Spring Framework 5.3.0-M2
-- Spring Integration 5.4.0-M2
-- Spring Kafka 2.6.0-M1
-- Spring Security 5.4.0-RC1
+- Reactor 2020.0.0-RC1
+- Spring AMQP 2.3.0-M3
+- Spring Batch 4.3.0-RC1
+- Spring Data 2020.0.0-RC1
+- Spring Framework 5.3.0-RC1
+- Spring Integration 5.4.0-M3
+- Spring Security 5.4.0
+- Spring Session 2020.0.0-RC1
 
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-- Elasticsearch 7.8
+- Undertow 2.2
 - Mockito 3.4
-- MongoDB 4.1
+- JUnit 5.7.0
+- RSocket 1.1.0-M2
 
 
-=== Miscellaneous
-Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
+== Deprecations in Spring Boot 2.4.0 M3
 
-== Deprecations in Spring Boot 2.4.0 M2
+* A few methods from `ApplicationEnvironmentPreparedEvent`, `ApplicationStartingEvent` and `SpringApplicationRunListener` have been deprecated to support `BootstrapContext`.
+* The `BuildLog` for buildpack support has been updated to support more data (most users will not directly use this class)
