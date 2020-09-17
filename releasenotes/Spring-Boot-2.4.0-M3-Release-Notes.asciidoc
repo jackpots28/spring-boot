@@ -70,7 +70,7 @@ To use the new feature, add a `@ImportAsConfigurationPropertiesBean` annotation 
 
 
 
-=== Imported config data improvements
+=== Imported Config Data Improvements
 The `spring.config.import` support introduced in M2 has been improved with a few tweaks:
 
 * Imports will now fail if the referenced file or folder does not exist (see "Upgrading" details above).
@@ -85,7 +85,7 @@ For example, `spring.config.import=/etc/myconfig[.yaml]` will load `/etc/myconfi
 
 
 
-=== Jar optimizations
+=== Jar Optimizations
 When generating runnable Spring Boot jars, empty starter dependencies will now be automatically removed.
 Since most starters only provide transitive dependencies, there is little point in packaging them in the final jar.
 
