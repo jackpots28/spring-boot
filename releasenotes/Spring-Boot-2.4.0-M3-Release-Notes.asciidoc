@@ -13,7 +13,7 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.3
 
 === Config Data Imports
-Config locations specified via `spring.config.import` (introduced in M2) and `spring.config.location` will no longer fail silently if the file or folder does not exist.
+Config locations specified via `spring.config.import` (introduced in 2.4.0-M2) and `spring.config.location` will no longer fail silently if the file or folder does not exist.
 If you want to import a location, but you don't mind skipping it if it cannot be found, you should now prefix it with `optional:`.
 
 For example, `spring.config.import=optional:configtree:/etc/config/myvolume` will import `/etc/config/myvolume` as a config tree if the folder exists, and skip it if it does not.
