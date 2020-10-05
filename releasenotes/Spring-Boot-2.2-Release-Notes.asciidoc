@@ -102,6 +102,11 @@ Please see the https://assertj.github.io/doc/#assertj-core-3-12-0-release-notes[
 
 
 
+=== Devtools configuration no longer considered in integration tests
+Devtools configuration specified in your home directory is no longer considered in integration tests.
+
+
+
 === Spring HATEOAS 1.0
 This release upgrades to Spring HATEOAS 1.0 which contains some breaking API changes. Please see the https://spring.io/blog/2019/03/05/spring-hateoas-1-0-m1-released#overhaul[blog post that announced the M1 release] for details and a script that can be used to ease the migration.
 
