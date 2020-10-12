@@ -51,6 +51,12 @@ With https://github.com/github/hub[Hub], you can fetch the PR with one command:
 $ hub pr checkout 1234 pr/1234
 ----
 
+Or with https://cli.github.com/[GitHub CLI]: 
+
+----
+$ gh pr checkout 1234 pr/1234
+----
+
 ### Fetching All PRs
 
 GitHub allows you to automatically fetch all pull-requests for a repository.
