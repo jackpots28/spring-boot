@@ -1,5 +1,6 @@
 :actuator-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/actuator-api/html/
-:docs: https://docs.spring.io/spring-boot/docs/2.4.x-SNAPSHOT/reference/html/
+:docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/reference/html/
+:gradle-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/
 
 = Spring Boot 2.4.0 M4 Release Notes
 
@@ -14,7 +15,7 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.3
 
 === Default Servlet Registration
-Spring Boot 2.4 will no longer register the `DefaultServlet` provided by your sevelet container.
+Spring Boot 2.4 will no longer register the `DefaultServlet` provided by your servlet container.
 In most applications, it isn't used since the Spring MVC's `DispatcherServlet` is the only servlet that's required.
 
 You can set `server.servlet.register-default-servlet` to `true` if you find you still need the default servlet.
@@ -70,7 +71,12 @@ Note that any analyzes that implement `BeanFactoryAware` or `EnvironmentAware` w
 
 
 === Gradle Buildpack Support
-When building with Gradle, include project dependencies in the application layer by default and make it easer to customise their location #23431
+The `buildImage` Gradle task now puts _all_ project dependencies in the "application" layer.
+This means that if you have multiple modules in your build, they will now all end up in the same layer.
+
+You can also use `includeProjectDependencies()` and `excludeProjectDependencies()` in the DSL when customizing layers.
+
+See the {gradle-docs}#packaging-layered-jars[updated Gradle documentation] for details.
 
 
 
@@ -82,17 +88,17 @@ TBD
 This release upgrades to Flyway 7 which brings some additional properties.
 For the open source edition we've add the following `spring.flyway` properties:
 
-* `url`
-* `user`
-* `password`
+- `url`
+- `user`
+- `password`
 
 If you're using the "teams" edition you can also make use of:
 
-* `cherry-pick`
-* `jdbc-properties`
-* `oracle-kerberos-cache-file`
-* `oracle-kerberos-config-file`
-* `skip-executing-migrations`
+- `cherry-pick`
+- `jdbc-properties`
+- `oracle-kerberos-cache-file`
+- `oracle-kerberos-config-file`
+- `skip-executing-migrations`
 
 
 === Redis Cache Metrics
@@ -105,16 +111,21 @@ To enable the feature, set `spring.cache.redis.enable-statustics` to `true`.
 
 === Miscellaneous
 
-* The reference documentation now includes both `Properties` and `YAML` for all configuration examples.
-* RSocketServer's fragment size can now be customized using the `spring.rsocket.fragment-size` property
+- The reference documentation now includes both `Properties` and `YAML` for all configuration examples.
+- RSocketServer's fragment size can now be customized using the `spring.rsocket.fragment-size` property
 
 
 
 === Dependency Upgrades
 
-Flyway 7
+- Reactor 2020.0.0-RC1
+- Spring AMQP 2.3.0-M3
+- Spring Batch 4.3.0-RC1
+- Spring Data 2020.0.0-RC1
+- Spring Framework 5.3.0-RC1
+- Flyway 7
 
 
 
 == Deprecations in Spring Boot 2.4.0 M3
-Align name of UndertowServletWebServerFactory's eagerInitFilters with Undertow's naming #23674
+The `isEagerInitFilters`/`setEagerInitFilters` methods in `UndertowServletWebServerFactory` have been replaced by `isEagerFilterInit`/`setEagerFilterInit`
