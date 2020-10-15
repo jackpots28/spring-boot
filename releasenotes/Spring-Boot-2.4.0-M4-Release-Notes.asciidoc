@@ -55,12 +55,16 @@ bootJar {
 
 
 == Upgrading from earlier Spring Boot 2.4 milestones
+
+=== Config Data
 The `ConfigDataLocationResolver` and `ConfigDataLocationLoader` interfaces introduced in M2 have been updated with this release.
 If you have been experimenting with the new `ConfigData` features you'll need to adapt to the changes.
 
 See https://github.com/spring-projects/spring-boot/issues/23711[Issue #23711] for more background.
 
-
+=== Docker Registry Authentication
+The Docker registry authentication configuration supported by the Maven and Gradle plugins has been modified. 
+The `docker.registry` configuration option has been replaced by `docker.builderRegistry` and `docker.publishRegistry` options to enable separate registries for builder images and published images. 
 
 === Minimum requirements changes
 None.
