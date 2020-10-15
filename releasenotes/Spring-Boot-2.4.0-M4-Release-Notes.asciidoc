@@ -23,8 +23,8 @@ You can set `server.servlet.register-default-servlet` to `true` if you find you 
 
 
 === Flyway
-The upgrade to Flyway 7 includes https://github.com/flyway/flyway/issues/2785[some changes] to callback ordering..
-This will be a breaking change for anyone relying on registration order which we support via @Order and Ordered.
+The upgrade to Flyway 7 includes https://github.com/flyway/flyway/issues/2785[some changes] to callback ordering.
+This will be a breaking change for anyone relying on registration order which we support via ``@Order` and `Ordered`.
 
 
 
@@ -67,12 +67,12 @@ None.
 FailureAnalizers will now be considered even if a `ApplicationContext` was not created.
 This allows them to also analyze any exceptions thrown during `Environment` processing.
 
-Note that any analyzes that implement `BeanFactoryAware` or `EnvironmentAware` will not be used unless the `ApplicationContext` was created.
+Note that any analyzer that implements `BeanFactoryAware` or `EnvironmentAware` will not be used unless the `ApplicationContext` was created.
 
 
 === Gradle Buildpack Support
-The `buildImage` Gradle task now puts _all_ project dependencies in the "application" layer.
-This means that if you have multiple modules in your build, they will now all end up in the same layer.
+The `buildImage` Gradle task now puts _all_ project modules dependencies in the "application" layer.
+This means that if you have multiple project modules in your build, they will now all end up in the same layer.
 
 You can also use `includeProjectDependencies()` and `excludeProjectDependencies()` in the DSL when customizing layers.
 
@@ -118,11 +118,8 @@ To enable the feature, set `spring.cache.redis.enable-statustics` to `true`.
 
 === Dependency Upgrades
 
-- Reactor 2020.0.0-RC1
-- Spring AMQP 2.3.0-M3
-- Spring Batch 4.3.0-RC1
-- Spring Data 2020.0.0-RC1
-- Spring Framework 5.3.0-RC1
+- Reactor 2020.0.0-RC2
+- Spring Framework 5.3.0-RC2
 - Flyway 7
 
 
