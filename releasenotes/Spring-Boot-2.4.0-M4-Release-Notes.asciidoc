@@ -71,7 +71,7 @@ Note that any analyzer that implements `BeanFactoryAware` or `EnvironmentAware` 
 
 
 === Gradle Buildpack Support
-The `buildImage` Gradle task now puts _all_ project modules dependencies in the "application" layer.
+The `bootBuildImage` Gradle task now puts _all_ project modules dependencies in the "application" layer.
 This means that if you have multiple project modules in your build, they will now all end up in the same layer.
 
 You can also use `includeProjectDependencies()` and `excludeProjectDependencies()` in the DSL when customizing layers.
@@ -79,9 +79,14 @@ You can also use `includeProjectDependencies()` and `excludeProjectDependencies(
 See the {gradle-docs}#packaging-layered-jars[updated Gradle documentation] for details.
 
 
-
 === Publishing Docker Images
-TBD
+The Maven plugin `spring-boot:build-image` goal and Gradle plugin `bootBuildImage` task now have the ability to publish the generated image to a Docker registry. 
+See the https://docs.spring.io/spring-boot/docs/2.4.0-M4/maven-plugin/reference/htmlsingle/#build-image-example-publish[Maven] and https://docs.spring.io/spring-boot/docs/2.4.0-M4/gradle-plugin/reference/htmlsingle/#build-image-example-publish[Gradle] plugin documentation for more details on configuring the plugins for publishing images.
+
+
+=== Paketo Buildpack Defaults
+The image builder used by the Maven plugin `spring-boot:build-image` goal and Gradle plugin `bootBuildImage` task by default has been upgraded to the latest Paketo images.
+The Paketo image registry has been changed from Google Container Registry to Docker Hub for improved accessibility. 
 
 
 === Flyway 7
