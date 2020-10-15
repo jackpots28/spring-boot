@@ -21,6 +21,11 @@ In most applications, it isn't used since the Spring MVC's `DispatcherServlet` i
 You can set `server.servlet.register-default-servlet` to `true` if you find you still need the default servlet.
 
 
+=== Undertow Path on Forward
+By default, Undertow preserves the original request URL when a request is forwarded. 
+This release overrides the Undertow default to comply with the Servlet spec.
+The previous Undertow default behavior can be restored by setting a property `server.undertow.preservePathOnForward=true`.
+
 
 === Flyway
 The upgrade to Flyway 7 includes https://github.com/flyway/flyway/issues/2785[some changes] to callback ordering.
