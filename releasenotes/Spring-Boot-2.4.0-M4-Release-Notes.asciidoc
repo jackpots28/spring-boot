@@ -29,7 +29,7 @@ The previous Undertow default behavior can be restored by setting a property `se
 
 === Flyway
 The upgrade to Flyway 7 includes https://github.com/flyway/flyway/issues/2785[some changes] to callback ordering.
-This will be a breaking change for anyone relying on registration order which we support via ``@Order` and `Ordered`.
+This will be a breaking change for anyone relying on registration order which we support via `@Order` and `Ordered`.
 
 
 
