@@ -32,18 +32,23 @@ This release candidate upgrades Spring Framework to version 5.3. Please refer to
 This release candidate upgrades the Spring Data release train to version 2020.0 (code-named Ockham). Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more. 
 
 === Web Configuration Properties
-Properties have been added to support configuration of the web locale and resource locations in either Spring MVC or Spring WebFlux. 
+Properties have been added to support configuration of the web locale and resource locations with either Spring MVC or Spring WebFlux. 
 The new properties are: 
 
 * `spring.web.locale`
 * `spring.web.locale-resolver`
 * `spring.web.resources.*`
 
-These properties have been deprecated: 
+A new property has been added to support configuration of the actuators management endpoint with either the servlet or reactive web stack: 
+
+* `management.server.base-path`
+
+These Spring MVC and servlet specific properties have been deprecated in favor of the new properties that support either web stack: 
 
 * `spring.mvc.locale`
 * `spring.mvc.locale-resolver`
 * `spring.resources.*`
+* `management.server.servlet.context-path`
 
 === Maven Buildpack Support
 
