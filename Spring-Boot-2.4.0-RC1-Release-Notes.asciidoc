@@ -55,6 +55,13 @@ These Spring MVC and servlet specific properties have been deprecated in favor o
 
 TBD
 
+=== Config Data
+
+When importing configuration from a config tree using `spring.config.import: configtree:...`, wildcards can now be used to import multiple config trees from the same parent folder.
+Please refer to {docs}/#boot-features-external-config-files-configtree[the external configuration documentation] for more details.
+
+Properties loaded from config trees now have trailing newline characters trimmed by default.
+
 === Maven Buildpack Support
 
 The `spring-boot:build-image` Maven goal now puts all project modules dependencies in the "application" layer. This means that if you have multiple project modules in your build, they will now all end up in the same layer.
@@ -111,6 +118,8 @@ As have the system environment properties that they map to:
 === Miscellaneous
 
 * The charsets used to by Logback and Log4j logging can now be configured using the properties `logging.charset.console` and `logging.charset.file`.
+
+* Gradle’s https://docs.gradle.org/current/userguide/configuration_cache.html[configuration cache] is supported when using Gradle 6.7 or later to build a Spring Boot application.
 
 
 === Dependency Upgrades
