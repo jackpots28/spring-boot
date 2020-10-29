@@ -45,6 +45,13 @@ These properties have been deprecated:
 * `spring.mvc.locale-resolver`
 * `spring.resources.*`
 
+=== Maven Buildpack Support
+
+The `spring-boot:build-image` Maven goal now puts all project modules dependencies in the "application" layer. This means that if you have multiple project modules in your build, they will now all end up in the same layer.
+
+The XML schema has also been updated to allow the layer to be customized using new `<includeModuleDependencies/>` and `<excludeModuleDependencies/>` elements.
+
+See the https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/maven-plugin/reference/htmlsingle/#repackage-layers-configuration[updated Maven documentation] for details.
 
 === Logback Configuration Properties
 Logging properties that are specific to Logback have been renamed to reflect the fact that they are Logback-specific. The previous names have been deprecated. 
