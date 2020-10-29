@@ -26,10 +26,10 @@ None.
 == New and Noteworthy
 
 === Spring Framework 5.3
-This release candidate upgrades to Spring Framework 5.3. Please refer to https://spring.io/blog/2020/10/27/spring-framework-5-3-goes-ga[this blog post] to learn more.
+This release candidate upgrades Spring Framework to version 5.3. Please refer to https://spring.io/blog/2020/10/27/spring-framework-5-3-goes-ga[this blog post] to learn more.
 
 === Spring Data 2020.0
-This release candidate upgrades to version 2020.0 (code-named Ockham) of the Spring Data release train. Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more. 
+This release candidate upgrades the Spring Data release train to version 2020.0 (code-named Ockham) of. Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more. 
 
 === Web Configuration Properties
 Properties have been added to support configuration of the web locale and resource locations in either Spring MVC or Spring WebFlux. 
