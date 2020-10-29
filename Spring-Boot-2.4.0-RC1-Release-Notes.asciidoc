@@ -1,6 +1,8 @@
 :actuator-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/actuator-api/html/
 :docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/reference/html/
+:api-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/api/org/springframework/boot
 :gradle-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/
+:maven-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/maven-plugin/reference/htmlsingle/
 
 = Spring Boot 2.4.0 RC1 Release Notes
 
@@ -15,9 +17,8 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.3
 
-
-
-== Upgrading from earlier Spring Boot 2.4 milestones
+=== Deprecations from Spring Boot 2.3
+Reflecting Spring Boot 2.4’s move to a 6-month release cadence, code deprecated in Spring Boot 2.3 will not be removed until Spring Boot 2.5.
 
 === Minimum requirements changes
 None.
@@ -50,21 +51,25 @@ These Spring MVC and servlet specific properties have been deprecated in favor o
 * `spring.resources.*`
 * `management.server.servlet.context-path`
 
+=== Register @WebListeners in a way that allows them to register components
+
+TBD
+
 === Maven Buildpack Support
 
 The `spring-boot:build-image` Maven goal now puts all project modules dependencies in the "application" layer. This means that if you have multiple project modules in your build, they will now all end up in the same layer.
 
 The XML schema has also been updated to allow the layer to be customized using new `<includeModuleDependencies/>` and `<excludeModuleDependencies/>` elements.
 
-See the https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/maven-plugin/reference/htmlsingle/#repackage-layers-configuration[updated Maven documentation] for details.
+See the {maven-docs}/#repackage-layers-configuration[updated Maven documentation] for details.
 
 === Spring Security SAML Configuration Properties
 
 Properties have been added to allow configuration of a SAML2 relying party registration's decryption credentials and Assertion Consumer Service (ACM). 
 The properties are under the following headings: 
 
-* https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/api/org/springframework/boot/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Decryption.html[`spring.security.saml2.relyingparty.registration.decryption.*`]
-* https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/api/org/springframework/boot/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Registration.Acs.html[`spring.security.saml2.relyingparty.registration.acs.*`]
+* {api-docs}/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Decryption.html[`spring.security.saml2.relyingparty.registration.decryption.*`]
+* {api-docs}/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Registration.Acs.html[`spring.security.saml2.relyingparty.registration.acs.*`]
 
 === Logback Configuration Properties
 Logging properties that are specific to Logback have been renamed to reflect the fact that they are Logback-specific. The previous names have been deprecated. 
@@ -105,7 +110,7 @@ As have the system environment properties that they map to:
 
 === Miscellaneous
 
-
+* The charsets used to by Logback and Log4j logging can now be configured using the properties `logging.charset.console` and `logging.charset.file`.
 
 
 === Dependency Upgrades
