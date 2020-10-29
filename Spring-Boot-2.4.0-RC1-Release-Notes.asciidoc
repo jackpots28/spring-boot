@@ -72,7 +72,7 @@ See the {maven-docs}/#repackage-layers-configuration[updated Maven documentation
 
 === Spring Security SAML Configuration Properties
 
-Properties have been added to allow configuration of a SAML2 relying party registration's decryption credentials and Assertion Consumer Service (ACM). 
+Properties have been added to allow configuration of a SAML2 relying party registration's decryption credentials and Assertion Consumer Service (ACS). 
 The properties are under the following headings: 
 
 * {api-docs}/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Decryption.html[`spring.security.saml2.relyingparty.registration.decryption.*`]
