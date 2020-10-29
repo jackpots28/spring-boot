@@ -25,7 +25,11 @@ None.
 
 == New and Noteworthy
 
+=== Spring Framework 5.3
+This release candidate upgrades to Spring Framework 5.3. Please refer to https://spring.io/blog/2020/10/27/spring-framework-5-3-goes-ga[this blog post] to learn more.
 
+=== Spring Data 2020.0
+This release candidate upgrades to version 2020.0 (code-named Ockham) of the Spring Data release train. Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more. 
 
 === Miscellaneous
 
@@ -49,7 +53,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * AssertJ 3.18.0
 * Elasticsearch 7.9.3
 * Flyway 7.1.1
-* Jetty 9.4.33.v20201020
+* Micrometer 1.6.0
 * Mockito 3.6.0
 * MongoDB 4.1.1
 * Reactor 2020.0.0
