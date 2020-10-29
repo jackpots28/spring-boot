@@ -31,6 +31,58 @@ This release candidate upgrades to Spring Framework 5.3. Please refer to https:/
 === Spring Data 2020.0
 This release candidate upgrades to version 2020.0 (code-named Ockham) of the Spring Data release train. Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more. 
 
+=== Web Configuration Properties
+Properties have been added to support configuration of the web locale and resource locations in either Spring MVC or Spring WebFlux. 
+The new properties are: 
+
+* `spring.web.locale`
+* `spring.web.locale-resolver`
+* `spring.web.resources.*`
+
+These properties have been deprecated: 
+
+* `spring.mvc.locale`
+* `spring.mvc.locale-resolver`
+* `spring.resources.*`
+
+
+=== Logback Configuration Properties
+Logging properties that are specific to Logback have been renamed to reflect the fact that they are Logback-specific. The previous names have been deprecated. 
+
+The following Spring Boot properties have been changed:
+
+  * `logging.pattern.rolling-file-name` ->
+    `logging.logback.rollingpolicy.file-name-pattern`
+
+  * `logging.file.clean-history-on-start` ->
+    `logging.logback.rollingpolicy.clean-history-on-start`
+
+  * `logging.file.max-size` ->
+    `logging.logback.rollingpolicy.max-file-size`
+
+  * `logging.file.total-size-cap` ->
+    `logging.logback.rollingpolicy.total-size-cap`
+
+  * `logging.file.max-history` ->
+    `logging.logback.rollingpolicy.max-history`
+
+As have the system environment properties that they map to:
+
+  * `ROLLING_FILE_NAME_PATTERN` ->
+    `LOGBACK_ROLLINGPOLICY_FILE_NAME_PATTERN`
+
+  * `LOG_FILE_CLEAN_HISTORY_ON_START` ->
+    `LOGBACK_ROLLINGPOLICY_CLEAN_HISTORY_ON_START`
+
+  * `LOG_FILE_MAX_SIZE` ->
+    `LOGBACK_ROLLINGPOLICY_MAX_FILE_SIZE`
+
+  * `LOG_FILE_TOTAL_SIZE_CAP` ->
+    `LOGBACK_ROLLINGPOLICY_TOTAL_SIZE_CAP`
+
+  * `LOG_FILE_MAX_HISTORY` ->
+    `LOGBACK_ROLLINGPOLICY_MAX_HISTORY`
+
 === Miscellaneous
 
 
