@@ -17,8 +17,12 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.3
 
+
+
 === Deprecations from Spring Boot 2.3
 Reflecting Spring Boot 2.4’s move to a 6-month release cadence, code deprecated in Spring Boot 2.3 will not be removed until Spring Boot 2.5.
+
+
 
 === Minimum requirements changes
 None.
@@ -26,34 +30,48 @@ None.
 
 == New and Noteworthy
 
+
 === Spring Framework 5.3
 This release candidate upgrades Spring Framework to version 5.3. Please refer to https://spring.io/blog/2020/10/27/spring-framework-5-3-goes-ga[this blog post] to learn more.
 
+
+
 === Spring Data 2020.0
-This release candidate upgrades the Spring Data release train to version 2020.0 (code-named Ockham). Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more. 
+This release candidate upgrades the Spring Data release train to version 2020.0 (code-named Ockham). Please refer to https://spring.io/blog/2020/10/28/spring-data-2020-0-0-goes-ga[this blog post] to learn more.
+
+
 
 === Web Configuration Properties
-Properties have been added to support configuration of the web locale and resource locations with either Spring MVC or Spring WebFlux. 
-The new properties are: 
+Properties have been added to support configuration of the web locale and resource locations with either Spring MVC or Spring WebFlux.
+The new properties are:
 
 * `spring.web.locale`
 * `spring.web.locale-resolver`
 * `spring.web.resources.*`
 
-A new property has been added to support configuration of the actuators management endpoint with either the servlet or reactive web stack: 
+A new property has been added to support configuration of the actuators management endpoint with either the servlet or reactive web stack:
 
 * `management.server.base-path`
 
-These Spring MVC and servlet specific properties have been deprecated in favor of the new properties that support either web stack: 
+These Spring MVC and servlet specific properties have been deprecated in favor of the new properties that support either web stack:
 
 * `spring.mvc.locale`
 * `spring.mvc.locale-resolver`
 * `spring.resources.*`
 * `management.server.servlet.context-path`
 
-=== Register @WebListeners in a way that allows them to register components
 
-TBD
+
+=== Register @WebListeners in a way that allows them to register servlets and filters
+Servlet `@WebLister` classes are now registered in such a way that they may themselves register servlets and filters.
+
+Earlier versions of Spring Boot registered them using a call to `javax.servlet.Registration.Dynamic`.
+The meant that the following section of Servlet specification (4.4) applied:
+
+> If the ServletContext passed to the ServletContextListener’s contextInitialized method where the ServletContextListener was neither declared in web.xml or web-fragment.xml nor annotated with @WebListener then an UnsupportedOperationException MUST be thrown for all the methods defined in ServletContext for programmatic configuration of servlets, filters and listeners.
+
+As of Spring Boot 2.4, we no longer use dynamic registration and so it's safe to call `event.getServletContext().addServlet(...)` and `event.getServletContext.addFilter(...)` from a `ServletContextListener` `contextInitialized` method.
+
 
 === Config Data
 
@@ -72,14 +90,14 @@ See the {maven-docs}/#repackage-layers-configuration[updated Maven documentation
 
 === Spring Security SAML Configuration Properties
 
-Properties have been added to allow configuration of a SAML2 relying party registration's decryption credentials and Assertion Consumer Service (ACS). 
-The properties are under the following headings: 
+Properties have been added to allow configuration of a SAML2 relying party registration's decryption credentials and Assertion Consumer Service (ACS).
+The properties are under the following headings:
 
 * {api-docs}/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Decryption.html[`spring.security.saml2.relyingparty.registration.decryption.*`]
 * {api-docs}/autoconfigure/security/saml2/Saml2RelyingPartyProperties.Registration.Acs.html[`spring.security.saml2.relyingparty.registration.acs.*`]
 
 === Logback Configuration Properties
-Logging properties that are specific to Logback have been renamed to reflect the fact that they are Logback-specific. The previous names have been deprecated. 
+Logging properties that are specific to Logback have been renamed to reflect the fact that they are Logback-specific. The previous names have been deprecated.
 
 The following Spring Boot properties have been changed:
 
@@ -145,4 +163,3 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Reactor 2020.0.0
 
 == Deprecations in Spring Boot 2.4.0 RC1
-
