@@ -23,6 +23,12 @@ For changes in earlier milestones, please refer to:
 Reflecting Spring Boot 2.4’s move to a 6-month release cadence, code deprecated in Spring Boot 2.3 will not be removed until Spring Boot 2.5.
 
 
+=== Embedded database detection
+The embedded database logic has been refined to consider a database as embedded only if it is in-memory.
+This change has two consequences if you're using file-based persistence or server mode with H2, HSQL and Derby:
+
+* The `sa` username is no longer set. If you were relying on that behaviour, you'd need to set `spring.datasource.username=sa` in your configuration.
+* Such database won't be initialised on startup anymore as they are no longer considered as embedded. You can always tune this using `spring.datasource.initialization-mode`.
 
 === Minimum requirements changes
 None.
