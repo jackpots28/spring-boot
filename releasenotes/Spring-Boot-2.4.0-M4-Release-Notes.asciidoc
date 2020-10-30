@@ -71,6 +71,8 @@ None.
 
 
 == New and Noteworthy
+TIP: Check link:Spring-Boot-2.4.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
 
 === Failure Analyzers
 FailureAnalizers will now be considered even if a `ApplicationContext` was not created.
