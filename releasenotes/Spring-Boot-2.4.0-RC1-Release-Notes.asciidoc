@@ -35,6 +35,7 @@ None.
 
 
 == New and Noteworthy
+TIP: Check link:Spring-Boot-2.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 === Spring Framework 5.3
