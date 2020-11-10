@@ -195,8 +195,8 @@ If you were exporting metrics as part of an integration test, you can add `@Auto
 
 
 
-=== Deprecations from Spring Boot 2.3
-Reflecting Spring Boot 2.4's move to a 6-month release cadence, code deprecated in Spring Boot 2.3 will not be removed until Spring Boot 2.5.
+=== Deprecations from Spring Boot 2.2 and 2.3
+Reflecting the Spring Boot https://github.com/spring-projects/spring-boot/wiki/Supported-Versions#release-compatibility[release compatibility policy], code deprecated in Spring Boot 2.2 was removed in Spring Boot 2.4. Code deprecated in Spring Boot 2.3 remains in place, and is scheduled for removal in Spring Boot 2.5.
 
 
 
