@@ -540,7 +540,7 @@ Spring Boot 2.4 moves to new versions of several Spring projects:
 - https://docs.spring.io/spring-amqp/reference/html/#whats-new[Spring AMQP 2.3]
 - https://docs.spring.io/spring-batch/docs/current/reference/html/whatsnew.html#whatsNew[Spring Batch 4.3]
 - https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-%282020.0.0%29[Spring Data 2020.0]
-- https://github.com/spring-projects/spring-framework/wiki/What%27s-New-in-Spring-Framework-5.x[Spring Framework 5.3]
+- https://github.com/spring-projects/spring-framework/wiki/What%27s-New-in-Spring-Framework-5.x[Spring Framework 5.3] (https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#upgrading-to-version-53[upgrading])
 - https://docs.spring.io/spring-integration/docs/current/reference/html/whats-new.html#whats-new[Spring Integration 5.4]
 - https://docs.spring.io/spring-hateoas/docs/1.2.0/reference/html/#migrate-to-1.0[Spring HATEOAS 1.2]
 - https://docs.spring.io/spring-kafka/reference/html/#spring-kafka-intro-new[Spring Kafka 2.6]
