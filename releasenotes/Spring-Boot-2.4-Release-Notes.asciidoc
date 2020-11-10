@@ -564,7 +564,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - Mockito 3.4
 - MongoDB 4.1
 - Oracle Database 19.7
-- Reactor 2020.0
+- https://github.com/reactor/reactor/releases/tag/2020.0.0[Reactor 2020.0]
 - RSocket 1.1
 - Undertow 2.2
 
