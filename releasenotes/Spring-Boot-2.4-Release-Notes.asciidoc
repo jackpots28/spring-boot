@@ -1,5 +1,6 @@
 :root-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT
 :docs: {root-docs}/reference/html
+:api-docs: {root-docs}/api/org/springframework/boot
 :gradle-docs: {root-docs}/gradle-plugin/reference/html
 :maven-docs: {root-docs}/maven-plugin/reference/html
 
@@ -206,7 +207,7 @@ TIP: Check link:Spring-Boot-2.4.0-Configuration-Changelog[the configuration chan
 
 === Spring Framework 5.3
 Spring Boot 2.4 uses Spring Framework 5.3.
-The Spring Framework wiki has a [what's new section]https://github.com/spring-projects/spring-framework/wiki/What%27s-New-in-Spring-Framework-5.x with details of the new release.
+The Spring Framework wiki has a https://github.com/spring-projects/spring-framework/wiki/What%27s-New-in-Spring-Framework-5.x[what's new section] with details of the new release.
 
 
 
@@ -214,6 +215,31 @@ The Spring Framework wiki has a [what's new section]https://github.com/spring-pr
 === Spring Data 2020.0
 Spring Boot 2.4 includes version 2020.0 (code-named Ockham) of the Spring Data release train.
 See the https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-%282020.0.0%29[Spring Data wiki] for release details.
+
+
+==== Neo4j
+This release brings support of reactive repositories and rely on a separate auto-configuration for the Neo4j driver.
+As a result, it is now possible to use Neo4j with or without Spring Data.
+
+Health checks for Neo4j use the Driver and are available as long as the Neo4j driver is configured.
+
+If you want to use `@Transactional` with reactive access, you'd need to configure the `Neo4jReactiveTransactionManager` bean yourself for now.
+
+[source,java,indent=0]
+----
+@Bean(ReactiveNeo4jRepositoryConfigurationExtension.DEFAULT_TRANSACTION_MANAGER_BEAN_NAME)
+public ReactiveTransactionManager reactiveTransactionManager(Driver driver,
+      ReactiveDatabaseSelectionProvider databaseNameProvider) {
+    return new ReactiveNeo4jTransactionManager(driver, databaseNameProvider);
+}
+----
+
+We expect to alleviate this limitation in a future milestone
+
+
+
+==== R2DBC
+A `R2dbcEntityTemplate` is available to simplify the use of Reactive R2DBC usage through entities
 
 
 
@@ -251,31 +277,6 @@ The sample above exposes a `sample.import` property.
 This release enables layered jars and include the layertools by default.
 This should improve the efficiency of generated image using the build pack out-of-the-box and lets you benefit of that feature when {docs}spring-boot-features.html#layering-docker-images[crafting custom `Dockerfile`].
 
-
-
-==== Neo4j
-This release brings support of reactive repositories and rely on a separate auto-configuration for the Neo4j driver.
-As a result, it is now possible to use Neo4j with or without Spring Data.
-
-Health checks for Neo4j use the Driver and are available as long as the Neo4j driver is configured.
-
-If you want to use `@Transactional` with reactive access, you'd need to configure the `Neo4jReactiveTransactionManager` bean yourself for now.
-
-[source,java,indent=0]
-----
-@Bean(ReactiveNeo4jRepositoryConfigurationExtension.DEFAULT_TRANSACTION_MANAGER_BEAN_NAME)
-public ReactiveTransactionManager reactiveTransactionManager(Driver driver,
-      ReactiveDatabaseSelectionProvider databaseNameProvider) {
-    return new ReactiveNeo4jTransactionManager(driver, databaseNameProvider);
-}
-----
-
-We expect to alleviate this limitation in a future milestone
-
-
-
-==== R2DBC
-A `R2dbcEntityTemplate` is available to simplify the use of Reactive R2DBC usage through entities
 
 
 === Importing Additional Application Config
