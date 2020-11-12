@@ -1,5 +1,6 @@
 :root-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT
 :docs: {root-docs}/reference/html
+:actuator-api-docs: {root-docs}/actuator-api/htmlsingle
 :api-docs: {root-docs}/api/org/springframework/boot
 :gradle-docs: {root-docs}/gradle-plugin/reference/html
 :maven-docs: {root-docs}/maven-plugin/reference/html
@@ -59,42 +60,51 @@ If you want to treat all locations as optional you can set `spring.config.on-loc
 
 
 
+=== Embedded database detection
+The embedded database logic has been refined to consider a database as embedded only if it is in-memory.
+This change has two consequences if you're using file-based persistence or server mode with H2, HSQL and Derby:
+
+* The `sa` username is no longer set. If you were relying on that behaviour, you'd need to set `spring.datasource.username=sa` in your configuration.
+* Such database won't be initialised on startup anymore as they are no longer considered as embedded. You can tune this as usual using `spring.datasource.initialization-mode`.
+
+
+
 === Logback Configuration Properties
 Logging properties that are specific to Logback have been renamed to reflect the fact that they are Logback-specific. The previous names have been deprecated.
 
 The following Spring Boot properties have been changed:
 
-  * `logging.pattern.rolling-file-name` ->
-    `logging.logback.rollingpolicy.file-name-pattern`
+* `logging.pattern.rolling-file-name` ->
+`logging.logback.rollingpolicy.file-name-pattern`
 
-  * `logging.file.clean-history-on-start` ->
-    `logging.logback.rollingpolicy.clean-history-on-start`
+* `logging.file.clean-history-on-start` ->
+`logging.logback.rollingpolicy.clean-history-on-start`
 
-  * `logging.file.max-size` ->
-    `logging.logback.rollingpolicy.max-file-size`
+* `logging.file.max-size` ->
+`logging.logback.rollingpolicy.max-file-size`
 
-  * `logging.file.total-size-cap` ->
-    `logging.logback.rollingpolicy.total-size-cap`
+* `logging.file.total-size-cap` ->
+`logging.logback.rollingpolicy.total-size-cap`
 
-  * `logging.file.max-history` ->
-    `logging.logback.rollingpolicy.max-history`
+* `logging.file.max-history` ->
+`logging.logback.rollingpolicy.max-history`
 
 As have the system environment properties that they map to:
 
-  * `ROLLING_FILE_NAME_PATTERN` ->
-    `LOGBACK_ROLLINGPOLICY_FILE_NAME_PATTERN`
+* `ROLLING_FILE_NAME_PATTERN` ->
+`LOGBACK_ROLLINGPOLICY_FILE_NAME_PATTERN`
 
-  * `LOG_FILE_CLEAN_HISTORY_ON_START` ->
-    `LOGBACK_ROLLINGPOLICY_CLEAN_HISTORY_ON_START`
+* `LOG_FILE_CLEAN_HISTORY_ON_START` ->
+`LOGBACK_ROLLINGPOLICY_CLEAN_HISTORY_ON_START`
 
-  * `LOG_FILE_MAX_SIZE` ->
-    `LOGBACK_ROLLINGPOLICY_MAX_FILE_SIZE`
+* `LOG_FILE_MAX_SIZE` ->
+`LOGBACK_ROLLINGPOLICY_MAX_FILE_SIZE`
 
-  * `LOG_FILE_TOTAL_SIZE_CAP` ->
-    `LOGBACK_ROLLINGPOLICY_TOTAL_SIZE_CAP`
+* `LOG_FILE_TOTAL_SIZE_CAP` ->
+`LOGBACK_ROLLINGPOLICY_TOTAL_SIZE_CAP`
 
-  * `LOG_FILE_MAX_HISTORY` ->
-    `LOGBACK_ROLLINGPOLICY_MAX_HISTORY`
+* `LOG_FILE_MAX_HISTORY` ->
+`LOGBACK_ROLLINGPOLICY_MAX_HISTORY`
 
 
 
@@ -119,22 +129,13 @@ The previous Undertow default behavior can be restored by setting a property `se
 
 
 
-=== Embedded database detection
-The embedded database logic has been refined to consider a database as embedded only if it is in-memory.
-This change has two consequences if you're using file-based persistence or server mode with H2, HSQL and Derby:
-
-* The `sa` username is no longer set. If you were relying on that behaviour, you'd need to set `spring.datasource.username=sa` in your configuration.
-* Such database won't be initialised on startup anymore as they are no longer considered as embedded. You can always tune this using `spring.datasource.initialization-mode`.
-
-
-
 === Neo4j
 This release brings a significant overhaul of the Neo4j support.
 A number of properties in `spring.data.neo4j.*` have been removed and the support of Neo4j OGM has been removed as well.
 
 Configuration of the Neo4j driver is done via the `spring.neo4j.*` namespace although URI and basic authentication from the `data` namespace are still supported in a deprecated fashion.
 
-For more details about this change and what Spring Data Neo4j 6 brings, https://docs.spring.io/spring-data/neo4j/docs/6.0.0-M2/reference/html/[check the documentation].
+For more details about this change and what Spring Data Neo4j 6 brings, https://docs.spring.io/spring-data/neo4j/docs/6.0.x/reference/html/[check the documentation].
 
 
 
@@ -155,6 +156,8 @@ If you are using this infrastructure, make sure to migrate deprecated access to 
 === Flyway
 The upgrade to Flyway 7 includes https://github.com/flyway/flyway/issues/2785[some changes] to callback ordering.
 This will be a breaking change for anyone relying on registration order which we support via `@Order` and `Ordered`.
+
+If you are using Flyway 5, make sure to upgrade to Flyway 6 before upgrading to Spring Boot 2.4 as Flyway only keeps schema upgrades for one feature release.
 
 
 
@@ -189,6 +192,8 @@ bootJar {
 }
 ----
 
+
+
 === Metrics export in integration tests
 `@SpringBootTest` no longer configures available monitoring systems and only provide the in-memory `MeterRegistry`.
 If you were exporting metrics as part of an integration test, you can add `@AutoConfigureMetrics` to your test to restore the previous behaviour.
@@ -217,6 +222,7 @@ Spring Boot 2.4 includes version 2020.0 (code-named Ockham) of the Spring Data r
 See the https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-%282020.0.0%29[Spring Data wiki] for release details.
 
 
+
 ==== Neo4j
 This release brings support of reactive repositories and rely on a separate auto-configuration for the Neo4j driver.
 As a result, it is now possible to use Neo4j with or without Spring Data.
@@ -233,8 +239,6 @@ public ReactiveTransactionManager reactiveTransactionManager(Driver driver,
     return new ReactiveNeo4jTransactionManager(driver, databaseNameProvider);
 }
 ----
-
-We expect to alleviate this limitation in a future milestone
 
 
 
@@ -324,9 +328,9 @@ A new `startup` actuator endpoint is now available that shows information about 
 The endpoint can be help you identify beans that are taking longer than expected to start.
 
 This work builds on the application startup tracking feature that was recently added to Spring Framwork 5.3.
-You can read more about the feature https://docs.spring.io/spring-framework/docs/5.3.0-RC1/reference/html/core.html#context-functionality-startup[in the Spring Framework reference documentation].
+You can read more about the feature https://docs.spring.io/spring-framework/docs/5.3.x/reference/html/core.html#context-functionality-startup[in the Spring Framework reference documentation].
 
-The new actuator API is https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/actuator-api/htmlsingle/#startup[documented here].
+The new actuator API is {actuator-api-docs}/#startup[documented here].
 
 
 
@@ -336,7 +340,7 @@ The new actuator API is https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/a
 
 ==== Publishing Images
 The Maven plugin `spring-boot:build-image` goal and Gradle plugin `bootBuildImage` task now have the ability to publish the generated image to a Docker registry.
-See the https://docs.spring.io/spring-boot/docs/2.4.0-M4/maven-plugin/reference/htmlsingle/#build-image-example-publish[Maven] and https://docs.spring.io/spring-boot/docs/2.4.0-M4/gradle-plugin/reference/htmlsingle/#build-image-example-publish[Gradle] plugin documentation for more details on configuring the plugins for publishing images.
+See the {maven-docs}/#build-image-example-publish[Maven] and {gradle-docs}/#build-image-example-publish[Gradle] plugin documentation for more details on configuring the plugins for publishing images.
 
 
 
@@ -344,7 +348,7 @@ See the https://docs.spring.io/spring-boot/docs/2.4.0-M4/maven-plugin/reference/
 When using Spring Boot's buildpack support, you can now use a private authenticated Docker registry for your builder or run image.
 Both username/password and token based authentication are supported.
 
-The https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image-docker-registry[Maven] and https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image-docker-registry[Gradle] documentation have been updated to show the new configuration.
+The {maven-plugin}/#build-image-docker-registry[Maven] and {maven-docs}/#build-image-docker-registry[Gradle] documentation have been updated to show the new configuration.
 
 
 
@@ -376,10 +380,10 @@ See the {gradle-docs}#packaging-layered-jars[updated Gradle documentation] for d
 
 === Redis Cache Metrics
 If you're using Redis caching you can now expose cache statistics via Micrometer.
-Metrics logged include the number puts, gets and deletes as well has hits/misses.
+Metrics logged include the number puts, gets and deletes as well as hits/misses.
 The number of pending requests and the lock wait duration are also recorded.
 
-To enable the feature, set `spring.cache.redis.enable-statustics` to `true`.
+To enable the feature, set `spring.cache.redis.enable-statistics` to `true`.
 
 
 
@@ -464,15 +468,15 @@ If you're using the "teams" edition you can also make use of:
 
 
 === Configuration property for H2 Console's web admin password
-A new configuration property, `spring.h2.console.settings.webAdminPassword`, for configuring H2 Console's web admin password has been introduced.
+A new configuration property, `spring.h2.console.settings.web-admin-password`, for configuring H2 Console's web admin password has been introduced.
 The password controls access to the console's preferences and tools.
 
 
 
 === CqlSession-Based Health Indicators for Apache Cassandra
 New `CqlSession` based health indicators, `CassandraDriverHealthIndicator` and `CassandraDriverReactiveHealthIndicator`, have been introduced.
-One of these indicators will be auto-configured when Cassandra's Java Driver is on the classpath but Spring Data Cassandra is not.
-When Spring Data Cassandra is present on the classpath, the existing Spring Data Cassandra-based health indicators are used as before.
+One of these indicators will be auto-configured when Cassandra's Java Driver is on the classpath.
+The existing Spring Data Cassandra-based health indicators have been deprecated.
 
 
 
@@ -498,6 +502,7 @@ This allows them to also analyze any exceptions thrown during `Environment` proc
 Note that any analyzer that implements `BeanFactoryAware` or `EnvironmentAware` will not be used unless the `ApplicationContext` was created.
 
 
+
 === Jar Optimizations
 When generating runnable Spring Boot jars, empty starter dependencies will now be automatically removed.
 Since most starters only provide transitive dependencies, there is little point in packaging them in the final jar.
@@ -509,7 +514,7 @@ If you have your own starter POMs that contain no code, you can add a `Spring-Bo
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-- Version of the JVM on which the application is running is now logged on startup
+- Version of the JVM on which the application is running is now logged on startup.
 - Trailing whitespace is automatically trimmed from the value of `logging.config`.
 - R2DBC pool support exposes additional configuration properties.
 - Exception handling in `LdapTemplate` can be configured to ignore certain exceptions.
@@ -528,7 +533,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Allow selecting Jedis when both Jedis and Lettuce are available using `spring.redis.client-type`.
 - Allow disabling Redis Cluster dynamic sources refresh using `spring.redis.lettuce.cluster.refresh.dynamic-sources`.
 - The reference documentation now includes both `Properties` and `YAML` for all configuration examples.
-- RSocketServer's fragment size can now be customized using the `spring.rsocket.fragment-size` property
+- RSocketServer's fragment size can now be customized using the `spring.rsocket.fragment-size` property.
 - The charsets used to by Logback and Log4j logging can now be configured using the properties `logging.charset.console` and `logging.charset.file`.
 - Gradle’s https://docs.gradle.org/current/userguide/configuration_cache.html[configuration cache] is supported when using Gradle 6.7 or later to build a Spring Boot application.
 
@@ -579,7 +584,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Some methods of `CloudFoundryVcapEnvironmentPostProcessor` have been deprecated to work with `EnvironmentPostProcessor` updates (these should affect most users).
 * The `BuildLog` build pack support class has deprecated a few methods and replaced them with alternatives that provide more details.
 * Logback constants in `LoggingSystemProperties` have been deprecated in favor of `LogbackLoggingSystemProperties`.
-* The `isEagerInitFilters`/`setEagerInitFilters` methods in `UndertowServletWebServerFactory` have been replaced by `isEagerFilterInit`/`setEagerFilterInit`
+* The `isEagerInitFilters`/`setEagerInitFilters` methods in `UndertowServletWebServerFactory` have been replaced by `isEagerFilterInit`/`setEagerFilterInit`.
 * A few methods from `ApplicationEnvironmentPreparedEvent`, `ApplicationStartingEvent` and `SpringApplicationRunListener` have been deprecated to support `BootstrapContext`.
-* The `BuildLog` for buildpack support has been updated to support more data (most users will not directly use this class)
-* Some Spring MVC and servlet specific properties have been deprecated (see the Web Configuration Properties section above)
+* The `BuildLog` for buildpack support has been updated to support more data (most users will not directly use this class).
+* Some Spring MVC and servlet specific properties have been deprecated (see the Web Configuration Properties section above).
+* Health indicators using Spring Data Cassandra have been deprecated in favour of the ones that are using the raw driver.
