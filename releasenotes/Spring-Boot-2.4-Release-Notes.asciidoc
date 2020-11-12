@@ -1,9 +1,9 @@
 :root-docs: https://docs.spring.io/spring-boot/docs/2.4.0
-:docs: {root-docs}/reference/html
+:docs: {root-docs}/reference/html/
 :actuator-api-docs: {root-docs}/actuator-api/htmlsingle
 :api-docs: {root-docs}/api/org/springframework/boot
-:gradle-docs: {root-docs}/gradle-plugin/reference/html
-:maven-docs: {root-docs}/maven-plugin/reference/html
+:gradle-docs: {root-docs}/gradle-plugin/reference/htmlsingle
+:maven-docs: {root-docs}/maven-plugin/reference/htmlsingle
 
 = Spring Boot 2.4 Release Notes
 
@@ -325,7 +325,7 @@ You can try this yourself by looking at the output of the `actuator/env` or `act
 
 === Startup Endpoint
 A new `startup` actuator endpoint is now available that shows information about your applications startup.
-The endpoint can be help you identify beans that are taking longer than expected to start.
+The endpoint can help you identify beans that are taking longer than expected to start.
 
 This work builds on the application startup tracking feature that was recently added to Spring Framwork 5.3.
 You can read more about the feature https://docs.spring.io/spring-framework/docs/5.3.x/reference/html/core.html#context-functionality-startup[in the Spring Framework reference documentation].
