@@ -348,7 +348,7 @@ See the {maven-docs}/#build-image-example-publish[Maven] and {gradle-docs}/#buil
 When using Spring Boot's buildpack support, you can now use a private authenticated Docker registry for your builder or run image.
 Both username/password and token based authentication are supported.
 
-The {maven-plugin}/#build-image-docker-registry[Maven] and {maven-docs}/#build-image-docker-registry[Gradle] documentation have been updated to show the new configuration.
+The {maven-docs}/#build-image-docker-registry[Maven] and {maven-docs}/#build-image-docker-registry[Gradle] documentation have been updated to show the new configuration.
 
 
 
