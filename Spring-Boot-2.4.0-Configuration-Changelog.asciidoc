@@ -1,8 +1,13 @@
-Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
+Configuration properties change between `2.3.6.RELEASE` and `2.4.0`
 
-== Deprecated in `2.4.0-SNAPSHOT`
+== Deprecated in `2.4.0`
 |======================
 |Key  |Replacement |Reason
+|`logging.file.clean-history-on-start` |`logging.logback.rollingpolicy.clean-history-on-start` |
+|`logging.file.max-history` |`logging.logback.rollingpolicy.max-history` |
+|`logging.file.max-size` |`logging.logback.rollingpolicy.max-file-size` |
+|`logging.file.total-size-cap` |`logging.logback.rollingpolicy.total-size-cap` |
+|`logging.pattern.rolling-file-name` |`logging.logback.rollingpolicy.file-name-pattern` |
 |`management.server.servlet.context-path` |`management.server.base-path` |
 |`spring.data.mongodb.grid-fs-database` |`spring.data.mongodb.gridfs.database` |
 |`spring.data.neo4j.password` |`spring.neo4j.authentication.password` |
@@ -22,7 +27,7 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 |`spring.resources.cache.cachecontrol.proxy-revalidate` |`spring.web.resources.cache.cachecontrol.proxy-revalidate` |
 |`spring.resources.cache.cachecontrol.s-max-age` |`spring.web.resources.cache.cachecontrol.s-max-age` |
 |`spring.resources.cache.cachecontrol.stale-if-error` |`spring.web.resources.cache.cachecontrol.stale-if-error` |
-|`spring.resources.cache.cachecontrol.stale-while-revalidate` |`spring.web.resources.cache.cachecontrol.stale-while-revaliate` |
+|`spring.resources.cache.cachecontrol.stale-while-revalidate` |`spring.web.resources.cache.cachecontrol.stale-while-revalidate` |
 |`spring.resources.cache.period` |`spring.web.resources.cache.period` |
 |`spring.resources.chain.cache` |`spring.web.resources.chain.cache` |
 |`spring.resources.chain.compressed` |`spring.web.resources.chain.compressed` |
@@ -38,7 +43,7 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 
 
 
-== New in `2.4.0-SNAPSHOT`
+== New in `2.4.0`
 |======================
 |Key  |Default value |Description
 |`logging.charset.console` | |Charset to use for console output.
@@ -129,7 +134,7 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 |`spring.ldap.template.ignore-partial-result-exception` |`false` |Whether PartialResultException should be ignored in searches via the LdapTemplate.
 |`spring.ldap.template.ignore-size-limit-exceeded-exception` |`true` |Whether SizeLimitExceededException should be ignored in searches via the LdapTemplate.
 |`spring.liquibase.driver-class-name` | |Fully qualified name of the JDBC driver.
-|`spring.mvc.pathmatch.matching-strategy` | |Choice of strategy for matching request paths against registered mappings.
+|`spring.mvc.pathmatch.matching-strategy` |`ant-path-matcher` |Choice of strategy for matching request paths against registered mappings.
 |`spring.neo4j.authentication.kerberos-ticket` | |Kerberos ticket for connecting to the database.
 |`spring.neo4j.authentication.password` | |Login password of the server.
 |`spring.neo4j.authentication.realm` | |Realm to connect to.
@@ -145,7 +150,7 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 |`spring.neo4j.security.cert-file` | |Path to the file that holds the trusted certificates.
 |`spring.neo4j.security.encrypted` |`false` |Whether the driver should use encrypted traffic.
 |`spring.neo4j.security.hostname-verification-enabled` |`true` |Whether hostname verification is required.
-|`spring.neo4j.security.trust-strategy` | |Trust strategy to use.
+|`spring.neo4j.security.trust-strategy` |`trust-system-ca-signed-certificates` |Trust strategy to use.
 |`spring.neo4j.uri` |`bolt://localhost:7687` |URI used by the driver.
 |`spring.r2dbc.pool.max-acquire-time` | |Maximum time to acquire a connection from the pool.
 |`spring.r2dbc.pool.max-create-connection-time` | |Maximum time to wait to create a new connection.
@@ -177,7 +182,7 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 |`spring.rsocket.server.ssl.trust-store-provider` | |
 |`spring.rsocket.server.ssl.trust-store-type` | |
 |`spring.web.locale` | |Locale to use.
-|`spring.web.locale-resolver` | |Define how the locale should be resolved.
+|`spring.web.locale-resolver` |`accept-header` |Define how the locale should be resolved.
 |`spring.web.resources.add-mappings` |`true` |Whether to enable default resource handling.
 |`spring.web.resources.cache.cachecontrol.cache-private` | |Indicate that the response message is intended for a single user and must not be stored by a shared cache.
 |`spring.web.resources.cache.cachecontrol.cache-public` | |Indicate that any cache may store the response.
@@ -191,6 +196,7 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 |`spring.web.resources.cache.cachecontrol.stale-if-error` | |Maximum time the response may be used when errors are encountered, in seconds if no duration suffix is not specified.
 |`spring.web.resources.cache.cachecontrol.stale-while-revalidate` | |Maximum time the response can be served after it becomes stale, in seconds if no duration suffix is not specified.
 |`spring.web.resources.cache.period` | |Cache period for the resources served by the resource handler.
+|`spring.web.resources.cache.use-last-modified` |`true` |Whether we should use the "lastModified" metadata of the files in HTTP caching headers.
 |`spring.web.resources.chain.cache` |`true` |Whether to enable caching in the Resource chain.
 |`spring.web.resources.chain.compressed` |`false` |Whether to enable resolution of already compressed resources (gzip, brotli).
 |`spring.web.resources.chain.enabled` | |Whether to enable the Spring Resource Handling chain.
@@ -204,14 +210,9 @@ Configuration properties change between `2.3.5.RELEASE` and `2.4.0-SNAPSHOT`
 
 
 
-== Removed in `2.4.0-SNAPSHOT`
+== Removed in `2.4.0`
 |======================
 |Key  |Replacement |Reason
-|`logging.file.clean-history-on-start` |`logging.logback.rollingpolicy.clean-history-on-start` |
-|`logging.file.max-history` |`logging.logback.rollingpolicy.max-history` |
-|`logging.file.max-size` |`logging.logback.rollingpolicy.max-file-size` |
-|`logging.file.total-size-cap` |`logging.logback.rollingpolicy.total-size-cap` |
-|`logging.pattern.rolling-file-name` |`logging.logback.rollingpolicy.file-name-pattern` |
 |`spring.data.neo4j.auto-index` | |Automatic index creation is no longer supported.
 |`spring.data.neo4j.embedded.enabled` | |Embedded mode is no longer supported, please use Testcontainers instead.
 |`spring.data.neo4j.open-in-view` | |
