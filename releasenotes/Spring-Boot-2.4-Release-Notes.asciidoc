@@ -11,6 +11,9 @@
 
 == Upgrading from Spring Boot 2.3
 
+=== Versioning scheme change
+
+As of 2.4, Spring Boot is adopting the https://spring.io/blog/2020/04/30/updates-to-spring-versions[the new Spring versioning scheme] - this means you should update the Spring Boot version in your `build.gradle`/`pom.xml` files from `2.3.5.RELEASE` to `2.4.0`.
 
 === JUnit 5's Vintage Engine Removed from `spring-boot-starter-test`
 If you upgrade to Spring Boot 2.4 and see test compilation errors for JUnit classes such as `org.junit.Test`, this may be because JUnit 5's vintage engine has been removed from `spring-boot-starter-test`. The vintage engine allows tests written with JUnit 4 to be run by JUnit 5.
