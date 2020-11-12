@@ -1,4 +1,4 @@
-:root-docs: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT
+:root-docs: https://docs.spring.io/spring-boot/docs/2.4.0
 :docs: {root-docs}/reference/html
 :actuator-api-docs: {root-docs}/actuator-api/htmlsingle
 :api-docs: {root-docs}/api/org/springframework/boot
