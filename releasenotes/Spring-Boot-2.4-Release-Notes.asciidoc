@@ -412,7 +412,7 @@ These Spring MVC and servlet specific properties have been deprecated in favor o
 
 
 === Register @WebListeners in a way that allows them to register servlets and filters
-Servlet `@WebLister` classes are now registered in such a way that they may themselves register servlets and filters.
+Servlet `@WebListener` classes are now registered in such a way that they may themselves register servlets and filters.
 
 Earlier versions of Spring Boot registered them using a call to `javax.servlet.Registration.Dynamic`.
 This meant that the following section of Servlet specification (4.4) applied:
