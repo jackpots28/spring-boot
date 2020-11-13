@@ -485,7 +485,7 @@ The existing Spring Data Cassandra-based health indicators have been deprecated.
 
 === Filtered Scraping with Prometheus
 The Actuator's Prometheus endpoint, `/actuator/prometheus`, now supports an `includedNames` query parameter that can be used to filter the samples that are included in the response.
-See the {actuator-docs}#prometheus-retrieving-names[Actuator API documentation] for further details.
+See the {actuator-api-docs}#prometheus-retrieving-names[Actuator API documentation] for further details.
 
 
 
