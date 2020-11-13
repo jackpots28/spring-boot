@@ -268,7 +268,7 @@ public class SampleConfigurationProperties {
 
   private final String importValue;
 
-  public SampleConfigurationProperties(@Named("import") String importValue) {
+  public SampleConfigurationProperties(@Name("import") String importValue) {
     this.importValue = importValue;
   }
 
