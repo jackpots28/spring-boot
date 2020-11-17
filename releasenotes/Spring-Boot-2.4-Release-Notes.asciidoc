@@ -59,7 +59,7 @@ If you want to import a location, but you don't mind skipping it if it cannot be
 
 For example, `spring.config.location=optional:/etc/config/application.properties` will import an `application.properties` file from `/etc/config/` if it exists, and skip it if it does not.
 
-If you want to treat all locations as optional you can set `spring.config.on-location-not-found=ignore` in `SpringApplication.setDefaultProperties(...)` or with a system/environment variable.
+If you want to treat all locations as optional you can set `spring.config.on-not-found=ignore` in `SpringApplication.setDefaultProperties(...)` or with a system/environment variable.
 
 
 
