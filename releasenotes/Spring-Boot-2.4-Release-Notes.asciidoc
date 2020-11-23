@@ -264,6 +264,7 @@ For such situations, you can now use the `@Name` annotation, something like:
 [source,java,indent=0]
 ----
 @ConfigurationProperties(prefix = "sample")
+@ConstructorBinding
 public class SampleConfigurationProperties {
 
   private final String importValue;
