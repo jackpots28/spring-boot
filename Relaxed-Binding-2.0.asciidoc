@@ -138,12 +138,12 @@ Any numeric value surrounded by underscores is converted to the `[`,`]` form. Fo
 
 * `MY_FOO_1_` = `my.foo[1]`
 * `MY_FOO_1_BAR` = `my.foo[1].bar`
-* `MY_FOO_1_2_` = `my.foo[1][2]``
+* `MY_FOO_1_2_` = `my.foo[1][2]`
 
 In addition, if an environment variable ends in a number the trailing `_` may be omitted:
 
 * `MY_FOO_1` = `my.foo[1]`
-* `MY_FOO_1_2` = `my.foo[1][2]``
+* `MY_FOO_1_2` = `my.foo[1][2]`
 
 ### System properties
 
