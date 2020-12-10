@@ -177,7 +177,7 @@ You can't use it in a document that also has a `spring.config.activate.on-profil
 
 
 == Migration Example
-Let's walk though an example migration for a Spring Boot 2.3 application.
+Let's walk through an example migration for a Spring Boot 2.3 application.
 Say that we have an application ships with an `application.yaml` inside the jar that looks like this:
 
 [source,yaml]
