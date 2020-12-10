@@ -43,7 +43,7 @@ If you do have a more advanced set-up, then you should follow the advice in the 
 
 
 == Muti-document YAML Ordering
-If you use multi-document YAML files (files with `----` separators) then you need to be aware that property sources are now added in the order that documents are declared.
+If you use multi-document YAML files (files with `---` separators) then you need to be aware that property sources are now added in the order that documents are declared.
 With Spring Boot 2.3 and earlier, the order that the individual documents were added was based on profile activation order.
 
 If you have properties that override each other, you need to make sure that the property you want to "win" is lower in the file.
