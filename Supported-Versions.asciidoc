@@ -69,7 +69,7 @@ The following releases are end of life:
 | November 2020
 |
 
-| 2.3.x
+| 2.0.x
 | March 2018
 | April 2019
 |
