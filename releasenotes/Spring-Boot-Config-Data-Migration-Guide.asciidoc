@@ -36,13 +36,13 @@ spring.config.use-legacy-processing=true
 
 == Simple Scenarios
 For many applications, you won't need to make any changes to your existing properties files.
-Specifically, if you only have a single `application.properties` or `application.yml` file, you don't use `spring.profiles<.*>` properties and you don't make use of muti-document YAML, then upgrading should just work.
+Specifically, if you only have a single `application.properties` or `application.yml` file, you don't use `spring.profiles<.*>` properties and you don't make use of multi-document YAML, then upgrading should just work.
 
 If you do have a more advanced set-up, then you should follow the advice in the rest of this document.
 
 
 
-== Muti-document YAML Ordering
+== Multi-document YAML Ordering
 If you use multi-document YAML files (files with `---` separators) then you need to be aware that property sources are now added in the order that documents are declared.
 With Spring Boot 2.3 and earlier, the order that the individual documents were added was based on profile activation order.
 
@@ -284,4 +284,4 @@ config:
 At this point our migration is complete and things should behave as before.
 The production instance can set the profile in the usual way (for example with a `SPRING_PROFILES_ACTIVE=prod` system environment variable) and the previous `application-prod.yaml` file will be picked up.
 
-If we want to, we can rename `application-prod.yaml` to `application.yaml` since with Spring Boot 2.4 all external files override insternal ones.
+If we want to, we can rename `application-prod.yaml` to `application.yaml` since with Spring Boot 2.4 all external files override internal ones.
