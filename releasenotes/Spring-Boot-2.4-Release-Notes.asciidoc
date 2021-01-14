@@ -142,6 +142,11 @@ For more details about this change and what Spring Data Neo4j 6 brings, https://
 
 
 
+=== Hazelcast 4
+This release upgrades to Hazelcast 4 whilst keeping compatibility with Hazelcast `3.2.x`. If you're not ready to switch to Hazelcast 4, you can downgrade using the `hazelcast.version` property in your build.
+
+
+
 === Elasticsearch RestClient
 The low-level Elasticsearch `RestClient` bean will no longer be auto-configured by Spring Boot.
 A `RestHighLevelClient` bean is still auto-configured.
