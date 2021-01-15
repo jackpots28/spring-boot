@@ -6,7 +6,7 @@
 This document is meant to help you migrate your `application.properties` and `application.yml` files for use with Spring Boot 2.4 and above.
 
 == Overview
-Spring Boot 2.4 has provided an overhaul of the way that `application.poperties` and `application.yml` files are processed.
+Spring Boot 2.4 has provided an overhaul of the way that `application.properties` and `application.yml` files are processed.
 The updated logic has been designed to simplify and rationalize the way that external configuration is loaded.
 It has also allowed us to provide new features, such as `spring.config.import` support.
 
