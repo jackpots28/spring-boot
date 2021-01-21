@@ -6,7 +6,6 @@ Configuration properties changed between `2.4.2` and `2.5.0-M1`
 |Key  |Replacement |Reason
 |`spring.artemis.host` |`spring.artemis.broker-url` |
 |`spring.artemis.port` |`spring.artemis.broker-url` |
-|`spring.data.solr.repositories.enabled` | |Spring Data Solr is deprecated.
 |======================
 
 
@@ -31,6 +30,7 @@ Configuration properties changed between `2.4.2` and `2.5.0-M1`
 == Removed in `2.5.0-M1`
 |======================
 |Key  |Replacement |Reason
+|`spring.data.solr.repositories.enabled` | |
 |`spring.jta.bitronix.connectionfactory.acquire-increment` | |
 |`spring.jta.bitronix.connectionfactory.acquisition-interval` | |
 |`spring.jta.bitronix.connectionfactory.acquisition-timeout` | |
