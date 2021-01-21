@@ -1,0 +1,51 @@
+:actuator-docs: https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/actuator-api/html/
+:docs: https://docs.spring.io/spring-boot/docs/2.5.x-SNAPSHOT/reference/html/
+
+= Spring Boot 2.5.0 M1 Release Notes
+
+
+
+== Upgrading from Spring Boot 2.4
+
+
+=== Deprecations from Spring Boot 2.3
+Classes, methods and properties that were deprecated in Spring Boot 2.3 have been removed in this release.
+Please ensure that you aren't calling deprecated methods before upgrading.
+
+
+=== Minimum requirements changes
+None.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.5.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Dependency Upgrades
+Spring Boot 2.5 moves to new versions of several Spring projects:
+
+- Spring Data 2021.0
+- Spring Integration 5.5
+- Spring Security 5.5
+- Spring Session 2021.0
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+- Flyway 7.5
+- Jersey 2.33
+- Liquibase 4.2
+- Oracle Database 21.1
+
+
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+- 
+
+
+
+== Deprecations in Spring Boot 2.5.0 M1
+
