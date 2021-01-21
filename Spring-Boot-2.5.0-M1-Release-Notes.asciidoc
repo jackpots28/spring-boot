@@ -30,7 +30,7 @@ Spring Boot 2.5 moves to new versions of several Spring projects:
 - https://github.com/spring-projects/spring-hateoas/milestone/54?closed=1[Spring HATEOAS 1.3.0-M1]
 - https://docs.spring.io/spring-integration/docs/5.5.0-M1/reference/html/whats-new.html#whats-new[Spring Integration 5.5.0-M1]
 - https://github.com/spring-projects/spring-security/releases/tag/5.5.0-M1[Spring Security 5.5.0-M1]
-- Spring Session 2021.0.0-M1
+- https://github.com/spring-projects/spring-session/releases/tag/2.5.0-M1[Spring Session 2021.0.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
