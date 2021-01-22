@@ -23,6 +23,11 @@ TIP: Check link:Spring-Boot-2.5.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Secure info endpoint
+The `/info` actuator endpoint is no longer exposed over the web by default. Additionally, if Spring Security is on the classpath, the endpoint requires authenticated access by default.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
 
