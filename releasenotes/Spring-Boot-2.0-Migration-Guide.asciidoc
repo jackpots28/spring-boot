@@ -440,7 +440,7 @@ public FlywayMigrationStrategy repairStrategy() {
 }
 ----
 
-TIP: Alternatively, https://wimdeblauwe.wordpress.com/2018/08/30/tip-on-migration-to-spring-boot-2-when-using-flyway/[this blog post] by https://github.com/wimdeblauwe[@wimdeblauwe] provides a different approach that saves the two step upgrade.
+TIP: Alternatively, https://www.wimdeblauwe.com/blog/2018/2018-08-30-tip-on-migration-to-spring-boot-2-when-using-flyway/[this blog post] by https://github.com/wimdeblauwe[@wimdeblauwe] provides a different approach that saves the two step upgrade.
 
 === Liquibase
 Liquibase configuration keys were moved to the `spring` namespace (i.e. `spring.liquibase`)
