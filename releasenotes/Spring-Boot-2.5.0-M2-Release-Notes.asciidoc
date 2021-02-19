@@ -72,7 +72,7 @@ If you define a custom DataSource for use with Liquibase we now configure it usi
 We previously used a pooling datasource which was unnecessary and inefficient for database initialization.
 
 
-=== Early Support Gradle 7
+=== Early Support for Gradle 7
 The Spring Boot Gradle plugin supports and has been tested against Gradle 7.0-M1.
 We plan to fully support Gradle 7 when it is released.
 
