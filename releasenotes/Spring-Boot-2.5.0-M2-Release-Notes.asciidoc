@@ -3,7 +3,7 @@
 :maven-docs: https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/maven-plugin/reference/htmlsingle/
 :gradle-docs: https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/
 
-= Spring Boot 2.5.0 M1 Release Notes
+= Spring Boot 2.5.0 M2 Release Notes
 
 
 
