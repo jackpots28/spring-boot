@@ -45,7 +45,7 @@ None.
 == New and Noteworthy
 
 
-=== Layered WAR for Docker
+=== Layered WARs for use with Docker
 Both the Spring Boot Maven and Gradle plugins now allow you to create layered WARs for use with Docker.
 Layered WARs work in a similar way to the Layered JAR support that was provided in earlier versions of Spring Boot.
 Check out the {gradle-docs}#packaging-layered-archives[Gradle] and {maven-docs}#repackage-layers[Maven] reference documentation for more details.
