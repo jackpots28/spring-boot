@@ -43,6 +43,7 @@ None.
 
 
 == New and Noteworthy
+TIP: Check link:Spring-Boot-2.5.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 === Layered WARs for use with Docker
