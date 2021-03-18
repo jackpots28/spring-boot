@@ -1,0 +1,58 @@
+:actuator-docs: https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/actuator-api/html/
+:docs: https://docs.spring.io/spring-boot/docs/2.5.x-SNAPSHOT/reference/html/
+:maven-docs: https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/maven-plugin/reference/htmlsingle/
+:gradle-docs: https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/
+
+= Spring Boot 2.5.0 M3 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+- link:Spring-Boot-2.5.0-M2-Release-Notes[v2.5.0 M2]
+- link:Spring-Boot-2.5.0-M1-Release-Notes[v2.5.0 M1]
+
+
+
+
+== Upgrading from Spring Boot 2.4
+
+
+=== Deprecations from Spring Boot 2.3
+Classes, methods and properties that were deprecated in Spring Boot 2.3 have been removed in this release.
+Please ensure that you aren't calling deprecated methods before upgrading.
+
+
+
+=== Minimum requirements changes
+None.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-2.5.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+
+=== Dependency Upgrades
+Spring Boot 2.5 moves to new versions of several Spring projects:
+
+- https://spring.io/blog/2021/03/17/spring-data-2021-0-0-m5-2020-0-6-and-neumann-sr8-released[Spring Data 2021.0.0-M5]
+- https://spring.io/blog/2021/03/15/spring-security-5-5-0-m3-released[Spring Security 5.5.0-M3]
+- Spring Integration 5.5.0-M3
+- Spring Kafka 2.7.0-RC1
+
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+- Kotlin 1.4.31
+- Flyway 7.7.0
+
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+- 
+
+
+== Deprecations in Spring Boot 2.5.0 M3
+None
