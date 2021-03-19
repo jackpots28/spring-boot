@@ -19,13 +19,13 @@ For changes in earlier milestones, please refer to:
 
 === Flyway and Liquibase JDBC URLs
 If you currently define a `spring.flyway.url` or `spring.liquibase.url` you may need to provide additional `username` and `password` properties.
-In earlier versions of Spring Boot, these settings were derrived from `spring.datasource` properties but this turned out to be problematic for people that provided their own DataSource beans.
+In earlier versions of Spring Boot, these settings were derived from `spring.datasource` properties but this turned out to be problematic for people that provided their own DataSource beans.
 
 
 
 === Logging Shutdown Hooks
-In order to release logging resources automatically we now register a logging shutdown hook by default for jar based applications.
-If you application is deployed as a war then the shutdown hook is not registered since the servlet container ususally handles logging concerns.
+we now register a logging shutdown hook by default for jar based applications to ensure that release logging resources are released when the JVM exits.
+If your application is deployed as a war then the shutdown hook is not registered since the servlet container usually handles logging concerns.
 
 Most applications will want the shutdown hook, however, if your application has complex context hierarchies then you may need to disable it.
 You can use the `logging.register-shutdown-hook` property to do that.
@@ -36,7 +36,7 @@ You can use the `logging.register-shutdown-hook` property to do that.
 The Spring Boot Gradle Plugin no longer automatically disables the standard Gradle `jar` and `war` tasks.
 Instead we now apply a `classifier` to those tasks.
 
-If you prefer to disable those tasks, the reference documention {gradle-docs}/#packaging-executable-and-plain[include updated examples].
+If you prefer to disable those tasks, the reference documentation {gradle-docs}/#packaging-executable-and-plain[includes updated examples].
 
 
 
@@ -58,7 +58,7 @@ TIP: Check link:Spring-Boot-2.5.0-M3-Configuration-Changelog[the configuration c
 
 === OpenMetrics for Prometheus
 The `/actuator/prometheus` actuator endpoint can now provide both standard Prometheus as well as OpenMetrics responses.
-The response returned will depend on the HTTP accept header presented that is provided.
+The response returned will depend on the accept header that is provided with the HTTP request.
 
 
 
@@ -68,7 +68,7 @@ The response returned will depend on the HTTP accept header presented that is pr
 
 ==== Bindings
 The Maven and Gradle plugins now both support volume bindings that can be passed to the buildpack builder.
-Bindings allow you to host local paths or volumes for the buildpack to use.
+These allow you to bind local paths or volumes for the buildpack to use.
 
 
 
@@ -79,7 +79,7 @@ The existing `mvn spring-boot:image` or `./gradlew bootBuildImage` commands shou
 
 
 === Environment Variable Prefixes
-It's now possible to specify a prefix for system environment varaibles so that you can run multiple diffent Spring Boot applications in the same environment.
+It's now possible to specify a prefix for system environment variables so that you can run multiple different Spring Boot applications in the same environment.
 Use `SpringApplication.setEnvironmentPrefix(...)` to set the prefix that you want to use when binding properties.
 
 For example, the following will add a `myapp` prefix:
@@ -97,19 +97,19 @@ For example, to change the server port you can set `MYAPP_SERVER_PORT`.
 
 
 === DataSource Initialization
-A new generic mechanism is now available if you writing code that initializes a DataSource.
-This mechanism is also now used internally to setup currect bean dependencies for Flyway, Liquibase and Script based initiazation.
+A new generic mechanism is now available if you write code that initializes a DataSource.
+This mechanism is also now used internally to setup correct bean dependencies for Flyway, Liquibase and Script based initialization.
 
-Most users won't need to directly make use of the new mechanism.
+Most developers won't need to directly make use of the new mechanism.
 However, if you are developing a third-party starter for a data access library, you may want to provide a `DependsOnDataSourceInitializationDetector`.
-{docs}/howto.html#howto-initialize-a-database-configuring-dependencies-initializer-detection[updated reference documentation] for details.
+See the {docs}/howto.html#howto-initialize-a-database-configuring-dependencies-initializer-detection[updated reference documentation] for details.
 
 
 
 === Documentation Updates
 The HTML documentation published by the project has an updated look-and-feel and some new features.
 You can now easily copy snippets of code to the clipboard by hovering over the sample and clicking the "copy" icon.
-In addition, many of the samples now include full import statments that can be shown or hidden as required.
+In addition, many of the samples now include full import statements that can be shown or hidden as required.
 
 We also now have a "dark theme" switcher at the top of each document.
 
@@ -134,7 +134,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 - The `/actuator/configprops` and `actuator/env` endpoints now have `additional-keys-to-sanitize` properties that can be used to sanitize keys.
-- You can now use a `EndpointObjectNameFactory` if you want to cusomize the name of JMX actuator endpoints.
+- You can now use a `EndpointObjectNameFactory` if you want to customize the name of JMX actuator endpoints.
 - A new `DataSourceBuilder.derivedFrom(...)` method has been added that allows you to build a new `DataSource` that's derived from an existing one.
 
 
