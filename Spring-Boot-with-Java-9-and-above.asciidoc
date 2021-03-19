@@ -26,6 +26,10 @@ Gradle does not yet support Java 16. Gradle projects that wish to use Java 16 sh
 
 Some components which Spring Boot can auto-configure, such as Hazelcast, require `--illegal-access=warn`.
 
+## Kotlin
+
+Kotlin does not yet support Java 16.
+
 # Previous Java generations (Java 9 - 15) 
 
 ## AspectJ
