@@ -40,6 +40,11 @@ If you prefer to disable those tasks, the reference documentation {gradle-docs}/
 
 
 
+=== Hibernate and data.sql
+By default, `data.sql` scripts are now run before Hibernate is initialized. This aligns the behaviour of basic script-based initialization with that of Flyway and Liquibase. If you want to use `data.sql` to populate a schema created by Hibernate, set `spring.jpa.defer-datasource-initialization` to `true`. While mixing database initialization technologies is not recommended, this will also allow you to use a `schema.sql` script to build upon a Hibernate-created schema before it's populated via `data.sql`.
+
+
+
 === Deprecations from Spring Boot 2.3
 Classes, methods and properties that were deprecated in Spring Boot 2.3 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
