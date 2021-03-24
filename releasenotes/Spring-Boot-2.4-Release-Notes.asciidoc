@@ -80,7 +80,7 @@ If you were relying on that behaviour, in particular in combination with Embedde
 @Bean
 public MongoClientSettings userDefinedMonogoClientSettings(MongoProperties properties, Environment environment) {
    MongoClientSettings.Builder builder = MongoClientSettings.builder();
-   /...
+   //...
    new MongoPropertiesClientSettingsBuilderCustomizer(properties, environment).customize(builder);
    return builder.build();
 }
