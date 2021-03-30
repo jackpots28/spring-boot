@@ -22,7 +22,6 @@ In those situations, the following form is used:
  */
 ----
 
-The version numbers documented are of the form `<major>.<minor>` unless the deprecation was introduced in a patch release.
-For those patch depecations, the "since" version will be `<major>.<minor>.<patch>`.
+The version numbers documented are of the form `<major>.<minor>.<patch>`.
 
 
