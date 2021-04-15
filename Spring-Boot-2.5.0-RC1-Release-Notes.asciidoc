@@ -41,6 +41,11 @@ Projects built with Gradle now require Gradle 6.8 or later.
 TIP: Check link:Spring-Boot-2.5.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+
+=== Actuator Endpoint for Quartz
+A `/quartz` endpoint has been added to Actuator. It provides detailed information about Quartz jobs and triggers.
+Please see {actuator-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
+
 === Database Initialization with R2DBC
 Support for script-based initialization of an SQL database accessed via R2DBC has been added.
 By default, scripts on the classpath named `schema.sql` and `data.sql` will be applied to the database automatically.
