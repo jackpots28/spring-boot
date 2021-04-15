@@ -29,6 +29,13 @@ If you require separate credentials for schema and data initialization, define y
 All four embedded web containers now support HTTP/2 over TCP (h2c) without any manual customization. To enable h2c, set `server.http2.enabled` is `true` and leave `server.ssl.enabled` set to `false` (its default value).
 
 
+
+=== MVC Path Matching Strategy
+Spring MVC is now configured to use PathPattern-based path matching by default.
+This aligns its behaviour with Spring WebFlux.
+If you prefer to use Ant-based path matching, set `spring.mvc.pathmatch.matching-strategy` to `ant-path-matcher`.
+
+
 === Minimum requirements changes
 Projects built with Gradle now require Gradle 6.8 or later.
 
