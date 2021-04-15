@@ -7,7 +7,6 @@
 
 For changes in earlier milestones, please refer to:
 
-- link:Spring-Boot-2.5.0-RC1-Release-Notes[v2.5.0 RC1]
 - link:Spring-Boot-2.5.0-M2-Release-Notes[v2.5.0 M2]
 - link:Spring-Boot-2.5.0-M1-Release-Notes[v2.5.0 M1]
 
