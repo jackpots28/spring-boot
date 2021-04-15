@@ -100,6 +100,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - `CloudPlatform` can now automatically detect Azure App Service.
 - `server.tomcat.keep-alive-timeout` can be used to configure how long Tomcat will wait for another request before closing a keep-alive connection.
 - `server.tomcat.max-keep-alive-requests` can be used to control the maximum number of requests that can be made on a keep-alive connection before it is closed.
+- `spring.webflux.session.cookie.same-site` can be used to configure WebFlux's SameSite cookie policy.
 
 == Deprecations in Spring Boot 2.5.0 RC1
 None.
