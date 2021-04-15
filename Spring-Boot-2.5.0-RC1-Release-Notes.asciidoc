@@ -17,6 +17,13 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.4
 
 
+=== DataSource Initialization
+`spring.datasource.*` properties related to `DataSource` initialization have been deprecated in favour of new `spring.sql.init.*` properties that can also be used to initialise an SQL database accessed via R2DBC.
+
+The new script-based SQL database initialization does not support using separate credentials for schema (DDL) and data (DML) changes.
+This reduces complexity and aligns its capabilities with Flyway and Liquibase.
+If you require separate credentials for schema and data initialization, define your own `org.springframework.jdbc.datasource.init.DataSourceInitializer` beans.
+
 
 
 === Minimum requirements changes
