@@ -52,6 +52,13 @@ The initialization can be customized using the `spring.sql.init.*` configuration
 see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
 
 
+
+=== Abstract Routing DataSource Health
+Actuator's health endpoint now shows the health of the targets of an `AbstractRoutingDataSource`.
+Each target `DataSource` is named using its routing key.
+As before, to ignore routing data sources in the health endpoint, set `management.health.db.ignore-routing-data-sources` to `true`.
+
+
 === Gradle 7.x support
 Spring Boot's Gradle plugin now supports Gradle 7.x. Gradle 6.8.x is also supported.
 
