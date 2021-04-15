@@ -28,6 +28,12 @@ Projects built with Gradle now require Gradle 6.8 or later.
 TIP: Check link:Spring-Boot-2.5.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Database Initialization with R2DBC
+Support for script-based initialization of an SQL database accessed via R2DBC has been added.
+By default, scripts on the classpath named `schema.sql` and `data.sql` will be applied to the database automatically.
+The initialization can be customized using the `spring.sql.init.*` configuration properties. Please
+see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
+
 
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
