@@ -20,7 +20,7 @@ For changes in earlier milestones, please refer to:
 
 
 === Minimum requirements changes
-None.
+Projects built with Gradle now require Gradle 6.8 or later.
 
 
 
