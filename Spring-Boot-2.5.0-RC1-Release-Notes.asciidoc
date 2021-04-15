@@ -41,17 +41,16 @@ Projects built with Gradle now require Gradle 6.8 or later.
 TIP: Check link:Spring-Boot-2.5.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
-
 === Actuator Endpoint for Quartz
 A `/quartz` endpoint has been added to Actuator. It provides detailed information about Quartz jobs and triggers.
 Please see {actuator-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
+
 
 === Database Initialization with R2DBC
 Support for script-based initialization of an SQL database accessed via R2DBC has been added.
 By default, scripts on the classpath named `schema.sql` and `data.sql` will be applied to the database automatically.
 The initialization can be customized using the `spring.sql.init.*` configuration properties. Please
 see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
-
 
 
 === Metrics for Spring Data Repositories
@@ -62,6 +61,11 @@ By default, metrics are named `spring.data.repository.invocations`. To learn mor
 === @Timed Metrics with WebFlux
 Aligning its capabilities with those of Spring MVC, `@Timed` can now be used to manually enable timing of requests handled by WebFlux controllers and functional handlers.
 To use manual timing, set `management.metrics.web.server.request.autotime.enabled` to `false`.
+
+
+=== MongoDB Metrics
+When using Actuator, metrics for Mongo's connection pool and commands sent by the client are now generated automatically.
+To learn more about MongoDB metrics, please see {docs}production-ready-features.html#production-ready-metrics-mongodb[the relevant section of the reference documentation].
 
 
 === HTTP/2 over TCP (h2c)
