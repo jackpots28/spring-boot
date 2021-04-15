@@ -52,6 +52,10 @@ The initialization can be customized using the `spring.sql.init.*` configuration
 see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
 
 
+=== Gradle 7.x support
+Spring Boot's Gradle plugin now supports Gradle 7.x. Gradle 6.8.x is also supported.
+
+
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
 
