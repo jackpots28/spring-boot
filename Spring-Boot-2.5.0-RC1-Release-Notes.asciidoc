@@ -97,6 +97,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - When Spring Security is on the classpath, configuration properties can now be bound to `RSAPublicKey` and `RSAPrivateKey`.
 - The RabbitMQ `ConnectionFactory` used by Spring AMQP can now be customized using a `ConnectionFactoryCustomizer` bean.
 - Embedded database auto-configured can now be controlled using the new `spring.datasource.embedded-database-connection` configuration property. It can be set to any of the values of `EmbeddedDatabaseConnection`, including `none` to disable embedded database auto-configured entirely.
+- `CloudPlatform` can now automatically detect Azure App Service.
 
 == Deprecations in Spring Boot 2.5.0 RC1
 None.
