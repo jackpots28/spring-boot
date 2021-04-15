@@ -49,6 +49,11 @@ see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[referen
 
 
 
+=== Metrics for Spring Data Repositories
+Actuator will now generate Micrometer metrics for Spring Data repositories.
+By default, metrics are named `spring.data.repository.invocations`. To learn more, please see the {docs}production-ready-features.html#production-ready-metrics-data-repository[relevant section of the reference documentation].
+
+
 === HTTP/2 over TCP (h2c)
 All four embedded web containers now support HTTP/2 over TCP (h2c) without any manual customization. To enable h2c, set `server.http2.enabled` is `true` and leave `server.ssl.enabled` set to `false` (its default value).
 
