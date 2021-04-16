@@ -26,12 +26,6 @@ If you require separate credentials for schema and data initialization, define y
 
 
 
-=== MVC Path Matching Strategy
-Spring MVC is now configured to use PathPattern-based path matching by default.
-This aligns its behaviour with Spring WebFlux.
-If you prefer to use Ant-based path matching, set `spring.mvc.pathmatch.matching-strategy` to `ant-path-matcher`.
-
-
 === Minimum requirements changes
 Projects built with Gradle now require Gradle 6.8 or later.
 
@@ -46,6 +40,7 @@ A `/quartz` endpoint has been added to Actuator. It provides detailed informatio
 Please see {actuator-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
 
 
+
 === Database Initialization with R2DBC
 Support for script-based initialization of an SQL database accessed via R2DBC has been added.
 By default, scripts on the classpath named `schema.sql` and `data.sql` will be applied to the database automatically.
@@ -53,9 +48,11 @@ The initialization can be customized using the `spring.sql.init.*` configuration
 see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
 
 
+
 === Metrics for Spring Data Repositories
 Actuator will now generate Micrometer metrics for Spring Data repositories.
 By default, metrics are named `spring.data.repository.invocations`. To learn more, please see the {docs}production-ready-features.html#production-ready-metrics-data-repository[relevant section of the reference documentation].
+
 
 
 === @Timed Metrics with WebFlux
@@ -63,9 +60,11 @@ Aligning its capabilities with those of Spring MVC, `@Timed` can now be used to 
 To use manual timing, set `management.metrics.web.server.request.autotime.enabled` to `false`.
 
 
+
 === MongoDB Metrics
 When using Actuator, metrics for Mongo's connection pool and commands sent by the client are now generated automatically.
 To learn more about MongoDB metrics, please see {docs}production-ready-features.html#production-ready-metrics-mongodb[the relevant section of the reference documentation].
+
 
 
 === HTTP/2 over TCP (h2c)
@@ -110,6 +109,12 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - `server.tomcat.keep-alive-timeout` can be used to configure how long Tomcat will wait for another request before closing a keep-alive connection.
 - `server.tomcat.max-keep-alive-requests` can be used to control the maximum number of requests that can be made on a keep-alive connection before it is closed.
 - `spring.webflux.session.cookie.same-site` can be used to configure WebFlux's SameSite cookie policy. It is lax by default.
+- Apache HttpClient 5 is now auto-configured for use with WebClient.
+- A new `ApplicationEnvironment` class has been introduced which should improve a small performance boost.
+- You can now configure Netty memory using the `spring.netty.leak-detection` property.
+
+
 
 == Deprecations in Spring Boot 2.5.0 RC1
-None.
+
+- `ActuatorMediaType` and `ApiVersion` in `org.springframework.boot.actuate.endpoint.http` in favor of equivalents in `org.springframework.boot.actuate.endpoint`
