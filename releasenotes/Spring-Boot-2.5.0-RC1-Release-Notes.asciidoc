@@ -87,7 +87,7 @@ Spring Boot's Gradle plugin now supports Gradle 7.x. Gradle 6.8.x is also suppor
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
 
-- https://spring.io/blog/2021/04/14/spring-data-2021-0-goes-ga[Spring Data 2021.0.0]
+- https://spring.io/blog/2021/04/20/what-s-new-in-spring-data-2021-0[Spring Data 2021.0.0]
 - Spring Security 5.5.0-RC1
 - https://spring.io/blog/2021/04/14/spring-integration-5-5-rc1-5-4-6-5-3-7-available[Spring Integration 5.5.0-RC1]
 - https://spring.io/blog/2021/04/14/spring-for-apache-kafka-2-7-0-available[Spring Kafka 2.7.0]
