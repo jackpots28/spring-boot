@@ -1,4 +1,4 @@
-Spring Boot uses `@Deprecation` annotations and Javadoc tags to indicate that a method, constructor or class will be removed in a future release. As much as possible, deprecated code will remain for at least one subsequent release. For example, a method deprecated in Spring Boot 2.2 will still be available in Spring Boot 2.3 but will be removed in Spring Boot 2.4.
+Spring Boot uses `@Deprecation` annotations and Javadoc tags to indicate that a method, constructor or class will be removed in a future release. As much as possible, deprecated code will remain for at least two subsequent releases. For example, an API marked `@deprecated since 2.2.0` would be subject for removal in a 2.4.0 release.
 
 The Javadoc used for deprecations uses the following form:
 
