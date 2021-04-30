@@ -22,16 +22,18 @@ link:Spring-Boot-Config-Data-Migration-Guide[**v2.4+ Config Data**]
 
 ## Help
 
-link:Spring-Boot-Configuration-Binding[**Configuration binding**]
+link:Spring-Boot-Configuration-Binding[**Configuration Binding**]
 
-link:IDE-binding-features[**IDE binding features**]
+link:IDE-binding-features[**IDE Binding Features**]
 
 link:Building-On-Spring-Boot[**Building on Spring Boot**]
 
 
 ## Development Process
 
-link:Working-with-Git-branches[**Working with Git branches**]
+link:Working-with-the-Code[**Working with the Code**]
+
+link:Working-with-Git-branches[**Working with Git Branches**]
 
 link:Merging-Pull-Requests[**Merging Pull Requests**]
 
