@@ -17,6 +17,14 @@ The project can be built from the root directory using the standard Gradle comma
 
 
 
+== Tests Requiring Docker
+
+Some integration tests that run as part of the Spring Boot build rely on a Docker daemon to test against live services using https://www.testcontainers.org/[Testcontainers] or to test build plugin features. 
+These tests will automatically be disabled if a local Docker daemon is not available.
+If a local Docker daemon is running, the tests may fail if there are insufficient resources allocated to the Docker daemon. 
+The integration tests may require 20 GB of disk image size or more to be allocated to the Docker daemon. 
+
+
 = Updating the Reference Documentation
 
 The reference documentation is stored in this repository, see `spring-boot-project/spring-boot-docs/src/docs/asciidoc`.
