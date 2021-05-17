@@ -264,7 +264,7 @@ For advanced scenarios, you can now define `ImplicitNamingStrategy` or `Physical
 It is now also possible to customize the properties Hibernate uses in a more fine-grained way by exposing a `HibernatePropertiesCustomizer` bean.
 
 === MongoDB Client Customization
-It is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
+When using the reactive driver, it is now possible to apply advanced customizations to the Mongo client that Spring Boot auto-configures by defining a bean of type `MongoClientSettingsBuilderCustomizer`.
 
 === Redis
 Cache defaults for Redis can now be configured using `spring.cache.redis.*` properties.
