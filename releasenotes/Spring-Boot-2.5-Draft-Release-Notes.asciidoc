@@ -127,14 +127,6 @@ Check out the {gradle-docs}#packaging-layered-archives[Gradle] and {maven-docs}#
 
 
 
-=== Custom Buildpack Builder Support
-The Maven and Gradle plugins both now support the use of custom Buildpacks.
-You can set the `buildpacks` property to point at directories, tar.gz files, specific builder references or Docker images.
-
-See the updated {gradle-docs}#packaging-oci-images[Gradle] and {maven-docs}#packaging-oci-images[Maven] reference documentation for more details.
-
-
-
 === Jetty 10
 Spring Boot 2.5 can now use Jetty 10 as an embedded web server.
 Since Jetty 10 requires Java 11, our default Jetty version will remain as 9.
@@ -161,7 +153,15 @@ The response returned will depend on the accept header that is provided with the
 
 
 
-=== Docker Buildpack Support
+=== Docker Image Building Support
+
+
+
+==== Custom Buildpacks
+The Maven and Gradle plugins both now support the use of custom Buildpacks.
+You can set the `buildpacks` property to point at directories, tar.gz files, specific builder references or Docker images.
+
+See the updated {gradle-docs}#packaging-oci-images[Gradle] and {maven-docs}#packaging-oci-images[Maven] reference documentation for more details.
 
 
 
@@ -169,6 +169,8 @@ The response returned will depend on the accept header that is provided with the
 The Maven and Gradle plugins now both support volume bindings that can be passed to the buildpack builder.
 These allow you to bind local paths or volumes for the buildpack to use.
 
+
+See the updated {gradle-docs}#packaging-oci-images[Gradle] and {maven-docs}#packaging-oci-images[Maven] reference documentation for more details.
 
 
 ==== War Support
