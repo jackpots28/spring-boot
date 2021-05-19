@@ -46,6 +46,7 @@ Following its removal from Spring Data in 2021.0.0, auto-configuration for Sprin
 The `/info` actuator endpoint is no longer exposed over the web by default.
 Additionally, if Spring Security is on the classpath, the endpoint requires authenticated access by default.
 
+Refer to the documentation on https://docs.spring.io/spring-boot/docs/2.5.0-SNAPSHOT/reference/htmlsingle/#actuator.endpoints.exposing[exposing] and https://docs.spring.io/spring-boot/docs/2.5.0/reference/htmlsingle/#actuator.endpoints.security[securing] actuator endpoints to change these new defaults. 
 
 
 === Default Expression Language (EL) Implementation
