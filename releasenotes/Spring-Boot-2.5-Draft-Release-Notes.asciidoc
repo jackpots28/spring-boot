@@ -25,7 +25,7 @@ If you require separate credentials for schema and data initialization, define y
 
 ==== Hibernate and data.sql
 By default, `data.sql` scripts are now run before Hibernate is initialized.
-This aligns the behaviour of basic script-based initialization with that of Flyway and Liquibase.
+This aligns the behavior of basic script-based initialization with that of Flyway and Liquibase.
 If you want to use `data.sql` to populate a schema created by Hibernate, set `spring.jpa.defer-datasource-initialization` to `true`.
 While mixing database initialization technologies is not recommended, this will also allow you to use a `schema.sql` script to build upon a Hibernate-created schema before it's populated via `data.sql`.
 
@@ -64,7 +64,7 @@ You can still use the `server.error.include-message` property if you want messag
 
 
 === Logging Shutdown Hooks
-We now register a logging shutdown hook by default for jar based applications to ensure that release logging resources are released when the JVM exits.
+We now register a logging shutdown hook by default for jar based applications to ensure that logging resources are released when the JVM exits.
 If your application is deployed as a war then the shutdown hook is not registered since the servlet container usually handles logging concerns.
 
 Most applications will want the shutdown hook. However, if your application has complex context hierarchies, then you may need to disable it.
@@ -221,7 +221,7 @@ To learn more about MongoDB metrics, please see {docs}production-ready-features.
 === Actuator Endpoint for Quartz
 A `/quartz` endpoint has been added to Actuator.
 It provides detailed information about Quartz jobs and triggers.
-Please see {actuator-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
+Please see {actuator-api-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
 
 
 
