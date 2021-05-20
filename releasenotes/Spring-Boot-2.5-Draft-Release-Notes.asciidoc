@@ -46,7 +46,8 @@ Following its removal from Spring Data in 2021.0.0, auto-configuration for Sprin
 The `/info` actuator endpoint is no longer exposed over the web by default.
 Additionally, if Spring Security is on the classpath, the endpoint requires authenticated access by default.
 
-Refer to the documentation on https://docs.spring.io/spring-boot/docs/2.5.0/reference/htmlsingle/#actuator.endpoints.exposing[exposing] and https://docs.spring.io/spring-boot/docs/2.5.0/reference/htmlsingle/#actuator.endpoints.security[securing] actuator endpoints to change these new defaults. 
+Refer to the documentation on https://docs.spring.io/spring-boot/docs/2.5.0/reference/htmlsingle/#actuator.endpoints.exposing[exposing] and https://docs.spring.io/spring-boot/docs/2.5.0/reference/htmlsingle/#actuator.endpoints.security[securing] actuator endpoints to change these new defaults.
+
 
 
 === Default Expression Language (EL) Implementation
@@ -111,33 +112,45 @@ TIP: Check link:Spring-Boot-2.5-Configuration-Changelog[the configuration change
 
 
 
-=== Java 16 Support
-This release provides support and is tested against Java 16.
-Spring Boot 2.5 remains compatible with Java 8.
+=== Environment Variable Prefixes
+It's now possible to specify a prefix for system environment variables so that you can run multiple different Spring Boot applications in the same environment.
+Use `SpringApplication.setEnvironmentPrefix(...)` to set the prefix that you want to use when binding properties.
+
+For example, the following will add a `myapp` prefix:
+
+[source,java]
+----
+SpringApplication application = new SpringApplication(MyApp.class);
+application.setEnvironmentPrefix("myapp");
+application.run(args);
+----
+
+All properties will now expect a prefixed version.
+For example, to change the server port you can set `MYAPP_SERVER_PORT`.
 
 
 
-=== Gradle 7 Support
-The Spring Boot Gradle plugin supports and is tested against Gradle 7.0.x.
+=== HTTP/2 over TCP (h2c)
+All four embedded web containers now support HTTP/2 over TCP (h2c) without any manual customization. To enable h2c, set `server.http2.enabled` is `true` and leave `server.ssl.enabled` set to `false` (its default value).
 
 
 
-=== `GET` requests to `actuator/startup`
-The actuator's `startup` endpoint now supports `GET` requests. Unlike a `POST` request, a `GET` request to the endpoint does not drain the event buffer and events will continue to be held in memory.
+=== Generic DataSource Initialization
+A new generic mechanism is now available if you write code that initializes a DataSource.
+This mechanism is also now used internally to setup correct bean dependencies for Flyway, Liquibase and Script based initialization.
+
+Most developers won't need to directly make use of the new mechanism.
+However, if you are developing a third-party starter for a data access library, you may want to provide a `DependsOnDataSourceInitializationDetector`.
+See the {docs}/howto.html#howto-initialize-a-database-configuring-dependencies-initializer-detection[updated reference documentation] for details.
 
 
-=== Layered WARs for use with Docker
-The Spring Boot Maven and Gradle plugins now allow you to create layered WARs for use with Docker images.
-Layered WARs work in a similar way to the Layered JAR support that was provided in earlier versions of Spring Boot.
-Check out the {gradle-docs}#packaging-layered-archives[Gradle] and {maven-docs}#repackage-layers[Maven] reference documentation for more details.
 
+=== Database Initialization with R2DBC
+Support for script-based initialization of an SQL database accessed via R2DBC has been added.
+By default, scripts on the classpath named `schema.sql` and `data.sql` will be applied to the database automatically.
+The initialization can be customized using the `spring.sql.init.*` configuration properties. Please
+see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
 
-
-=== Jetty 10
-Spring Boot 2.5 can now use Jetty 10 as an embedded web server.
-Since Jetty 10 requires Java 11, our default Jetty version will remain as 9.
-
-To upgrade to Jetty 10, declare a dependency directly or use the `jetty.version` property in your pom.xml.
 
 
 === Liquibase DataSource
@@ -145,9 +158,12 @@ If you define a custom DataSource for use with Liquibase we now configure it usi
 We previously used a pooling datasource which was unnecessary and inefficient for database initialization.
 
 
-=== OpenMetrics for Prometheus
-The `/actuator/prometheus` actuator endpoint can now provide both standard Prometheus as well as OpenMetrics responses.
-The response returned will depend on the accept header that is provided with the HTTP request.
+
+
+=== Layered WARs
+The Spring Boot Maven and Gradle plugins now allow you to create layered WARs for use with Docker images.
+Layered WARs work in a similar way to the Layered JAR support that was provided in earlier versions of Spring Boot.
+Check out the {gradle-docs}#packaging-layered-archives[Gradle] and {maven-docs}#repackage-layers[Maven] reference documentation for more details.
 
 
 
@@ -167,8 +183,8 @@ See the updated {gradle-docs}#packaging-oci-images[Gradle] and {maven-docs}#pack
 The Maven and Gradle plugins now both support volume bindings that can be passed to the buildpack builder.
 These allow you to bind local paths or volumes for the buildpack to use.
 
-
 See the updated {gradle-docs}#packaging-oci-images[Gradle] and {maven-docs}#packaging-oci-images[Maven] reference documentation for more details.
+
 
 
 ==== War Support
@@ -177,61 +193,16 @@ The existing `mvn spring-boot:image` or `./gradlew bootBuildImage` commands shou
 
 
 
-=== Environment Variable Prefixes
-It's now possible to specify a prefix for system environment variables so that you can run multiple different Spring Boot applications in the same environment.
-Use `SpringApplication.setEnvironmentPrefix(...)` to set the prefix that you want to use when binding properties.
-
-For example, the following will add a `myapp` prefix:
-
-[source,java]
-----
-SpringApplication application = new SpringApplication(MyApp.class);
-application.setEnvironmentPrefix("myapp");
-application.run(args);
-----
-
-All properties will now expect a prefixed version.
-For example, to change the server port you can set `MYAPP_SERVER_PORT`.
-
-
-
-=== DataSource Initialization
-A new generic mechanism is now available if you write code that initializes a DataSource.
-This mechanism is also now used internally to setup correct bean dependencies for Flyway, Liquibase and Script based initialization.
-
-Most developers won't need to directly make use of the new mechanism.
-However, if you are developing a third-party starter for a data access library, you may want to provide a `DependsOnDataSourceInitializationDetector`.
-See the {docs}/howto.html#howto-initialize-a-database-configuring-dependencies-initializer-detection[updated reference documentation] for details.
-
-
-
-=== Documentation Updates
-The HTML documentation published by the project has an updated look-and-feel and some new features.
-You can now easily copy snippets of code to the clipboard by hovering over the sample and clicking the "copy" icon.
-In addition, many of the samples now include full import statements that can be shown or hidden as required.
-
-We also now have a "dark theme" switcher at the top of each document.
-
-
-
-
-=== Actuator Endpoint for Quartz
-A `/quartz` endpoint has been added to Actuator. It provides detailed information about Quartz jobs and triggers.
-Please see {actuator-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
-
-
-
-=== Database Initialization with R2DBC
-Support for script-based initialization of an SQL database accessed via R2DBC has been added.
-By default, scripts on the classpath named `schema.sql` and `data.sql` will be applied to the database automatically.
-The initialization can be customized using the `spring.sql.init.*` configuration properties. Please
-see the {docs}howto.html#howto-initialize-a-database-using-basic-scripts[reference documentation] for further details.
+=== OpenMetrics for Prometheus
+The `/actuator/prometheus` actuator endpoint can now provide both standard Prometheus as well as OpenMetrics responses.
+The response returned will depend on the accept header that is provided with the HTTP request.
 
 
 
 === Metrics for Spring Data Repositories
 Actuator will now generate Micrometer metrics for Spring Data repositories.
-By default, metrics are named `spring.data.repository.invocations`. To learn more, please see the {docs}production-ready-features.html#production-ready-metrics-data-repository[relevant section of the reference documentation].
+By default, metrics are named `spring.data.repository.invocations`.
+To learn more, please see the {docs}production-ready-features.html#production-ready-metrics-data-repository[relevant section of the reference documentation].
 
 
 
@@ -247,8 +218,16 @@ To learn more about MongoDB metrics, please see {docs}production-ready-features.
 
 
 
-=== HTTP/2 over TCP (h2c)
-All four embedded web containers now support HTTP/2 over TCP (h2c) without any manual customization. To enable h2c, set `server.http2.enabled` is `true` and leave `server.ssl.enabled` set to `false` (its default value).
+=== Actuator Endpoint for Quartz
+A `/quartz` endpoint has been added to Actuator.
+It provides detailed information about Quartz jobs and triggers.
+Please see {actuator-docs}#quartz[the relevant section of the Actuator's API documentation] for further details.
+
+
+
+=== `GET` requests to `actuator/startup`
+The actuator's `startup` endpoint now supports `GET` requests.
+Unlike a `POST` request, a `GET` request to the endpoint does not drain the event buffer and events will continue to be held in memory.
 
 
 
@@ -256,6 +235,34 @@ All four embedded web containers now support HTTP/2 over TCP (h2c) without any m
 Actuator's health endpoint now shows the health of the targets of an `AbstractRoutingDataSource`.
 Each target `DataSource` is named using its routing key.
 As before, to ignore routing data sources in the health endpoint, set `management.health.db.ignore-routing-data-sources` to `true`.
+
+
+
+=== Java 16 Support
+This release provides support and is tested against Java 16.
+Spring Boot 2.5 remains compatible with Java 8.
+
+
+
+=== Gradle 7 Support
+The Spring Boot Gradle plugin supports and is tested against Gradle 7.0.x.
+
+
+
+=== Jetty 10 Support
+Spring Boot 2.5 can now use Jetty 10 as an embedded web server.
+Since Jetty 10 requires Java 11, our default Jetty version will remain as 9.
+
+To upgrade to Jetty 10, declare a dependency directly or use the `jetty.version` property in your pom.xml.
+
+
+
+=== Documentation Updates
+The HTML documentation published by the project has an updated look-and-feel and some new features.
+You can now easily copy snippets of code to the clipboard by hovering over the sample and clicking the "copy" icon.
+In addition, many of the samples now include full import statements that can be shown or hidden as required.
+
+We also now have a "dark theme" switcher at the top of each document.
 
 
 
@@ -287,75 +294,39 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 
 
-
-
-
-
-
-
-
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
 
-- https://spring.io/blog/2020/12/09/first-milestone-of-spring-data-2021-0-0-released[Spring Data 2021.0.0-M1]
-- https://github.com/spring-projects/spring-hateoas/milestone/54?closed=1[Spring HATEOAS 1.3.0-M1]
-- https://docs.spring.io/spring-integration/docs/5.5.0-M1/reference/html/whats-new.html#whats-new[Spring Integration 5.5.0-M1]
-- https://github.com/spring-projects/spring-security/releases/tag/5.5.0-M1[Spring Security 5.5.0-M1]
-- https://github.com/spring-projects/spring-session/releases/tag/2.5.0-M1[Spring Session 2021.0.0-M1]
-
-Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
-
-- Artemis 2.16
-- Cassandra Driver 4.10
-- Embedded Mongo 3.0
-- Flyway 7.5
-- Groovy 3.0
-- Hibernate Validator 6.2
-- Jackson 2.12
-- Jersey 2.33
-- Kafka 2.7
-- Liquibase 4.2
-- Mockito 3.7
-- Oracle Database 21.1
-- Solr 8.7
-
-Spring Boot 2.5 moves to new versions of several Spring projects:
-
-- https://spring.io/blog/2021/02/18/spring-data-2021-0-m4-2020-0-sr5-neumann-sr7-and-moore-sr13-released[Spring Data 2021.0.0-M4]
-- https://docs.spring.io/spring-integration/docs/5.5.0-M2/reference/html/whats-new.html#whats-new[Spring Integration 5.5.0-M2]
-- https://github.com/spring-projects/spring-security/releases/tag/5.5.0-21[Spring Security 5.5.0-M2]
-
-Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
-
-- MongoDB 4.2.0-beta1
-- Lettuce 6.1.0.M1
-- JUnit Jupiter 5.7.1
-
-- https://spring.io/blog/2021/03/17/spring-data-2021-0-0-m5-2020-0-6-and-neumann-sr8-released[Spring Data 2021.0.0-M5]
-- https://spring.io/blog/2021/03/15/spring-security-5-5-0-m3-released[Spring Security 5.5.0-M3]
-- Spring Integration 5.5.0-M3
-- Spring Kafka 2.7.0-RC1
-
-Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
-
-- Kotlin 1.4.31
-- Flyway 7.7.0
-
-- https://spring.io/blog/2021/04/20/what-s-new-in-spring-data-2021-0[Spring Data 2021.0.0]
-- Spring Security 5.5.0-RC1
-- https://spring.io/blog/2021/04/14/spring-integration-5-5-rc1-5-4-6-5-3-7-available[Spring Integration 5.5.0-RC1]
+- https://spring.io/blog/2021/04/20/what-s-new-in-spring-data-2021-0[Spring Data 2021.0]
+- https://docs.spring.io/spring-integration/docs/5.5.x/reference/html/whats-new.html#whats-new[Spring Integration 5.5]
+- https://docs.spring.io/spring-security/site/docs/5.5.x/reference/html5/#new[Spring Security 5.5]
+- Spring Session 2021.0
+- Spring HATEOAS 1.3
 - https://spring.io/blog/2021/04/14/spring-for-apache-kafka-2-7-0-available[Spring Kafka 2.7.0]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-- Kotlin 1.5.0-RC
+- Kotlin 1.5
+- Groovy 3.0
+- Flyway 7.7
+- Liquibase 4.2
+- Jackson 2.12
+- Kafka 2.7
+- Cassandra Driver 4.10
+- Embedded Mongo 3.0
+- Hibernate Validator 6.2
+- Jersey 2.33
+- Mockito 3.7
+- MongoDB 4.2
+- JUnit Jupiter 5.7
 - Elasticsearch 7.12
 
 
 
-== Deprecations in Spring Boot 2.5
+== Notable Deprecations in Spring Boot 2.5
+The following notable deprecations have been made in Spring Boot 2.5
 
 - `ActuatorMediaType` and `ApiVersion` in `org.springframework.boot.actuate.endpoint.http` in favor of equivalents in `org.springframework.boot.actuate.endpoint`
-
-=== Support for jOOQ's `*Provider` callbacks
-Support for beans that implement jOOQ's `*Provider` callback interfaces or `Settings` has been deprecated. A `DefaultConfigurationCustomizer` should be used instead.
+- Support for beans that implement jOOQ's `*Provider` callback interfaces or `Settings` has been deprecated.
+A `DefaultConfigurationCustomizer` should be used instead.
+- `EntityManagerFactoryDependsOnPostProcessor` in `org.springframework.boot.autoconfigure.data.jpa` has been relocated to `org.springframework.boot.autoconfigure.orm.jpa`
