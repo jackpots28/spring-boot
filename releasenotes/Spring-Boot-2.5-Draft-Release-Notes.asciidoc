@@ -15,7 +15,7 @@
 
 === SQL Script DataSource Initialization
 The underlying method used to support `schema.sql` and `data.sql` scripts has been redesigned in Spring Boot 2.5.
-`spring.datasource.*` properties related to `DataSource` initialization have been deprecated in favour of new `spring.sql.init.*` properties that can also be used to initialise an SQL database accessed via R2DBC.
+`+++spring.datasource.*+++` properties related to `DataSource` initialization have been deprecated in favour of new `+++spring.sql.init.*+++` properties that can also be used to initialise an SQL database accessed via R2DBC.
 
 The new script-based SQL database initialization does not support using separate credentials for schema (DDL) and data (DML) changes.
 This reduces complexity and aligns its capabilities with Flyway and Liquibase.
