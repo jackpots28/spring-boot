@@ -202,7 +202,7 @@ The response returned will depend on the accept header that is provided with the
 === Metrics for Spring Data Repositories
 Actuator will now generate Micrometer metrics for Spring Data repositories.
 By default, metrics are named `spring.data.repository.invocations`.
-To learn more, please see the {docs}production-ready-features.html#production-ready-metrics-data-repository[relevant section of the reference documentation].
+To learn more, please see the {docs}actuator.html#actuator.metrics.supported.spring-data-repository[relevant section of the reference documentation].
 
 
 
@@ -214,7 +214,7 @@ To use manual timing, set `management.metrics.web.server.request.autotime.enable
 
 === MongoDB Metrics
 When using Actuator, metrics for Mongo's connection pool and commands sent by the client are now generated automatically.
-To learn more about MongoDB metrics, please see {docs}production-ready-features.html#production-ready-metrics-mongodb[the relevant section of the reference documentation].
+To learn more about MongoDB metrics, please see {docs}actuator.html#actuator.metrics.supported.mongodb[the relevant section of the reference documentation].
 
 
 
