@@ -56,7 +56,7 @@ The EL implementation that is included in Spring Boot's web and validation start
 
 
 === Messages in the Default Error View
-The `messsage` attribute in the default error view is now removed rather than blanked when it is not shown.
+The `message` attribute in the default error view is now removed rather than blanked when it is not shown.
 If you parse the error response JSON, you may need to deal with the missing item.
 
 You can still use the `server.error.include-message` property if you want messages to be included.
