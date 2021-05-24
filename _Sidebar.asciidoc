@@ -34,6 +34,8 @@ link:Building-On-Spring-Boot[**Building on Spring Boot**]
 
 link:Working-with-the-Code[**Working with the Code**]
 
+link::Team-Practices[**Team Practices**]
+
 link:Working-with-Git-branches[**Working with Git Branches**]
 
 link:Merging-Pull-Requests[**Merging Pull Requests**]
