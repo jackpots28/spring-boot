@@ -344,31 +344,164 @@ Don't use html markup or `{@link ...}` items.
 
 
 == Documentation
-Wiki
-Documentations
-Doc Samples
-Asciidoctor Formatting
-Generated Asciidoctor Snippets
-Extensions
+We publish reference documentation for Spring Boot, the Maven plugin and the Gradle plugin.
+We also publish actuator REST API documentation.
 
-== Team Communication
-Team Calls
+There are also additional ancillary documents and release notes that are maintained on the wiki.
+
+
+
+=== Aciidoctor
+Reference documentation, README files and wiki pages are all written using Asciidoctor markup.
+
+We try to follow https://asciidoctor.org/docs/asciidoc-recommended-practices/[the recommended practices] suggested by the Asciidoctor team.
+In particular, using "one sentence per line" has been most beneficial.
+
+In addition, we also do the following:
+
+* Use three blank spaces to separate headings from previous text.
+* Add anchors above each heading (rather than relying on generated anchors)
+* Use hierarchical `.` separated anchor names, with `-` used to split words.
+
+For example, here's some typical markup:
+
+[source,asciidoc]
+----
+[[some-title]]
+== Some Title
+A line of text.
+Another line of text.
+
+
+
+[[some-title.running-the-code]]
+=== Running the Code
+To run the code you need an IDE.
+----
+
+We also try to follow the suggestions in the https://github.com/spring-io/spring-asciidoctor-backends/blob/main/guides/style-guide.adoc[Spring Style Guide].
+
+
+
+==== Example Code
+All sample code should be extracted from the `.adoc` file to a distinct class that will be compiled during the build.
+This helps ensure that samples in the documentation don't contain any obvious errors.
+Some samples also include JUnit tests to ensure they work as expected.
+
+Samples are always extract to a package that matches the title anchor.
+For example, a sample under `[[some-title.running-the-code]]` would be in a package named `org.springframework.boot.docs.sometitle.runningthecode`.
+
+
+==== Extensions
+Spring Boot uses https://github.com/spring-io/spring-asciidoctor-extensions[spring-asciidoctor-extensions] and https://github.com/spring-io/asciidoctor-spring-backends[asciidoctor-spring-backends] to extend Asciidoctor functionailty.
+The https://github.com/spring-io/spring-asciidoctor-extensions#spring-boot[Spring Boot Extension] is particularly useful to ensure that configuration properties exist.
+
+
+
+=== Wiki
+We use the GitHub project wiki to host general purpose documentation and documentation that might need to change after a version has been released.
+For example, we use it to host project release notes.
+
+Wiki pages should be written in Asciidoctor rather than Markdown.
+
+
 
 == CI
+A Concourse instance hosted at ci.spring.io is used to produce CI builds.
+Builds are triggered on a commit and result in a new set of SNAPSHOT jars being published to https://repo.spring.io/snapshot.
 
-CI
-repo.spring.io
+CI builds are very important as allow bug reporters to try builds before they are published.
+
+Our Concourse pipeline is structured using a `pipeline.yml` file which is combined with `parameters.yml`.
+The aim is to keep the pipeline file as similar as possible across branches and keep the differences in the parameters file.
+
+We also perform releases using the CI infrastructure.
+
+
 
 == Releases
+Spring Boot minor releases are made every 6 months and patch releases are made as necessary.
+Everyone on the Spring Boot team can perform releases.
 
-Release Process
-Release Notes
-Release Checklist
-Changelog
-Release Process
+We use the internal https://github.com/spring-projects/spring-release-checklist[spring-release-checklist] tool to generate a checklist for each release.
+This checklist provides detailed instructions for all the steps that we perform during the release.
+
+Some of things that we do include:
+
+* Checking that issue titles are consistent
+* Checking that dependencies are up to date
+* Staging the release to https://repo.spring.io/staging
+* Sanity testing the staged binaries
+* Checking the documentation
+* Promoting the release to https://repo.spring.io/release and to Maven central
+* Cleaning up GitHub
+* Sending announcements
 
 
-== Other
-Regressions
-CVE Processes
-Gradle Build
+
+=== Generate Changelog
+The CI release script makes use of the https://github.com/spring-io/github-changelog-generator[github-changelog-generator] project to automatically generate a changelog page.
+This page is generated for all released versions and is automatically attached to the release.
+
+For major and minor releases we will manually edit the changelog and provide a link to the release notes.
+
+
+=== Release Notes
+Release notes are a vitally important part of any Spring Boot minor or major release.
+They are user-centric documents aimed at helping with upgrades.
+
+A writers guide for release notes and other release documentation is available https://github.com/spring-io/github-changelog-generator/wiki/Writing-Release-Documentation[here].
+
+One aspect that is unique to Spring Boot is that we also generate a config-diff document to attach to the release notes.
+We currently do this using https://github.com/snicoll-scratches/spring-boot-config/blob/main/spring-boot-config-diff/src/main/java/net/nicoll/boot/config/diff/ConfigDiffSample.java[this tool].
+
+
+
+== Team Communication
+Working on a distributed team with members in different timezones makes communication a particular challenge.
+
+As much as possible, we try to rely on asynchronous public communication.
+This usually means using GitHub issues, email and Slack.
+
+We've found from experience that asynchronous communication alone often isn't as productive as face-to-face video chat.
+For this reason we have three meetings each week where we try to focus on specific aspects of the project.
+Each meeting is 1 hour long and we try to stick to that schedule.
+
+Every two weeks we spend one of the meetings on a retro.
+This allows a fairly natural for us to discuss a wide range of issues and topics.
+We use https://github.com/pivotal/postfacto[Postfacto] to manage our retros.
+
+
+
+== Other Notes
+
+
+
+=== Regressions
+GitHub issues marked as `type: regression` are used to indicate functionality that we've broken between releases.
+These tend to be the issues that we want to fix quickly.
+
+Generally with a regression we'll first add a failing test case to prove the problem exists.
+The tests usually include a reference to the GitHub issue, e.g:
+
+[source,java]
+----
+@Test // gh-12345
+void somethingWhenSomeConditionDoesIt() {
+  // ...
+}
+----
+
+
+
+=== CVE Processes
+We follow the standard Spring CVE process and use a private issue tracker to track security problems.
+GitHub issues should not be used for security problems.
+
+
+
+=== Gradle Build
+Spring Boot 2.3 switched our build system from Maven to Gradle.
+Gradle has provided a big performance boost thanks to its intelligent caching and avoidance algorithms.
+
+Conventions used in the build script are provided in the `buildSrc` folder.
