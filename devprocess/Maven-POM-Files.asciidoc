@@ -1,3 +1,6 @@
+
+NOTE: Spring Boot has migrated to Gradle, this page is no longer relevant.
+
 == Dependency management
 Spring Boot is a multi-modules project, with management of dependencies split in two main areas:
 

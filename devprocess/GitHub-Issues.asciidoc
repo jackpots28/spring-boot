@@ -14,6 +14,7 @@ If necessary, the title of an issue or pull request should be updated to meet th
 Markdown formatting doesn't work well in issue titles and should be avoided. This is especially true for backticks which won't render correctly and may make the release notes look odd.
 
 
+
 === Bugs including regressions and blockers
 The title should describe the problem, rather than the solution.
 This will hopefully make it easier for a user to find an issue when they're looking to see if their problem has already been fixed or reported.
@@ -101,9 +102,13 @@ If appropriate, the following comment can be added:
 Thanks for the report, I've edited your description to replace "guys" with "everyone". While it may seem like a small thing, some people feel excluded by "guys" and we don't want them to.
 ----
 
+
+
 === Labels
 We use issue labels extensively for triaged issues.
 Our labels are divided into four categories:
+
+
 
 ==== Status
 - `waiting-for-triage`: Automatically added by spring-issuemaster on new issues/PRs so they can be addressed by the team.
@@ -117,12 +122,17 @@ Our labels are divided into four categories:
 - `invalid`: Used on issues that are not reproducible.
 - `on-hold`: Used on issues/PRs that shouldn't be done now and need some more thought.
 - `ideal-for-contribution`: Used for issues that are suitable for PRs.
+- `forward-port`: Used to indicate a forward-port of an issue from an earlier milestone.
+
+
 
 ==== For
 - `external-project`: Added on issues that correspond to a different project and should be raised there.
 - `merge-with-amendments`: Added on PRs that should be merge but with additional changes.
 - `stackoverflow`: Added on issues that are questions and not bug reports or enhancement requests.
 - `team-attention`: Added on issues to gather input from other team members.
+
+
 
 ==== Type
 - `bug`: Added on issues/PRs that demonstrate incorrect/unexpected behavior.
@@ -132,6 +142,8 @@ Our labels are divided into four categories:
 - `regression`: Added on issues/PRs that indicate breaking functionality in a previous release.
 - `blocker`: Added on issues/PRs that block the next release.
 - `dependency-upgrade`: Added on issues/PRs that involve upgrading to a new version for a dependency.
+
+
 
 ==== Theme
 Themes indicate what chunk of work the issue/PR is related to and help grouping/prioritization of issues. Every feature release tends to have a different set of themes.
