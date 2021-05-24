@@ -22,7 +22,7 @@ As much as possible, we try to automate things away.
 == Inclusivity
 We strive to make Spring Boot an inclusive project and include a https://github.com/spring-projects/spring-boot/blob/main/CODE_OF_CONDUCT.adoc[code of conduct] that we enforce.
 Whenever possible we avoid oppressive language and follow https://tools.ietf.org/id/draft-knodel-terminology-00.html[IEFT recommendations].
-This extends to the issue tracker where will routinely edit issue descriptions, for example, replacing "Hi Guys" with "Hi Team".
+This extends to the issue tracker where we will routinely edit issue descriptions, for example, replacing "Hi Guys" with "Hi Team".
 
 
 
@@ -79,7 +79,7 @@ Bugs should be targeted to the oldest supported release, unless they are particu
 The upgrade policy for third-party dependencies is documented link:Supported-Versions#third-party-dependencies[here].
 We use a tool called Bomr to upgrade dependencies.
 
-Minor versions will always try to move to the latest version of a third-party dependency.
+Minor versions will always try to move to the latest versions of third-party dependencies.
 
 
 
@@ -95,7 +95,7 @@ The https://github.com/spring-projects/spring-boot/tree/main/spring-boot-tests/s
 Spring Boot releases minor versions every 6 months.
 We release on the 3rd Thursday of the month.
 
-Details of the schedule are availble https://github.com/spring-projects/spring-boot/wiki/Supported-Versions#releases[here].
+Details of the schedule are available https://github.com/spring-projects/spring-boot/wiki/Supported-Versions#releases[here].
 
 
 
@@ -184,10 +184,10 @@ The following blogs are worth reading on the subject:
 
 === Maintenance Branches
 The `main` branch of the Spring Boot repository contains the latest version of Spring Boot.
-This is usually the next minor or major version, but it may also be the next patch release if maintenance branches have not yet been created.
+This is usually the next minor or major version, but it may also be the next patch release if a maintenance branch has not yet been created.
 
 We keep maintenance branches in form `<major>.<minor>.x` for all active versions.
-For example, if `main` is for an upcoming `2.3.0` version, we'd have `2.2.x` and `2.1.x` maintenance branches.
+For example, if `main` is for an upcoming `2.3.0` version, we'd have (at a minimum) `2.2.x` and `2.1.x` maintenance branches.
 
 Spring Boot uses forward-merges to apply fixes from maintenance branches forward.
 Please read link:Working-with-Git-branches[Working with Git Branches] for more details.
@@ -211,23 +211,23 @@ See link:Working-with-the-Code[Working with the Code] for detailed instructions 
 
 === Formatting
 Our codebase is automatically formatted using the `spring-javaformat` project.
-Whilst there are pros and cons to auto-formatting, we've found it to be beneficial.
+Whilst there are pros and cons to auto-formatting, we've found it to be most beneficial for our project.
 
-There, however, are still a few things that need manual teeaks:
+Even with auto-formatting, there are still a few things that require manual tweaks.
+Some important ones are listed below.
 
 
 
 ==== Fluent APIs
 Fluient APIs are often very hard to read when auto-formatted.
 To fix this, you can try moving to a one-statement-per-line style rather than chaining calls.
-
 Some fluent APIs also offer lambda callback variants which will look much better.
 
 If those tips don't work, using `@formatter: off`/`@formatter: on` can be used as a last resort.
 
 
 ==== Whitespace
-For formatter will not touch whitespace in a method body, but we generally like to remove it.
+Oor formatter will not touch whitespace in a method body, but we generally like to remove it.
 Removing body whitespace helps to make it easier to see where methods begin and end.
 
 If you have method body that is becoming long and hard to read, you might want to extract some private methods from it.
@@ -236,14 +236,14 @@ If you have method body that is becoming long and hard to read, you might want t
 ====
 Other Spring projects have different opinions on whitespace.
 Spring Framework has additional lines around constructors and when method signatures wrap.
-Spring Data uses whitespace within the method body.
+Spring Data uses whitespace liberally within the method body.
 ====
 
 
 
 === Checkstyle
 We use checkstyle to bing as much consistency as possible to our codebase and catch potential programming issue early.
-We will add new rules to the `spring-javaformat` project if we find things that we enforce.
+We will add new rules to the `spring-javaformat` project if we find things that we can enforce.
 
 Although checkstyle can be pain sometimes, we found it helpful overall and it's especially useful for contributors.
 
@@ -251,10 +251,9 @@ Although checkstyle can be pain sometimes, we found it helpful overall and it's 
 
 === Naming Classes/Methods
 Naming classes and methods is something that cannot be automated so we generally rely on team review.
-We try to follow the conventions already established by the Spring Framework.
+We try to follow the conventions already established by the Spring Framework team.
 
-Class and method names in Spring Boot can be quite long, especially for classes that are more internal.
-
+Class and method names in Spring Boot can be quite long, especially for classes that are somewhat internal.
 
 
 
@@ -275,7 +274,7 @@ We use Mockito for mocking.
 Mostly there's a 1-1 mapping between a class and its unit tests.
 For example, `SpringApplication.java` will have a related `SpringApplicationTests.java` file.
 
-The top comment of the `+++*Tests+++` file has comment so that it's easy to `ctrl` + `click` back to the class being tested:
+The top comment of the `+++*Tests+++` file has a `+++{@link ...}+++` so that it's easy to `ctrl` + `click` back to the class being tested:
 
 [source,java]
 ----
@@ -292,14 +291,14 @@ class SpringApplicationTests {
 ----
 
 Sometimes we need to test the interactions between several classes.
-In these situations, we'll use `+++*IntegrationTests` as the test suffix.
+In these situations, we'll use `+++*IntegrationTests+++` as the test suffix.
 
 We also have "smoke test" projects that we use for high level integration tests.
 
 
 
 ==== Test Method Naming
-We like to use BDD (behavior driven development) style method names whevener possible.
+We like to use BDD (behavior driven development) style method names whenever possible.
 These are of the form: `<method-under-test>[when<condition>]<expecation>`.
 
 For example: `readLoadsFile` might test that the `read` method loads file contents.
@@ -314,7 +313,7 @@ Polish commits can be used if you find an older set of tests that need migrating
 Javadoc is a very important part of the Spring Boot API.
 All classes and all public methods should have high quality documentation.
 
-Advice that code should be "self documenting" is really applicable for our code so we tend have quite a lot of duplication in our javadoc.
+Advice that code should be "self documenting" is rarely applicable for our code so we tend have quite a lot of duplication in our javadoc.
 For example, a method javadoc may include a "Returns ..." commend and have a `@returns` tag as well.
 
 Often writing javadoc is a good way to verify that a class or method is named correctly.
@@ -389,7 +388,7 @@ This helps ensure that samples in the documentation don't contain any obvious er
 Some samples also include JUnit tests to ensure they work as expected.
 
 Samples are always extract to a package that matches the title anchor.
-For example, a sample under `[[some-title.running-the-code]]` would be in a package named `org.springframework.boot.docs.sometitle.runningthecode`.
+For example, a sample under `+++[[some-title.running-the-code]]+++` would be in a package named `org.springframework.boot.docs.sometitle.runningthecode`.
 
 
 ==== Extensions
@@ -468,7 +467,7 @@ For this reason we have three meetings each week where we try to focus on specif
 Each meeting is 1 hour long and we try to stick to that schedule.
 
 Every two weeks we spend one of the meetings on a retro.
-This allows a fairly natural for us to discuss a wide range of issues and topics.
+This allows a fairly natural way for us to discuss a wide range of issues and topics.
 We use https://github.com/pivotal/postfacto[Postfacto] to manage our retros.
 
 
