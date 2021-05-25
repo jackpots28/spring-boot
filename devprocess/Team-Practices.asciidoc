@@ -1,5 +1,5 @@
 As a team we are constantly refining the practices that we use to manage the Spring Boot project.
-This document provides an overview the most important ones.
+This document provides an overview of the most important ones.
 
 If you're an external contributor, you might find this document interesting, but you probably want to read link:Working-with-the-Code.asciidoc[Working with the Code] instead.
 
@@ -42,7 +42,7 @@ They should only contain bug fixes.
 
 === Minor Versions
 Minor versions contain new features.
-It should generally be possible to upgrade from a previous minor release without too much effort as long as the major version has not changes and no deprecated methods are being used.
+It should generally be possible to upgrade from a previous minor release without too much effort as long as the major version has not changed and no deprecated methods are being used.
 
 
 
@@ -101,13 +101,13 @@ Details of the schedule are available https://github.com/spring-projects/spring-
 
 == Managing Issues and Pull Requests
 Spring Boot is a popular project and as a result it has a lot of issues raised against it.
-In order to deal with the volume of issues, we have had to put in several processes to help with issue managed management.
+In order to deal with the volume of issues, we have had to put in several processes to help with issue management.
 
 
 
 === Dealing With Issues
-Out issue process is documented link:GitHub-Issues[in this wiki page].
-It covers the triage process, the labels we use and the milestone that have.
+Our issue process is documented link:GitHub-Issues[in this wiki page].
+It covers the triage process, the labels we use and the milestone that we have.
 
 
 
@@ -117,7 +117,7 @@ In order to generate release notes we add `status: forward-port`
 
 
 === Canned Responses
-We used GitHub's "saved replies" feature to quickly provide common respones in issues.
+We use GitHub's "saved replies" feature to quickly provide common responses in issues.
 For example, it's common for us to close issues that are questions rather than bugs.
 
 A list of our saved replies are available link:Saved-Replies[here].
@@ -186,7 +186,7 @@ The following blogs are worth reading on the subject:
 The `main` branch of the Spring Boot repository contains the latest version of Spring Boot.
 This is usually the next minor or major version, but it may also be the next patch release if a maintenance branch has not yet been created.
 
-We keep maintenance branches in form `<major>.<minor>.x` for all active versions.
+We keep maintenance branches in `<major>.<minor>.x` form for all active versions.
 For example, if `main` is for an upcoming `2.3.0` version, we'd have (at a minimum) `2.2.x` and `2.1.x` maintenance branches.
 
 Spring Boot uses forward-merges to apply fixes from maintenance branches forward.
@@ -199,7 +199,7 @@ As much as possible we try to make the Spring Boot codebase appear as if it were
 To do this, we rely on tools such as checkstyle and the `spring-javaformat` code formatter.
 We also regularly "polish" code to improve it and bring consistency.
 
-We hope that by having a consistent code style, it will be easier for contributors and the team to work on difference areas of the codebase.
+We hope that by having a consistent code style, it will be easier for contributors and the team to work on different areas of the codebase.
 
 
 
@@ -219,7 +219,7 @@ Some important ones are listed below.
 
 
 ==== Fluent APIs
-Fluient APIs are often very hard to read when auto-formatted.
+Fluent APIs are often very hard to read when auto-formatted.
 To fix this, you can try moving to a one-statement-per-line style rather than chaining calls.
 Some fluent APIs also offer lambda callback variants which will look much better.
 
@@ -227,7 +227,7 @@ If those tips don't work, using `@formatter: off`/`@formatter: on` can be used a
 
 
 ==== Whitespace
-Oor formatter will not touch whitespace in a method body, but we generally like to remove it.
+Our formatter will not touch whitespace in a method body, but we generally like to remove it.
 Removing body whitespace helps to make it easier to see where methods begin and end.
 
 If you have method body that is becoming long and hard to read, you might want to extract some private methods from it.
@@ -242,10 +242,10 @@ Spring Data uses whitespace liberally within the method body.
 
 
 === Checkstyle
-We use checkstyle to bing as much consistency as possible to our codebase and catch potential programming issue early.
+We use checkstyle to bring as much consistency as possible to our codebase and catch potential programming issues early.
 We will add new rules to the `spring-javaformat` project if we find things that we can enforce.
 
-Although checkstyle can be pain sometimes, we found it helpful overall and it's especially useful for contributors.
+Although checkstyle can be a pain sometimes, we found it helpful overall and it's especially useful for contributors.
 
 
 
@@ -258,7 +258,7 @@ Class and method names in Spring Boot can be quite long, especially for classes 
 
 
 === Polish Commits
-Every member of the team is encouraged to make "Polish" commits whenvever they find code that could be improved.
+Every member of the team is encouraged to make "Polish" commits whenever they find code that could be improved.
 A polish commit is a commit that makes the code easier to read or reason about, but does not change functionality.
 
 
@@ -304,7 +304,7 @@ These are of the form: `<method-under-test>[when<condition>]<expecation>`.
 For example: `readLoadsFile` might test that the `read` method loads file contents.
 Or `readWhenFileIsEmptyThrowsException` might check that the `read` method throws an exception if the file is empty.
 
-NOTE: Over the years we've refined out test naming conventions so things aren't as consistent as we'd like.
+NOTE: Over the years we've refined our test naming conventions so things aren't as consistent as we'd like.
 Polish commits can be used if you find an older set of tests that need migrating.
 
 
@@ -314,7 +314,7 @@ Javadoc is a very important part of the Spring Boot API.
 All classes and all public methods should have high quality documentation.
 
 Advice that code should be "self documenting" is rarely applicable for our code so we tend have quite a lot of duplication in our javadoc.
-For example, a method javadoc may include a "Returns ..." commend and have a `@returns` tag as well.
+For example, a method javadoc may include a "Returns ..." comment and have a `@returns` tag as well.
 
 Often writing javadoc is a good way to verify that a class or method is named correctly.
 If you find yourself writing different terms in the javadoc, then perhaps the code should be renamed.
@@ -334,8 +334,8 @@ The tags are not required for package-private classes.
 
 
 ==== ConfigurationProperties
-Javadoc for `@ConfigurationProperties` is a little unusual because we document that fields rather than the getters/setters.
-This allows the comments to be saved in the mata-data json file.
+Javadoc for `@ConfigurationProperties` is a little unusual because we document the fields rather than the getters/setters.
+This allows the comments to be saved in the meta-data json file.
 
 The field javadoc must also be plain text.
 Don't use html markup or `{@link ...}` items.
@@ -350,7 +350,7 @@ There are also additional ancillary documents and release notes that are maintai
 
 
 
-=== Aciidoctor
+=== Asciidoctor
 Reference documentation, README files and wiki pages are all written using Asciidoctor markup.
 
 We try to follow https://asciidoctor.org/docs/asciidoc-recommended-practices/[the recommended practices] suggested by the Asciidoctor team.
@@ -387,12 +387,12 @@ All sample code should be extracted from the `.adoc` file to a distinct class th
 This helps ensure that samples in the documentation don't contain any obvious errors.
 Some samples also include JUnit tests to ensure they work as expected.
 
-Samples are always extract to a package that matches the title anchor.
+Samples are always extracted to a package that matches the title anchor.
 For example, a sample under `+++[[some-title.running-the-code]]+++` would be in a package named `org.springframework.boot.docs.sometitle.runningthecode`.
 
 
 ==== Extensions
-Spring Boot uses https://github.com/spring-io/spring-asciidoctor-extensions[spring-asciidoctor-extensions] and https://github.com/spring-io/asciidoctor-spring-backends[asciidoctor-spring-backends] to extend Asciidoctor functionailty.
+Spring Boot uses https://github.com/spring-io/spring-asciidoctor-extensions[spring-asciidoctor-extensions] and https://github.com/spring-io/asciidoctor-spring-backends[asciidoctor-spring-backends] to extend Asciidoctor functionality.
 The https://github.com/spring-io/spring-asciidoctor-extensions#spring-boot[Spring Boot Extension] is particularly useful to ensure that configuration properties exist.
 
 
@@ -409,7 +409,7 @@ Wiki pages should be written in Asciidoctor rather than Markdown.
 A Concourse instance hosted at ci.spring.io is used to produce CI builds.
 Builds are triggered on a commit and result in a new set of SNAPSHOT jars being published to https://repo.spring.io/snapshot.
 
-CI builds are very important as allow bug reporters to try builds before they are published.
+CI builds are very important as they allow bug reporters to try snapshots before they are published.
 
 Our Concourse pipeline is structured using a `pipeline.yml` file which is combined with `parameters.yml`.
 The aim is to keep the pipeline file as similar as possible across branches and keep the differences in the parameters file.
