@@ -12,11 +12,25 @@
 == Upgrading from Spring Boot 2.4
 
 
-
 === SQL Script DataSource Initialization
 The underlying method used to support `schema.sql` and `data.sql` scripts has been redesigned in Spring Boot 2.5.
-`+++spring.datasource.*+++` properties related to `DataSource` initialization have been deprecated in favour of new `+++spring.sql.init.*+++` properties that can also be used to initialise an SQL database accessed via R2DBC.
+`+++spring.datasource.*+++` properties related to `DataSource` initialization have been deprecated in favor of new `+++spring.sql.init.*+++` properties.
+These properties can also be used to initialize an SQL database accessed via R2DBC.
 
+
+
+==== Warning for Users of `schema.sql` and `data.sql` Files
+The new SQL initialization properties do *not* support detection of embedded datasources.
+This means that `schema.sql` and `data.sql` scripts are now applied to the primary datasource, regardless of whether it is embdedded or not.
+
+If you mix embedded and production databases you should check carefully to ensure that scripts aren't accidentally run on an incorrect database.
+
+To disable SQL script initialization set the `spring.sql.init.enabled` property to `false`.
+You may also set the deprecated `spring.datasource.initialization-mode` property to `embedded` if you want to quickly restore the old behavior (but please be aware that this property will be removed in a future Spring Boot version).
+
+
+
+==== Separate Credentials
 The new script-based SQL database initialization does not support using separate credentials for schema (DDL) and data (DML) changes.
 This reduces complexity and aligns its capabilities with Flyway and Liquibase.
 If you require separate credentials for schema and data initialization, define your own `org.springframework.jdbc.datasource.init.DataSourceInitializer` beans.
