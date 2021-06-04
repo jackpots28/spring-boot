@@ -1,7 +1,7 @@
 As a team we are constantly refining the practices that we use to manage the Spring Boot project.
 This document provides an overview of the most important ones.
 
-If you're an external contributor, you might find this document interesting, but you probably want to read link:Working-with-the-Code.asciidoc[Working with the Code] instead.
+If you're an external contributor, you might find this document interesting, but you probably want to read link:Working-with-the-Code[Working with the Code] instead.
 
 
 
@@ -110,7 +110,7 @@ In order to deal with the volume of issues, we have had to put in several proces
 
 
 === Dealing With Issues
-Out issue process is documented link:GitHub-Issues[in this wiki page].
+Our issue process is documented link:GitHub-Issues[in this wiki page].
 It covers the triage process, the labels we use and the milestone that have.
 
 
