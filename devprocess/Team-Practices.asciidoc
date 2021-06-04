@@ -1,5 +1,5 @@
 As a team we are constantly refining the practices that we use to manage the Spring Boot project.
-This document provides an overview the most important ones.
+This document provides an overview of the most important ones.
 
 If you're an external contributor, you might find this document interesting, but you probably want to read link:Working-with-the-Code.asciidoc[Working with the Code] instead.
 
@@ -231,7 +231,7 @@ If those tips don't work, using `@formatter: off`/`@formatter: on` can be used a
 
 
 ==== Whitespace
-Oor formatter will not touch whitespace in a method body, but we generally like to remove it.
+Our code formatter will not touch whitespace in a method body, but we generally like to remove it.
 Removing body whitespace helps to make it easier to see where methods begin and end.
 
 If you have method body that is becoming long and hard to read, you might want to extract some private methods from it.
@@ -246,10 +246,10 @@ Spring Data uses whitespace liberally within the method body.
 
 
 === Checkstyle
-We use checkstyle to bing as much consistency as possible to our codebase and catch potential programming issue early.
+We use checkstyle to bring as much consistency as possible to our codebase and catch potential programming issue early.
 We will add new rules to the `spring-javaformat` project if we find things that we can enforce.
 
-Although checkstyle can be pain sometimes, we found it helpful overall and it's especially useful for contributors.
+Although checkstyle can be a pain sometimes, we found it helpful overall and it's especially useful for contributors.
 
 
 
@@ -278,7 +278,7 @@ We use Mockito for mocking.
 Mostly there's a 1-1 mapping between a class and its unit tests.
 For example, `SpringApplication.java` will have a related `SpringApplicationTests.java` file.
 
-The top comment of the `+++*Tests+++` file has a `+++{@link ...}+++` so that it's easy to `ctrl` + `click` back to the class being tested:
+The top comment of the `+++*Tests+++` file has a `+++{@link ...}+++` so that it's easy to navigate back to the class being tested:
 
 [source,java]
 ----
@@ -318,7 +318,7 @@ Javadoc is a very important part of the Spring Boot API.
 All classes and all public methods should have high quality documentation.
 
 Advice that code should be "self documenting" is rarely applicable for our code so we tend have quite a lot of duplication in our javadoc.
-For example, a method javadoc may include a "Returns ..." commend and have a `@returns` tag as well.
+For example, a method javadoc may include a "Returns ..." comment and have a `@returns` tag as well.
 
 Often writing javadoc is a good way to verify that a class or method is named correctly.
 If you find yourself writing different terms in the javadoc, then perhaps the code should be renamed.
