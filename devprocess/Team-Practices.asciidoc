@@ -105,7 +105,7 @@ Details of the schedule are available https://github.com/spring-projects/spring-
 
 == Managing Issues and Pull Requests
 Spring Boot is a popular project and as a result it has a lot of issues raised against it.
-In order to deal with the volume of issues, we have had to put in several processes to help with issue managed management.
+In order to deal with the volume of issues, we have had to put in several processes to help with issue management.
 
 
 
@@ -223,7 +223,7 @@ Some important ones are listed below.
 
 
 ==== Fluent APIs
-Fluient APIs are often very hard to read when auto-formatted.
+Fluent APIs are often very hard to read when auto-formatted.
 To fix this, you can try moving to a one-statement-per-line style rather than chaining calls.
 Some fluent APIs also offer lambda callback variants which will look much better.
 
@@ -354,7 +354,7 @@ There are also additional ancillary documents and release notes that are maintai
 
 
 
-=== Aciidoctor
+=== Asciidoctor
 Reference documentation, README files and wiki pages are all written using Asciidoctor markup.
 
 We try to follow https://asciidoctor.org/docs/asciidoc-recommended-practices/[the recommended practices] suggested by the Asciidoctor team.
