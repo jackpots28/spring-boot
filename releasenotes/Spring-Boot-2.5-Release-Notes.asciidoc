@@ -21,7 +21,7 @@ These properties can also be used to initialize an SQL database accessed via R2D
 
 ==== Warning for Users of `schema.sql` and `data.sql` Files
 The new SQL initialization properties do *not* support detection of embedded datasources.
-This means that `schema.sql` and `data.sql` scripts are now applied to the primary datasource, regardless of whether it is embdedded or not.
+This means that `schema.sql` and `data.sql` scripts are now applied to the primary datasource, regardless of whether it is embedded or not.
 
 If you mix embedded and production databases you should check carefully to ensure that scripts aren't accidentally run on an incorrect database.
 
