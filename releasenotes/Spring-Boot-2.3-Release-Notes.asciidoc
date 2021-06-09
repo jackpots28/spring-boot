@@ -161,7 +161,7 @@ A non-existent path will be detected as having zero usable space resulting in a 
 
 === Automatic creation of `developmentOnly` Gradle configuration
 The `developmentOnly` configuration, primarily intended for use when declaring a dependency on Spring Boot's DevTools, is now created automatically by Spring Boot's Gradle plugin.
-Any manual configuration of `developmentOnly` can be removed from your Gradle build scripts.
+Any manual configuration of `developmentOnly` should be removed from your Gradle build scripts as its presence will result in a build failure with the message `cannot add a configuration with name 'developmentOnly' as a configuration with that name already exists`.
 
 
 
