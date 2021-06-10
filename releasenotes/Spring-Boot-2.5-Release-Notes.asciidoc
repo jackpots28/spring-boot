@@ -20,7 +20,7 @@ These properties can also be used to initialize an SQL database accessed via R2D
 
 
 ==== `schema.sql` and `data.sql` Files
-The new SQL initialization properties support detection of embedded datasources for JDBC and R2DBC.
+With Spring Boot 2.5.1 and above, the new SQL initialization properties support detection of embedded datasources for JDBC and R2DBC.
 By default, SQL database initialization is only performed when using an embedded in-memory database.
 To always initialize a SQL database, irrespective of its type, set `spring.sql.init.mode` to `always`.
 Similarly, to disable initialization, set `spring.sql.init.mode` to `never`.
