@@ -112,6 +112,11 @@ Projects built with Gradle now require Gradle 6.8 or later.
 
 
 
+=== Hibernate Validator 6.2
+The default version of Hibernate Validate has been upgraded to 6.2.x. Hibernate Validator 6.2 changes how the expression language is used to interpolate constraint messages. Please see https://in.relation.to/2021/01/06/hibernate-validator-700-62-final-released/[this blog post from the Hibernate Validator team] for further details.
+
+
+
 === Deprecations from Spring Boot 2.3 and 2.4
 Reflecting the Spring Boot https://github.com/spring-projects/spring-boot/wiki/Supported-Versions#release-compatibility[release compatibility policy], code deprecated in Spring Boot 2.3 has been removed in Spring Boot 2.5.
 Code deprecated in Spring Boot 2.4 remains in place, and is scheduled for removal in Spring Boot 2.6.
