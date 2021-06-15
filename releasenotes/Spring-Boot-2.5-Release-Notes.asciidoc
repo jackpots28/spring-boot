@@ -328,7 +328,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - Kotlin 1.5
 - Groovy 3.0
 - Flyway 7.7
-- Liquibase 4.2
+- Liquibase 4.3
 - Jackson 2.12
 - Kafka 2.7
 - Cassandra Driver 4.10
