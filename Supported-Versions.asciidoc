@@ -28,7 +28,8 @@ During this time you should only expect releases for critical bugs or security i
 
 === Release Schedule
 Spring Boot releases a new major or minor version every six months (in May and November).
-We aim to release on the 3rd Thursday of the month.
+We aim to release on the Thursday after the 3rd Monday of the month.
+This is usually, but not always, the 3rd Thursday of the month.
 
 Patch releases are published as necessary.
 
