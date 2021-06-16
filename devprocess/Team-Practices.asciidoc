@@ -97,7 +97,8 @@ The https://github.com/spring-projects/spring-boot/tree/main/spring-boot-tests/s
 
 === Release Cadence
 Spring Boot releases minor versions every 6 months.
-We release on the 3rd Thursday of the month.
+We release on the Thursday after the third Monday of the month.
+This is usually, but not always, the third Thursday of the month.
 
 Details of the schedule are available https://github.com/spring-projects/spring-boot/wiki/Supported-Versions#releases[here].
 
