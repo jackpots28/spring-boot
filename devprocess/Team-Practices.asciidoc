@@ -21,7 +21,7 @@ As much as possible, we try to automate things away.
 
 == Inclusivity
 We strive to make Spring Boot an inclusive project and include a https://github.com/spring-projects/spring-boot/blob/main/CODE_OF_CONDUCT.adoc[code of conduct] that we enforce.
-Whenever possible we avoid oppressive language and follow https://tools.ietf.org/id/draft-knodel-terminology-00.html[IEFT recommendations].
+Whenever possible we avoid oppressive language and follow https://tools.ietf.org/id/draft-knodel-terminology-05.html[IEFT recommendations].
 This extends to the issue tracker where we will routinely edit issue descriptions, for example, replacing "Hi Guys" with "Hi Team".
 
 
