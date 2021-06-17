@@ -42,6 +42,12 @@ While mixing database initialization technologies is not recommended, this will 
 
 
 
+==== Initialization ordering
+Beans of {docs}/howto.html#howto.data-initialization.dependencies.depends-on-initialization-detection[certain well-known types], such as `JdbcTemplate`, will be ordered so that they are initialized after the database has been initialized.
+If you have a bean that works with the `DataSource` directly, annotate its class or `@Bean` method with `@DependsOnDatabaseInitialization` to ensure that it too is initialized after the database has been initialized.
+
+
+
 === Flyway and Liquibase JDBC URLs
 If you currently define a `spring.flyway.url` or `spring.liquibase.url` you may need to provide additional `username` and `password` properties.
 In earlier versions of Spring Boot, these settings were derived from `spring.datasource` properties but this turned out to be problematic for people that provided their own DataSource beans.
