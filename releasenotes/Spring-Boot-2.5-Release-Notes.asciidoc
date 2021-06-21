@@ -155,6 +155,8 @@ For example, to change the server port you can set `MYAPP_SERVER_PORT`.
 === HTTP/2 over TCP (h2c)
 All four embedded web containers now support HTTP/2 over TCP (h2c) without any manual customization. To enable h2c, set `server.http2.enabled` is `true` and leave `server.ssl.enabled` set to `false` (its default value).
 
+As with the existing h2 support, depending on the embedded web server being used, the use of h2c may require additional dependencies. See {docs}/howto.html#howto.webserver.configure-http2[the reference documentation] for details.
+
 
 
 === Generic DataSource Initialization
@@ -278,9 +280,6 @@ Since Jetty 10 requires Java 11, our default Jetty version will remain as 9.
 
 To upgrade to Jetty 10, use the `jetty.version` property to override the version.
 You should also exclude `org.eclipse.jetty.websocket:websocket-server` and `org.eclipse.jetty.websocket:javax-websocket-server-impl` from `spring-boot-starter-jetty` as they are Jetty 9-specific.
-
-If you are using Jetty 10 with HTTP2 you may also need to add an additional dependency that provides ALPN support.
-See {docs}/howto.html#howto.webserver.configure-http2.jetty[the updated reference documentation] for details.
 
 
 
