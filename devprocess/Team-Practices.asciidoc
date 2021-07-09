@@ -157,7 +157,7 @@ Commit messages are a vital tool when trying to debug a regression.
 Spring Boot follows these 7 rules for commit messages:
 
 . Separate subject from body with a blank line
-. Limit the subject line to 50 characters
+. Limit the subject line to 72 characters (use shorter if possible)
 . Capitalize the subject line
 . Do not end the subject line with a period
 . Use the imperative mood in the subject line
