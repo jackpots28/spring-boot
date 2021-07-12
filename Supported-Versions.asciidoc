@@ -59,16 +59,17 @@ The following releases are actively maintained:
 | May 2021
 | February 2022
 
-| 2.2.x
-| October 2019
-| October 2020
-| July 2021
 |===
 
 The following releases are end of life:
 
 |===
 | Version | Released | End of Life | Notes
+
+| 2.2.x
+| October 2019
+| July 2021
+|
 
 | 2.1.x
 | October 2018
