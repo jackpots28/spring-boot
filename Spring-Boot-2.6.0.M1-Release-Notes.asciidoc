@@ -80,7 +80,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Configuration properties for Flyway's `detectEncoding`, `failOnMissingLocations`, and `ignoreMigrationPatterns` configuration settings have been added.
 - A custom `ResourceLoader` to be used by the application can be provided when creating a `SpringApplicationBulder`.
 - A `WebSessionIdResolver` can now be defined to customize the resolver that will be used by the auto-configured `WebSessionManager`.
-
+- Any `RSocketConnectorConfigurer` beans are now automatically applied to the auto-configured `RSocketRequester.Builder`.
 
 == Deprecations in Spring Boot 2.6.0 M1
 
