@@ -103,6 +103,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Any `RSocketConnectorConfigurer` beans are now automatically applied to the auto-configured `RSocketRequester.Builder`.
 - `spring-boot-configuration-processor` can now generate metadata for classes annotated with Lombok's `@Value`.
 - A new `server.tomcat.reject-illegal-header` configuration property can be set to true to configure Tomcat to accept illegal headers.
+- When using Stackdriver, labels can now be configured on the monitor resource by setting `management.metrics.export.stackdriver.resource-labels.*` configuration properties.
 
 
 
