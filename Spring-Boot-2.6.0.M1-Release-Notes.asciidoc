@@ -44,7 +44,8 @@ To use it, add a dependency on `org.springframework.data:spring-data-envers` and
 
 
 === Metrics for Task Execution and Scheduling
-Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoolTaskExecutor` and `ThreadPoolTaskScheduler` beans, as long as the underlying `ThreadPoolExecutor` is available. Metrics are tagged with the name of the executor derived from its bean name.
+Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoolTaskExecutor` and `ThreadPoolTaskScheduler` beans, as long as the underlying `ThreadPoolExecutor` is available.
+Metrics are tagged with the name of the executor derived from its bean name.
 
 
 === Dependency Upgrades
