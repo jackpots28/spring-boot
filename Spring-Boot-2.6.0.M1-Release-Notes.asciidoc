@@ -50,9 +50,16 @@ To use it, add a dependency on `org.springframework.data:spring-data-envers` and
 
 
 
-=== Metrics for Task Execution and Scheduling
+=== Task Execution and Scheduling Metrics
 Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoolTaskExecutor` and `ThreadPoolTaskScheduler` beans, as long as the underlying `ThreadPoolExecutor` is available.
 Metrics are tagged with the name of the executor derived from its bean name.
+
+
+
+=== Disk Space Metrics
+Micrometer's `DiskSpaceMetrics` are now auto-configured.
+`disk.free` and `disk.total` metrics are provided for the partition identified by the current working directory.
+To change the path that is used, define your own `DiskSpaceMetrics` bean.
 
 
 
