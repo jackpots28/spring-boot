@@ -12,6 +12,15 @@
 To use embedded mongo, the `spring.mongodb.embedded.version` property must now be set.
 This helps to ensure that the MongoDB version that is used by the embedded support matches the MongoDB version that your application will use in production.
 
+
+
+=== Nimbus DS Dependency Management Removed
+Dependency management for `com.nimbusds:oauth2-oidc-sdk` and `com.nimbusds:nimbus-jose-jwt` has been removed.
+If you are using Spring Security you should rely on the versions that it will pull in as transitive dependencies.
+If you are not using Spring Security you should define your own dependency management that meets your application's needs.
+
+
+
 === Deprecations from Spring Boot 2.4
 Classes, methods and properties that were deprecated in Spring Boot 2.4 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
