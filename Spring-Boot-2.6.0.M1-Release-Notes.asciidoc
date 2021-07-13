@@ -42,7 +42,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-- TBD
+- The failure analysis for a `NoSuchMethodError` now includes information about the location from which the calling class was loaded.
 
 
 
