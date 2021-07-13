@@ -52,6 +52,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 - The failure analysis for a `NoSuchMethodError` now includes information about the location from which the calling class was loaded.
+- A `ClientResourcesBuilderCustomizer` bean can now be defined to customize Lettuce's `ClientResources` will retaining the default auto-configuration.
 
 
 
