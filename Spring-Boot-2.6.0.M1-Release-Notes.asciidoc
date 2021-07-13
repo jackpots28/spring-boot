@@ -54,6 +54,13 @@ Redis (both Jedis and Lettuce) will now automatically enable pooling when `commo
 Set `spring.redis.jedis.pool.enabled` or `spring.redis.lettuce.pool.enabled` to `false` to disable pooling if required.
 
 
+
+=== Improved Configuration of the Maven Plugin's Start Goal
+The Maven Plugin's `start` goal has been made more configurable from the command line.
+Its `wait` and `maxAttempts` properties can be specified using `spring-boot.start.wait` and `spring-boot.start.maxAttempts` respectively.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
 
