@@ -36,6 +36,9 @@ None.
 TIP: Check link:Spring-Boot-2.6.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Metrics for Task Execution and Scheduling
+Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoolTaskExecutor` and `ThreadPoolTaskScheduler` beans, as long as the underlying `ThreadPoolExecutor` is available. Metrics are tagged with the name of the executor derived from its bean name.
+
 
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
