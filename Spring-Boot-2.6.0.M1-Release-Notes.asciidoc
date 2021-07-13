@@ -48,6 +48,12 @@ Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoo
 Metrics are tagged with the name of the executor derived from its bean name.
 
 
+
+=== Redis Connection Pooling
+Redis (both Jedis and Lettuce) will now automatically enable pooling when `commons-pool2` is on the classpath.
+Set `spring.redis.jedis.pool.enabled` or `spring.redis.lettuce.pool.enabled` to `false` to disable pooling if required.
+
+
 === Dependency Upgrades
 Spring Boot 2.5 moves to new versions of several Spring projects:
 
