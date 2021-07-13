@@ -21,6 +21,13 @@ If you are not using Spring Security you should define your own dependency manag
 
 
 
+=== Maven Build Info's Default Time
+The Maven plugin's build info support now uses the value of the `project.build.outputTimestamp` property as the default build time.
+If the property is not set, the the build session's start time is used as it was previously.
+As before, the time can be disabled entirely by setting it to `off`.
+
+
+
 === Deprecations from Spring Boot 2.4
 Classes, methods and properties that were deprecated in Spring Boot 2.4 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
