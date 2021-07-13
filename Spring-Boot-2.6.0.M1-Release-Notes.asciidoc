@@ -63,6 +63,12 @@ To change the path that is used, define your own `DiskSpaceMetrics` bean.
 
 
 
+=== Jetty Connection and SSL Metrics
+Micrometer's `JettyConnectionMetrics` are now auto-configured.
+Additionally, when `server.ssl.enabled` is set to `true`, Micrometer's `JettySslHandshakeMetrics` are also auto-configured.
+
+
+
 === Redis Connection Pooling
 Redis (both Jedis and Lettuce) will now automatically enable pooling when `commons-pool2` is on the classpath.
 Set `spring.redis.jedis.pool.enabled` or `spring.redis.lettuce.pool.enabled` to `false` to disable pooling if required.
