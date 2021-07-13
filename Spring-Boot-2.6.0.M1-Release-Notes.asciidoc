@@ -36,6 +36,13 @@ None.
 TIP: Check link:Spring-Boot-2.6.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+
+=== Auto-configuration for Spring Data Envers
+Auto-configuration for Spring Data Envers is now provided.
+To use it, add a dependency on `org.springframework.data:spring-data-envers` and update your JPA repositories to extend from `RevisionRepository`.
+
+
+
 === Metrics for Task Execution and Scheduling
 Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoolTaskExecutor` and `ThreadPoolTaskScheduler` beans, as long as the underlying `ThreadPoolExecutor` is available. Metrics are tagged with the name of the executor derived from its bean name.
 
