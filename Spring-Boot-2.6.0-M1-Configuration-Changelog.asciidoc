@@ -1,0 +1,24 @@
+Configuration properties change between `2.5.2` and `2.6.0-SNAPSHOT`
+
+== Deprecated in `2.6.0-SNAPSHOT`
+None.
+
+
+
+== New in `2.6.0-SNAPSHOT`
+|======================
+|Key  |Default value |Description
+|`server.tomcat.reject-illegal-header` |`true` |Whether to reject requests with illegal header names or values.
+|`spring.flyway.detect-encoding` | |Whether to attempt to automatically detect SQL migration file encoding.
+|`spring.flyway.fail-on-missing-locations` |`false` |Whether to fail if a location of migration scripts doesn't exist.
+|`spring.flyway.ignore-migration-patterns` | |Ignore migrations that match this comma-separated list of patterns when validating migrations.
+|`spring.redis.jedis.pool.enabled` | |Whether to enable the pool.
+|`spring.redis.lettuce.pool.enabled` | |Whether to enable the pool.
+|======================
+
+
+
+== Removed in `2.6.0-SNAPSHOT`
+None.
+
+
