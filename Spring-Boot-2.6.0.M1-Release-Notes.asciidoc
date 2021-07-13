@@ -82,7 +82,7 @@ Its `wait` and `maxAttempts` properties can be specified using `spring-boot.star
 
 
 === Dependency Upgrades
-Spring Boot 2.5 moves to new versions of several Spring projects:
+Spring Boot 2.6 moves to new versions of several Spring projects:
 
 - TBD
 
