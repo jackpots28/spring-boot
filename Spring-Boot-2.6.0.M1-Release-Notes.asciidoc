@@ -109,4 +109,5 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 2.6.0 M1
 
-
+- `AbstractDataSourceInitializer` has been deprecated in favor of `DataSourceScriptDatabaseInitializer`.
+  Similarly, subclasses of `AbstractDataSourceInitializer` have been deprecated in favour of new `DataSourceScriptDatabaseInitializer`-based equivalents.
