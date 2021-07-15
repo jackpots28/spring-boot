@@ -21,6 +21,12 @@ If you are not using Spring Security you should define your own dependency manag
 
 
 
+=== HAL Browser Dependency Management Removed
+Dependency management for `org.webjars:hal-browser` has been removed.
+If you are using `org.webjars:hal-browser` you should define your own dependency management that meets your application's needs.
+
+
+
 === Maven Build Info's Default Time
 The Maven plugin's build info support now uses the value of the `project.build.outputTimestamp` property as the default build time.
 If the property is not set, the the build session's start time is used as it was previously.
