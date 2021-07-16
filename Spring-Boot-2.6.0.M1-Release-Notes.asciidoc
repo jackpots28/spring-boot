@@ -61,6 +61,15 @@ To use it, add a dependency on `org.springframework.data:spring-data-envers` and
 
 
 
+=== Exporting Metrics to the Dynatrace v2 API
+Support for exporting metrics to the Dynatrace v2 API has been added.
+With a local OneAgent running on the host, a dependency on `io.micrometer:micrometer-registry-dynatrace` is all that is required.
+Without a local OneAgent, the `management.metrics.export.dynatrace.uri` and `management.metrics.export.dynatrace.api-token` properties must be configured.
+Other settings that are specific to the v2 API can be configured using the `management.metrics.export.dynatrace.v2` properties.
+Please refer to the {docs}/actuator.html#actuator.metrics.export.dynatrace[updated reference documentation] for further details.
+
+
+
 === Task Execution and Scheduling Metrics
 Micrometer's `ExecutorServiceMetrics` are now auto-configured for all `ThreadPoolTaskExecutor` and `ThreadPoolTaskScheduler` beans, as long as the underlying `ThreadPoolExecutor` is available.
 Metrics are tagged with the name of the executor derived from its bean name.
