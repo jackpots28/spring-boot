@@ -92,6 +92,12 @@ Its `wait` and `maxAttempts` properties can be specified using `spring-boot.star
 
 
 
+=== Auto-configured Spring Web Service Server Tests
+A new annotation, `@WebServiceServerTest`, that can be used to test Web Service `@Endpoint`s has been introduced.
+The annotation creates a test slice containing `@Endpoint` beans and auto-configures a `MockWebServiceClient` bean that can be used to test your web service endpoints.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.6 moves to new versions of several Spring projects:
 
