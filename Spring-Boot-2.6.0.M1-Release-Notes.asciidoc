@@ -133,6 +133,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - `@EntityScan` now supports comma-separated values in its `basePackages` attribute.
 - A new configuration property, `server.netty.idle-timeout`, that can be used to control Reactor Netty's idle timeout has been added.
 - The location from which Devtools loads its global settings can now be configured using the `spring.devtools.home` system property or the `SPRING_DEVTOOLS_HOME` environment variable.
+- The setter methods on `RabbitTemplateConfigurer` are now `public`
 
 
 == Deprecations in Spring Boot 2.6.0 M1
