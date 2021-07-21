@@ -45,19 +45,19 @@ The following releases are actively maintained:
 | Version | Released | OSS Support Until | Expected End of Life
 
 | 2.5.x
-| May 2021
-| May 2022
-| February 2023
+| 20 May 2021
+| 20 May 2022
+| 20 February 2023
 
 | 2.4.x
-| November 2020
-| November 2021
-| August 2022
+| 12 November 2020
+| 12 November 2021
+| 12 August 2022
 
 | 2.3.x
-| May 2020
-| May 2021
-| February 2022
+| 15 May 2020
+| 15 May 2021
+| 15 February 2022
 
 |===
 
