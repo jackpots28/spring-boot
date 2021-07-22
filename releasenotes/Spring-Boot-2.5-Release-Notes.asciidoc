@@ -275,8 +275,7 @@ The Spring Boot Gradle plugin supports and is tested against Gradle 7.0.x.
 
 === Jetty 10 Support
 Spring Boot 2.5 can now use Jetty 10 as an embedded web server.
-WebSockets are not yet supported with Jetty 10.
-Since Jetty 10 requires Java 11, our default Jetty version will remain as 9.
+As Jetty 10 requires Java 11, our default Jetty version will remain as 9.
 
 To upgrade to Jetty 10, use the `jetty.version` property to override the version.
 You should also exclude `org.eclipse.jetty.websocket:websocket-server` and `org.eclipse.jetty.websocket:javax-websocket-server-impl` from `spring-boot-starter-jetty` as they are Jetty 9-specific.
