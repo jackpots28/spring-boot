@@ -15,6 +15,12 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== Records and `@ConfigurationProperties`
+If you are using `@ConfigurationProperties` with a Java 16 record and the record has a single constructor, it no longer needs to be annotated with `@ConstructorBinding`.
+If your record has multiple constructors, `@ConstructorBinding` should still be used to identify the constructor to use for property binding.
+
+
+
 === Minimum requirements changes
 None.
 
