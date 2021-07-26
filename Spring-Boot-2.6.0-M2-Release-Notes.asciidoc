@@ -21,6 +21,12 @@ If your record has multiple constructors, `@ConstructorBinding` should still be 
 
 
 
+=== Dependency management for org.jboss:jboss-transaction-spi
+Dependency management for `org.jboss:jboss-transaction-spi` has been removed.
+If you are using `org.jboss:jboss-transaction-spi` you should define your own dependency management that meets your application’s needs.
+
+
+
 === Minimum requirements changes
 None.
 
