@@ -58,7 +58,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-- TBD
+- The `heapdump` endpoint is now supported on OpenJ9 where it will produce a heap dump in PHD format.
 
 
 
