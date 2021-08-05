@@ -46,6 +46,14 @@ dependencies {
 
 
 
+=== Unique DataSource Name By Default
+By default, a unique name is generated on startup for the auto-configured `DataSource`.
+This impacts the use of the H2 console as the database URL no longer refers to `testdb`.
+
+You can disable this behavior by setting `spring.datasource.generate-unique-name` to `false`.
+
+
+
 === Spring Data `Neumann`
 Spring Boot 2.3 ships with a major release of Spring Data.
 Some extra care is required if you are using Cassandra, Couchbase, Elasticsearch, MongoDB, or JDBC.
