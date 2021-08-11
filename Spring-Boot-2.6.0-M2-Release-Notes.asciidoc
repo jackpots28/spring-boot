@@ -49,6 +49,13 @@ Developers could use `WebTestClient` to test WebFlux apps in mock environments, 
 
 
 
+=== Auto-configuration for spring-rabbit-stream
+Auto-configuration for Spring AMQP's new `spring-rabbit-stream` module has been added.
+A `StreamListenerContainer` is auto-configured when the `spring.rabbitmq.listener.type` property is set to `stream`.
+The `spring.rabbitmq.stream.*` properties can be used to configure access to the broker and `spring.rabbitmq.listener.stream.native-listener` can be used to enable native listener support.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.6 M2 moves to new versions of several Spring projects:
 
