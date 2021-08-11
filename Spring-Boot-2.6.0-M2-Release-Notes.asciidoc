@@ -42,8 +42,11 @@ The application's `MessageSource` is now used when resolving `{parameters}` in c
 This allows you to use your application's `messages.properties` files for Bean Validation messages.
 Once the parameters have been resolved, message interpolation is completed using Bean Validation's default interpolator.
 
+
+
 === Using WebTestClient for testing Spring MVC
 Developers could use `WebTestClient` to test WebFlux apps in mock environments, or any Spring web app against live servers. This change also enables `WebTestClient` for Spring MVC in mock environments: classes annotated with `@AutoConfigureMockMvc` can get injected a `WebTestClient`. This makes our support complete, you can now use a single API to drive all your web tests!
+
 
 
 === Dependency Upgrades
@@ -63,6 +66,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - The `heapdump` endpoint is now supported on OpenJ9 where it will produce a heap dump in PHD format.
 - New configuration properties are now supported for multipart support in WebFlux, under `spring.webflux.multipart.*`
 - Any `ContainerCustomizer` bean is now called to configure the auto-configured Spring AMQP `MessageListenerContainer`
+
+
 
 == Deprecations in Spring Boot 2.6.0 M2
 
