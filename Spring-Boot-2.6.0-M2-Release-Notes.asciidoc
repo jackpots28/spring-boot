@@ -78,6 +78,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - The `heapdump` endpoint is now supported on OpenJ9 where it will produce a heap dump in PHD format.
 - New configuration properties are now supported for multipart support in WebFlux, under `spring.webflux.multipart.*`
 - Any `ContainerCustomizer` bean is now called to configure the auto-configured Spring AMQP `MessageListenerContainer`
+- Jackson's default leniency can be configured using the `spring.jackson.default-leniency` property.
 
 
 
