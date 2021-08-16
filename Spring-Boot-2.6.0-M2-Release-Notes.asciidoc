@@ -79,7 +79,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - New configuration properties are now supported for multipart support in WebFlux, under `spring.webflux.multipart.*`
 - Any `ContainerCustomizer` bean is now called to configure the auto-configured Spring AMQP `MessageListenerContainer`
 - Jackson's default leniency can be configured using the `spring.jackson.default-leniency` property.
-
+- Distribution statistics's expiry and buffer length are now configurable.
 
 
 == Deprecations in Spring Boot 2.6.0 M2
