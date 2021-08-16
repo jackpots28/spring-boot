@@ -28,7 +28,7 @@ If you are using `org.jboss:jboss-transaction-spi` you should define your own de
 
 
 === Vault-related Flyway properties removed
-The 7.12 release of Flyway moved the Vault-related settings to a closed-source extension. Unfortuately, this prevents Spring Boot from configuring them. As a result, the corresponding `spring.flyway.vault-secrets`, `spring.flyway.vault-token`, and `spring.flyway.vault-url` properties have been removed. If you are a Flyway Teams user, the settings can be configured via a `FlywayConfigurationCustomizer` bean, `FluentConfigiguration.getExtensionConfiguration` and the Vault `ApiExtension`
+The 7.12 release of Flyway moved the Vault-related settings to a closed-source extension. Unfortunately, this prevents Spring Boot from configuring them. As a result, the corresponding `spring.flyway.vault-secrets`, `spring.flyway.vault-token`, and `spring.flyway.vault-url` properties have been removed. If you are a Flyway Teams user, the settings can be configured via a `FlywayConfigurationCustomizer` bean, `FluentConfigiguration.getExtensionConfiguration` and the Vault `ApiExtension`
 
 
 
@@ -67,6 +67,9 @@ This is useful in cloud environments such as Kubernetes, where it is quite commo
 Having a separate port could lead to unreliable health checks because the main application might not work properly even if the health check is successful.
 A typical configuration would have all the actuator endpoints on a separate port and health groups that are used for liveness and readiness available at an additional path on the main port. 
 
+
+=== Network configuration for Docker image building
+A `network` configuration parameter has been added to the Maven plugin `spring-boot:build-image` goal and the Gradle `bootBuildImage` task. This parameter can be used to configure the network driver used by the container that runs the Cloud Native Buildpacks builder process. 
 
 
 === Dependency Upgrades
