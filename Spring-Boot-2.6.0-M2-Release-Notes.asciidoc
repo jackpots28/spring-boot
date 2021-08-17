@@ -32,6 +32,14 @@ The 7.12 release of Flyway moved the Vault-related settings to a closed-source e
 
 
 
+=== Circular references prohibited by default
+Circular references between beans are now prohibited by default.
+If your application fails to start due to a `BeanCurrentlyInCreationException` you are strongly encouraged to update your configuration to break the dependency cycle.
+If you are unable to do so, circular references can be allowed again by setting `spring.main.allow-circular-references` to `true`, or using the new setter methods on `SpringApplication` and `SpringApplicationBuilder`
+This will restore 2.5's behaviour and automatically attempt to break the dependency cycle.
+
+
+
 === Minimum requirements changes
 None.
 
