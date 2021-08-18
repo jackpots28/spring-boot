@@ -73,7 +73,15 @@ The `spring.rabbitmq.stream.*` properties can be used to configure access to the
 Health groups can be made available at an additional path on either the main or management port.
 This is useful in cloud environments such as Kubernetes, where it is quite common to use a separate management port for the actuator endpoints for security purposes. 
 Having a separate port could lead to unreliable health checks because the main application might not work properly even if the health check is successful.
-A typical configuration would have all the actuator endpoints on a separate port and health groups that are used for liveness and readiness available at an additional path on the main port. 
+A typical configuration would have all the actuator endpoints on a separate port and health groups that are used for liveness and readiness available at an additional path on the main port.
+
+
+ 
+=== Health groups with composite contributors
+Health groups can be configured to include/exclude parts of a `CompositeHealthContributor`.
+This can be done by specifying the fully qualified path to the component.
+For example, a component `spring` which is nested inside a composite named `test`, can be included using `test/spring`.
+
 
 
 === Network configuration for Docker image building
