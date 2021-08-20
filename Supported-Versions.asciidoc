@@ -46,7 +46,7 @@ The following releases are actively maintained:
 
 | 2.5.x
 | 20 May 2021
-| The release of 2.8.0 (tentatively May 2022)
+| The release of 2.7.0 (tentatively May 2022)
 | 20 February 2023
 
 | 2.4.x
