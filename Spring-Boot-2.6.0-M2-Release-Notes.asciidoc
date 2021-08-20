@@ -123,4 +123,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 2.6.0 M2
 
-- TBD
+- Three methods on `AbstractApplicationContextRunner` have been deprecated in favor of new `RunnerConfiguration`-based equivalents
