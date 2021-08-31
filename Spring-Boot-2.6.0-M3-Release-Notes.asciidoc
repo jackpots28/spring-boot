@@ -1,0 +1,43 @@
+= Spring Boot 2.6.0 M3 Release Notes
+
+
+
+== Upgrading from Spring Boot 2.5
+
+
+
+=== Deprecations from Spring Boot 2.4
+Classes, methods and properties that were deprecated in Spring Boot 2.4 have been removed in this release.
+Please ensure that you aren't calling deprecated methods before upgrading.
+
+
+
+=== Minimum requirements changes
+None.
+
+
+
+== New and Noteworthy
+
+
+
+=== Pluggable sanitization rules
+
+Spring Boot sanitizes sensitive values present in the `/env` and `/configprops` endpoints. 
+While it was possible to configure which properties get sanitized via configuration properties, users might want to apply sanitization rules based on which `PropertySource` the property originated from. 
+For example, Spring Cloud Vault uses vault to store encrypted values and load them into the Spring environment. 
+Since all values are encrypted, it would make sense to blank the values of every key in an entire property source.
+Such sanitization customizations can be configured by adding a `@Bean` of type `SanitizingFunction`.
+
+
+
+=== Dependency Upgrades
+Spring Boot 2.6 M2 moves to new versions of several Spring projects:
+
+* TBD
+
+
+
+== Deprecations in Spring Boot 2.6.0 M2
+
+* TBD
