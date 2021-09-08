@@ -18,6 +18,14 @@ If you are still relying on the old `com.oracle.ojdbc` groupId, you need to upgr
 
 
 
+=== PathPattern based path matching strategy for Spring MVC
+The default strategy for matching request paths against registered Spring MVC handler mappings has changed from `AntPathMatcher` to `PathPatternParser`.
+If you need to switch the default back to `AntPathMatcher`, you can set `spring.mvc.pathmatch.matching-strategy` to `ant-path-matcher`.
+The actuator endpoints now also use `PathPattern` based URL matching. 
+Note that the path matching strategy for actuator endpoints is not configurable via a configuration property.
+
+
+
 === Minimum requirements changes
 None.
 
