@@ -12,6 +12,12 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== Oracle database driver cependency management
+The dependency management for the Oracle database driver has been streamlined.
+If you are still relying on the old `com.oracle.ojdbc` groupId, you need to upgrade to the `com.oracle.database.jdbc` group as we have removed dependency management for the former.
+
+
+
 === Minimum requirements changes
 None.
 
