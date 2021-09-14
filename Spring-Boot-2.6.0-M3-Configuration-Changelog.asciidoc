@@ -1,0 +1,14 @@
+Configuration properties change between `2.6.0-M2` and `2.6.0-SNAPSHOT`
+
+== Deprecated in `2.6.0-SNAPSHOT`
+None.
+
+
+
+== New in `2.6.0-SNAPSHOT`
+None.
+
+
+
+== Removed in `2.6.0-SNAPSHOT`
+None.
