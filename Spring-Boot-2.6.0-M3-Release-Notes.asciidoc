@@ -45,13 +45,18 @@ Such sanitization customizations can be configured by adding a `@Bean` of type `
 
 
 
+=== Lettuce Metrics
+Command Latency metrics for Lettuce are now auto-configured.
+
+
+
 === Dependency Upgrades
-Spring Boot 2.6 M2 moves to new versions of several Spring projects:
+Spring Boot 2.6 M3 moves to new versions of several Spring projects:
 
 * TBD
 
 
 
-== Deprecations in Spring Boot 2.6.0 M2
+== Deprecations in Spring Boot 2.6.0 M3
 
 * TBD
