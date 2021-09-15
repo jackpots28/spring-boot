@@ -71,14 +71,14 @@ This change has two consequences if you're using file-based persistence or serve
 * Such database won't be initialised on startup anymore as they are no longer considered as embedded. You can tune this as usual using `spring.datasource.initialization-mode`.
 
 
-=== User-defined MonogoClientSettings no longer customized
+=== User-defined MongoClientSettings no longer customized
 If you are providing your own `MongoClientSettings` bean, it is no longer customized by the auto-configuration.
 If you were relying on that behaviour, in particular in combination with Embedded Mongo, consider applying the customizer to your own bean as shown in the following example:
 
 [source,java]
 ----
 @Bean
-public MongoClientSettings userDefinedMonogoClientSettings(MongoProperties properties, Environment environment) {
+public MongoClientSettings userDefinedMongoClientSettings(MongoProperties properties, Environment environment) {
    MongoClientSettings.Builder builder = MongoClientSettings.builder();
    //...
    new MongoPropertiesClientSettingsBuilderCustomizer(properties, environment).customize(builder);
