@@ -46,6 +46,12 @@ Such sanitization customizations can be configured by adding a `@Bean` of type `
 
 
 
+=== ApplicationStartupMetrics
+Auto-configuration exposes two metrics related to application startup:
+* `application.started.time`: time taken to start the application.
+* `application.ready.time`: time taken for the application to be ready to service requests.
+
+
 === Configurable paths for disk space metrics
 Disk space metrics can be configured with one or more paths using the `management.metrics.system.diskspace.paths` property.
 
