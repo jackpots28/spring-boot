@@ -100,7 +100,6 @@ TIP: Check link:Spring-Boot-2.6.0-M3-Configuration-Changelog[the configuration c
 
 
 === Pluggable sanitization rules
-
 Spring Boot sanitizes sensitive values present in the `/env` and `/configprops` endpoints. 
 While it was possible to configure which properties get sanitized via configuration properties, users might want to apply sanitization rules based on which `PropertySource` the property originated from. 
 For example, Spring Cloud Vault uses vault to store encrypted values and load them into the Spring environment. 
@@ -115,20 +114,20 @@ Auto-configuration exposes two metrics related to application startup:
 * `application.ready.time`: time taken for the application to be ready to service requests.
 
 
-=== Configurable paths for disk space metrics
-Disk space metrics can be configured with one or more paths using the `management.metrics.system.diskspace.paths` property.
-
-
-
-=== Lettuce Metrics
-Command Latency metrics for Lettuce are now auto-configured.
-
-
 
 === Dependency Upgrades
 Spring Boot 2.6 M3 moves to new versions of several Spring projects:
 
 * TBD
+
+
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+- Command Latency metrics for Lettuce are now auto-configured.
+- Disk space metrics can be configured with one or more paths using the `management.metrics.system.diskspace.paths` property.
+- Users can take control over the Redis auto-configuration by providing a `RedisStandaloneConfiguration` bean. 
 
 
 
