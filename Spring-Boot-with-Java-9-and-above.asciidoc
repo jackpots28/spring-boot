@@ -4,6 +4,17 @@ This page gathers the things that you need to know if you want to run Spring Boo
 
 Refer to the https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-system-requirements[system requirements] of the reference guide to know if your target Java version is supported. Make sure you use the versioned URL that matches the Spring Boot generation you are using.
 
+# Java 17 specific
+
+## Kotlin
+
+Kotlin 1.5.x does not support Java 17.
+
+## Gradle
+
+You need Gradle 7.2 or later to use it with Java 17. If you can't upgrade you can use https://docs.gradle.org/current/userguide/toolchains.html[Gradle's toolchain support] to build your project with Java 17.
+
+
 # Java 16 specific
 
 ## Spring LDAP
