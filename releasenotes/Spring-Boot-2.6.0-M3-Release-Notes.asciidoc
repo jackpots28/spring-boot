@@ -89,6 +89,12 @@ If you are using the reactive client, the following table lists the old properti
 
 
 
+=== Application Startup
+The `spring.boot.application.running` startup step logged to `ApplicationStartup` has been renamed to `spring.boot.application.ready`.
+If you are processing files generated from `FlightRecorderApplicationStartup` or `BufferingApplicationStartup` you will need to use the new name.
+
+
+
 === Minimum requirements changes
 None.
 
