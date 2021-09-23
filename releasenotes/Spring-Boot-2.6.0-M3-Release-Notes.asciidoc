@@ -121,6 +121,11 @@ Auto-configuration exposes two metrics related to application startup:
 
 
 
+=== Spring Integration PollerMetadata Properties
+Spring Integration `PollerMetadata` (poll unbounded number of messages every second) can now be customized with `spring.integration.poller.*` configuration properties.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.6 M3 moves to new versions of several Spring projects:
 
