@@ -27,12 +27,12 @@ If you are using `org.jboss:jboss-transaction-spi` you should define your own de
 
 
 
-=== Vault-related Flyway properties removed
+=== Vault-related Flyway Properties Removed
 The 7.12 release of Flyway moved the Vault-related settings to a closed-source extension. Unfortunately, this prevents Spring Boot from configuring them. As a result, the corresponding `spring.flyway.vault-secrets`, `spring.flyway.vault-token`, and `spring.flyway.vault-url` properties have been removed. If you are a Flyway Teams user, the settings can be configured via a `FlywayConfigurationCustomizer` bean, `FluentConfigiguration.getExtensionConfiguration` and the Vault `ApiExtension`
 
 
 
-=== Circular references prohibited by default
+=== Circular References Prohibited by Default
 Circular references between beans are now prohibited by default.
 If your application fails to start due to a `BeanCurrentlyInCreationException` you are strongly encouraged to update your configuration to break the dependency cycle.
 If you are unable to do so, circular references can be allowed again by setting `spring.main.allow-circular-references` to `true`, or using the new setter methods on `SpringApplication` and `SpringApplicationBuilder`
@@ -40,7 +40,7 @@ This will restore 2.5's behaviour and automatically attempt to break the depende
 
 
 
-=== Minimum requirements changes
+=== Minimum Requirements Changes
 None.
 
 
@@ -50,14 +50,14 @@ TIP: Check link:Spring-Boot-2.6.0-M2-Configuration-Changelog[the configuration c
 
 
 
-=== MessageSource-based interpolation of Bean Validation messages
+=== MessageSource-based Interpolation of Bean Validation Messages
 The application's `MessageSource` is now used when resolving `{parameters}` in constraint messages.
 This allows you to use your application's `messages.properties` files for Bean Validation messages.
 Once the parameters have been resolved, message interpolation is completed using Bean Validation's default interpolator.
 
 
 
-=== Using WebTestClient for testing Spring MVC
+=== Using WebTestClient for Testing Spring MVC
 Developers could use `WebTestClient` to test WebFlux apps in mock environments, or any Spring web app against live servers. This change also enables `WebTestClient` for Spring MVC in mock environments: classes annotated with `@AutoConfigureMockMvc` can get injected a `WebTestClient`. This makes our support complete, you can now use a single API to drive all your web tests!
 
 
@@ -69,7 +69,7 @@ The `spring.rabbitmq.stream.*` properties can be used to configure access to the
 
 
 
-=== Additional path for health groups
+=== Additional Path for Health Groups
 Health groups can be made available at an additional path on either the main or management port.
 This is useful in cloud environments such as Kubernetes, where it is quite common to use a separate management port for the actuator endpoints for security purposes. 
 Having a separate port could lead to unreliable health checks because the main application might not work properly even if the health check is successful.
@@ -77,14 +77,14 @@ A typical configuration would have all the actuator endpoints on a separate port
 
 
  
-=== Health groups with composite contributors
+=== Health Groups with Composite Contributors
 Health groups can be configured to include/exclude parts of a `CompositeHealthContributor`.
 This can be done by specifying the fully qualified path to the component.
 For example, a component `spring` which is nested inside a composite named `test`, can be included using `test/spring`.
 
 
 
-=== Network configuration for Docker image building
+=== Network Configuration for Docker Image Building
 A `network` configuration parameter has been added to the Maven plugin `spring-boot:build-image` goal and the Gradle `bootBuildImage` task. This parameter can be used to configure the network driver used by the container that runs the Cloud Native Buildpacks builder process. 
 
 

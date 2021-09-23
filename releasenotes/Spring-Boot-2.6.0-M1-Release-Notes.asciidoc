@@ -45,7 +45,7 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
-=== Minimum requirements changes
+=== Minimum Requirements Changes
 None.
 
 
