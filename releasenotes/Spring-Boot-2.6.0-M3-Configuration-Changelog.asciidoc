@@ -1,6 +1,6 @@
-Configuration properties change between `2.6.0-M2` and `2.6.0-SNAPSHOT`
+Configuration properties change between `2.6.0-M2` and `2.6.0-M3`
 
-== Deprecated in `2.6.0-SNAPSHOT`
+== Deprecated in `2.6.0-M3`
 |======================
 |Key  |Replacement |Reason
 |`spring.data.elasticsearch.client.reactive.connection-timeout` |`spring.elasticsearch.connection-timeout` |
@@ -21,12 +21,13 @@ Configuration properties change between `2.6.0-M2` and `2.6.0-SNAPSHOT`
 
 
 
-== New in `2.6.0-SNAPSHOT`
+== New in `2.6.0-M3`
 |======================
 |Key  |Default value |Description
 |`management.metrics.system.diskspace.paths` |`.` |Comma-separated list of paths to report disk metrics for.
 |`spring.elasticsearch.connection-timeout` |`1s` |Connection timeout used when communicating with Elasticsearch.
 |`spring.elasticsearch.password` | |Password for authentication with Elasticsearch.
+|`spring.elasticsearch.path-prefix` | |Prefix added to the path of every request sent to Elasticsearch.
 |`spring.elasticsearch.restclient.sniffer.delay-after-failure` |`1m` |Delay of a sniff execution scheduled after a failure.
 |`spring.elasticsearch.restclient.sniffer.interval` |`5m` |Interval between consecutive ordinary sniff executions.
 |`spring.elasticsearch.socket-timeout` |`30s` |Socket timeout used when communicating with Elasticsearch.
@@ -36,9 +37,18 @@ Configuration properties change between `2.6.0-M2` and `2.6.0-SNAPSHOT`
 |`spring.flyway.connect-retries-interval` |`120` |Maximum time between retries when attempting to connect to the database.
 |`spring.flyway.script-placeholder-prefix` |`FP__` |Prefix of placeholders in migration scripts.
 |`spring.flyway.script-placeholder-suffix` |`__` |Suffix of placeholders in migration scripts.
+|`spring.integration.poller.cron` | |Cron expression for polling.
+|`spring.integration.poller.fixed-delay` | |Polling delay period.
+|`spring.integration.poller.fixed-rate` | |Polling rate period.
+|`spring.integration.poller.initial-delay` | |Polling initial delay.
+|`spring.integration.poller.max-messages-per-poll` | |Maximum of messages to poll per polling cycle.
+|`spring.integration.poller.receive-timeout` |`1s` |How long to wait for messages on poll.
 |======================
 
 
 
-== Removed in `2.6.0-SNAPSHOT`
-None.
+== Removed in `2.6.0-M3`
+|======================
+|Key  |Replacement |Reason
+|`spring.datasource.oracleucp.password` | |
+|======================
