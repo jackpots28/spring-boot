@@ -137,6 +137,20 @@ Spring Boot 2.6 M3 moves to new versions of several Spring projects:
 * Spring Security 5.6.0-M3
 * Micrometer 1.8.0-M3
 
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+* AssertJ 3.21
+* Cassandra Driver 4.13
+* Elasticsearch 7.14
+* Flyway 7.15
+* HtmlUnit 2.53
+* Jedis 3.7
+* Jersey 2.35
+* JUnit Jupiter 5.8
+* Oracle Database 21.3
+* Selenium HtmlUnit 2.53
+* Thymeleaf Layout Dialect 3.0
+
 
 
 === Miscellaneous
