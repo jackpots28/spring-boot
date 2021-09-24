@@ -129,7 +129,14 @@ Spring Integration `PollerMetadata` (poll unbounded number of messages every sec
 === Dependency Upgrades
 Spring Boot 2.6 M3 moves to new versions of several Spring projects:
 
-* TBD
+* Spring AMQP 2.4.0-M3
+* Spring Data 2021.1.0-M3
+* Spring Framework 5.3.10
+* Spring HATEOAS 1.4.0-M3
+* Spring Kafka 2.8.0-M3
+* Spring Security 5.6.0-M3
+* AssertJ 3.21.0
+* Micrometer 1.8.0-M3
 
 
 
@@ -144,4 +151,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 2.6.0 M3
 
-* TBD
+* The `started` and `running` methods in `SpringApplicationRunListener` have been replaced with versions that accept a `Duration`.
+* Constructors in `ApplicationStartedEvent` and `ApplicationReadyEvent` have been replaced with versions that accept a `Duration`.
+* The `EnvironmentEndpoint.sanitize` has been deprecated for removal.
