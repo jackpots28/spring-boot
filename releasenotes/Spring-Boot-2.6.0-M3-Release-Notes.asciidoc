@@ -135,7 +135,6 @@ Spring Boot 2.6 M3 moves to new versions of several Spring projects:
 * Spring HATEOAS 1.4.0-M3
 * Spring Kafka 2.8.0-M3
 * Spring Security 5.6.0-M3
-* AssertJ 3.21.0
 * Micrometer 1.8.0-M3
 
 
