@@ -21,6 +21,30 @@ None.
 TIP: Check link:Spring-Boot-2.6.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Java Runtime Information
+The `info` endpoint exposes Java Runtime information under the `java` key. The following example provides a sample output:
+
+```json
+{
+  "java": {
+    "vendor": "BellSoft",
+    "version": "17",
+    "runtime": {
+      "name": "OpenJDK Runtime Environment",
+      "version": "17+35-LTS"
+    },
+    "jvm": {
+      "name": "OpenJDK 64-Bit Server VM",
+      "vendor": "BellSoft",
+      "version": "17+35-LTS"
+    }
+  }
+}
+```
+
+If you prefer not to expose this information, you can disable the contributor using the `management.info.java.enabled` property.
+
+
 
 === Dependency Upgrades
 Spring Boot 2.6 RC1 moves to new versions of several Spring projects:
