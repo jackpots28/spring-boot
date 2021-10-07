@@ -17,6 +17,13 @@ None.
 
 
 
+=== Deferred OpenID Connect Discovery
+For a resource server application using `spring-security-oauth2-resource-server` which is configured with an OpenID connect `issuer-uri`, Spring Boot now auto-configures a `SupplierJwtDecoder` instead of a `NimbusJwtDecoder`. 
+This enables Spring Security's lazy OIDC discovery support which improves startup time.
+Similarly, for reactive applications, a `ReactiveSupplierJwtDecoder` is auto-configured.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.6.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
