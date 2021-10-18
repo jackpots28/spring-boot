@@ -54,6 +54,13 @@ In earlier versions of Spring Boot, these settings were derived from `spring.dat
 
 
 
+=== Spring Data JPA
+Spring Data JPA introduces a new `getById` method which replaces `getOne`.
+If you find your application is now throwing a `LazyLoadingException` please rename any existing `getById` method to `getXyzById` (where `xyz` is an arbitrary string).
+For more details, please read the https://docs.spring.io/spring-data/jpa/docs/2.6.0-RC1/reference/html/#new-features.2-5-0[updated Spring Data JPA reference documentation].
+
+
+
 === Spring Data Solr
 Following its removal from Spring Data in 2021.0.0, auto-configuration for Spring Data Solr has been removed in this release.
 
