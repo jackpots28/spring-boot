@@ -72,7 +72,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-
+* The URLs of all available data sources is now logged when the H2 console is auto-configured.
 
 
 == Deprecations in Spring Boot 2.6.0 RC1
