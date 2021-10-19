@@ -80,6 +80,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The URLs of all available data sources is now logged when the H2 console is auto-configured.
 * A new configuration property, `spring.integration.management.default-logging-enabled`, can be used to disable Spring Integration's default logging by setting its value to `false`.
+* Auto-configuration for `UserDetailsService` will now back off in the presence of an `AuthenticationManagerProvider` bean.
 
 
 == Deprecations in Spring Boot 2.6.0 RC1
