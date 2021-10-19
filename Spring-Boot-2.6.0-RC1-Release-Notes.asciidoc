@@ -24,6 +24,12 @@ Similarly, for reactive applications, a `ReactiveSupplierJwtDecoder` is auto-con
 
 
 
+=== @Persistent no longer considered with Spring Data Couchbase
+To align the default behavior with Spring Data Couchbase, `@Persistent`-annotated types are no longer considered.
+If you are relying on that annotation, `@Document` can be used instead.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.6.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
