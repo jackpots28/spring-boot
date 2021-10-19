@@ -1,0 +1,26 @@
+Configuration properties change between `2.6.0-M3` and `2.6.0-SNAPSHOT`
+
+== Deprecated in `2.6.0-SNAPSHOT`
+|======================
+|Key  |Replacement |Reason
+|`spring.flyway.ignore-future-migrations` |`spring.flyway.ignore-migration-patterns` |
+|`spring.flyway.ignore-ignored-migrations` |`spring.flyway.ignore-migration-patterns` |
+|`spring.flyway.ignore-missing-migrations` |`spring.flyway.ignore-migration-patterns` |
+|`spring.flyway.ignore-pending-migrations` |`spring.flyway.ignore-migration-patterns` |
+|======================
+
+
+
+== New in `2.6.0-SNAPSHOT`
+|======================
+|Key  |Default value |Description
+|`spring.flyway.baseline-migration-prefix` |`B` |Filename prefix for baseline migrations.
+|======================
+
+
+
+== Removed in `2.6.0-SNAPSHOT`
+|======================
+|Key  |Replacement |Reason
+|`spring.flyway.state-script-prefix` | |Filename prefix of state scripts.
+|======================
