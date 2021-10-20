@@ -30,6 +30,11 @@ If you are relying on that annotation, `@Document` can be used instead.
 
 
 
+=== Env InfoContributor Disabled by Default
+The `env` info contributor is now disabled by default. To enable it, set `management.info.env.enabled` to `true`.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-2.6.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
