@@ -35,7 +35,7 @@ TIP: Check link:Spring-Boot-2.6.0-RC1-Configuration-Changelog[the configuration 
 
 
 === Java Runtime Information
-The `info` endpoint exposes Java Runtime information under the `java` key. The following example provides a sample output:
+The `info` endpoint can now expose Java Runtime information under the `java` key, as shown in the following example:
 
 ```json
 {
@@ -55,7 +55,7 @@ The `info` endpoint exposes Java Runtime information under the `java` key. The f
 }
 ```
 
-If you prefer not to expose this information, you can disable the contributor using the `management.info.java.enabled` property.
+To expose this information in the `info` endpoint's response, set the `management.info.java.enabled` property to `true`.
 
 
 
