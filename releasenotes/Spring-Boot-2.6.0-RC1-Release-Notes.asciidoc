@@ -147,7 +147,7 @@ See the {docs}/web.html#web.servlet.embedded-container.customizing.samesite[upda
 Spring Boot 2.6 RC1 moves to new versions of several Spring projects:
 
 * https://github.com/spring-projects/spring-amqp/releases/tag/v2.4.0-RC1[Spring AMQP 2.4.0-RC1]
-* Spring Data 2021.1.0-RC1
+* https://spring.io/blog/2021/10/18/spring-data-2021-1-enters-rc-phase[Spring Data 2021.1.0-RC1]
 * https://github.com/spring-projects/spring-framework/releases/tag/v5.3.12[Spring Framework 5.3.12]
 * Spring HATEOAS 1.4.0-RC1
 * https://github.com/spring-projects/spring-integration/releases/tag/v5.5.5[Spring Integration 5.5.5]
