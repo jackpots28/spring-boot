@@ -111,6 +111,17 @@ task buildInfo(type: org.springframework.boot.gradle.tasks.buildinfo.BuildInfo) 
 
 
 
+=== Support for PEM format in Kafka SSL Properties
+Previously, Kafka only supported file-based key and trust stores for SSL.
+With https://cwiki.apache.org/confluence/display/KAFKA/KIP-651+-+Support+PEM+format+for+SSL+certificates+and+private+key[KIP-651], it is now possible to use the PEM format.
+Spring Boot has added the following properties that allow configuring SSL certificates and private keys using the PEM format:
+
+- `spring.kafka.ssl.key-store-key`
+- `spring.kafka.ssl.key-store-certificate-chain`
+- `spring.kafka.ssl.trust-store-certificates`
+
+
+
 === Dependency Upgrades
 Spring Boot 2.6 RC1 moves to new versions of several Spring projects:
 
