@@ -1,3 +1,6 @@
+:actuator-docs: https://docs.spring.io/spring-boot/docs/2.6.0-SNAPSHOT/actuator-api/html/
+:docs: https://docs.spring.io/spring-boot/docs/2.6.0-SNAPSHOT/reference/html/
+
 = Spring Boot 2.6.0 RC1 Release Notes
 
 
@@ -33,6 +36,10 @@ If you are relying on that annotation, `@Document` can be used instead.
 === Env InfoContributor Disabled by Default
 The `env` info contributor is now disabled by default. To enable it, set `management.info.env.enabled` to `true`.
 
+
+=== WebFlux Session Properties
+The `spring.webflux.session` property group has been deprecated and relocated to `server.reactive.session`.
+The old properties will continue to work, but you should migrate to the new ones if possible.
 
 
 == New and Noteworthy
@@ -119,6 +126,20 @@ Spring Boot has added the following properties that allow configuring SSL certif
 - `spring.kafka.ssl.key-store-key`
 - `spring.kafka.ssl.key-store-certificate-chain`
 - `spring.kafka.ssl.trust-store-certificates`
+
+
+=== Reactive Server Session Properties
+The session properties supported for reactive servers (previously under `spring.webflux.session`) have been expanded with this release.
+The new properties are available under `server.reactive.session` and now offer parity with the servlet versions.
+
+
+
+=== SameSite Cookie Attribute Servlet Support
+You can now configure `SameSite` attributes on session cookies for servlet applications using the `server.session.cookie.same-site` property.
+This works with auto-configured Tomcat, Jetty and Undertow servers.
+
+In addition, the `CookieSameSiteSupplier` interface can be used if you want to apply a `SameSite` attribute to other cookies.
+See the {docs}/web.html#web.servlet.embedded-container.customizing.samesite[updated documentation] for more details and some example code.
 
 
 
