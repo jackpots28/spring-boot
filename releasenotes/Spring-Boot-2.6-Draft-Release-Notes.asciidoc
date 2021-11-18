@@ -291,6 +291,7 @@ For example, a component `spring` which is nested inside a composite named `test
 
 === Application Startup
 Auto-configuration exposes two metrics related to application startup:
+
 * `application.started.time`: time taken to start the application.
 * `application.ready.time`: time taken for the application to be ready to service requests.
 
