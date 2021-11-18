@@ -15,7 +15,7 @@ We do not have a private repository reserved only for paying customers.
 Spring Boot releases are marked as "end of life" when they are no longer supported or released in any form.
 If you are running an EOL version, you should upgrade as soon as possible.
 
-Spring Boot releases are usually marked end of life 21 months after they were released.
+Spring Boot releases are usually marked end of life 27 months after they were released.
 
 Please note that a version can be out of support before it is end of life.
 During this time you should only expect releases for critical bugs or security issues.
