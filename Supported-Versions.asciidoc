@@ -44,6 +44,11 @@ The following releases are actively maintained:
 |===
 | Version | Released | OSS Support Until | Expected End of Life
 
+| 2.6.x
+| 19 November 2021
+| 18 November 2022
+| February 2024
+
 | 2.5.x
 | 20 May 2021
 | 19 May 2022
