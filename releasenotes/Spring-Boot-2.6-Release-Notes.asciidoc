@@ -40,6 +40,11 @@ If you are processing files generated from `FlightRecorderApplicationStartup` or
 
 
 
+=== Web Resources Configuration
+Injecting `Resources` directly no longer works as this configuration has been harmonized in `WebProperties`. If you need to access this information, you need to inject `WebProperties` instead.
+
+
+
 === Dependency Management Removals
 
 
