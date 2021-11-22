@@ -198,7 +198,7 @@ TIP: Check link:Spring-Boot-2.6.0-Configuration-Changelog[the configuration chan
 
 
 === SameSite Cookie Attribute Servlet Support
-You can now configure `SameSite` attributes on session cookies for servlet applications using the `server.session.cookie.same-site` property.
+You can now configure `SameSite` attributes on session cookies for servlet applications using the `server.servlet.session.cookie.same-site` property.
 This works with auto-configured Tomcat, Jetty and Undertow servers.
 
 In addition, the `CookieSameSiteSupplier` interface can be used if you want to apply a `SameSite` attribute to other cookies.
