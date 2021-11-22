@@ -430,7 +430,7 @@ Spring Boot 2.6 moves to new versions of several Spring projects:
 
 * https://docs.spring.io/spring-security/reference/5.6.0/whats-new.html[Spring Security 5.6]
 * https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.1-%28Q%29-Release-Notes[Spring Data 2021.1]
-* https://github.com/spring-projects/spring-hateoas/releases/tag/1.4.0[Spring HATEOAS 1.4]
+* https://spring.io/blog/2021/11/22/spring-hateoas-1-4-released[Spring HATEOAS 1.4]
 * https://docs.spring.io/spring-kafka/docs/2.8.x/reference/html/#spring-kafka-intro-new[Spring Kafka 2.8]
 * https://docs.spring.io/spring-amqp/docs/2.4.x/reference/html/#changes-in-2-4-since-2-3[Spring AMQP 2.4]
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.1-Release-Notes[Spring Session 2021.1.0]
