@@ -27,7 +27,7 @@ If you need to switch the default back to `AntPathMatcher`, you can set `spring.
 
 The actuator endpoints now also use `PathPattern` based URL matching. 
 Note that the path matching strategy for actuator endpoints is not configurable via a configuration property.
-If you are using Actuator and Springfox, this may result in your application failing to start. Please see [this Springfox issue for further details](https://github.com/springfox/springfox/issues/3462).
+If you are using Actuator and Springfox, this may result in your application failing to start. Please see https://github.com/springfox/springfox/issues/3462[this Springfox issue for further details].
 
 
 
