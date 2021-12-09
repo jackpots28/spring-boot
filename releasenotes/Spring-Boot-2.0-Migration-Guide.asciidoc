@@ -286,6 +286,9 @@ If you have customized the registration of the `DispatcherServlet`, by providing
 
 
 == Security
+
+TIP: This section provides a summary of the changes to security in Spring Boot 2. If you want to know more, refer to the link:Spring-Boot-Security-2.0[Security migration use cases] wiki page.
+
 Spring Boot 2 greatly simplifies the default security configuration and makes adding custom security easy.
 Rather than having several security-related auto-configurations, Spring Boot now has a single behavior that backs off as soon as you add your own `WebSecurityConfigurerAdapter`.
 
@@ -310,7 +313,7 @@ security.require-ssl
 security.sessions
 ----
 
-TIP: If you are or if you want to know more about those changes, refer to the link:Spring-Boot-Security-2.0[Security migration use cases] wiki page.
+To learn about these changes in more detail, refer to the link:Spring-Boot-Security-2.0[Security migration use cases] wiki page.
 
 === Default Security
 The security auto-configuration no longer exposes options and uses Spring Security defaults as much as possible.
