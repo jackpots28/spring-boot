@@ -152,3 +152,56 @@ You may have arrived at the commit SHA using a tool like git bisect.
 In the latter case, you now have to rely on some other mechanism (such as looking for a common subject line) to find out if the commit's in any other branches.
 
 The https://yastgithubio.readthedocs.io/en/latest/maintenance-branches/[Yast Documentation] provides some further reading which might be helpful.
+
+## Dealing with changes to origin while forward merging
+Sometimes while we're forward merging changes, someone will push a change to origin.
+When this happens we need to redo parts of the forward merge so that our local changes are based on the latest available from origin.
+When the forward merge has involved resolving some conflicts, redoing it can be a pain.
+The following describes an approach for minimizing that pain.
+
+Let's assume that we're merging changes from `2.5.x` into `2.6.x`, `2.7.x`, and `main`.
+During the merge, changes to `2.6.x`, `2.7.x`, and `main` are push to `origin`.
+This means that our changes to `2.5.x` are fine, but we need to redo the merge from `2.6.x` onwards.
+
+Check out the 2.6.x branch:
+
+```
+$ git checkout 2.6.x
+```
+
+Create a branch for the changes that you have forward merged and resolved some conflicts:
+
+```
+$ git checkout -b keep-this
+```
+
+Switch back to the branch that you were working in and bring it up-to-date with `origin`:
+
+```
+$ git checkout 2.6.x
+$ git fetch origin
+$ git reset --hard origin/2.6.x
+```
+
+Merge your changes forward again:
+
+```
+$ git merge -s ours --no-commit 2.5.x 
+```
+
+We use `-s` ours as we want the changes in the keep-this branch where we've already resolved the conflits.
+We use `--no-commit` as we want to apply the changes in the keep-this branch before completing the forward merge.
+
+Apply the changes from the keep-this branch:
+
+```
+$ git cherry-pick -m 1 --no-commit keep-this
+```
+
+Complete the `2.5.x` to `2.6.x` forward merge:
+
+```
+$ git commit
+```
+
+You can complete the merge of `2.6.x` into `2.7.x` and `2.7.x` into `main`, bringing the branch that you're merge into up-to-date with origin each time before you merge into it.
