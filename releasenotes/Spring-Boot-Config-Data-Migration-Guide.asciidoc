@@ -239,14 +239,14 @@ spring:
     password: "dbpass"
 ---
 spring:
-config:
-  activate:
-    on-profile: "rabbitmq"
-  rabbitmq:
-    host: "localhost"
-    port: 5672
-    username: "admin"
-    password: "secret"
+  config:
+    activate:
+      on-profile: "rabbitmq"
+    rabbitmq:
+      host: "localhost"
+      port: 5672
+      username: "admin"
+      password: "secret"
 ----
 
 This almost works, except that we've tried to use `spring.profiles.include` in a profile-specific document.
@@ -271,14 +271,14 @@ spring:
     password: "dbpass"
 ---
 spring:
-config:
-  activate:
-    on-profile: "rabbitmq"
-  rabbitmq:
-    host: "localhost"
-    port: 5672
-    username: "admin"
-    password: "secret"
+  config:
+    activate:
+      on-profile: "rabbitmq"
+    rabbitmq:
+      host: "localhost"
+      port: 5672
+      username: "admin"
+      password: "secret"
 ----
 
 At this point our migration is complete and things should behave as before.
