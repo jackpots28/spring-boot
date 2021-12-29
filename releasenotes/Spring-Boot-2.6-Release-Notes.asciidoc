@@ -40,7 +40,7 @@ If you are using Actuator and Springfox, this may result in your application fai
 === Actuator Env InfoContributor Disabled by Default
 The `env` info contributor is now disabled by default.
 This contributor exposes any property from the Spring Environment whose name starts with `info`.
-If you have any properties starting with `info` and would like them to appear them in the `EnvironmentEndpoint`, set `management.info.env.enabled` to `true` 
+If you have any properties starting with `info` and would like them to appear them in the `InfoEndpoint`, set `management.info.env.enabled` to `true`. 
 
 
 
