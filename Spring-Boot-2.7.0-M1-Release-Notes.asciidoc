@@ -22,6 +22,10 @@ TIP: Check link:Spring-Boot-{2.7.0-M1}-Configuration-Changelog[the configuration
 
 
 
+=== New Spring GraphQL starter
+Spring Boot 2.7 ships support for https://github.com/spring-projects/spring-graphql[the Spring GraphQL project] with a new `spring-boot-starter-graphql` starter. You'll find more information in https://docs.spring.io/spring-boot/docs/2.7.x-SNAPSHOT/reference/html/web.html#web.graphql[the GraphQL section of the Spring Boot reference documentation].
+
+
 === Support for RabbitStreamTemplate
 A `RabbitStreamTemplate` is auto-configured if a stream name is set using the `spring.rabbitmq.stream.name` property.
 A `RabbitStreamTemplateConfigurer` is provided, similar to `RabbitTemplateConfigurer` to customize additional instances whilst retaining auto-configuration.
