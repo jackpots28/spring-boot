@@ -39,7 +39,7 @@ A `HazelcastConfigCustomizer` callback interface has also been introduced and ca
 
 
 
-=== Operating System information in Info endpoint
+=== Operating System Information in Info endpoint
 An `OsInfoContributor` can expose some information about the Operating System the application is running on:
 
 ```json
@@ -54,6 +54,25 @@ An `OsInfoContributor` can expose some information about the Operating System th
 
 This new contributor is disabled by default.
 It can be enabled using the `management.info.os.enabled` property.
+
+
+
+=== Java Vendor Information in Info endpoint
+The existing `JavaInfoContributor` has been improved to offer a dedicated section for the vendor information, including the vendor-specific version.
+Rather than a top-level `vendor` simple attribute, it is now a dedicated object with `name` and `version` attributes:
+
+```json
+{
+  "java": {
+    "vendor": {
+       "name": "Eclipse Adoptium",
+        "version": "Temurin-17.0.1+12"
+    },
+    "..."
+}
+```
+
+Note that not all vendors expose a `java.vendor.version` system property so the `version` attribute may be `null`.
 
 
 
