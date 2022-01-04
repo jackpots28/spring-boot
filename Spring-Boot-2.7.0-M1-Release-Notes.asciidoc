@@ -39,6 +39,24 @@ A `HazelcastConfigCustomizer` callback interface has also been introduced and ca
 
 
 
+=== Operating System information in Info endpoint
+An `OsInfoContributor` can expose some information about the Operating System the application is running on:
+
+```json
+{
+  "os": {
+    "name": "Linux",
+    "version": "5.4.0-1051-gke",
+    "arch": "amd64"
+  }
+}
+```
+
+This new contributor is disabled by default.
+It can be enabled using the `management.info.os.enabled` property.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.7 moves to new versions of several Spring projects:
 
