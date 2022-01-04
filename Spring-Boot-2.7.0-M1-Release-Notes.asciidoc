@@ -32,6 +32,13 @@ A `RabbitStreamTemplateConfigurer` is provided, similar to `RabbitTemplateConfig
 
 
 
+=== Hazelcast `@SpringAware` Support
+The auto-configured Hazelcast embedded server now uses `SpringManagerContext` by default.
+This makes it possible to inject Spring managed beans into objects instantiated by Hazelcast.
+A `HazelcastConfigCustomizer` callback interface has also been introduced and can be used to further tune the Hazelcast server config.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.7 moves to new versions of several Spring projects:
 
