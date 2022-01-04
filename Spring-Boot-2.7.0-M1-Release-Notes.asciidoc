@@ -74,7 +74,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Kafka's `idlePartitionEventInterval` can be configured using the `spring.kafka.listener.idle-partition-event-interval` property.
 * Netty's `maxKeepAliveRequests` can be configured using the `server.netty.max-keep-alive-requests` property.
 * `@DataJdbcTest` automatically scans for `AbstractJdbcConfiguration` beans.
-
+* The `transactionIdPrefix` property of `KafkaTemplate` can be configured using the `spring.kafka.template.transaction-id-prefix` property.
 
 == Deprecations in Spring Boot 2.7
 
