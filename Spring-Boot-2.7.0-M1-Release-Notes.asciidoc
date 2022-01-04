@@ -83,7 +83,7 @@ Spring Boot 2.7 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* https://infinispan.org/blog/2021/10/12/infinispan-13-final[Infinispan 13]
 
 
 
