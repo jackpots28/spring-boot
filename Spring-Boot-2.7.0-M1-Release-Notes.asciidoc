@@ -54,6 +54,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Kafka's `idlePartitionEventInterval` can be configured using the `spring.kafka.listener.idle-partition-event-interval` property.
+* Netty's `maxKeepAliveRequests` can be configured using the `server.netty.max-keep-alive-requests` property.
+
 
 
 == Deprecations in Spring Boot 2.7
