@@ -32,7 +32,6 @@ In the meantime, support for the following has been removed:
 - Infinispan
 - Jersey
 - Jolokia
-- jOOQ
 - Pooled JMS
 - REST Assured
 - Thymeleaf
@@ -85,6 +84,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Jakarta XML Bind 3.0
 * Jakarta XML Soap 2.0
 * Jetty 11
+* jOOQ 3.16
 * Tomcat 10
 
 
