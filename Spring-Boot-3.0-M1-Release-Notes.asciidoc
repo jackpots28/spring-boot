@@ -54,7 +54,7 @@ TIP: Check link:Spring-Boot-{3.0}-Configuration-Changelog[the configuration chan
 Spring Boot 3.0 M1 moves to new versions of several Spring projects:
 
 * Spring AMQP 3.0.0-M1
-* Spring Data 2022.1.0-M1
+* Spring Data 2022.0.0-M1
 * Spring Framework 6.0.0-M1
 * Spring Integration 6.0.0-M1
 * Spring HATEOAS 2.0.0-M1
