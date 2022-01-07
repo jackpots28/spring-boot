@@ -24,7 +24,6 @@ As part of this upgrade, support for some dependencies has been reduced or remov
 We hope to reinstate support as dependencies add support for Jakarta EE 9.
 In the meantime, support for the following has been removed:
 
-- Apache Artemis
 - Apache Johnzon
 - EhCache 3
 - H2's web console
@@ -66,6 +65,7 @@ Spring Boot 3.0 M1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* Artemis 2.20.0
 * Hazelcast 5.0
 * Hibernate Validator 7.0
 * Jakarta Activation 2.0
