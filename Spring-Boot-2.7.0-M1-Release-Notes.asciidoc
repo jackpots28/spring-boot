@@ -94,6 +94,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `KafkaTemplate` `transactionIdPrefix` property can be configured using the `spring.kafka.template.transaction-id-prefix` property.
 * Netty `maxKeepAliveRequests` can be configured using the `server.netty.max-keep-alive-requests` property.
 * `@DataJdbcTest` automatically scans for `AbstractJdbcConfiguration` beans.
+* A `UserDetailsService` bean is no longer auto-configured when SAML 2.0 Login is being used.
 
 == Deprecations in Spring Boot 2.7
 
