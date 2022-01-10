@@ -213,6 +213,7 @@ Configuration properties change between `2.3.6.RELEASE` and `2.4.0`
 == Removed in `2.4.0`
 |======================
 |Key  |Replacement |Reason
+|`management.health.status.http-mapping` | |
 |`spring.data.neo4j.auto-index` | |Automatic index creation is no longer supported.
 |`spring.data.neo4j.embedded.enabled` | |Embedded mode is no longer supported, please use Testcontainers instead.
 |`spring.data.neo4j.open-in-view` | |
