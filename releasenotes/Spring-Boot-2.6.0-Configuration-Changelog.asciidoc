@@ -117,9 +117,36 @@ Configuration properties change between `2.5.7` and `2.6.0`
 == Removed in `2.6.0`
 |======================
 |Key  |Replacement |Reason
+|`management.server.servlet.context-path` |`management.server.base-path` |
 |`spring.data.mongodb.grid-fs-database` | |
 |`spring.datasource.oracleucp.password` | |
 |`spring.flyway.vault-secrets` | |Removed in the open source release of Flyway 7.12.
 |`spring.flyway.vault-token` | |Removed in the open source release of Flyway 7.12.
 |`spring.flyway.vault-url` | |Removed in the open source release of Flyway 7.12.
+|`spring.mvc.locale` |`spring.web.locale` |
+|`spring.mvc.locale-resolver` |`spring.web.locale-resolver` |
+|`spring.resources.add-mappings` |`spring.web.resources.add-mappings` |
+|`spring.resources.cache.cachecontrol.cache-private` |`spring.web.resources.cache.cachecontrol.cache-private` |
+|`spring.resources.cache.cachecontrol.cache-public` |`spring.web.resources.cache.cachecontrol.cache-public` |
+|`spring.resources.cache.cachecontrol.max-age` |`spring.web.resources.cache.cachecontrol.max-age` |
+|`spring.resources.cache.cachecontrol.must-revalidate` |`spring.web.resources.cache.cachecontrol.must-revalidate` |
+|`spring.resources.cache.cachecontrol.no-cache` |`spring.web.resources.cache.cachecontrol.no-cache` |
+|`spring.resources.cache.cachecontrol.no-store` |`spring.web.resources.cache.cachecontrol.no-store` |
+|`spring.resources.cache.cachecontrol.no-transform` |`spring.web.resources.cache.cachecontrol.no-transform` |
+|`spring.resources.cache.cachecontrol.proxy-revalidate` |`spring.web.resources.cache.cachecontrol.proxy-revalidate` |
+|`spring.resources.cache.cachecontrol.s-max-age` |`spring.web.resources.cache.cachecontrol.s-max-age` |
+|`spring.resources.cache.cachecontrol.stale-if-error` |`spring.web.resources.cache.cachecontrol.stale-if-error` |
+|`spring.resources.cache.cachecontrol.stale-while-revalidate` |`spring.web.resources.cache.cachecontrol.stale-while-revalidate` |
+|`spring.resources.cache.period` |`spring.web.resources.cache.period` |
+|`spring.resources.cache.use-last-modified` |`spring.web.resources.cache.use-last-modified` |
+|`spring.resources.chain.cache` |`spring.web.resources.chain.cache` |
+|`spring.resources.chain.compressed` |`spring.web.resources.chain.compressed` |
+|`spring.resources.chain.enabled` |`spring.web.resources.chain.enabled` |
+|`spring.resources.chain.html-application-cache` | |
+|`spring.resources.chain.strategy.content.enabled` |`spring.web.resources.chain.strategy.content.enabled` |
+|`spring.resources.chain.strategy.content.paths` |`spring.web.resources.chain.strategy.content.paths` |
+|`spring.resources.chain.strategy.fixed.enabled` |`spring.web.resources.chain.strategy.fixed.enabled` |
+|`spring.resources.chain.strategy.fixed.paths` |`spring.web.resources.chain.strategy.fixed.paths` |
+|`spring.resources.chain.strategy.fixed.version` |`spring.web.resources.chain.strategy.fixed.version` |
+|`spring.resources.static-locations` |`spring.web.resources.static-locations` |
 |======================
