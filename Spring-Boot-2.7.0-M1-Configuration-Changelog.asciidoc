@@ -37,4 +37,12 @@ None.
 
 
 == Removed in `2.7.0-SNAPSHOT`
-None.
+|======================
+|Key  |Replacement |Reason
+|`spring.artemis.host` |`spring.artemis.broker-url` |
+|`spring.artemis.port` |`spring.artemis.broker-url` |
+|`spring.batch.initialize-schema` |`spring.batch.jdbc.initialize-schema` |
+|`spring.batch.schema` |`spring.batch.jdbc.schema` |
+|`spring.batch.table-prefix` |`spring.batch.jdbc.table-prefix` |
+|`spring.flyway.check-location` |`spring.flyway.fail-on-missing-locations` |
+|======================
