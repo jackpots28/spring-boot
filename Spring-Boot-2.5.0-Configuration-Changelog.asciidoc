@@ -93,6 +93,30 @@ Configuration properties change between `2.4.6` and `2.5.0`
 |======================
 |Key  |Replacement |Reason
 |`management.endpoint.prometheus.cache.time-to-live` |`0ms` |Maximum time that a response can be cached.
+|`management.metrics.distribution.sla` | |
+|`server.jetty.acceptors` | |
+|`server.jetty.max-queue-capacity` | |
+|`server.jetty.max-threads` | |
+|`server.jetty.min-threads` | |
+|`server.jetty.selectors` | |
+|`server.jetty.thread-idle-timeout` | |
+|`server.tomcat.host-header` | |
+|`server.tomcat.internal-proxies` | |
+|`server.tomcat.max-threads` | |
+|`server.tomcat.min-spare-threads` | |
+|`server.tomcat.port-header` | |
+|`server.tomcat.protocol-header` | |
+|`server.tomcat.protocol-header-https-value` | |
+|`server.tomcat.remote-ip-header` | |
+|`server.undertow.io-threads` | |
+|`server.undertow.worker-threads` | |
+|`spring.data.cassandra.cluster-name` | |
+|`spring.data.cassandra.connect-timeout` | |
+|`spring.data.cassandra.consistency-level` | |
+|`spring.data.cassandra.fetch-size` | |
+|`spring.data.cassandra.read-timeout` | |
+|`spring.data.cassandra.serial-consistency-level` | |
+|`spring.data.solr.repositories.enabled` |`true` |Whether to enable Solr repositories.
 |`spring.jta.bitronix.connectionfactory.acquire-increment` | |
 |`spring.jta.bitronix.connectionfactory.acquisition-interval` | |
 |`spring.jta.bitronix.connectionfactory.acquisition-timeout` | |
@@ -142,4 +166,28 @@ Configuration properties change between `2.4.6` and `2.5.0`
 |`spring.jta.bitronix.datasource.two-pc-ordering-position` | |
 |`spring.jta.bitronix.datasource.unique-name` | |
 |`spring.jta.bitronix.datasource.use-tm-join` | |
+|`spring.jta.bitronix.properties.allow-multiple-lrc` | |
+|`spring.jta.bitronix.properties.asynchronous2-pc` | |
+|`spring.jta.bitronix.properties.background-recovery-interval` | |
+|`spring.jta.bitronix.properties.background-recovery-interval-seconds` | |
+|`spring.jta.bitronix.properties.current-node-only-recovery` | |
+|`spring.jta.bitronix.properties.debug-zero-resource-transaction` | |
+|`spring.jta.bitronix.properties.default-transaction-timeout` | |
+|`spring.jta.bitronix.properties.disable-jmx` | |
+|`spring.jta.bitronix.properties.exception-analyzer` | |
+|`spring.jta.bitronix.properties.filter-log-status` | |
+|`spring.jta.bitronix.properties.force-batching-enabled` | |
+|`spring.jta.bitronix.properties.forced-write-enabled` | |
+|`spring.jta.bitronix.properties.graceful-shutdown-interval` | |
+|`spring.jta.bitronix.properties.jndi-transaction-synchronization-registry-name` | |
+|`spring.jta.bitronix.properties.jndi-user-transaction-name` | |
+|`spring.jta.bitronix.properties.journal` | |
+|`spring.jta.bitronix.properties.log-part1-filename` | |
+|`spring.jta.bitronix.properties.log-part2-filename` | |
+|`spring.jta.bitronix.properties.max-log-size-in-mb` | |
+|`spring.jta.bitronix.properties.resource-configuration-filename` | |
+|`spring.jta.bitronix.properties.server-id` | |
+|`spring.jta.bitronix.properties.skip-corrupted-logs` | |
+|`spring.jta.bitronix.properties.warn-about-zero-resource-transaction` | |
+|`spring.webflux.date-format` | |
 |======================
