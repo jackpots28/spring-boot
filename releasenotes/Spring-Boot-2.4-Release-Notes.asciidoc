@@ -443,6 +443,7 @@ This meant that the following section of Servlet specification (4.4) applied:
 
 As of Spring Boot 2.4, we no longer use dynamic registration and so it's safe to call `event.getServletContext().addServlet(...)` and `event.getServletContext.addFilter(...)` from a `ServletContextListener.contextInitialized` method.
 
+A side-effect of this change is that the Servlet container now creates the instance of the `WebListener` and, therefore, dependency injection such as with `@Autowired` can no longer be used. In such cases, `@Component` should be used instead.
 
 
 === Slice Test for Cassandra
