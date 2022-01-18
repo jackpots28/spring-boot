@@ -20,8 +20,14 @@ Spring Boot 3.0 requires Java 17 as a minimum version and applications built wit
 === Jakarta EE 9
 Where Spring Boot depends upon a Jakarta EE specification, 3.0 has upgraded to the version that is included in Jakarta EE 9.
 For example, Spring Boot 3.0 uses the Servlet 5.0 and JPA 3.0 specifications.
-As part of this upgrade, support for some dependencies has been reduced or removed where Jakarta EE 9 support was not available.
-We hope to reinstate support as dependencies add support for Jakarta EE 9.
+
+To differentiate between modules that support Jakarta EE 8 and modules that support Jakarta EE 9, some projects have published their Jakarta EE 9-compatible modules with different artifact IDs.
+For example, Undertow uses a `-jakartaee9` suffix and Hibernate uses `-jakarta`.
+Generally speaking, Spring Boot's starter modules should handle this change for you.
+If you are declaring dependencies on third-party modules directly, you may need to update your dependency declarations to use the EE 9-compatible artifact IDs.
+
+As part of this upgrade to Jakarta EE 9, support for some dependencies has been reduced or removed where support was not available.
+We hope to reinstate support as the ecosystem gradually adapts to the new package names in Jakarta EE 9.
 In the meantime, support for the following has been removed:
 
 - EhCache 3
