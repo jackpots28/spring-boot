@@ -29,11 +29,16 @@ In the meantime, support for the following has been removed:
 - H2's web console
 - Hibernate's metrics
 - Infinispan
-- Jersey
 - Jolokia
 - Pooled JMS
 - REST Assured
 - Thymeleaf
+
+
+
+=== Jersey
+Support for Jersey has been temporarily removed as it does not yet support Spring Framework 6.
+
 
 
 == Removed Support
