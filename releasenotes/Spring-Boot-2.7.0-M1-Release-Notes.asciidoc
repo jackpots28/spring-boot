@@ -79,6 +79,17 @@ Note that not all vendors expose a `java.vendor.version` system property so the 
 
 
 
+=== Accessing the Authenticated Principal in RSocket Handler Methods
+An RSocket handler method can now inject the `@Authenticated` `Principal`:
+
+```java
+@MessageMapping ("test") 
+Mono<String> hello (@Authenticated Principal p){ 
+    return Mono.just ("Hello, "  + p.getName()) ;
+}
+```
+
+
 === Dependency Upgrades
 Spring Boot 2.7 moves to new versions of several Spring projects:
 
