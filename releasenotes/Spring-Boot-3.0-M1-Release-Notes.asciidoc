@@ -113,6 +113,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
 * Support for Java's `SecurityManager` has been removed following its deprecation in the JDK
+* Support for Spring Framework's `CommonsMultipartResolver` has been removed following its removal in Spring Framework 6
 
 
 
