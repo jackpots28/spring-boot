@@ -110,9 +110,9 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 === Miscellaneous
-Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
-* …
+* Support for Java's `SecurityManager` has been removed following its deprecation in the JDK
 
 
 
