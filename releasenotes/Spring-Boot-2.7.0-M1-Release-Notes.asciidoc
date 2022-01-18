@@ -105,6 +105,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A `UserDetailsService` bean is no longer auto-configured when SAML 2.0 Login is being used.
 * The transaction isolation level of Spring Batch can be configured using the `spring.batch.jdbc.isolation-level-for-create` property.
 * The filter used to record Spring MVC metrics can now be replaced by defining your own `FilterRegistrationBean<WebMvcMetricsFilter>` bean.
+* The ID of `DatabaseDriver.MARIADB` has changed from `mysql` to`mariadb`
 
 == Deprecations in Spring Boot 2.7
 
