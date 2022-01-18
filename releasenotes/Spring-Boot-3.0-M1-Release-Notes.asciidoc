@@ -46,6 +46,7 @@ Support for the following dependencies has been removed in Spring Boot 3.0:
 - Apache ActiveMQ
 - Atomikos
 - EhCache 2
+- Hazelcast 3
 
 
 
