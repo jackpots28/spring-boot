@@ -38,7 +38,6 @@ In the meantime, support for the following has been removed:
 - Jolokia
 - Pooled JMS
 - REST Assured
-- Thymeleaf
 
 
 
