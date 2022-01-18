@@ -82,7 +82,7 @@ Note that not all vendors expose a `java.vendor.version` system property so the 
 === Dependency Upgrades
 Spring Boot 2.7 moves to new versions of several Spring projects:
 
-* Micrometer 1.9.0-M2[https://github.com/micrometer-metrics/micrometer/releases/tag/v1.9.0-M2]
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.9.0-M2[Micrometer 1.9.0-M2]
 * Spring Data 2021.2.0-M2
 * https://github.com/spring-projects/spring-hateoas/releases/tag/1.5.0-M1[Spring HATEOAS 1.5.0-M1]
 * https://github.com/spring-projects/spring-ldap/releases/tag/2.4.0-M1[Spring LDAP 2.4.0-M1]
