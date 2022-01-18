@@ -24,7 +24,6 @@ As part of this upgrade, support for some dependencies has been reduced or remov
 We hope to reinstate support as dependencies add support for Jakarta EE 9.
 In the meantime, support for the following has been removed:
 
-- Apache Johnzon
 - EhCache 3
 - H2's web console
 - Hibernate's metrics
@@ -47,6 +46,12 @@ Support for the following dependencies has been removed in Spring Boot 3.0:
 - Apache ActiveMQ
 - Atomikos
 - EhCache 2
+
+
+
+== JSON-B
+Dependency management for Apache Johnzon has been removed in favor of Eclipse Yasson. A Jakarta EE 9-compatible version of Apache Johnzon can be used with Spring Boot 3, but you will now have to specify a version in your dependency declaration.
+
 
 
 == New and Noteworthy
