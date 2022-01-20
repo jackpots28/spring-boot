@@ -1,11 +1,11 @@
-Configuration properties change between `2.6.2` and `2.7.0-SNAPSHOT`
+Configuration properties change between `2.6.3` and `2.7.0-M1`
 
-== Deprecated in `2.7.0-SNAPSHOT`
+== Deprecated in `2.7.0-M1`
 None.
 
 
 
-== New in `2.7.0-SNAPSHOT`
+== New in `2.7.0-M1`
 |======================
 |Key  |Default value |Description
 |`management.info.os.enabled` |`false` |Whether to enable Operating System info.
@@ -13,6 +13,7 @@ None.
 |`management.metrics.graphql.autotime.percentiles` | |
 |`management.metrics.graphql.autotime.percentiles-histogram` |`false` |
 |`server.netty.max-keep-alive-requests` | |Maximum number of requests that can be made per connection.
+|`spring.batch.jdbc.isolation-level-for-create` | |Transaction isolation level to use when creating job meta-data for new jobs.
 |`spring.graphql.cors.allow-credentials` | |Whether credentials are supported.
 |`spring.graphql.cors.allowed-headers` | |Comma-separated list of HTTP headers to allow in a request. '*' allows all headers.
 |`spring.graphql.cors.allowed-methods` | |Comma-separated list of HTTP methods to allow. '*' allows all methods.
@@ -36,7 +37,7 @@ None.
 
 
 
-== Removed in `2.7.0-SNAPSHOT`
+== Removed in `2.7.0-M1`
 |======================
 |Key  |Replacement |Reason
 |`spring.artemis.host` |`spring.artemis.broker-url` |
