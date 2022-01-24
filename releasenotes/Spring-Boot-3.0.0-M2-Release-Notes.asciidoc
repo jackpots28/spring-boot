@@ -2,7 +2,7 @@
 
 For changes in earlier milestones, please refer to:
 
-- link:../Spring-Boot-3.0.0-M1-Release-Notes[v3.0.0 M1]
+- link:Spring-Boot-3.0.0-M1-Release-Notes[v3.0.0 M1]
 
 
 
