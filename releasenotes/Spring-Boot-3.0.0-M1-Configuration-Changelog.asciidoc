@@ -13,106 +13,106 @@ None.
 == Removed in `3.0.0-M1`
 |======================
 |Key  |Replacement |Reason
-|`management.endpoint.jolokia.config` | |Jolokia settings.
-|`management.endpoint.jolokia.enabled` |`true` |Whether to enable the jolokia endpoint.
-|`management.metrics.graphql.autotime.enabled` |`true` |
+|`management.endpoint.jolokia.config` | |
+|`management.endpoint.jolokia.enabled` | |
+|`management.metrics.graphql.autotime.enabled` | |
 |`management.metrics.graphql.autotime.percentiles` | |
-|`management.metrics.graphql.autotime.percentiles-histogram` |`false` |
-|`spring.activemq.broker-url` | |URL of the ActiveMQ broker.
-|`spring.activemq.close-timeout` |`15s` |Time to wait before considering a close complete.
-|`spring.activemq.in-memory` |`true` |Whether the default broker URL should be in memory.
-|`spring.activemq.non-blocking-redelivery` |`false` |Whether to stop message delivery before re-delivering messages from a rolled back transaction.
-|`spring.activemq.packages.trust-all` | |Whether to trust all packages.
-|`spring.activemq.packages.trusted` | |Comma-separated list of specific packages to trust (when not trusting all packages).
-|`spring.activemq.password` | |Login password of the broker.
-|`spring.activemq.pool.block-if-full` |`true` |Whether to block when a connection is requested and the pool is full.
-|`spring.activemq.pool.block-if-full-timeout` |`-1ms` |Blocking period before throwing an exception if the pool is still full.
-|`spring.activemq.pool.enabled` |`false` |Whether a JmsPoolConnectionFactory should be created, instead of a regular ConnectionFactory.
-|`spring.activemq.pool.idle-timeout` |`30s` |Connection idle timeout.
-|`spring.activemq.pool.max-connections` |`1` |Maximum number of pooled connections.
-|`spring.activemq.pool.max-sessions-per-connection` |`500` |Maximum number of pooled sessions per connection in the pool.
-|`spring.activemq.pool.time-between-expiration-check` |`-1ms` |Time to sleep between runs of the idle connection eviction thread.
-|`spring.activemq.pool.use-anonymous-producers` |`true` |Whether to use only one anonymous "MessageProducer" instance.
-|`spring.activemq.send-timeout` |`0ms` |Time to wait on message sends for a response.
-|`spring.activemq.user` | |Login user of the broker.
-|`spring.artemis.pool.block-if-full` |`true` |Whether to block when a connection is requested and the pool is full.
-|`spring.artemis.pool.block-if-full-timeout` |`-1ms` |Blocking period before throwing an exception if the pool is still full.
-|`spring.artemis.pool.enabled` |`false` |Whether a JmsPoolConnectionFactory should be created, instead of a regular ConnectionFactory.
-|`spring.artemis.pool.idle-timeout` |`30s` |Connection idle timeout.
-|`spring.artemis.pool.max-connections` |`1` |Maximum number of pooled connections.
-|`spring.artemis.pool.max-sessions-per-connection` |`500` |Maximum number of pooled sessions per connection in the pool.
-|`spring.artemis.pool.time-between-expiration-check` |`-1ms` |Time to sleep between runs of the idle connection eviction thread.
-|`spring.artemis.pool.use-anonymous-producers` |`true` |Whether to use only one anonymous "MessageProducer" instance.
-|`spring.cache.ehcache.config` | |The location of the configuration file to use to initialize EhCache.
-|`spring.cache.infinispan.config` | |The location of the configuration file to use to initialize Infinispan.
-|`spring.config.use-legacy-processing` |`false` |Whether to enable configuration data processing legacy mode.
-|`spring.data.elasticsearch.client.reactive.connection-timeout` | |Connection timeout.
-|`spring.data.elasticsearch.client.reactive.max-in-memory-size` | |Limit on the number of bytes that can be buffered whenever the input stream needs to be aggregated.
-|`spring.data.elasticsearch.client.reactive.password` | |Credentials password.
-|`spring.data.elasticsearch.client.reactive.socket-timeout` | |Read and Write Socket timeout.
-|`spring.data.elasticsearch.client.reactive.use-ssl` |`false` |Whether the client should use SSL to connect to the endpoints.
-|`spring.data.elasticsearch.client.reactive.username` | |Credentials username.
-|`spring.datasource.continue-on-error` |`false` |Whether to stop if an error occurs while initializing the database.
-|`spring.datasource.data` | |Data (DML) script resource references.
-|`spring.datasource.data-password` | |Password of the database to execute DML scripts (if different).
-|`spring.datasource.data-username` | |Username of the database to execute DML scripts (if different).
-|`spring.datasource.platform` |`all` |Platform to use in the DDL or DML scripts (such as schema-${platform}.sql or data-${platform}.sql).
-|`spring.datasource.schema` | |Schema (DDL) script resource references.
-|`spring.datasource.schema-password` | |Password of the database to execute DDL scripts (if different).
-|`spring.datasource.schema-username` | |Username of the database to execute DDL scripts (if different).
-|`spring.datasource.separator` |`;` |Statement separator in SQL initialization scripts.
-|`spring.datasource.sql-script-encoding` | |SQL scripts encoding.
-|`spring.elasticsearch.rest.connection-timeout` |`1s` |Connection timeout.
-|`spring.elasticsearch.rest.password` | |Credentials password.
-|`spring.elasticsearch.rest.read-timeout` |`30s` |Read timeout.
-|`spring.elasticsearch.rest.sniffer.delay-after-failure` |`1m` |Delay of a sniff execution scheduled after a failure.
-|`spring.elasticsearch.rest.sniffer.interval` |`5m` |Interval between consecutive ordinary sniff executions.
-|`spring.elasticsearch.rest.username` | |Credentials username.
-|`spring.graphql.cors.allow-credentials` | |Whether credentials are supported.
-|`spring.graphql.cors.allowed-headers` | |Comma-separated list of HTTP headers to allow in a request. '*' allows all headers.
-|`spring.graphql.cors.allowed-methods` | |Comma-separated list of HTTP methods to allow. '*' allows all methods.
-|`spring.graphql.cors.allowed-origin-patterns` | |Comma-separated list of origin patterns to allow.
-|`spring.graphql.cors.allowed-origins` | |Comma-separated list of origins to allow with '*' allowing all origins.
-|`spring.graphql.cors.exposed-headers` | |Comma-separated list of headers to include in a response.
-|`spring.graphql.cors.max-age` |`1800s` |How long the response from a pre-flight request can be cached by clients.
-|`spring.graphql.graphiql.enabled` |`false` |Whether the default GraphiQL UI is enabled.
-|`spring.graphql.graphiql.path` |`/graphiql` |Path to the GraphiQL UI endpoint.
-|`spring.graphql.path` |`/graphql` |Path at which to expose a GraphQL request HTTP endpoint.
-|`spring.graphql.schema.file-extensions` |`.graphqls,.gqls` |File extensions for GraphQL schema files.
-|`spring.graphql.schema.introspection.enabled` |`true` |Whether field introspection should be enabled at the schema level.
-|`spring.graphql.schema.locations` |`classpath:graphql/**/` |Locations of GraphQL schema files.
-|`spring.graphql.schema.printer.enabled` |`false` |Whether the endpoint that prints the schema is enabled.
-|`spring.graphql.websocket.connection-init-timeout` |`60s` |Time within which the initial {@code CONNECTION_INIT} type message must be received.
-|`spring.graphql.websocket.path` | |Path of the GraphQL WebSocket subscription endpoint.
-|`spring.h2.console.enabled` |`false` |Whether to enable the console.
-|`spring.h2.console.path` |`/h2-console` |Path at which the console is available.
-|`spring.h2.console.settings.trace` |`false` |Whether to enable trace output.
-|`spring.h2.console.settings.web-admin-password` | |Password to access preferences and tools of H2 Console.
-|`spring.h2.console.settings.web-allow-others` |`false` |Whether to enable remote access.
-|`spring.jersey.application-path` | |Path that serves as the base URI for the application.
-|`spring.jersey.filter.order` |`0` |Jersey filter chain order.
-|`spring.jersey.init` | |Init parameters to pass to Jersey through the servlet or filter.
-|`spring.jersey.servlet.load-on-startup` |`-1` |Load on startup priority of the Jersey servlet.
-|`spring.jersey.type` |`servlet` |Jersey integration type.
-|`spring.jta.atomikos.properties.allow-sub-transactions` |`true` |Specify whether sub-transactions are allowed.
-|`spring.jta.atomikos.properties.checkpoint-interval` |`500` |Interval between checkpoints, expressed as the number of log writes between two checkpoints.
-|`spring.jta.atomikos.properties.default-jta-timeout` |`10000ms` |Default timeout for JTA transactions.
-|`spring.jta.atomikos.properties.default-max-wait-time-on-shutdown` | |How long should normal shutdown (no-force) wait for transactions to complete.
-|`spring.jta.atomikos.properties.enable-logging` |`true` |Whether to enable disk logging.
-|`spring.jta.atomikos.properties.force-shutdown-on-vm-exit` |`false` |Whether a VM shutdown should trigger forced shutdown of the transaction core.
-|`spring.jta.atomikos.properties.log-base-dir` | |Directory in which the log files should be stored.
-|`spring.jta.atomikos.properties.log-base-name` |`tmlog` |Transactions log file base name.
-|`spring.jta.atomikos.properties.max-actives` |`50` |Maximum number of active transactions.
-|`spring.jta.atomikos.properties.max-timeout` |`300000ms` |Maximum timeout that can be allowed for transactions.
-|`spring.jta.atomikos.properties.recovery.delay` |`10000ms` |Delay between two recovery scans.
-|`spring.jta.atomikos.properties.recovery.forget-orphaned-log-entries-delay` |`86400000ms` |Delay after which recovery can cleanup pending ('orphaned') log entries.
-|`spring.jta.atomikos.properties.recovery.max-retries` |`5` |Number of retry attempts to commit the transaction before throwing an exception.
-|`spring.jta.atomikos.properties.recovery.retry-interval` |`10000ms` |Delay between retry attempts.
-|`spring.jta.atomikos.properties.serial-jta-transactions` |`true` |Whether sub-transactions should be joined when possible.
-|`spring.jta.atomikos.properties.service` | |Transaction manager implementation that should be started.
-|`spring.jta.atomikos.properties.threaded-two-phase-commit` |`false` |Whether to use different (and concurrent) threads for two-phase commit on the participating resources.
-|`spring.jta.atomikos.properties.transaction-manager-unique-name` | |The transaction manager's unique name.
-|`spring.jta.log-dir` | |Transaction logs directory.
-|`spring.jta.transaction-manager-id` | |Transaction manager unique identifier.
-|`spring.webflux.session.cookie.same-site` | |SameSite attribute value for session Cookies.
+|`management.metrics.graphql.autotime.percentiles-histogram` | |
+|`spring.activemq.broker-url` | |
+|`spring.activemq.close-timeout` | |
+|`spring.activemq.in-memory` | |
+|`spring.activemq.non-blocking-redelivery` | |
+|`spring.activemq.packages.trust-all` | |
+|`spring.activemq.packages.trusted` | |
+|`spring.activemq.password` | |
+|`spring.activemq.pool.block-if-full` | |
+|`spring.activemq.pool.block-if-full-timeout` | |
+|`spring.activemq.pool.enabled` | |
+|`spring.activemq.pool.idle-timeout` | |
+|`spring.activemq.pool.max-connections` | |
+|`spring.activemq.pool.max-sessions-per-connection` | |
+|`spring.activemq.pool.time-between-expiration-check` | |
+|`spring.activemq.pool.use-anonymous-producers` | |
+|`spring.activemq.send-timeout` | |
+|`spring.activemq.user` | |
+|`spring.artemis.pool.block-if-full` | |
+|`spring.artemis.pool.block-if-full-timeout` | |
+|`spring.artemis.pool.enabled` | |
+|`spring.artemis.pool.idle-timeout` | |
+|`spring.artemis.pool.max-connections` | |
+|`spring.artemis.pool.max-sessions-per-connection` | |
+|`spring.artemis.pool.time-between-expiration-check` | |
+|`spring.artemis.pool.use-anonymous-producers` | |
+|`spring.cache.ehcache.config` | |
+|`spring.cache.infinispan.config` | |
+|`spring.config.use-legacy-processing` | |
+|`spring.data.elasticsearch.client.reactive.connection-timeout` |`spring.elasticsearch.connection-timeout` |
+|`spring.data.elasticsearch.client.reactive.max-in-memory-size` |`spring.elasticsearch.webclient.max-in-memory-size` |
+|`spring.data.elasticsearch.client.reactive.password` |`spring.elasticsearch.password` |
+|`spring.data.elasticsearch.client.reactive.socket-timeout` |`spring.elasticsearch.socket-timeout` |
+|`spring.data.elasticsearch.client.reactive.use-ssl` | |Use of SSL should be indicated through an https URI scheme
+|`spring.data.elasticsearch.client.reactive.username` |`spring.elasticsearch.username` |
+|`spring.datasource.continue-on-error` |`spring.sql.init.continue-on-error` |
+|`spring.datasource.data` |`spring.sql.init.data-locations` |
+|`spring.datasource.data-password` |`spring.sql.init.password` |
+|`spring.datasource.data-username` |`spring.sql.init.username` |
+|`spring.datasource.platform` |`spring.sql.init.platform` |
+|`spring.datasource.schema` |`spring.sql.init.schema-locations` |
+|`spring.datasource.schema-password` |`spring.sql.init.password` |
+|`spring.datasource.schema-username` |`spring.sql.init.username` |
+|`spring.datasource.separator` |`spring.sql.init.separator` |
+|`spring.datasource.sql-script-encoding` |`spring.sql.init.encoding` |
+|`spring.elasticsearch.rest.connection-timeout` |`spring.elasticsearch.connection-timeout` |
+|`spring.elasticsearch.rest.password` |`spring.elasticsearch.password` |
+|`spring.elasticsearch.rest.read-timeout` |`spring.elasticsearch.socket-timeout` |
+|`spring.elasticsearch.rest.sniffer.delay-after-failure` |`spring.elasticsearch.restclient.sniffer.delay-after-failure` |
+|`spring.elasticsearch.rest.sniffer.interval` |`spring.elasticsearch.restclient.sniffer.interval` |
+|`spring.elasticsearch.rest.username` |`spring.elasticsearch.username` |
+|`spring.graphql.cors.allow-credentials` | |
+|`spring.graphql.cors.allowed-headers` | |
+|`spring.graphql.cors.allowed-methods` | |
+|`spring.graphql.cors.allowed-origin-patterns` | |
+|`spring.graphql.cors.allowed-origins` | |
+|`spring.graphql.cors.exposed-headers` | |
+|`spring.graphql.cors.max-age` | |
+|`spring.graphql.graphiql.enabled` | |
+|`spring.graphql.graphiql.path` | |
+|`spring.graphql.path` | |
+|`spring.graphql.schema.file-extensions` | |
+|`spring.graphql.schema.introspection.enabled` | |
+|`spring.graphql.schema.locations` | |
+|`spring.graphql.schema.printer.enabled` | |
+|`spring.graphql.websocket.connection-init-timeout` | |
+|`spring.graphql.websocket.path` | |
+|`spring.h2.console.enabled` | |
+|`spring.h2.console.path` | |
+|`spring.h2.console.settings.trace` | |
+|`spring.h2.console.settings.web-admin-password` | |
+|`spring.h2.console.settings.web-allow-others` | |
+|`spring.jersey.application-path` | |
+|`spring.jersey.filter.order` | |
+|`spring.jersey.init` | |
+|`spring.jersey.servlet.load-on-startup` | |
+|`spring.jersey.type` | |
+|`spring.jta.atomikos.properties.allow-sub-transactions` | |
+|`spring.jta.atomikos.properties.checkpoint-interval` | |
+|`spring.jta.atomikos.properties.default-jta-timeout` | |
+|`spring.jta.atomikos.properties.default-max-wait-time-on-shutdown` | |
+|`spring.jta.atomikos.properties.enable-logging` | |
+|`spring.jta.atomikos.properties.force-shutdown-on-vm-exit` | |
+|`spring.jta.atomikos.properties.log-base-dir` | |
+|`spring.jta.atomikos.properties.log-base-name` | |
+|`spring.jta.atomikos.properties.max-actives` | |
+|`spring.jta.atomikos.properties.max-timeout` | |
+|`spring.jta.atomikos.properties.recovery.delay` | |
+|`spring.jta.atomikos.properties.recovery.forget-orphaned-log-entries-delay` | |
+|`spring.jta.atomikos.properties.recovery.max-retries` | |
+|`spring.jta.atomikos.properties.recovery.retry-interval` | |
+|`spring.jta.atomikos.properties.serial-jta-transactions` | |
+|`spring.jta.atomikos.properties.service` | |
+|`spring.jta.atomikos.properties.threaded-two-phase-commit` | |
+|`spring.jta.atomikos.properties.transaction-manager-unique-name` | |
+|`spring.jta.log-dir` | |
+|`spring.jta.transaction-manager-id` | |
+|`spring.webflux.session.cookie.same-site` |`server.reactive.session.cookie.same-site` |
 |======================
