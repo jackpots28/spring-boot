@@ -8,13 +8,22 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.x
 
-…
+
+
+=== RxJava Dependency Management
+Dependency management for RxJava 1.x and 2.x has been removed and dependency management for RxJava 3 has been added in its place.
+
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+
+
 === Reinstated Support for REST Assured
 Support for REST Assured has been reinstated as, with its 4.5 release, REST Assured is now compatible with Jakarta EE 9.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.0.0-M2 moves to new versions of several Spring projects:
