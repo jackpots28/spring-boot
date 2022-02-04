@@ -340,7 +340,7 @@ The tags are not required for package-private classes.
 
 ==== ConfigurationProperties
 Javadoc for `@ConfigurationProperties` is a little unusual because we document that fields rather than the getters/setters.
-This allows the comments to be saved in the mata-data json file.
+This allows the comments to be saved in the meta-data json file.
 
 The field javadoc must also be plain text.
 Don't use html markup or `{@link ...}` items.
