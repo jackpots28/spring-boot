@@ -54,7 +54,7 @@ $ hub pr checkout 1234 pr/1234
 Or with https://cli.github.com/[GitHub CLI]: 
 
 ----
-$ gh pr checkout 1234 pr/1234
+$ gh pr checkout 1234 -b pr/1234
 ----
 
 ### Fetching All PRs
