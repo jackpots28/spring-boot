@@ -40,7 +40,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-*
+* The `InputStream` returned by `RandomAccessDataFile` in `spring-boot-loader` now implements `available()`.
 
 == Deprecations in Spring Boot 2.7
 
