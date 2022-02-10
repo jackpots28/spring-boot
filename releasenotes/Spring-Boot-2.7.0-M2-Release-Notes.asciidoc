@@ -20,6 +20,12 @@ TIP: Check link:Spring-Boot-2.7.0-M2-Configuration-Changelog[the configuration c
 
 
 
+=== Opaque Token Introspection Without the OIDC SDK
+If you are using opaque token introspection in your OAuth2 resource server, the auto-configured introspector no longer requires a dependency on `com.nimbusds:oauth2-oidc-sdk`.
+Depending on other usages of the SDK, you may be able to remove the dependency from your application.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.7.0-M2 moves to new versions of several Spring projects:
 
