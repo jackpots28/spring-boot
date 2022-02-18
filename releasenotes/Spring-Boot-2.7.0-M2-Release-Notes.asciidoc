@@ -33,8 +33,9 @@ TIP: Check link:Spring-Boot-2.7.0-M2-Configuration-Changelog[the configuration c
 If you are using opaque token introspection in your OAuth2 resource server, the auto-configured introspector no longer requires a dependency on `com.nimbusds:oauth2-oidc-sdk`.
 Depending on other usages of the SDK, you may be able to remove the dependency from your application.
 
-=== Auto-configuration location
 
+
+=== Auto-configuration Location
 If you have created your own auto-configurations, you should move the registration from `spring.factories` to the new place under `META-INF/spring-boot/org.springframework.boot.autoconfigure.AutoConfiguration`. Each line contains the fully qualified name of the auto-configuration. See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring-boot/org.springframework.boot.autoconfigure.AutoConfiguration[the included auto-configurations] for an example.
 
 The new `@AutoConfiguration` annotation can be used to annotate your auto-configurations.
