@@ -49,7 +49,7 @@ If you have created your own auto-configurations, you should move the registrati
 The new `@AutoConfiguration` annotation can be used to annotate your auto-configurations.
 
 === Test slice configuration
-If you have created your own test-slices, you should move the registration from `spring.factories` to the new place under `META-INF/spring-boot/<name of your test slice annotation>`. The format is the same as the new file described in the "Auto-confoguration location", see above.
+If you have created your own test-slices, you should move the registration from `spring.factories` to the new place under `META-INF/spring-boot/<name of your test slice annotation>`. The format is the same as the new file described in the "Auto-configuration location", see above.
 
 See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-test-autoconfigure/src/main/resources/META-INF/spring-boot/[the included test slices for an example].
 
