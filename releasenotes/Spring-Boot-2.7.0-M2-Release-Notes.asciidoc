@@ -8,8 +8,10 @@
 
 === OkHttp 4
 As OkHttp 3 is no longer being maintained, Spring Boot 2.7 has upgraded to OkHTTP 4.
-As part of this upgrade, the property used to control OkHTTP's version has changed from `okhttp3.version` to `okhttp.version`.
-You can continue using OkHttp 3.x if you wish to do so by configuring the `okhttp.version` property in your build.
+As part of this upgrade, the property used to control OkHttp's version has changed from `okhttp3.version` to `okhttp.version`.
+
+OkHttp 4 is intended to be backwards compatible with OkHttp 3.
+If this is not the case in your application or wish to continue using OkHttp 3 for another reason, configure the `okttp.version` property in your build.
 
 
 
