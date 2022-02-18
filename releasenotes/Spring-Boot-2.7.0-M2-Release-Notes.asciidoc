@@ -6,6 +6,13 @@
 
 
 
+=== OkHttp 4
+As OkHttp 3 is no longer being maintained, Spring Boot 2.7 has upgraded to OkHTTP 4.
+As part of this upgrade, the property used to control OkHTTP's version has changed from `okhttp3.version` to `okhttp.version`.
+You can continue using OkHttp 3.x if you wish to do so by configuring the `okhttp.version` property in your build.
+
+
+
 === Deprecations from Spring Boot 2.5
 
 
@@ -37,7 +44,7 @@ Spring Boot 2.7.0-M2 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-*
+- OkHTTP 4.9
 
 
 
