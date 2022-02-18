@@ -15,6 +15,14 @@ If this is not the case in your application or wish to continue using OkHttp 3 f
 
 
 
+=== Separate Dependency Management for netty-tcnative Removed
+Separate dependency management for `netty-tcnative` has been removed in favor of the dependency management provided by Netty's bom.
+This ensures that the version of `netty-tcnative` will align with the version that Netty uses by default.
+As a result of this change, the `netty-tcnative.version` property can no longer be used to override the version of `netty-tcnative`.
+The version can still be overridden by providing your own dependency management but it is recommended that it remains aligned with Netty's default version.
+
+
+
 === Deprecations from Spring Boot 2.5
 
 
