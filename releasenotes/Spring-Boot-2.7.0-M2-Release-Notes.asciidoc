@@ -44,16 +44,16 @@ Depending on other usages of the SDK, you may be able to remove the dependency f
 
 
 === Auto-configuration Location
-If you have created your own auto-configurations, you should move the registration from `spring.factories` to the new place under `META-INF/spring-boot/org.springframework.boot.autoconfigure.AutoConfiguration`. Each line contains the fully qualified name of the auto-configuration. See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring-boot/org.springframework.boot.autoconfigure.AutoConfiguration[the included auto-configurations] for an example.
+If you have created your own auto-configurations, you should move the registration from `spring.factories` to the new place under `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports`. Each line contains the fully qualified name of the auto-configuration. See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports[the included auto-configurations] for an example.
 
 The new `@AutoConfiguration` annotation can be used to annotate your auto-configurations.
 
 
 
 === Test slice configuration
-If you have created your own test-slices, you should move the registration from `spring.factories` to the new place under `META-INF/spring-boot/<name of your test slice annotation>`. The format is the same as the new file described in the "Auto-configuration location" section, see above.
+If you have created your own test-slices, you should move the registration from `spring.factories` to the new place under `META-INF/spring/<name of your test slice annotation>.imports`. The format is the same as the new file described in the "Auto-configuration location" section, see above.
 
-See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-test-autoconfigure/src/main/resources/META-INF/spring-boot/[the included test slices for an example].
+See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-test-autoconfigure/src/main/resources/META-INF/spring/[the included test slices for an example].
 
 
 === Redis Sentinel username support
