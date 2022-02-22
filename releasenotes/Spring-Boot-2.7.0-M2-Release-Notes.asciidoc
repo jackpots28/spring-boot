@@ -46,7 +46,7 @@ Depending on other usages of the SDK, you may be able to remove the dependency f
 === Auto-configuration Location
 If you have created your own auto-configurations, you should move the registration from `spring.factories` to the new place under `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports`. Each line contains the fully qualified name of the auto-configuration. See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports[the included auto-configurations] for an example.
 
-The new `@AutoConfiguration` annotation should be used to annotate your auto-configurations. You should replace `@Configuration` with `@AutoConfiguration`.
+The new `@AutoConfiguration` annotation should be used to annotate your auto-configurations, replace `@Configuration` with `@AutoConfiguration`.
 
 
 
