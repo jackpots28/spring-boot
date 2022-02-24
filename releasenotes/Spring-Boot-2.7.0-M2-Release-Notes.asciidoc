@@ -1,3 +1,5 @@
+:docs: https://docs.spring.io/spring-boot/docs/2.7.x-SNAPSHOT/reference/html/
+
 = Spring Boot 2.7.0 M2 Release Notes
 
 For changes in earlier milestones, please refer to:
@@ -49,6 +51,11 @@ TIP: Check link:Spring-Boot-2.7.0-M2-Configuration-Changelog[the configuration c
 === Opaque Token Introspection Without the OIDC SDK
 If you are using opaque token introspection in your OAuth2 resource server, the auto-configured introspector no longer requires a dependency on `com.nimbusds:oauth2-oidc-sdk`.
 Depending on other usages of the SDK, you may be able to remove the dependency from your application.
+
+
+
+=== @DataElasticearchTest
+A new `@DataElasticsearchTest` annotation for testing applications that use Spring Data Elasticsearch has been introduced. See the {docs}features.html#features.testing.spring-boot-applications.autoconfigured-spring-data-elasticsearch[updated reference documentation] for details.
 
 
 === Changes to Auto-configuration
