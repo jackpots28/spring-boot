@@ -33,7 +33,7 @@ The version can still be overridden by providing your own dependency management 
 
 
 === Minimum Requirements Changes
-
+None.
 
 
 
