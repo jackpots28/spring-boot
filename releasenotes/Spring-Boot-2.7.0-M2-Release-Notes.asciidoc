@@ -71,11 +71,24 @@ Support for specifying a username for authenticating to Sentinel(s) has been add
 === Dependency Upgrades
 Spring Boot 2.7.0-M2 moves to new versions of several Spring projects:
 
-*
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.9.0-M3[Micrometer 1.9.0-M3]
+* Spring Data 2021.2.0-M3
+* https://github.com/spring-projects/spring-hateoas/releases/tag/1.5.0-M2[Spring HATEOAS 1.5.0-M2]
+* https://github.com/spring-projects/spring-ldap/releases/tag/2.4.0-M2[Spring LDAP 2.4.0-M2]
+* https://github.com/spring-projects/spring-security/releases/tag/5.7.0-M2[Spring Security 5.7.0-M2]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+- Elasticsearch 7.17
+- Flyway 8.5
+- H2 2.1
+- Json 2.9
+- Json Path 2.7
+- Kafka 3.1
+- MariaDB 3.0
+- MongoDB 4.5
 - OkHTTP 4.9
+- REST Assured 4.5
 
 
 
