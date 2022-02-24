@@ -54,6 +54,8 @@ If you have created your own auto-configurations, you should move the registrati
 
 For backwards compatibility, entries in `spring.factories` will still be honored.
 
+
+
 ==== New @AutoConfiguration Annotation
 
 A new `@AutoConfiguration` annotation has been introduced. It should be used to annotate top-level auto-configuration classes that are listed in the new `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` file, replacing `@Configuration`. Configuration classes that are nested within or imported by an `@AutoConfiguration` class should continue to use `@Configuration` as before.
