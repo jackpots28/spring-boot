@@ -1,5 +1,9 @@
 = Spring Boot 2.7.0 M2 Release Notes
 
+For changes in earlier milestones, please refer to:
+
+- link:../Spring-Boot-2.7.0-M1-Release-Notes[v2.7.0 M1]
+
 
 
 == Upgrading from Spring Boot 2.6
