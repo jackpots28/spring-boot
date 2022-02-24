@@ -57,13 +57,13 @@ For your convenience, `@AutoConfiguration` also supports auto-configuration orde
 
 
 
-=== Test slice configuration
+=== Test Slice Configuration
 If you have created your own test-slices, you should move the registration from `spring.factories` to the new place under `META-INF/spring/<name of your test slice annotation>.imports`. The format is the same as the new file described in the "Auto-configuration location" section, see above.
 
 See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-test-autoconfigure/src/main/resources/META-INF/spring/[the included test slices for an example].
 
 
-=== Redis Sentinel username support
+=== Redis Sentinel Username Support
 Support for specifying a username for authenticating to Sentinel(s) has been added using the `spring.redis.sentinel.username` property.
  
 
