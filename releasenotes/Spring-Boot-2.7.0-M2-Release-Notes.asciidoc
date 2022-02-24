@@ -86,6 +86,13 @@ If you have created your own test-slices, you should move the registration from 
 See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-test-autoconfigure/src/main/resources/META-INF/spring/[the included test slices for an example].
 
 
+
+=== FailureAnalyzer Injection 
+
+`FailureAnalyzer` implementations can now get access to the `BeanFactory` and `Environment` of the current application context by providing a constructor that takes one or both of these values as a parameter. Support for injecting the `BeanFactory` by implementing `BeanFactoryAware` and injecting the `Environment` by implementing `EnvironmentAware` in a `FailureAnalyzer` is deprecated and will be removed in a future release.
+
+
+
 === Redis Sentinel Username Support
 Support for specifying a username for authenticating to Sentinel(s) has been added using the `spring.redis.sentinel.username` property.
  
