@@ -6,6 +6,11 @@
 
 
 
+=== H2 2.1
+Spring Boot 2.7 has upgraded to H2 2.1.120. H2 2.x is backwards incompatible and fixes a number of security vulnerabilities. See the http://www.h2database.com/html/changelog.html[H2 changelog] and http://www.h2database.com/html/migration-to-v2.html[migration guide] for details of the changes and how to handle the upgrade.
+
+
+
 === OkHttp 4
 As OkHttp 3 is no longer being maintained, Spring Boot 2.7 has upgraded to OkHTTP 4.
 As part of this upgrade, the property used to control OkHttp's version has changed from `okhttp3.version` to `okhttp.version`.
