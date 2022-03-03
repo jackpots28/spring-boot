@@ -63,9 +63,8 @@ For example, we often choose to support older versions of Java even though we'd 
 
 === Deprecation Policy
 Deprecated classes and methods must be annotated with `@Deprecated` _and_ include a `@deprecated` javadoc tag.
-The tag should be of the form `@deprecated since <version> for removal in <version> in favor of <replacement>`.
 
-See link:Supported-Versions#release-compatibility[this page] for more details about our deprecation policy.
+See link:Deprecations[Deprecations] for more details about our deprecation policy.
 
 
 
