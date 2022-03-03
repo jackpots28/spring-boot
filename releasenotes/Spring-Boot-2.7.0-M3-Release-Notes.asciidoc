@@ -4,8 +4,8 @@
 
 For changes in earlier milestones, please refer to:
 
-- link:../Spring-Boot-2.7.0-M1-Release-Notes[v2.7.0 M1]
-- link:../Spring-Boot-2.7.0-M2-Release-Notes[v2.7.0 M2]
+- link:Spring-Boot-2.7.0-M1-Release-Notes[v2.7.0 M1]
+- link:Spring-Boot-2.7.0-M2-Release-Notes[v2.7.0 M2]
 
 
 
