@@ -27,6 +27,13 @@ TIP: Check link:Spring-Boot-2.7.0-M3-Configuration-Changelog[the configuration c
 
 
 
+=== Overriding Built-in Sanitization
+`SanitizingFunction` beans are now called in order, stopping once a function is changed the value of the `SanitizableData`.
+If no `SanitizingFunction` bean sanitizes the value, the built-in key-based sanitization is performed.
+Functions are ordered through their `@Order` annotations or their `Ordered` implementation.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.7.0-M2 moves to new versions of several Spring projects:
 
