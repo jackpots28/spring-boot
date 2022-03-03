@@ -48,9 +48,7 @@ As much possible, Spring Boot patch releases should be back-compatible with prev
 
 Minor and major releases might contain back-incompatible API changes.
 When feasible, a back-compatible API will be left in place and marked as deprecated to inform API clients that the API is no longer recommended for use.
-Deprecation comments will include the version in which the API was first deprecated, the suggested replacement and the version that is scheduled to remove the code.
-Once an API is marked as deprecated, it will be left in place for at least two minor releases.
-For example, an API marked `@deprecated since 2.2.0` would be subject for removal in a 2.4.0 release.
+See link:Deprecations[Deprecations] for more details on the deprecation policy. 
 
 
 
