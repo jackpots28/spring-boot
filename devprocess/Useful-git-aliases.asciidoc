@@ -20,6 +20,8 @@ mergepr = "!f() { \
 }; f"
 ----
 
+If you're on linux, replace the `\\n` with `\n`, otherwise the git commits are not formatted correctly.
+
 Note that this requires `jq` to be available on the command line. This can be installed via Homebrew.
 
 == Polishing a contribution
