@@ -112,7 +112,6 @@ Our labels are divided into four categories:
 
 ==== Status
 - `waiting-for-triage`: Automatically added by spring-issuemaster on new issues/PRs so they can be addressed by the team.
-- `waiting-for-votes`: Used on issues to get feedback from the community and gauge how relevant it is.
 - `waiting-for-feedback`: Used on issues/PRs when a team member asks for additional information from the requester.
 - `feedback-provided`: Added by spring-issuemaster once necessary feedback is provided by the requester.
 - `feedback-reminder`: Added by spring-issuemaster if feedback is not provided within 7 days. If no feedback is provided within 2 weeks, the issue is automatically closed.
