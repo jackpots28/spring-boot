@@ -48,7 +48,7 @@ A triaged issues should be placed into one of the following milestones:
 - A released `N.N.x` milestone (for example `1.5.x`).
 These are issue that we want to fix in an existing release.
 They're typically bugs or documentation issues.
-We very rarely put enhancements into an existing release
+We very rarely put enhancements into an existing release.
 
 - The upcoming `N.N.x` milestone (for example `2.2.x`).
 These are typically new features or risky bugs that we think make sense for the next release.
