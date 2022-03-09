@@ -56,6 +56,8 @@ polish = "!f() { \
 }; f"
 ----
 
+If you’re on linux, replace the \\n with \n, otherwise the git commits are not formatted correctly.
+
 == Update copyright headers
 
 This alias will look at every changed file and update the copyright header to use the current year.
