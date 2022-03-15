@@ -13,8 +13,13 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 === Minimum Requirements Changes
-Spring Boot 3.0 requires Java 17 as a minimum version and Spring Framework 6.
-Applications built with Gradle require Gradle 7.3 or later.
+Spring Boot 3.0 makes the following changes to its minimum supported versions:
+
+- Gradle 7.3
+- Jakarta EE 9
+- Java 17
+- Kotlin 1.6
+- Spring Framework 6
 
 
 
