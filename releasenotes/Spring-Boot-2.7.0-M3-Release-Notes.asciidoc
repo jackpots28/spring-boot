@@ -11,6 +11,11 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.6
 
+=== `spring.mongodb.embedded.features` Configuration Property Removed
+Embedded Mongo 3.4 has dropped support for configuring Mongo features.
+Reflecting this, the `spring.mongodb.embedded.features` configuration property has been removed.
+For advanced configuration where features were being specified to alter the command line used to launch Mongo, a custom `MongodConfig` bean should be provided instead.
+
 
 
 === Deprecations from Spring Boot 2.5
