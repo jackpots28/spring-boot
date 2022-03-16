@@ -37,7 +37,9 @@ TIP: Check link:Spring-Boot-2.7.0-M3-Configuration-Changelog[the configuration c
 If no `SanitizingFunction` bean sanitizes the value, the built-in key-based sanitization is performed.
 Functions are ordered through their `@Order` annotations or their `Ordered` implementation.
 
-
+=== GraphQL server auto-configuration
+As of `1.0.0-M6`, Spring GraphQL ships https://docs.spring.io/spring-graphql/docs/1.0.x-SNAPSHOT/reference/html/#client[a new GraphQL client]. Spring Boot applications can now depend on the GraphQL starter even if they don't intend to ship a GraphQL API. As a result the server auto-configuration has been reworked in https://github.com/spring-projects/spring-boot/issues/30035[#30035].
+A GraphQL server is only set up if Spring Boot detects GraphQL schema files in the configured locations or `GraphQlSourceBuilderCustomizer` beans.
 
 === Dependency Upgrades
 Spring Boot 2.7.0-M2 moves to new versions of several Spring projects:
@@ -53,7 +55,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* TBD
+* Spring GraphQL is now using the Spring Boot `ApplicationConversionService` for its annotated controllers. See https://github.com/spring-projects/spring-boot/issues/29638[#29638]
 
 
 
