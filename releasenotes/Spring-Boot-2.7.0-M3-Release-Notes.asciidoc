@@ -85,8 +85,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* Spring GraphQL is now using the Spring Boot `ApplicationConversionService` for its annotated controllers. See https://github.com/spring-projects/spring-boot/issues/29638[#29638]
-* A new property, `spring.mustache.reactive.media-types` can be used to configure the media types supported by a reactive Mustache view.
+* Spring GraphQL is now using the Spring Boot `ApplicationConversionService` for its annotated controllers.
+* A new property, `spring.mustache.reactive.media-types`, can be used to configure the media types supported by a reactive Mustache view.
 
 
 
