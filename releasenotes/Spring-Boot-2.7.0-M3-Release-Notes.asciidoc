@@ -18,6 +18,29 @@ For advanced configuration where features were being specified to alter the comm
 
 
 
+=== Servlet-specific Mustache Properties
+The following Mustache-related properties that are Servlet-specific have been deprecated:
+
+- `spring.mustache.allow-request-override`
+- `spring.mustache.allow-session-override`
+- `spring.mustache.cache`
+- `spring.mustache.content-type`
+- `spring.mustache.expose-request-attributes`
+- `spring.mustache.expose-session-attributes`
+- `spring.mustache.expose-spring-macro-helpers`
+
+The following replacements have been introduced:
+
+- `spring.mustache.servlet.allow-request-override`
+- `spring.mustache.servlet.allow-session-override`
+- `spring.mustache.servlet.cache`
+- `spring.mustache.servlet.content-type`
+- `spring.mustache.servlet.expose-request-attributes`
+- `spring.mustache.servlet.expose-session-attributes`
+- `spring.mustache.servlet.expose-spring-macro-helpers`
+
+
+
 === Deprecations from Spring Boot 2.5
 
 
