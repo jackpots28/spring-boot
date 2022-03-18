@@ -9,6 +9,13 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.x
 
 
+=== Minimum Requirements Changes
+
+Spring Boot 3.0 M2 makes the following changes to its minimum supported versions:
+
+- Groovy 4.0
+
+
 
 === RxJava Dependency Management
 Dependency management for RxJava 1.x and 2.x has been removed and dependency management for RxJava 3 has been added in its place.
@@ -29,11 +36,6 @@ TIP: Check link:Spring-Boot-3.0.0-M2-Configuration-Changelog[the configuration c
 
 
 
-=== Reinstated Support for REST Assured
-Support for REST Assured has been reinstated as, with its 4.5 release, REST Assured is now compatible with Jakarta EE 9.
-
-
-
 === Reinstated Support for H2 Console
 Support for H2's Console has been reinstated as it is now compatible with Jakarta EE 9.
 
@@ -48,7 +50,9 @@ Spring Boot 3.0.0-M2 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* REST Assured 4.5
+* Groovy 4.0
+* Thymeleaf Layout Dialect 3.1
+
 
 
 === Miscellaneous
