@@ -36,6 +36,14 @@ TIP: Check link:Spring-Boot-3.0.0-M2-Configuration-Changelog[the configuration c
 
 
 
+=== Reinstated Support for EhCache 3
+Support for EhCache 3 has been reinstated as it is now compatible with Jakarta EE 9.
+
+Support has been added in a separate artifact.
+To use it your application, make sure to add the dependency with the `jakarta` classifier.
+
+
+
 === Reinstated Support for H2 Console
 Support for H2's Console has been reinstated as it is now compatible with Jakarta EE 9.
 
