@@ -72,7 +72,7 @@ The Maven and Gradle plugins now support using the Podman container engine as an
 See the updated https://docs.spring.io/spring-boot/docs/2.7.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.examples.docker.podman[Gradle] and https://docs.spring.io/spring-boot/docs/2.7.0-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.examples.docker.podman[Maven] reference documentation for more details.
 
 
-==== Cache2k Support
+=== Cache2k Support
 Dependency management and auto-configuration for https://cache2k.org/[Cache2k] has been added.
 Default cache settings can be customized by defining a `Cache2kBuilderCustomizer` bean.
 
