@@ -41,6 +41,26 @@ The following replacements have been introduced:
 
 
 
+=== Default Indices Options on Auto-configured ReactiveElasticsearchTemplate
+
+The default indices options on the auto-configured `ReactiveElasticsearchTemplate` have changed to align them with Spring Data Elasticsearch.
+Previously, the defaults were `strictExpandOpenAndForbidClosed`.
+They are now `strictExpandOpenAndForbidClosedIgnoreThrottled`.
+To restore the old indices options, define your own `reactiveElasticsearchTemplate` bean:
+
+[source,java,indent=0,subs="verbatim"]
+----
+@Bean
+ReactiveElasticsearchTemplate reactiveElasticsearchTemplate(ReactiveElasticsearchClient client,
+        ElasticsearchConverter converter) {
+    ReactiveElasticsearchTemplate template = new ReactiveElasticsearchTemplate(client, converter);
+    template.setIndicesOptions(IndicesOptions.strictExpandOpenAndForbidClosed());
+    return template;
+}
+----
+
+
+
 === Deprecations from Spring Boot 2.5
 
 
