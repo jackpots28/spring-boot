@@ -42,7 +42,6 @@ The following replacements have been introduced:
 
 
 === Default Indices Options on Auto-configured ReactiveElasticsearchTemplate
-
 The default indices options on the auto-configured `ReactiveElasticsearchTemplate` have changed to align them with Spring Data Elasticsearch.
 Previously, the defaults were `strictExpandOpenAndForbidClosed`.
 They are now `strictExpandOpenAndForbidClosedIgnoreThrottled`.
@@ -58,6 +57,13 @@ ReactiveElasticsearchTemplate reactiveElasticsearchTemplate(ReactiveElasticsearc
     return template;
 }
 ----
+
+
+
+=== MongoDB Property Precedence
+Previously, if `spring.data.mongodb.uri` was configured alongside any of the equivalent separate properties such as `spring.data.mongodb.host` and `spring.data.mongodb.port` an exception would be thrown.
+The `uri` property now takes precedence over any of the separate properties – they're ignored when `spring.data.mongodb.uri` is set.
+This aligns the behavior with other similar properties such as `spring.redis.url`.
 
 
 
@@ -92,16 +98,11 @@ The Maven and Gradle plugins now support using the Podman container engine as an
 See the updated https://docs.spring.io/spring-boot/docs/2.7.0-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.examples.docker.podman[Gradle] and https://docs.spring.io/spring-boot/docs/2.7.0-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.examples.docker.podman[Maven] reference documentation for more details.
 
 
+
 === Cache2k Support
 Dependency management and auto-configuration for https://cache2k.org/[Cache2k] has been added.
 Default cache settings can be customized by defining a `Cache2kBuilderCustomizer` bean.
 
-
-
-=== spring.data.mongodb.uri Takes Precedence Over Separate Properties
-Previously, if `spring.data.mongodb.uri` was configured alongside any of the equivalent separate properties such as `spring.data.mongodb.host` and `spring.data.mongodb.port` an exception would be thrown.
-The `uri` property now takes precedence over any of the separate properties – they're ignored when `spring.data.mongodb.uri` is set.
-This aligns the behavior with other similar properties such as `spring.redis.url`.
 
 
 === Dependency Upgrades
