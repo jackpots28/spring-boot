@@ -48,8 +48,15 @@ To use it your application, make sure to add the dependency with the `jakarta` c
 Support for H2's Console has been reinstated as it is now compatible with Jakarta EE 9.
 
 
-=== Improved @ConstructorBinding detection
-TBD
+=== Improved @ConstructorBinding Detection
+When using constructor bound `@ConfigurationProperties` the `@ConstructorBinding` annotation is no longer required if the class has a single parameterized constructor.
+If you have more than one constructor, you'll still need to use `@ConstructorBinding` to tell Spring Boot which one to use.
+
+For most users, this updated logic will allow for simpler `@ConfigurationProperties` classes.
+If, however, you have a `@ConfigurationProperties` and you want to inject beans into the constructor rather than binding it, you'll now need to add an `@Autowired` annotation.
+
+
+
 
 === Dependency Upgrades
 Spring Boot 3.0.0-M2 moves to new versions of several Spring projects:
