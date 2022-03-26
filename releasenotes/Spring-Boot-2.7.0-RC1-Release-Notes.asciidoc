@@ -28,6 +28,12 @@ TIP: Check link:Spring-Boot-2.7.0-RC1-Configuration-Changelog[the configuration 
 
 
 
+=== Simplified Registration of Jackson Mixins
+Auto-configuration for Jackson will now scan your application's packages for classes annotated with `@JsonMixin`.
+Any class that are found are automatically registered as mixins with the auto-configured `ObjectMapper`.
+
+
+
 === Dependency Upgrades
 Spring Boot 2.7.0-M3 moves to new versions of several Spring projects:
 
