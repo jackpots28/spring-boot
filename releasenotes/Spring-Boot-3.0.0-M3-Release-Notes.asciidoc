@@ -20,6 +20,11 @@ TIP: Check link:Spring-Boot-3.0.0-M3-Configuration-Changelog[the configuration c
 
 
 
+=== Reinstated Support for REST Assured
+With it's 5.0 release, REST Assured is compatible with Jakarta EE 9 and Groovy 4.0. As a result, support has been reinstated.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
 
@@ -27,7 +32,7 @@ Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* TBD
+* REST Assured 5.0
 
 
 
