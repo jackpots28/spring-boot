@@ -47,4 +47,4 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 
 == Deprecations in Spring Boot 3.0
 
-* The properties `management.metrics.export.*` are deprecated, the replacement is `management.*.metrics.export`. See above for more details.
+* The properties `management.metrics.export.<product>` are deprecated, the replacement is `management.<product>.metrics.export`. See above for more details.
