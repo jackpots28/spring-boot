@@ -31,6 +31,13 @@ Support for image-based application banners has been removed. `banner.gif`, `ban
 The Micrometer team moved the binders to a separate micrometer module named `micrometer-binders`. To prevent split packages, the imports have changed, too. If you are using the old binders, please adjust your imports from `io.micrometer.core.instrument.binder` to `io.micrometer.binder`.
 
 
+
+=== @ConstructingBinding No Longer Needed at the Type Level
+`@ConstructorBinding` is no longer needed at the type level on `@ConfigurationProperties` classes and should be removed.
+When a class or record has multiple constructors, it may still be used on a constructor to indicate which one should be used for property binding.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
