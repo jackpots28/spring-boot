@@ -21,6 +21,22 @@ We have moved the properties controlling the https://docs.spring.io/spring-boot/
 
 
 
+=== Simplifed Main Class Name Resolution with Gradle
+When building an application with Gradle, resolution of the name of the application's main class has been simplified and made consistent.
+`bootJar`, `bootRun`, and `bootWar` now all resolve the name of the main class name by looking for it in the output of the main source set.
+This removes a small risk that the tasks may not have used the same main class name by default.
+If you were relying on the main class being resolved from a location outside of the main source set's output, update your Gradle configuration to configure the main class name using the `mainClass` property of the `springBoot` DSL:
+
+----
+springBoot {
+    mainClass = "com.example.Application"
+}
+----
+
+Alternatively, you can configure the `classpath` property of the `resolveMainClassName` task to search in locations other than the main source set's output directories.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
