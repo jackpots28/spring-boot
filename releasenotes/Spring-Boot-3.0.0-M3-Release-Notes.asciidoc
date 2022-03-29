@@ -12,10 +12,14 @@ For changes in earlier milestones, please refer to:
 
 
 === Minimum Requirements Changes
+None.
+
+
 
 === Actuator metrics export properties
-
 We have moved the properties controlling the https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#actuator.metrics[actuator metrics export]. The old schema was `management.metrics.export.<product>`, the new one is `management.<product>.metrics.export` (Example: the prometheus properties moved from `management.metrics.export.prometheus` to `management.prometheus.metrics.export`). If you are using the `spring-boot-properties-migrator`, you will get notified at startup. See https://github.com/spring-projects/spring-boot/issues/30381[#30381] for details.
+
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
@@ -46,5 +50,4 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 
 
 == Deprecations in Spring Boot 3.0
-
 * The properties `management.metrics.export.<product>` are deprecated, the replacement is `management.<product>.metrics.export`. See above for more details.
