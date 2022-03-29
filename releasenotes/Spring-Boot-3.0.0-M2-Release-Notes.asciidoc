@@ -78,13 +78,6 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 
-=== Miscellaneous
-Apart from the changes listed above, there have also been some minor tweaks and improvements including:
-
-* Default values for record-based configuration properties can now be specified by annotating record components with @DefaultValue.
-
-
-
 == Deprecations in Spring Boot 3.0
 
 * None
