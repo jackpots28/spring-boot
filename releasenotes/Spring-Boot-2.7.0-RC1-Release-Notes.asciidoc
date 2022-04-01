@@ -18,7 +18,6 @@ For changes in earlier milestones, please refer to:
 The `spring-boot:run` and `spring-boot:start` goals of the Maven Plugin run your application in a forked processed by default.
 It is possible to disable this behavior using the `fork` attribute of the plugin.
 This attribute is now deprecated with no replacement.
-In Spring Boot 3.0, application can run only in a forked process.
 
 
 
