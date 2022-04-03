@@ -56,6 +56,7 @@ None.
 |`spring.datasource.data` |`spring.sql.init.data-locations` |
 |`spring.datasource.data-password` |`spring.sql.init.password` |
 |`spring.datasource.data-username` |`spring.sql.init.username` |
+|`spring.datasource.initialization-mode` |`spring.sql.init.mode` |
 |`spring.datasource.platform` |`spring.sql.init.platform` |
 |`spring.datasource.schema` |`spring.sql.init.schema-locations` |
 |`spring.datasource.schema-password` |`spring.sql.init.password` |
