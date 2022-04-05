@@ -198,7 +198,7 @@ Similarly, for reactive applications, a `ReactiveSupplierJwtDecoder` is auto-con
 === Kafka 3.0
 Spring Boot 2.6 upgrades to Apache Kafka 3.0 which https://cwiki.apache.org/confluence/display/KAFKA/KIP-679%3A+Producer+will+enable+the+strongest+delivery+guarantee+by+default[intended to enable the strongest delivery guarantees by default]. Due to https://issues.apache.org/jira/browse/KAFKA-13598[a Kafka bug], these changes were not fully in place until Kafka 3.0.1 which is used by Spring Boot 2.6.5.
 
-Enabling idempotence can cause problems, for example a `ClusterAuthorizationException`, when you upgrade. To disable idempotence (the default prior to Kafka 3.0.1) set the following property:
+Enabling idempotence can cause problems, for example a `ClusterAuthorizationException`, when you upgrade. If you experience problems and want to disable idempotence (the default prior to Kafka 3.0.1), set the following property:
 
 ```
 spring.kafka.producer.properties.enable.idempotence=false
