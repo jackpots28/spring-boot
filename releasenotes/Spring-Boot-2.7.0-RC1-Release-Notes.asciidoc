@@ -21,6 +21,12 @@ This attribute is now deprecated with no replacement.
 
 
 
+=== Ordered Exit Code Generators
+``ExitCodeGenerator``s are now ordered based on their `Ordered` implementation and `@Order` annotation.
+The first non-zero exit code that is generated is used.
+
+
+
 === Deprecations from Spring Boot 2.5
 
 
