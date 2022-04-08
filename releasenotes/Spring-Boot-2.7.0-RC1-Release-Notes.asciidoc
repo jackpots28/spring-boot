@@ -47,6 +47,11 @@ Any class that are found are automatically registered as mixins with the auto-co
 
 
 
+=== New default GraphQL media type
+
+As required by https://github.com/graphql/graphql-over-http/blob/main/spec/GraphQLOverHTTP.md#content-types[the GraphQL HTTP spec], our GraphQL support selects by default the `"application/graphql+json"` media type for all supported transports. `"application/json"` is still supported, if explicitly requested by the client.
+
+
 === Dependency Upgrades
 Spring Boot 2.7.0-M3 moves to new versions of several Spring projects:
 
