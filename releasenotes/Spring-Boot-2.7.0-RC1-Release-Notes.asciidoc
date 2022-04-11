@@ -27,6 +27,36 @@ The first non-zero exit code that is generated is used.
 
 
 
+=== Metric Tag Keys Renamed
+Metric tag keys that were in `camelCase` have been renamed to comply with Micrometer's recommendation to use all lower-case and a `.` separator.
+The following metrics and tag keys are affected:
+
+[cols="1,1,1"] 
+|=== 
+| Metric | Old Tag Key | New Tag Key
+
+| `application.ready.time`
+| `main-application-class`
+| `main.application.class`
+
+| `application.started.time`
+| `main-application-class`
+| `main.application.class`
+
+| `cache.*` 
+| `cacheManager`
+| `cache.manager`
+
+| `http.client.requests`
+| `clientName`
+| `client.name`
+
+|===
+
+If you need to restore the previous names, define a `MeterFilter` bean that implements the `map(Id)` method to modify the tag keys.
+
+
+
 === Deprecations from Spring Boot 2.5
 
 
