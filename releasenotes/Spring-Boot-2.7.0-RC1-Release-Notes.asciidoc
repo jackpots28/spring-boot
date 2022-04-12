@@ -57,6 +57,12 @@ If you need to restore the previous names, define a `MeterFilter` bean that impl
 
 
 
+=== Support for Elasticsearch's RestHighLevelClient is Deprecated
+Elasticsearch has deprecated its `RestHighLevelClient`.
+In alignment with this, Spring Boot's auto-configuration for `RestHighLevelClient` has been deprecated.
+Where possible, the auto-configured low-level `RestClient` should be used instead.
+Alternatively, consider manually configuring https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/current/migrate-hlrc.html[the new client].
+
 === Deprecations from Spring Boot 2.5
 
 
@@ -96,7 +102,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* Elasticsearch `RestClientBuilder` and `RestClient` beans are now auto-configured when `elasticsearch-rest-client` is on the classpath. If `elasticsearch-rest-high-level-client` is on the classpath, a `RestHighLevelClient` bean will still be auto-configured as before.
+* Elasticsearch `RestClientBuilder` and `RestClient` beans are now auto-configured when `elasticsearch-rest-client` is on the classpath. If `elasticsearch-rest-high-level-client` is on the classpath, a `RestHighLevelClient` bean will still be auto-configured as before, but note that support `RestHighLevelClient` is now deprecated.
 
 
 
