@@ -83,10 +83,14 @@ Any class that are found are automatically registered as mixins with the auto-co
 
 
 
-=== New default GraphQL media type
+=== New Default GraphQL Media Type
+As required by https://github.com/graphql/graphql-over-http/blob/main/spec/GraphQLOverHTTP.md#content-types[the GraphQL HTTP spec], our GraphQL support selects by default the `"application/graphql+json"` media type for all supported transports. 
+`"application/json"` is still supported, if explicitly requested by the client.
 
-As required by https://github.com/graphql/graphql-over-http/blob/main/spec/GraphQLOverHTTP.md#content-types[the GraphQL HTTP spec], our GraphQL support selects by default the `"application/graphql+json"` media type for all supported transports. `"application/json"` is still supported, if explicitly requested by the client.
-
+=== Web Server SSL Configuration Using PEM-encoded Certificates
+Embedded web servers can be configured to use SSL with PEM-encoded certificate and private key files using the properties `server.ssl.certificate` and `server.ssl.certificate-private-key`, as well as the optional `server.ssl.trust-certificate` and `server.ssl.trust-certificate-private-key`. Management endpoints can be secured using similar `management.server.ssl.*` properties.  
+See https://docs.spring.io/spring-boot/docs/2.7.0-SNAPSHOT/reference/htmlsingle/#howto.webserver.configure-ssl[the documentation] for an example. 
+This is provided as an alternative to configuring SSL with Java KeyStore files. 
 
 === Dependency Upgrades
 Spring Boot 2.7.0-M3 moves to new versions of several Spring projects:
