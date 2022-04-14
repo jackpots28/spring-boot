@@ -64,7 +64,7 @@ implementation 'io.micrometer:micrometer-tracing-bridge-brave'
 implementation 'io.micrometer:micrometer-tracing-reporter-wavefront'
 ----
 
-See the https://todo[documentation] for more details.
+See the https://todo[documentation] (TBD) for more details.
 
 === Dependency Upgrades
 Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
