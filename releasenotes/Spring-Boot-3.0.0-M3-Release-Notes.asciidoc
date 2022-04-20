@@ -42,7 +42,7 @@ The `fork` attribute of `spring-boot:run` and `spring-boot:start` that was depre
 
 === SAML2 Relying Party configuration
 
-* Support for properties under `spring.security.saml2.relyingparty.registration.{id}.identity-provider` have been removed. Use the properties under `spring.security.saml2.relyingparty.registration.{id}.asserting-party`.
+Support for properties under `spring.security.saml2.relyingparty.registration.{id}.identity-provider` have been removed. Use the properties under `spring.security.saml2.relyingparty.registration.{id}.asserting-party`.
 
 
 
