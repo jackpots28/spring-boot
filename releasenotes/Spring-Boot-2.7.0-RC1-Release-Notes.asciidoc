@@ -113,3 +113,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 == Deprecations in Spring Boot 2.7
 
 * `DatabaseDriver.GAE`
+* Properties under `spring.security.saml2.relyingparty.registration.{id}.identity-provider` have been moved to `spring.security.saml2.relyingparty.registration.{id}.asserting-party`. Using the old property names result in log messages on WARN level on startup.
