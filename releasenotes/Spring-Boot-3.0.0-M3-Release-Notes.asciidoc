@@ -71,6 +71,14 @@ implementation 'io.micrometer:micrometer-tracing-reporter-wavefront'
 
 See the https://todo[documentation] (TBD) for more details.
 
+
+
+=== Auto-configuration for Micrometer's OtlpMeterRegistry
+An `OtlpMeterRegistry` is now auto-configured when `io.micrometer:micrometer-registry-otlp` is on the classpath.
+The meter registry can be configured using `management.otlp.metrics.export.*` properties.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
 
