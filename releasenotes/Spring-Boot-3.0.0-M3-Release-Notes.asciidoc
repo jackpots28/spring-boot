@@ -81,6 +81,13 @@ The meter registry can be configured using `management.otlp.metrics.export.*` pr
 
 
 
+=== Enabling Async Acks with Apache Kafka
+A new configuration property, `spring.kafka.listener.async-acks`, for enabling async acks with Kafka has been added.
+To enable async acks, set the property to `true`.
+The property only applies when `spring.kafka.listener.async-mode` is set to `manual` or `manual-immediate`.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
 
