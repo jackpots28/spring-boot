@@ -9,6 +9,17 @@ Test property sources added by `@SpringBootTest` using either the `properties` a
 
 
 
+=== New Flyway Modules
+Spring Boot 2.7 upgrades to Flyway 8.4 (from 8.0). Since the 8.0 release, Flyway's support for a number of databases has been extracted into new modules:
+
+- `flyway-firebird` (Firebird)
+- `flyway-mysql` (MariaDB and MySQL)
+- `flyway-sqlserver` (SQL Server)
+
+If you are using Flyway to manage to schema of one of the above databases, add a dependency on the appropriate new module.
+
+
+
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
@@ -102,6 +113,7 @@ Spring Boot 2.7 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* Flyway 8.4
 * https://infinispan.org/blog/2021/10/12/infinispan-13-final[Infinispan 13]
 
 
