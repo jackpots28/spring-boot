@@ -16,7 +16,7 @@ Spring Boot 2.7 upgrades to Flyway 8.4 (from 8.0). Since the 8.0 release, Flyway
 - `flyway-mysql` (MariaDB and MySQL)
 - `flyway-sqlserver` (SQL Server)
 
-If you are using Flyway to manage to schema of one of the above databases, add a dependency on the appropriate new module.
+If you are using Flyway to manage the schema of one of the above databases, add a dependency on the appropriate new module.
 
 
 
