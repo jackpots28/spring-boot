@@ -91,7 +91,6 @@ implementation 'io.micrometer:micrometer-tracing-bridge-brave'
 implementation 'io.micrometer:micrometer-tracing-reporter-wavefront'
 ----
 
-See the https://todo[documentation] (TBD) for more details.
 
 
 
