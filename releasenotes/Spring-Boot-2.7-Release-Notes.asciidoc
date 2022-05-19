@@ -237,12 +237,12 @@ Depending on other usages of the SDK, you may be able to remove the dependency f
 
 
 === @DataCouchbaseTest
-A new `@DataCouchbaseTest` annotation for testing applications that use Spring Data Couchbase has been introduced. See the {docs}features.html#features.testing.spring-boot-applications.autoconfigured-spring-data-couchbase[updated reference documentation] for details.
+A new `@DataCouchbaseTest` annotation for testing applications that use Spring Data Couchbase has been introduced. See the https://docs.spring.io/spring-boot/docs/current/reference/html/features.html#features.testing.spring-boot-applications.autoconfigured-spring-data-couchbase[updated reference documentation] for details.
 
 
 
 === @DataElasticsearchTest
-A new `@DataElasticsearchTest` annotation for testing applications that use Spring Data Elasticsearch has been introduced. See the {docs}features.html#features.testing.spring-boot-applications.autoconfigured-spring-data-elasticsearch[updated reference documentation] for details.
+A new `@DataElasticsearchTest` annotation for testing applications that use Spring Data Elasticsearch has been introduced. See the https://docs.spring.io/spring-boot/docs/current/reference/html/features.html#features.testing.spring-boot-applications.autoconfigured-spring-data-elasticsearch[updated reference documentation] for details.
 
 
 === Auto-configuration for SAML2 logout
