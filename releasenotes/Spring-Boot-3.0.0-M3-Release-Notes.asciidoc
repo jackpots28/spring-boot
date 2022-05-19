@@ -58,6 +58,11 @@ Support for Apache Solr has been removed as its Jetty-based client, `Http2SolrCl
 
 
 
+=== Auto-configuration of Micrometer's JvmInfoMetrics
+Micrometer's `JvmInfoMetrics` is now auto-configured. Any manually configured `JvmInfoMetrics` bean definition can be removed.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
