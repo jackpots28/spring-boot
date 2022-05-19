@@ -111,7 +111,15 @@ The property only applies when `spring.kafka.listener.async-mode` is set to `man
 === Dependency Upgrades
 Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
 
-* TBD
+* https://github.com/spring-projects/spring-amqp/releases/tag/v3.0.0-M3[Spring AMQP 3.0.0-M3]
+* https://github.com/spring-projects/spring-batch/releases/tag/5.0.0-M3[Spring Batch 5.0.0-M3]
+* Spring Data 2022.0.0-M4
+* https://github.com/spring-projects/spring-hateoas/releases/tag/2.0.0-M3[Spring HATEOAS 2.0.0-M3]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.0.0-M3[Spring Integration 6.0.0-M3]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v3.0.0-M4[Spring Kafka 3.0.0-M4]
+* https://github.com/spring-projects/spring-restdocs/releases/tag/v3.0.0-M3[Spring REST Docs 3.0.0-M3]
+* https://github.com/spring-projects/spring-security/releases/tag/6.0.0-M5[Spring Security 6.0.0-M5] (see also https://github.com/spring-projects/spring-security/releases/tag/6.0.0-M4[6.0.0-M4])
+
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
