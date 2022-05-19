@@ -326,12 +326,11 @@ This is provided as an alternative to configuring SSL with Java KeyStore files.
 === Dependency Upgrades
 Spring Boot 2.7 moves to new versions of several Spring projects:
 
-* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.9.0[Micrometer 1.9.0]
-* Spring Data 2021.2.0
-* https://github.com/spring-projects/spring-hateoas/releases/tag/1.5.0[Spring HATEOAS 1.5.0]
-* https://github.com/spring-projects/spring-ldap/releases/tag/2.4.0[Spring LDAP 2.4.0]
-* https://github.com/spring-projects/spring-security/releases/tag/5.7.0-[Spring Security 5.7.0]
-* Spring Session 2021.2.0
+* https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.2-%28Raj%29-Release-Notes[Spring Data 2021.2]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/1.5.0[Spring HATEOAS 1.5]
+* https://github.com/spring-projects/spring-ldap/releases/tag/2.4.0[Spring LDAP 2.4]
+* https://github.com/spring-projects/spring-security/releases/tag/5.7.0-[Spring Security 5.7]
+* Spring Session 2021.2
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
@@ -343,6 +342,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - Json Path 2.7
 - Kafka 3.1
 - MariaDB 3.0
+- https://github.com/micrometer-metrics/micrometer/releases/tag/v1.9.0[Micrometer 1.9]
 - MongoDB 4.5
 - OkHTTP 4.9
 - REST Assured 4.5
