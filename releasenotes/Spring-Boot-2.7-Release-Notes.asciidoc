@@ -287,11 +287,6 @@ Functions are ordered through their `@Order` annotations or their `Ordered` impl
 
 
 
-=== GraphQL Server Auto-configuration
-As of `1.0.0-M6`, Spring GraphQL ships https://docs.spring.io/spring-graphql/docs/1.0.x-SNAPSHOT/reference/html/#client[a new GraphQL client]. Spring Boot applications can now depend on the GraphQL starter even if they don't intend to ship a GraphQL API. As a result the server auto-configuration has been reworked in https://github.com/spring-projects/spring-boot/issues/30035[#30035].
-A GraphQL server is only set up if Spring Boot detects GraphQL schema files in the configured locations or `GraphQlSourceBuilderCustomizer` beans.
-
-
 
 === Docker Image Building 
 
@@ -362,7 +357,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The ID of `DatabaseDriver.MARIADB` has changed from `mysql` to `mariadb`
 * The `InputStream` returned by `RandomAccessDataFile` in `spring-boot-loader` now implements `available()`.
 * Spring Kafka's `immediateStop` is configurable using the `spring.kafka.listener.immediate-stop` property.
-* Spring GraphQL is now using the Spring Boot `ApplicationConversionService` for its annotated controllers.
 * A new property, `spring.mustache.reactive.media-types`, can be used to configure the media types supported by a reactive Mustache view.
 * Elasticsearch `RestClientBuilder` and `RestClient` beans are now auto-configured when `elasticsearch-rest-client` is on the classpath. If `elasticsearch-rest-high-level-client` is on the classpath, a `RestHighLevelClient` bean will still be auto-configured as before, but note that support for `RestHighLevelClient` is now deprecated.
 
