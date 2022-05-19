@@ -245,6 +245,12 @@ A new `@DataCouchbaseTest` annotation for testing applications that use Spring D
 A new `@DataElasticsearchTest` annotation for testing applications that use Spring Data Elasticsearch has been introduced. See the {docs}features.html#features.testing.spring-boot-applications.autoconfigured-spring-data-elasticsearch[updated reference documentation] for details.
 
 
+=== Auto-configuration for SAML2 logout
+If you use Spring Security's SAML2 support, you can configure RP-initiated or AP-initiated logout via configuration properties.
+See the https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#web.security.saml2.relying-party[updated reference documentation] for details. 
+
+
+
 === Changes to Auto-configuration
 
 ==== Auto-configuration Registration
