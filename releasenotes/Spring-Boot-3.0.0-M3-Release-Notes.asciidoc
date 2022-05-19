@@ -118,6 +118,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
 * Bean Validation `Configuration` can now be customised by defining a `ValidationConfigurationCustomizer` bean.
+* Log4j2's `Log4jBridgeHandler` is now used to route JUL-based logging into Log4j2 rather than routing through SLF4J.
 
 
 
