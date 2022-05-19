@@ -123,7 +123,14 @@ Spring Boot 3.0.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* REST Assured 5.0
+* Flyway 8.5.11
+* Hibernate 5.6.9.Final
+* Micrometer 1.10.0-M2
+* Micrometer Tracing 1.0.0-M5
+* Netty 4.1.77.Final
+* Reactor Bom 2022.0.0-M2
+* Thymeleaf 3.1.0.M2
+* Tomcat 10.0.21 
 
 
 
