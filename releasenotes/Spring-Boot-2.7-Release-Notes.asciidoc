@@ -347,6 +347,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - MongoDB 4.5
 - OkHTTP 4.9
 - REST Assured 4.5
+- https://r2dbc.io/2022/02/04/r2dbc-borca-released[R2DBC `Borca`]
 
 
 
