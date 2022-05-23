@@ -149,6 +149,11 @@ Alternatively, consider manually configuring https://www.elastic.co/guide/en/ela
 
 
 
+=== R2DBC Driver Changes
+In the https://r2dbc.io/2022/02/04/r2dbc-borca-released[Borca release], the group ID of `r2dbc-postgresql`, the driver for PostgreSQL, has changed from `io.r2dbc` to `org.postgresql`. `r2dbc-mysql`, the driver for MySQL as been removed. Consider using `r2dbc-mariadb` as a replacement.
+
+
+
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
