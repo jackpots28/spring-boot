@@ -24,7 +24,7 @@ If you are using Flyway to manage the schema of one of the above databases, add 
 Spring Boot 2.7 has upgraded to H2 2.1.120. H2 2.x is backwards incompatible and fixes a number of security vulnerabilities. See the http://www.h2database.com/html/changelog.html[H2 changelog] and http://www.h2database.com/html/migration-to-v2.html[migration guide] for details of the changes and how to handle the upgrade.
 
 
-==== Microsoft SQL Server JDBC Drive 10
+=== Microsoft SQL Server JDBC Drive 10
 Spring Boot 2.7 has upgrade the MSSQL driver from v9 to v10.
 The updated driver now enables encryption by default which may break existing applications.
 You can read about the change in the "Breaking Changes" section of https://thewindowsupdate.com/2022/02/01/jdbc-driver-10-2-for-sql-server-released/[this article].
