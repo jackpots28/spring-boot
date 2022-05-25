@@ -162,6 +162,11 @@ In the https://r2dbc.io/2022/02/04/r2dbc-borca-released[Borca release], the grou
 
 
 
+=== Migrating From WebSecurityConfigurerAdapter to SecurityFilterChain
+Spring Boot 2.7 upgrades to Spring Security 5.7 which has deprecated `WebSecurityConfigurerAdapter`. When https://spring.io/blog/2022/02/21/spring-security-without-the-websecurityconfigureradapter[configuring Spring Security without `WebSecurityConfigurerAdapter`] and using Spring Boot's sliced tests such as `@WebMvcTest`, you may need to make some changes to your application to make your `SecurityFilterChain` beans available to your tests by `@Import` ing your security configuration class. See https://docs.spring.io/spring-boot/docs/2.7.x/reference/html/howto.html#howto.testing.slice-tests[the reference documentation] for further details.
+
+
+
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
