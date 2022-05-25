@@ -24,6 +24,12 @@ If you are using Flyway to manage the schema of one of the above databases, add 
 Spring Boot 2.7 has upgraded to H2 2.1.120. H2 2.x is backwards incompatible and fixes a number of security vulnerabilities. See the http://www.h2database.com/html/changelog.html[H2 changelog] and http://www.h2database.com/html/migration-to-v2.html[migration guide] for details of the changes and how to handle the upgrade.
 
 
+
+==== jOOQ
+Unfortunately, there is no version of jOOQ that is compatible with both Java 8 and H2. If you are using Java 11, consider using the `jooq.version` property to upgrade to jOOQ 3.16 or later. If you are using Java 8 and cannot upgrade, consider migrating from H2 to another database or, as a last resort, downgrading to H2 1.4.x.
+
+
+
 === Microsoft SQL Server JDBC Drive 10
 Spring Boot 2.7 has upgrade the MSSQL driver from v9 to v10.
 The updated driver now enables encryption by default which may break existing applications.
