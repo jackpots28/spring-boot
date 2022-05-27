@@ -21,6 +21,13 @@ TIP: Check link:Spring-Boot-3.0.0-M4-Configuration-Changelog[the configuration c
 
 
 
+=== Making a PUT to Prometheus Push Gateway on Shutdown
+The Push Gateway can be configured to https://github.com/prometheus/pushgateway#put-method[perform a `PUT` on shutdown].
+To do so, set `management.prometheus.metrics.export.pushgateway.shutdown-operation` to `put`.
+Additionally, the existing `push` setting has been deprecated and `post` should now be used instead.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M4 moves to new versions of several Spring projects:
 
@@ -41,4 +48,4 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 
 == Deprecations in Spring Boot 3.0
 
-* None
+* The `push` setting of `management.prometheus.metrics.export.pushgateway.shutdown-operation` in favor of `post`.
