@@ -42,7 +42,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
-* TBD
+* Micrometer's `JvmCompilationMetrics` are now auto-configured.
 
 
 
