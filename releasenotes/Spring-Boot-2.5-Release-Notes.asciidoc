@@ -369,3 +369,4 @@ The following notable deprecations have been made in Spring Boot 2.5
 - Support for beans that implement jOOQ's `*Provider` callback interfaces or `Settings` has been deprecated.
 A `DefaultConfigurationCustomizer` should be used instead.
 - `EntityManagerFactoryDependsOnPostProcessor` in `org.springframework.boot.autoconfigure.data.jpa` has been relocated to `org.springframework.boot.autoconfigure.orm.jpa`
+- `spring.artemis.host` and `spring.artemis.port` are deprecated. Please use `spring.artemis.broker-url` instead.
