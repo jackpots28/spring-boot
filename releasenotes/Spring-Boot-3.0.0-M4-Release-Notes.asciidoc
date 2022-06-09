@@ -12,6 +12,11 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== ReactiveElasticsearchRestClientAutoConfiguration
+`ReactiveElasticsearchRestClientAutoConfiguration` has been renamed to `ReactiveElasticsearchClientAutoConfiguration` and has moved from `org.springframework.boot.autoconfigure.data.elasticsearch` to `org.springframework.boot.autoconfigure.elasticsearch`. Any auto-configuration exclusions or ordering should be updated accordingly.
+
+
+
 === Minimum Requirements Changes
 
 
