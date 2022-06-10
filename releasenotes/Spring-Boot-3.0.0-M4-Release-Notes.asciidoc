@@ -54,3 +54,4 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 == Deprecations in Spring Boot 3.0
 
 * The `push` setting of `management.prometheus.metrics.export.pushgateway.shutdown-operation` in favor of `post`.
+* `@AutoConfigureMetrics` has been deprecated in favor of `@AutoConfigureObservability`.
