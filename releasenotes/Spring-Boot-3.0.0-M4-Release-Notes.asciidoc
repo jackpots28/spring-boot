@@ -18,7 +18,9 @@ For changes in earlier milestones, please refer to:
 
 
 === Minimum Requirements Changes
+Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versions:
 
+- Kotlin 1.7
 
 
 == New and Noteworthy
