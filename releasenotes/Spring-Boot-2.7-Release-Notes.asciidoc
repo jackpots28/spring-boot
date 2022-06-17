@@ -172,10 +172,13 @@ In the https://r2dbc.io/2022/02/04/r2dbc-borca-released[Borca release], the grou
 Spring Boot 2.7 upgrades to Spring Security 5.7 which has deprecated `WebSecurityConfigurerAdapter`. When https://spring.io/blog/2022/02/21/spring-security-without-the-websecurityconfigureradapter[configuring Spring Security without `WebSecurityConfigurerAdapter`] and using Spring Boot's sliced tests such as `@WebMvcTest`, you may need to make some changes to your application to make your `SecurityFilterChain` beans available to your tests by `@Import` ing your security configuration class. See https://docs.spring.io/spring-boot/docs/2.7.x/reference/html/howto.html#howto.testing.slice-tests[the reference documentation] for further details.
 
 
-=== Configuration of Maven Shade Plugin
+=== Building Jars With Maven Shade Plugin and Gradle Shadow Plugin
 Spring Boot 2.7 has changed the way that auto-configuration and management context classes are discovered.
-If you are using the `maven-shade-plugin` and are not depending on `spring-boot-starter-parent`, you will need to add the following `AppendingTransformer` configuration:
+They are now declared in files named `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` and
+`META-INF/spring/org.springframework.boot.actuate.autoconfigure.web.ManagementContextConfiguration.imports` respectively.
 
+==== Configuration of Maven Shade Plugin
+If you are using the `maven-shade-plugin` and are not depending on `spring-boot-starter-parent`, add the following `AppendingTransformer` configuration:
 
 ```xml
 <transformer implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
@@ -185,6 +188,18 @@ If you are using the `maven-shade-plugin` and are not depending on `spring-boot-
   <resource>META-INF/spring/org.springframework.boot.actuate.autoconfigure.web.ManagementContextConfiguration.imports</resource>
 </transformer>
 ```
+
+==== Configuration of Gradle Shadow Plugin
+Add the following configuration to append the `.imports` files:
+
+```groovy
+tasks.withType(ShadowJar).configureEach {
+    append("META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports")
+    append("META-INF/spring/org.springframework.boot.actuate.autoconfigure.web.ManagementContextConfiguration.imports")
+}
+```
+
+
 
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
