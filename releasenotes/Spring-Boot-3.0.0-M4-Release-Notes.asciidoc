@@ -50,6 +50,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
 * Micrometer's `JvmCompilationMetrics` are now auto-configured.
+* `WebDriverScope` and `WebDriverTestExecutionListener` have been made public to ease the use of `WebDriver` in custom test setup.
 
 
 
