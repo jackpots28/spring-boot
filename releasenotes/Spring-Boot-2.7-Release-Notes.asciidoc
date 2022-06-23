@@ -200,6 +200,11 @@ tasks.withType(ShadowJar).configureEach {
 ```
 
 
+=== MIMEPull
+Dependency management for `org.jvnet.mimepull:mimepull` has been removed.
+If you have declared a dependency on `mimepull`, add a version that meets your needs to that declaration.
+
+
 
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
