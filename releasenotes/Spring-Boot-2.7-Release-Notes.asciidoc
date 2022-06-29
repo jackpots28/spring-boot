@@ -395,6 +395,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - Elasticsearch 7.17
 - Flyway 8.5
 - H2 2.1
+- https://docs.hazelcast.com/hazelcast/5.0/release-notes.html[Hazelcast 5.0]
 - https://infinispan.org/blog/2021/10/12/infinispan-13-final[Infinispan 13]
 - Json 2.9
 - Json Path 2.7
