@@ -206,6 +206,12 @@ If you have declared a dependency on `mimepull`, add a version that meets your n
 
 
 
+=== Support for Hazelcast 3.0 is Deprecated
+Hazelcast 3 support is deprecated.
+If you still need to downgrade to Hazelcast 3, `hazelcast-client` should be added to the classpath to configure a client.
+
+
+
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
