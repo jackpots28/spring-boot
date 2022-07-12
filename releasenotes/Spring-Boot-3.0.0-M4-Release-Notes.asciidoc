@@ -12,6 +12,16 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== Hibernate 6.1
+Spring Boot 3.0 uses Hibernate 6.1 by default.
+Please see the Hibernate https://docs.jboss.org/hibernate/orm/6.0/migration-guide/migration-guide.html[6.0] and https://docs.jboss.org/hibernate/orm/6.1/migration-guide/migration-guide.html[6.1] migration guides to learn how this may affect your application.
+
+Dependency management and the `spring-boot-starter-data-jpa` starter have been updated to use the new `org.hibernate.orm` group ID for their Hibernate dependencies.
+
+The `spring.jpa.hibernate.use-new-id-generator-mappings` configuration property has been removed as Hibernate no longer supports switching back to the old ID generator mappings.
+
+
+
 === ReactiveElasticsearchRestClientAutoConfiguration
 `ReactiveElasticsearchRestClientAutoConfiguration` has been renamed to `ReactiveElasticsearchClientAutoConfiguration` and has moved from `org.springframework.boot.autoconfigure.data.elasticsearch` to `org.springframework.boot.autoconfigure.elasticsearch`. Any auto-configuration exclusions or ordering should be updated accordingly.
 
@@ -21,6 +31,7 @@ For changes in earlier milestones, please refer to:
 Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versions:
 
 - Kotlin 1.7
+- Hibernate 6.1
 
 
 == New and Noteworthy
