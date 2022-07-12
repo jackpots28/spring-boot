@@ -24,6 +24,8 @@ This will restore 2.5's behaviour and automatically attempt to break the depende
 === PathPattern Based Path Matching Strategy for Spring MVC
 The default strategy for matching request paths against registered Spring MVC handler mappings has changed from `AntPathMatcher` to `PathPatternParser`.
 
+A custom dispatcher servlet path (`spring.mvc.servlet.path`) is not supported when using `PathPatternParser`.
+
 If you are using Spring Security, you should review your use of `mvcMatchers` to ensure that your matchers continue to meet your needs.
 With `AntPathMatcher`, `authorizeRequests.mvcMatchers("hello").permitAll()` would grant access to `/hello`.
 The more precise matching of `PathPatternParser` requires the use of `authorizeRequests.mvcMatchers("/hello").permitAll()` (note the leading `/`) instead.
