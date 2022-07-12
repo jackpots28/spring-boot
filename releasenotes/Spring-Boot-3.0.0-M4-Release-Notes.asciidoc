@@ -27,6 +27,12 @@ The `spring.jpa.hibernate.use-new-id-generator-mappings` configuration property 
 
 
 
+=== YamlJsonParser Has Been Removed
+`YamlJsonParser` has been removed as SnakeYAML's JSON parsing was inconsistent with the other parser implementations.
+In the unlikely event that you were using `YamlJsonParser` directly, please migrate to one of the other `JsonParser` implementations.
+
+
+
 === Minimum Requirements Changes
 Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versions:
 
