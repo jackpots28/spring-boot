@@ -33,6 +33,12 @@ In the unlikely event that you were using `YamlJsonParser` directly, please migr
 
 
 
+=== ReactiveUserDetailsService
+A `ReactiveUserDetailsService` is no longer auto-configured in the presence of an `AuthenticationManagerResolver`.
+If you application relies on `ReactiveUserDetailService` despite the presence of an `AuthenticationManagerResolver`, define your own `ReactiveUserDetailsService` bean that meets its needs.
+
+
+
 === Minimum Requirements Changes
 Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versions:
 
