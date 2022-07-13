@@ -22,6 +22,21 @@ The `spring.jpa.hibernate.use-new-id-generator-mappings` configuration property 
 
 
 
+=== R2DBC 1.0
+Spring Boot 3.0 uses R2DBC 1.0 by default.
+With the 1.0 release, R2DBC no longer publishes a bill of materials (bom) which has affected Spring Boot's dependency management.
+The `r2dbc-bom.version` can no longer be used to override R2DBC's version.
+In its place, several new properties for the individual and separately versioned modules are now available:
+
+- `oracle-r2dbc.version` (`com.oracle.database.r2dbc:oracle-r2dbc`)
+- `r2dbc-h2.version` (`io.r2dc:r2dbc-h2`)
+- `r2dbc-pool.version` (`io.r2dc:r2dbc-pool`)
+- `r2dbc-postgres.version` (`io.r2dc:r2dbc-postgres`)
+- `r2dbc-proxy.version` (`io.r2dc:r2dbc-proxy`)
+- `r2dbc-spi.version` (`io.r2dc:r2dbc-spi`)
+
+
+
 === ReactiveElasticsearchRestClientAutoConfiguration
 `ReactiveElasticsearchRestClientAutoConfiguration` has been renamed to `ReactiveElasticsearchClientAutoConfiguration` and has moved from `org.springframework.boot.autoconfigure.data.elasticsearch` to `org.springframework.boot.autoconfigure.elasticsearch`. Any auto-configuration exclusions or ordering should be updated accordingly.
 
