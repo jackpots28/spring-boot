@@ -95,6 +95,7 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 * Micrometer's `JvmCompilationMetrics` are now auto-configured.
 * `WebDriverScope` and `WebDriverTestExecutionListener` have been made public to ease the use of `WebDriver` in custom test setup.
 * A `DataSourceBuilder` can now be derived from a wrapped `DataSource`.
+* Existing Kafka topics can be modified using `spring.kafka.admin.modify-topic-configs`.
 
 
 
