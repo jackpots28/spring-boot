@@ -1,3 +1,5 @@
+:docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/html
+
 = Spring Boot 3.0.0 M4 Release Notes
 
 For changes in earlier milestones, please refer to:
@@ -34,6 +36,15 @@ In its place, several new properties for the individual and separately versioned
 - `r2dbc-postgres.version` (`io.r2dc:r2dbc-postgres`)
 - `r2dbc-proxy.version` (`io.r2dc:r2dbc-proxy`)
 - `r2dbc-spi.version` (`io.r2dc:r2dbc-spi`)
+
+
+
+=== Elasticsearch Clients and Templates
+Support for Elasticsearch's high-level REST client has been removed.
+In its place, auto-configuration for Elasticsearch's new Java client has been introduced.
+Similarly, support for the Spring Data Elasticsearch templates that built on top of the high-level REST client has been removed.
+In its place, auto-configuration for the new templates that build upon the new Java client has been introduced.
+See {docs}/data.html#data.nosql.elasticsearch[the Elasticsearch section of the reference documentation] for further details.
 
 
 
@@ -79,6 +90,12 @@ Additionally, the existing `push` setting has been deprecated and `post` should 
 
 === Hibernate Metrics Auto-configuration Reinstated
 With the upgrade to Hibernate 6.1, its `hibernate-micrometer` module is now compatible with Jakarta EE 9. As a result, auto-configuration for Hibernate metrics has been reinstated.
+
+
+
+=== Elasticsearch Java Client
+Auto-configuration for the https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/8.3/index.html[new Elasticsearch Java Client] has been introduced.
+It can be configured using the existing `spring.elasticsearch.*` configuration properties.
 
 
 
