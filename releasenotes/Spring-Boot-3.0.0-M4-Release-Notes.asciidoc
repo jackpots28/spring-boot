@@ -65,6 +65,20 @@ If you application relies on `ReactiveUserDetailService` despite the presence of
 
 
 
+=== Multiple Batch Jobs
+Running multiple batch jobs is no longer supported. 
+If the auto-configuration detects a single job is, it will be executed on startup.
+If multiple jobs are found in the context, a job name to execute on startup must be supplied by the user using the `spring.batch.job.name` property.
+
+
+
+=== Spring Session Store Type
+Explicitly configuring the store type for Spring session via `spring.session.store-type` is no longer supported.
+In case multiple session store repository implementations are detected on the classpath, a {docs}/#web.spring-session[fixed ordering] is used to determine which `SessionRepository` should be auto-configured.
+If Spring Boot's defined ordering doesn't meet your needs, you can define your own SessionRepository bean and cause the auto-configuration to back off.
+
+
+
 === Minimum Requirements Changes
 Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versions:
 
