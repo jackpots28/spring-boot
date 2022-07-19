@@ -74,7 +74,7 @@ If multiple jobs are found in the context, a job name to execute on startup must
 
 === Spring Session Store Type
 Explicitly configuring the store type for Spring session via `spring.session.store-type` is no longer supported.
-In case multiple session store repository implementations are detected on the classpath, a {docs}/web.html#web.spring-session[fixed ordering] is used to determine which `SessionRepository` should be auto-configured.
+In case multiple session store repository implementations are detected on the classpath, a {docs}/web.html#web.spring-session[fixed order] is used to determine which `SessionRepository` should be auto-configured.
 If Spring Boot's defined ordering doesn't meet your needs, you can define your own SessionRepository bean and cause the auto-configuration to back off.
 
 
