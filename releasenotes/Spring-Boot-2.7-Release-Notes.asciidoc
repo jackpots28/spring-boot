@@ -317,7 +317,7 @@ See the https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#we
 === Changes to Auto-configuration
 
 ==== Auto-configuration Registration
-If you have created your own auto-configurations, you should move the registration from `spring.factories` under the ` under the `org.springframework.boot.autoconfigure.EnableAutoConfiguration` key to a new file named `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports`. Rather than a single comma-separate list, each line contains the fully qualified name of an auto-configuration class. See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports[the included auto-configurations] for an example.
+If you have created your own auto-configurations, you should move the registration from `spring.factories` under the `org.springframework.boot.autoconfigure.EnableAutoConfiguration` key to a new file named `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports`. Rather than a single comma-separate list, each line contains the fully qualified name of an auto-configuration class. See https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports[the included auto-configurations] for an example.
 
 For backwards compatibility, entries in `spring.factories` will still be honored.
 
