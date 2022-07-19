@@ -65,6 +65,10 @@ Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versio
 TIP: Check link:Spring-Boot-3.0.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Native Image support
+More use cases are supported in this milestone, including the actuator (including the use of a separate management context).
+
+
 
 === Making a PUT to Prometheus Push Gateway on Shutdown
 The Push Gateway can be configured to https://github.com/prometheus/pushgateway#put-method[perform a `PUT` on shutdown].
