@@ -24,6 +24,11 @@ The `spring.jpa.hibernate.use-new-id-generator-mappings` configuration property 
 
 
 
+=== Flyway 9.0
+Spring Boot 3.0 uses Flyway 9.0 by default. Please see the Flyway https://flywaydb.org/documentation/learnmore/releaseNotes#9.0.0[release notes] and https://flywaydb.org/blog/version-9-is-coming-what-developers-need-to-know[blog post] to learn how this may affect your application.
+
+
+
 === R2DBC 1.0
 Spring Boot 3.0 uses R2DBC 1.0 by default.
 With the 1.0 release, R2DBC no longer publishes a bill of materials (bom) which has affected Spring Boot's dependency management.
@@ -126,7 +131,7 @@ Spring Boot 3.0.0-M4 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* TBD
+* https://flywaydb.org/documentation/learnmore/releaseNotes#9.0.0[Flyway 9]
 
 
 
