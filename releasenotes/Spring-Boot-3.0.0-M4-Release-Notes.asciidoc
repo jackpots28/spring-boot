@@ -113,6 +113,12 @@ It can be configured using the existing `spring.elasticsearch.*` configuration p
 
 
 
+=== Auto-configuration of JdkClientHttpConnector
+In the absence of Reactor Netty, Jetty's reactive client, and the Apache HTTP client a `JdkClientHttpConnector` will now be auto-configured.
+This allows `WebClient` to be used with the JDK's `HttpClient`.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M4 moves to new versions of several Spring projects:
 
