@@ -129,13 +129,13 @@ This allows `WebClient` to be used with the JDK's `HttpClient`.
 === Dependency Upgrades
 Spring Boot 3.0.0-M4 moves to new versions of several Spring projects:
 
-* Spring Batch 5.0.0-M4
-* Spring Data 2022.0.0-M5
-* Spring Framework 6.0.0-M5
-* Spring HATEOAS 2.0.0-M5
-* Spring Integration 6.0.0-M4
-* Spring Kafka 3.0.0-M5
-* Spring Security 6.0.0-M6
+* https://github.com/spring-projects/spring-batch/releases/tag/5.0.0-M4[Spring Batch 5.0.0-M4]
+* https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(Turing)-Release-Notes-(Preview)[Spring Data 2022.0.0-M5]
+* https://github.com/spring-projects/spring-framework/releases/tag/v6.0.0-M5[Spring Framework 6.0.0-M5]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/2.0.0-M4[Spring HATEOAS 2.0.0-M5]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.0.0-M4[Spring Integration 6.0.0-M4]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v3.0.0-M5[Spring Kafka 3.0.0-M5]
+* https://github.com/spring-projects/spring-security/releases/tag/6.0.0-M6[Spring Security 6.0.0-M6]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
