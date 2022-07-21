@@ -129,11 +129,26 @@ This allows `WebClient` to be used with the JDK's `HttpClient`.
 === Dependency Upgrades
 Spring Boot 3.0.0-M4 moves to new versions of several Spring projects:
 
-* TBD
+* Spring Batch 5.0.0-M4
+* Spring Data 2022.0.0-M5
+* Spring Framework 6.0.0-M5
+* Spring HATEOAS 2.0.0-M5
+* Spring Integration 6.0.0-M4
+* Spring Kafka 3.0.0-M5
+* Spring Security 6.0.0-M6
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
 * https://flywaydb.org/documentation/learnmore/releaseNotes#9.0.0[Flyway 9]
+* Hibernate 6.1
+* Liquibase 4.13
+* Lettuce 6.2
+* Log4j 2.18
+* Micrometer 1.10.0-M3
+* Micrometer Tracing 1.0.0-M6
+* OkHttp 4.10
+* R2DBC 1.0
+* Reactor 2022.0.0-M4
 
 
 
