@@ -13,6 +13,41 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.x
 
 
+=== Spring MVC and WebFlux URL matching changes
+
+As of Spring Framework 6.0, the trailing slash matching configuration option has been deprecated and its default value set to `false`.
+This means that previously, the following controller would match both "GET /some/greeting" and "GET /some/greeting/":
+
+```
+@RestController
+public class MyController {
+
+  @GetMapping("/some/greeting")
+  public String greeting {
+    return "Hello";
+  } 
+
+}
+```
+
+As of https://github.com/spring-projects/spring-framework/issues/28552[this Spring Framework change], "GET /some/greeting/" doesn't
+match anymore by default.
+
+Developers should instead configure explicit redirects/rewrites through a proxy, a Servlet/web filter, or even declare the additional route explicitly on the controller handler (like `@GetMapping("/some/greeting", "/some/greeting/")` for more targeted cases.
+
+Until your application fully adapts to this change, you can change the default with the following global configuration:
+
+```
+@Configuration
+public class WebConfiguration implements WebMvcConfigurer {
+
+    @Override
+    public void configurePathMatch(PathMatchConfigurer configurer) {
+      configurer.setUseTrailingSlashMatch(true);
+    }
+  }
+}
+```
 
 === Hibernate 6.1
 Spring Boot 3.0 uses Hibernate 6.1 by default.
