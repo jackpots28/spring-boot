@@ -87,8 +87,10 @@ If Spring Boot's defined ordering doesn't meet your needs, you can define your o
 === Minimum Requirements Changes
 Spring Boot 3.0.0-M4 makes the following changes to the minimum supported versions:
 
-- Kotlin 1.7
+- Gradle 7.5
 - Hibernate 6.1
+- Kotlin 1.7
+
 
 
 == New and Noteworthy
