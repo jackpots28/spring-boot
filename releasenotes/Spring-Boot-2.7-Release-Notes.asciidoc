@@ -216,6 +216,7 @@ If you still need to downgrade to Hazelcast 3, `hazelcast-client` should be adde
 Since Spring Framework 5.1, Spring MVC has supported multiple `RequestMappingHandlerMapping` beans.
 To align with this, Spring Boot 2.7 no longer defines MVC's main `requestMappingHandlerMapping` bean as `@Primary`.
 In the unlikely event that you were injecting `RequestMappingHandlerMapping`, if there are multiple such beans in the context you will now need to use `@Qualifier` to select the candidate that you wish to be injected.
+Alternatively, all candidates can be injected using `List<RequestMappingHandlerMapping>`.
 
 
 
