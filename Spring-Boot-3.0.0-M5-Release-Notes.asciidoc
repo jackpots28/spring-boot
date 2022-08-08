@@ -32,6 +32,12 @@ Configuration Properties for Redis have moved from `spring.redis.*` to `spring.d
 TIP: Check link:Spring-Boot-3.0.0-M5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+
+=== Jersey Support Reinstated
+In its 3.0.6 release, Jersey now supports Spring Framework 6. As a result, support for Jersey has been reinstated both for application code and actuator web endpoints.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
 
