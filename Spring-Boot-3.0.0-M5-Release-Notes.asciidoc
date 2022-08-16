@@ -24,6 +24,11 @@ Configuration Properties for Cassandra have moved from `spring.data.cassandra.*`
 Configuration Properties for Redis have moved from `spring.redis.*` to `spring.data.redis.*` as redis auto-configuration requires Spring Data to be present on the classpath.
 
 
+=== JMX endpoint exposure
+By default, only the health endpoint is now exposed over JMX, to align with the default web endpoint exposure.
+This can be changed by configuring the `management.endpoints.jmx.exposure.include` and `management.endpoints.jmx.exposure.exclude` properties.
+
+
 === Minimum Requirements Changes
 
 
