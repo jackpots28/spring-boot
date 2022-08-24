@@ -57,7 +57,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
-
+* Multiple hosts can now be configured for MongoDB using the `spring.data.mongodb.additional-hosts` property.
 
 
 == Deprecations in Spring Boot 3.0
