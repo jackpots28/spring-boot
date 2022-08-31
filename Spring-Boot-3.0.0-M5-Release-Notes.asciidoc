@@ -47,6 +47,12 @@ For JMX, users are always considered to be authorized. For HTTP, users are consi
 Sanitization for the QuartzEndpoint is also configurable in the same way.
 
 
+=== Dependency Management for ANTLR 2 Removed
+Dependency management for ANTLR 2 (`antlr:antlr`) has been removed as it was no longer required.
+If you are using ANTLR 2 in your application, specify a version that meets your needs.
+
+
+
 === Minimum Requirements Changes
 
 
