@@ -24,13 +24,13 @@ Configuration Properties for Cassandra have moved from `spring.data.cassandra.*`
 Configuration Properties for Redis have moved from `spring.redis.*` to `spring.data.redis.*` as redis auto-configuration requires Spring Data to be present on the classpath.
 
 
-=== JMX endpoint exposure
+=== JMX Endpoint Exposure
 By default, only the health endpoint is now exposed over JMX, to align with the default web endpoint exposure.
 This can be changed by configuring the `management.endpoints.jmx.exposure.include` and `management.endpoints.jmx.exposure.exclude` properties.
 
 
 
-=== Actuator endpoints sanitization
+=== Actuator Endpoints Sanitization
 Since, the `/env` and `/configprops` endpoints can contains sensitive values, all values are always masked by default.
 This used to be case only for keys considered to be sensitive.
 
@@ -45,7 +45,6 @@ Whether unsanitized values are shown or not can be configured using a property w
 For JMX, users are always considered to be authorized. For HTTP, users are considered to be authorized if they are authenticated and have the specified roles.
 
 Sanitization for the QuartzEndpoint is also configurable in the same way.
-
 
 === Dependency Management for ANTLR 2 Removed
 Dependency management for ANTLR 2 (`antlr:antlr`) has been removed as it was no longer required.
@@ -65,6 +64,20 @@ TIP: Check link:Spring-Boot-3.0.0-M5-Configuration-Changelog[the configuration c
 === Jersey Support Reinstated
 In its 3.0.6 release, Jersey now supports Spring Framework 6. As a result, support for Jersey has been reinstated both for application code and actuator web endpoints.
 
+
+=== Auto-Configuration Imports File Generation
+
+An annotation processor can now be used to generate the contents of the `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` file used to https://docs.spring.io/spring-boot/docs/3.0.0-SNAPSHOT/reference/htmlsingle/#features.developing-auto-configuration.locating-auto-configuration-candidates[locate auto-configuration classes]. 
+
+To use the annotation processor, delete any manually created auto-configuration imports files from your project and then follow the https://docs.spring.io/spring-boot/docs/3.0.0-SNAPSHOT/reference/htmlsingle/#features.developing-auto-configuration.autoconfigure-processor[instructions in the documentation] to modify the project's build configuration. 
+
+If a manually created auto-configuration imports file exists and the annotation processor automatically generates the file, you will see an error in a Gradle build similar to this: 
+
+```
+org.gradle.api.InvalidUserCodeException: Entry META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports is a duplicate but no duplicate handling strategy has been set.
+```
+
+To fix this error, either delete the manually created auto-configuration imports files or remove the annotation processor from the build. 
 
 
 === Dependency Upgrades
