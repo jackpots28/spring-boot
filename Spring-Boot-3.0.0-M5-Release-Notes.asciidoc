@@ -97,7 +97,7 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 * Multiple hosts can now be configured for MongoDB using the `spring.data.mongodb.additional-hosts` property.
 * `DiskSpaceHealthIndicator` now includes its path in its log message and its health details.
 * WebJars resource handler path pattern can be customized using `spring.mvc.webjars-path-pattern` or `spring.webflux.webjars-path-pattern`.
-
+* Elasticsearch's socketKeepAlive property can be configured using the `spring.elasticsearch.socket-keep-alive` property.
 
 == Deprecations in Spring Boot 3.0
 
