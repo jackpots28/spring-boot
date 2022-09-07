@@ -52,6 +52,12 @@ If you are using ANTLR 2 in your application, specify a version that meets your 
 
 
 
+=== Flyway Configuration Customization
+`FlywayConfigurationCustomizer` beans are now called to customize the `FluentConfiguration` after any `Callback` and `JavaMigration` beans
+have been added to the configuration. An application that defines `Callback` and `JavaMigration` beans and adds callbacks and Java migrations using a customizer may have to be updated to ensure that the intended callbacks and Java migrations are used.
+
+
+
 === Minimum Requirements Changes
 
 
