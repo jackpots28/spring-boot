@@ -61,6 +61,14 @@ TIP: Check link:Spring-Boot-3.0.0-M5-Configuration-Changelog[the configuration c
 
 
 
+=== Native Support
+This milestone brings a number of improvements and compatibility for building an application as a Native image:
+
+* Hints for the default LDIF file is contributed.
+* The Maven `native` profile now longer sets a classifier for the repackaged archive.
+
+
+
 === Jersey Support Reinstated
 In its 3.0.6 release, Jersey now supports Spring Framework 6. As a result, support for Jersey has been reinstated both for application code and actuator web endpoints.
 
