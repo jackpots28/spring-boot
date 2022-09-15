@@ -13,6 +13,14 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.x
 
+=== @SpringBootTest with Main Methods
+The `@SpringBootTest` annotation will now use the `main` of any discovered `@SpringBootConfiguration` class if it's available.
+This means that any custom `SpringApplication` configuration performed by your main method will now be picked up by tests.
+
+If you find existing tests are unexpectedly failing, you can set the `useMainMethod` attribute of `@SpringBootTest` to `UseMainMethod.NEVER`.
+
+See the updated reference documentation for details.
+
 
 === Changes to Data properties
 The data prefix has been reserved for Spring Data and any properties under the `data` prefix imply that Spring Data is required on the classpath.  
@@ -72,7 +80,7 @@ This milestone brings a number of improvements and compatibility for building an
 
 * Hints for the default LDIF file is contributed.
 * The Maven `native` profile now longer sets a classifier for the repackaged archive.
-
+* Native testing is now supported.
 
 
 === Jersey Support Reinstated
@@ -112,6 +120,7 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 * `DiskSpaceHealthIndicator` now includes its path in its log message and its health details.
 * WebJars resource handler path pattern can be customized using `spring.mvc.webjars-path-pattern` or `spring.webflux.webjars-path-pattern`.
 * Elasticsearch's socketKeepAlive property can be configured using the `spring.elasticsearch.socket-keep-alive` property.
+* The `spring.mvc.ignore-default-model-on-redirect` has been deprecated to align with upstream Spring Framework changes.
 
 == Deprecations in Spring Boot 3.0
 
