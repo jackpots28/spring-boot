@@ -57,6 +57,13 @@ have been added to the configuration. An application that defines `Callback` and
 
 
 
+=== `@EnableBatchProcessing` No Longer Required
+Previously, `@EnableBatchProcessing` could be used to enable Spring Boot's auto-configuration of Spring Batch.
+It is no longer required and should be removed from applications that want to use Boot's auto-configuration.
+A bean that is annotated with `@EnableBatchProcessing` or that extends Batch's `DefaultBatchConfiguration` can now be defined to tell the auto-configuration to back off, allowing the application to take complete control of how Batch is configured.
+
+
+
 === Minimum Requirements Changes
 
 
