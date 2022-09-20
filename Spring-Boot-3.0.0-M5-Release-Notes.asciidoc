@@ -64,6 +64,14 @@ A bean that is annotated with `@EnableBatchProcessing` or that extends Batch's `
 
 
 
+=== Mongo Health Check
+The `HealthIndicator` for MongoDB now supports MongoDB's Stable API.
+The `buildInfo` query has been replaced with `isMaster` and the response now contains `maxWireVersion` instead of `version`.
+As described in the https://www.mongodb.com/docs/v4.2/reference/command/isMaster/[MongoDB documentation], clients may use `maxWireVersion` to help negotiate compatibility with MongoDB. 
+Note that `maxWireVersion` is an integer.
+ 
+
+
 === Minimum Requirements Changes
 
 
