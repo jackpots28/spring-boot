@@ -93,20 +93,6 @@ This milestone brings a number of improvements and compatibility for building an
 In its 3.0.6 release, Jersey now supports Spring Framework 6. As a result, support for Jersey has been reinstated both for application code and actuator web endpoints.
 
 
-=== Auto-Configuration Imports File Generation
-
-An annotation processor can now be used to generate the contents of the `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` file used to https://docs.spring.io/spring-boot/docs/3.0.0-SNAPSHOT/reference/htmlsingle/#features.developing-auto-configuration.locating-auto-configuration-candidates[locate auto-configuration classes]. 
-
-To use the annotation processor, delete any manually created auto-configuration imports files from your project and then follow the https://docs.spring.io/spring-boot/docs/3.0.0-SNAPSHOT/reference/htmlsingle/#features.developing-auto-configuration.autoconfigure-processor[instructions in the documentation] to modify the project's build configuration. 
-
-If a manually created auto-configuration imports file exists and the annotation processor automatically generates the file, you will see an error in a Gradle build similar to this: 
-
-```
-org.gradle.api.InvalidUserCodeException: Entry META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports is a duplicate but no duplicate handling strategy has been set.
-```
-
-To fix this error, either delete the manually created auto-configuration imports files or remove the annotation processor from the build. 
-
 
 === @SpringBootTest with Main Methods
 The `@SpringBootTest` annotation can now use the `main` of any discovered `@SpringBootConfiguration` class if it's available.
