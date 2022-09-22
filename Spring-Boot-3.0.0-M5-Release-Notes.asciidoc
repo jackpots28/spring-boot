@@ -126,7 +126,17 @@ Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-
+- SnakeYAML 1.32
+- GraphQL Java 19.2
+- Postgresql 42.5
+- Maven Jar Plugin 3.3.0
+- Selenium 4.4.0
+- Selenium HtmlUnit 3.64.0
+- REST Assured 5.2.0
+- Rabbit AMQP Client 5.16.0
+- Rabbit Stream Client 0.7.0
+- Maven Shade Plugin 3.4.0
+- Mockito 4.8.0
 
 
 
