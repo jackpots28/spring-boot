@@ -1,6 +1,6 @@
 :docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/html
 
-= Spring Boot 3.0.0 M5 Release Notes
+= Spring Boot 3.0.0 RC1 Release Notes
 
 For changes in earlier milestones, please refer to:
 
