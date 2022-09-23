@@ -42,7 +42,9 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
-- TBD
+- When using `spring-rabbit-stream`, a `RabbitStreamTemplate` and `Environment` will now be auto-configured whether or not `spring.rabbitmq.listener.type` is `stream`.
+
+
 
 == Deprecations in Spring Boot 3.0
 None.
