@@ -120,7 +120,7 @@ Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
 - https://github.com/spring-projects/spring-ldap/releases/tag/3.0.0-M4[Spring LDAP 3.0.0-M4]
 - https://github.com/spring-projects/spring-retry/releases/tag/v2.0.0-M1[Spring Retry 2.0.0-M1]
 - https://github.com/spring-projects/spring-security/releases/tag/6.0.0-M7[Spring Security 6.0.0-M7]
-- Spring Session 2022.0.0-M3
+- https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0.0-M3-Release-Notes[Spring Session 2022.0.0-M3]
 
 
 
