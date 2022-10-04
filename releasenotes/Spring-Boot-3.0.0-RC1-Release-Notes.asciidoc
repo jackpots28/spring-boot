@@ -25,6 +25,12 @@ None.
 TIP: Check link:Spring-Boot-3.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Support for Infinispan Reinstated
+With its 14.0 release, Infinispan has added support for Jakarta EE 9.
+As a result, we have been able to reinstate support for Infinispan.
+Please note that, where available, the `-jakarta` variant of Infinispan's modules should be used.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
