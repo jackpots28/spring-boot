@@ -16,6 +16,16 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== `server.max-http-header-size`
+Previously, the `server.max-http-header-size` was treated inconsistently across the four supported embedded web servers.
+When using Jetty, Netty, or Undertow it would configure the max HTTP request header size. When using Tomcat it would configure the max HTTP request and response header sizes.
+To address this inconsistency, `server.max-http-header-size` has been deprecated and a replacement, `server.max-http-request-header-size`, has been introduced.
+Both properties now only apply to the request header size, irrespective of the underlying web server.
+To limit the max header size of an HTTP response on Tomcat or Jetty (the only two servers that support such a setting), use a `WebServerFactoryCustomizer`.
+
+
+
+
 === Minimum Requirements Changes
 None.
 
