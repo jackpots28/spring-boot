@@ -35,6 +35,19 @@ None.
 TIP: Check link:Spring-Boot-3.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== More Flexible Auto-configuration for Spring Data JDBC
+The auto-configuration for Spring Data JDBC is now more flexible.
+Several  auto-configured beans that are required by Spring Data JDBC are now conditional and can be replaced by defining a bean of the same type. The types of the beans that can now be replaced are the following:
+
+- `org.springframework.data.jdbc.core.JdbcAggregateTemplate`
+- `org.springframework.data.jdbc.core.convert.DataAccessStrategy`
+- `org.springframework.data.jdbc.core.convert.JdbcConverter`
+- `org.springframework.data.jdbc.core.convert.JdbcCustomConversions`
+- `org.springframework.data.jdbc.core.mapping.JdbcMappingContext`
+- `org.springframework.data.relational.RelationalManagedTypes`
+- `org.springframework.data.relational.core.dialect.Dialect`
+
+
 === Support for Infinispan Reinstated
 With its 14.0 release, Infinispan has added support for Jakarta EE 9.
 As a result, we have been able to reinstate support for Infinispan.
