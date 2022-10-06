@@ -25,6 +25,12 @@ To limit the max header size of an HTTP response on Tomcat or Jetty (the only tw
 
 
 
+=== Updated Phases for Graceful Shutdown
+The phases used by the `SmartLifecycle` implementations for graceful shutdown have been updated.
+Graceful shutdown now begins in phase `SmartLifecycle.DEFAULT_PHASE - 2048` and the web server is stopped in phase `SmartLifecycle.DEFAULT_PHASE - 1024`.
+Any `SmartLifecycle` implementations that were participating in graceful shutdown should be updated accordingly.
+
+
 
 === Minimum Requirements Changes
 None.
