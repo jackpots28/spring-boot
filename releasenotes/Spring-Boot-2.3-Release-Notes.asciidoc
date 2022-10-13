@@ -210,6 +210,11 @@ To activate multiple profiles, provide each profile name as a separate value as 
 As part of introducing support for <<graceful-shutdown, graceful shutdown>>, web server initialisation is now performed at the end of application context refresh processed rather than immediately after refresh processing has completed. As a result, the `WebServerInitializedEvent` is now published before the `ContextRefreshedEvent`.
 
 
+=== Adding Directories to the Classpath with Maven
+The `folders` parameter that was used to configure additional directories that should be added to the classpath has been deprecated.
+The new `directories` parameter should be used instead.
+
+
 === Deprecations from Spring Boot 2.2
 Most classes, methods and properties that were deprecated in Spring Boot 2.2 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
