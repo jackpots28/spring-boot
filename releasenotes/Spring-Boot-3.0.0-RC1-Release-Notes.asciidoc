@@ -66,6 +66,15 @@ When there is a Micrometer Tracing `Tracer` bean and Prometheus is on the classp
 This supplier links metrics to traces by making the current trace ID and span ID available to Prometheus.
 
 
+=== Log4j2 Enhancements
+Log4j2 support has been updated with new extensions that provide the following functionality:
+
+* Profile-specific Configuration
+* Environment Properties Lookup
+* Log4j2 System Properties
+
+For details, please see the {docs}/features.html#features.logging.log4j2-extensions[updated documentation]
+
 
 === Dependency Upgrades
 Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
