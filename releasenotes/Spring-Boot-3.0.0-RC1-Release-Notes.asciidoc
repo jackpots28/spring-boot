@@ -1,4 +1,6 @@
-:docs: https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/html
+:version: current-SNAPSHOT
+:docs: https://docs.spring.io/spring-boot/docs/{version}/reference/html
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/htmlsingle
 
 = Spring Boot 3.0.0 RC1 Release Notes
 
@@ -31,6 +33,61 @@ Graceful shutdown now begins in phase `SmartLifecycle.DEFAULT_PHASE - 2048` and 
 Any `SmartLifecycle` implementations that were participating in graceful shutdown should be updated accordingly.
 
 
+
+=== Configuring Gradle Tasks
+Spring Boot's Gradle tasks have been updated to consistently use Gradle's `Property` support for their configuration.
+This will have little, if any, impact if you are using Gradle's Groovy DSL.
+If you are using the Kotlin DSL, you may need to change the way that you set properties.
+For, example in Spring Boot 2.x, layering of the `bootJar` task could be disabled as follows:
+
+[source,kotlin]
+----
+tasks.named<BootJar>("bootJar") {
+	layered {
+		isEnabled = false
+	}
+}
+----
+
+In 3.0, the following must be used:
+
+[source,kotlin]
+----
+tasks.named<BootJar>("bootJar") {
+	layered {
+		enabled.set(false)
+	}
+}
+----
+
+Please refer to the {gradle-plugin-docs}[Gradle plugin's reference documentation] for further examples
+
+
+
+=== Excluding Properties From build-info.properties With Gradle
+As part of the previously described changes to configuring Gradle tasks, the mechanism for excluding properties from the generated `build-info.properties` file has also changed.
+Previously, properties could be excluded by setting them to `null`.
+This no longer works and has been replaced with a name-based mechanism:
+
+[source,groovy]
+----
+springBoot {
+	buildInfo {
+		excludes = ['time']
+	}
+}
+----
+
+The equivalent in the Gradle Kotlin DSL is as follows:
+
+[source,kotlin]
+----
+springBoot {
+	buildInfo {
+		excludes.set(setOf("time"))
+	}
+}
+----
 
 === Minimum Requirements Changes
 None.
