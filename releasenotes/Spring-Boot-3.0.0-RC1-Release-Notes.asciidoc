@@ -133,6 +133,12 @@ Log4j2 support has been updated with new extensions that provide the following f
 For details, please see the {docs}/features.html#features.logging.log4j2-extensions[updated documentation]
 
 
+
+=== Logback Configuration in a Native Image
+`logback.xml` and `logback-spring.xml` can now be used to configure logging in an application that is compiled to a GraalVM native image.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
 
