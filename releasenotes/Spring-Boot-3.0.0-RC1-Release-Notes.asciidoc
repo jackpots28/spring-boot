@@ -140,7 +140,7 @@ For details, please see the {docs}/features.html#features.logging.log4j2-extensi
 
 
 === Dependency Upgrades
-Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
+Spring Boot 3.0.0-RC1 moves to new versions of several Spring projects:
 
 * https://github.com/spring-projects/spring-amqp/releases/tag/v3.0.0-RC1[Spring AMQP 3.0.0-RC1]
 * https://github.com/spring-projects/spring-batch/releases/tag/5.0.0-RC1[Spring Batch 5.0.0-RC1]
