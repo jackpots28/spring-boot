@@ -97,6 +97,9 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== GraalVM Native Image Support
+This release represents the culmination of the efforts to support GraalVM native images in Spring Boot, Spring Framework, and the rest of the Spring portfolio. 
+See {docs}/native-image.html#native-image[the updated documentation] for more information on creating GraalVM native images with Spring Boot. 
 
 === More Flexible Auto-configuration for Spring Data JDBC
 The auto-configuration for Spring Data JDBC is now more flexible.
