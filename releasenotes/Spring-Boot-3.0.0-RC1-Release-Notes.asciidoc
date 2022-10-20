@@ -142,9 +142,20 @@ For details, please see the {docs}/features.html#features.logging.log4j2-extensi
 === Dependency Upgrades
 Spring Boot 3.0.0-M5 moves to new versions of several Spring projects:
 
-- TBD
-
-
+* https://github.com/spring-projects/spring-amqp/releases/tag/v3.0.0-RC1[Spring AMQP 3.0.0-RC1]
+* https://github.com/spring-projects/spring-batch/releases/tag/5.0.0-RC1[Spring Batch 5.0.0-RC1]
+* https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(Turing)-Release-Notes-(Preview)[Spring Data 2022.0.0-RC1]
+* https://github.com/spring-projects/spring-framework/releases/tag/v6.0.0-RC2[Spring Framework 6.0.0-RC2]
+* https://github.com/spring-projects/spring-graphql/releases/tag/v1.1.0-RC1[Spring GraphQL 1.1.0-RC1]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/2.0.0-RC1[Spring HATEOAS 2.0.0-RC1]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.0.0-RC1[Spring Integration 6.0.0-RC1]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v3.0.0-RC1[Spring Kafka 3.0.0-RC1]
+* https://github.com/spring-projects/spring-ldap/releases/tag/3.0.0-RC1[Spring LDAP 3.0.0-RC1]
+* https://github.com/spring-projects/spring-restdocs/releases/tag/v3.0.0-RC1[Spring REST Docs 3.0.0-RC1]
+* https://github.com/spring-projects/spring-retry/releases/tag/v2.0.0-RC1[Spring Retry 2.0.0-RC1]
+* https://github.com/spring-projects/spring-security/releases/tag/6.0.0-RC1[Spring Security 6.0.0-RC1]
+* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0-Release-Notes-(preview)[Spring Session 2022.0.0-RC1]
+* Spring WS 4.0.0-RC1
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
