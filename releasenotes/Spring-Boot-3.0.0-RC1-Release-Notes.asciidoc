@@ -97,9 +97,13 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+
+
 === GraalVM Native Image Support
 This release represents the culmination of the efforts to support GraalVM native images in Spring Boot, Spring Framework, and the rest of the Spring portfolio. 
 See {docs}/native-image.html#native-image[the updated documentation] for more information on creating GraalVM native images with Spring Boot. 
+
+
 
 === More Flexible Auto-configuration for Spring Data JDBC
 The auto-configuration for Spring Data JDBC is now more flexible.
@@ -114,6 +118,7 @@ Several  auto-configured beans that are required by Spring Data JDBC are now con
 - `org.springframework.data.relational.core.dialect.Dialect`
 
 
+
 === Support for Infinispan Reinstated
 With its 14.0 release, Infinispan has added support for Jakarta EE 9.
 As a result, we have been able to reinstate support for Infinispan.
@@ -124,6 +129,7 @@ Please note that, where available, the `-jakarta` variant of Infinispan's module
 === Auto-Configuration for Prometheus Examplars
 When there is a Micrometer Tracing `Tracer` bean and Prometheus is on the classpath, a `SpanContextSupplier` is now auto-configured.
 This supplier links metrics to traces by making the current trace ID and span ID available to Prometheus.
+
 
 
 === Log4j2 Enhancements
@@ -185,6 +191,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - Undertow 2.2.20.Final
 
 
+
 === Miscellaneous
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
@@ -194,5 +201,3 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 
 == Deprecations in Spring Boot 3.0
 None.
-
-
