@@ -3,4 +3,4 @@ This page will document known limitations of generating native images with Graal
 
 == Testing
 
-* Mockito is not supported yet, see https://github.com/spring-projects/spring-boot/issues/32195
+* Mockito is not supported yet, see https://github.com/spring-projects/spring-boot/issues/32195[#32195]
