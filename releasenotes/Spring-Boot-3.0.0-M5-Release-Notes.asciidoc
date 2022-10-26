@@ -14,7 +14,7 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 2.x
 
 === Changes to Data properties
-The data prefix has been reserved for Spring Data and any properties under the `data` prefix imply that Spring Data is required on the classpath.  
+The `spring.data` prefix has been reserved for Spring Data and any properties under the prefix imply that Spring Data is required on the classpath.  
 
 ==== Cassandra Properties
 Configuration Properties for Cassandra have moved from `spring.data.cassandra.*` to `spring.cassandra.*`.
