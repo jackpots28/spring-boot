@@ -1,6 +1,6 @@
-:guide: https://docs.spring.io/spring-boot/docs/2.4.0-SNAPSHOT/reference/html
-:actuator-api: https://docs.spring.io/spring-boot/docs/2.0.9.RELEASE/actuator-api/html
-:gradle: https://docs.spring.io/spring-boot/docs/2.0.9.RELEASE/gradle-plugin/reference/html/
+:guide: https://docs.spring.io/spring-boot/docs/current/reference/html
+:actuator-api: https://docs.spring.io/spring-boot/docs/current/actuator-api/html
+:gradle: https://docs.spring.io/spring-boot/docs/current/gradle-plugin/reference/html/
 :issue: https://github.com/spring-projects/spring-boot/issues
 
 This document is meant to help you migrate your `application.properties` and `application.yml` files for use with Spring Boot 2.4 and above.
@@ -57,7 +57,7 @@ In earlier versions of Spring Boot, an `application.properties` file outside of 
 
 As of Spring Boot 2.4, external file always override packaged files (profile-specific or not).
 You can read more about the rationale for this change in https://github.com/spring-projects/spring-boot/issues/3845[Issue 3845 on GitHub].
-You can also check the {guide}/spring-boot-features.html#boot-features-external-config-files[update documentation] which describes the new ordering.
+You can also check the {guide}/spring-boot-features.html#boot-features-external-config-files[updated documentation] which describes the new ordering.
 
 
 
@@ -154,7 +154,7 @@ spring:
 As discussed above, it's no longer possible to use `spring.profiles.include` in a profile-specific document so this file isn't valid.
 
 Since this use-case is quite common, we've tried to provide another way to support it.
-In Spring Boot 2.4 you can use the {guide}/spring-boot-features.html#boot-features-profiles-groups["`profile groups`"] feature.
+In Spring Boot 2.4 and above you can use the {guide}/spring-boot-features.html#boot-features-profiles-groups["`profile groups`"] feature.
 
 Profile groups allow you to say:
 
@@ -284,4 +284,4 @@ spring:
 At this point our migration is complete and things should behave as before.
 The production instance can set the profile in the usual way (for example with a `SPRING_PROFILES_ACTIVE=prod` system environment variable) and the previous `application-prod.yaml` file will be picked up.
 
-If we want to, we can rename `application-prod.yaml` to `application.yaml` since with Spring Boot 2.4 all external files override internal ones.
+If we want to, we can rename `application-prod.yaml` to `application.yaml` since with Spring Boot 2.4 and above all external files override internal ones.
