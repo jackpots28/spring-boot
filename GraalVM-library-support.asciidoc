@@ -23,7 +23,7 @@
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/kotlin-functional[Functional bean definition with Kotlin]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/mail[Sending emails]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/quartz[Quartz]
-* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/rest-template[RestTemplate] (_You need to use `RegisterReflectionForBinding` on the DTOs)_
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/rest-template[RestTemplate] (_You need to use `@RegisterReflectionForBinding` on the DTOs)_
 
 == Not working
 
