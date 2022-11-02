@@ -10,6 +10,9 @@
 * Thymeleaf on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/thymeleaf-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/thymeleaf-webflux[WebFlux]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/servlet-jetty[Jetty], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/servlet-tomcat[Tomcat] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/servlet-undertow[Undertow]
 * Tracing with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/tracing-brave-zipkin[Brave and Zipkin]
+* Spring Data JDBC with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-jdbc-h2[h2] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-jdbc-postgresql[PostgreSQL]
+* Spring Data JPA with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-jpa[h2]
+* Spring Data MongoDB  https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-mongodb[blocking] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-mongodb-reactive[reactive]
 
 == Not working
 
