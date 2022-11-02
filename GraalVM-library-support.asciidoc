@@ -30,7 +30,7 @@
 * WebFlux on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/webflux-netty[Netty] (with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/webflux-netty-tls[TLS], too)
 * WebMVC with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/webmvc-tomcat[Tomcat] (with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/webmvc-tomcat-tls[TLS support]) and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/websocket-jetty[Jetty] 
 * Websockets (plain and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/websocket-stomp[STOMP]) with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/websocket-jetty[Jetty], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/websocket[Tomcat] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/websocket-undertow[Undertow]
-
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-amqp-rabbit[Spring AMQP with RabbitMQ]
 
 == Not working
 
