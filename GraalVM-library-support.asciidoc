@@ -7,6 +7,8 @@
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/liquibase[Liquibase]
 * Freemarker on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/freemarker-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/freemarker-webflux[WebFlux]
 * Mustache on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/mustache-webmvc[WebMVC] https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/mustache-webflux[WebFlux]
+* Thymeleaf on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/thymeleaf-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/thymeleaf-webflux[WebFlux]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/servlet-jetty[Jetty], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/servlet-tomcat[Tomcat] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/servlet-undertow[Undertow]
 
 == Not working
 
