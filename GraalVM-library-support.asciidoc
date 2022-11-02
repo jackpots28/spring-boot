@@ -45,6 +45,6 @@
 _See https://github.com/oracle/graalvm-reachability-metadata/issues[3rd party library issues]_
 
 * Logging with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/logging-log4j2[Log4j2]
-* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/aspect[`@Aspect`]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/aspect[`@Aspect`] - https://github.com/spring-projects/spring-framework/issues/28711
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-hazelcast[Hazelcast]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-cache2k[Cache2k]
