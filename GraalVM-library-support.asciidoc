@@ -1,0 +1,13 @@
+*!!! Work in progress !!!*
+
+== Working
+
+* Actuator on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/actuator-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/actuator-webflux[WebFlux]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/flyway[Flyway]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/liquibase[Liquibase]
+* Freemarker on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/freemarker-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/freemarker-webflux[WebFlux]
+* Mustache on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/mustache-webmvc[WebMVC] https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/mustache-webflux[WebFlux]
+
+== Not working
+
+* Logging with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/logging-log4j2[Log4j2]
