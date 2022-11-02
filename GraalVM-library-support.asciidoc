@@ -35,6 +35,7 @@
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-kafka[Kafka] with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-kafka-avro[Avro] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-kafka-streams[Streams]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/ldap-odm]Spring LDAP ODM]
 * Spring Security with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-ldap[LDAP], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-method[method security], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-thymeleaf[Thymeleaf] on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-webflux[Webflux]
+* Spring Security https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-oauth2-authorization-server[OAuth2 authorization] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-oauth2-resource-server[resource server]
 
 == Not working
 
