@@ -17,6 +17,12 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.x
 
+== Dependency Management for Hazelcast Hibernate Removed
+Spring Boot does not depend on Hazelcast Hibernate so it need not have an opinion about its version.
+As such, dependency management for Hazelcast Hibernate has been removed.
+If you wish to continue using Hazelcast Hibernate, specify a version that meets your needs.
+Alternatively, consider using `org.hibernate:hibernate-jcache` instead.
+
 
 
 == New and Noteworthy
