@@ -13,6 +13,7 @@
 * Spring Data JDBC with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-jdbc-h2[h2] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-jdbc-postgresql[PostgreSQL]
 * Spring Data JPA with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-jpa[h2]
 * Spring Data MongoDB  https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-mongodb[blocking] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-mongodb-reactive[reactive]
+* Spring Data R2DBC with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-r2dbc[h2]
 
 == Not working
 
