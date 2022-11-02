@@ -26,7 +26,7 @@ Alternatively, consider using `org.hibernate:hibernate-jcache` instead.
 
 
 
-== `httptrace` endpoint renamed to `httpexchanges`
+== `httptrace` Endpoint Renamed to `httpexchanges`
 The `httptrace` endpoint and related infrastructure records and provides access to information about recent HTTP request-response exchanges.
 Following the introduction of support for https://micrometer.io/docs/tracing[Micrometer Tracing], the name `httptrace` may cause confusion.
 To reduce this possible confusion the endpoint has been renamed to `httpexchanges`. The contents of the endpoint's response has also been affected by this renaming. Please refer to the {actuator-api-docs}/#httpexchanges[Actuator API documentation] for further details.
