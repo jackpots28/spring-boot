@@ -17,7 +17,11 @@
 * Spring Data Redis https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-redis[blocking] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-redis-reactive[reactive]
 * Spring Data REST with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/data-rest-mongodb[MongoDB]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/data/hateoas[Spring HATEOAS]
+* Caching with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-simple[the simple cache], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-caffeine[Caffeine] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-redis[Redis]
 
 == Not working
 
 * Logging with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/boot/logging-log4j2[Log4j2]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/aspect[`@Aspect`]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-hazelcast[Hazelcast]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/framework/cache-cache2k[Cache2k]
