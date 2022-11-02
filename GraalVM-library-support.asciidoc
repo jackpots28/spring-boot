@@ -33,6 +33,8 @@
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/integration[Spring Integration]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-amqp-rabbit[Spring AMQP with RabbitMQ]
 * https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-kafka[Kafka] with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-kafka-avro[Avro] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/integration/spring-kafka-streams[Streams]
+* https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/ldap-odm]Spring LDAP ODM]
+* Spring Security with https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-ldap[LDAP], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-method[method security], https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-thymeleaf[Thymeleaf] on https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-webmvc[WebMVC] and https://github.com/spring-projects/spring-aot-smoke-tests/tree/main/security/security-webflux[Webflux]
 
 == Not working
 
