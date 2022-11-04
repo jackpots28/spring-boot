@@ -36,8 +36,9 @@ Any `SmartLifecycle` implementations that were participating in graceful shutdow
 
 === Configuring Gradle Tasks
 Spring Boot's Gradle tasks have been updated to consistently use Gradle's `Property` support for their configuration.
-This will have little, if any, impact if you are using Gradle's Groovy DSL.
-If you are using the Kotlin DSL, you may need to change the way that you set properties.
+As a result, you may need to change the way that you reference a property's value.
+For example, the value of the `imageName` property on `bootBuildImage` can now be accessed using `imageName.get()`.
+Additionally, if you are using the Kotlin DSL, you may need to change the way that you set properties.
 For, example in Spring Boot 2.x, layering of the `bootJar` task could be disabled as follows:
 
 [source,kotlin]
@@ -60,7 +61,7 @@ tasks.named<BootJar>("bootJar") {
 }
 ----
 
-Please refer to the {gradle-plugin-docs}[Gradle plugin's reference documentation] for further examples
+Please refer to the {gradle-plugin-docs}[Gradle plugin's reference documentation] for further examples.
 
 
 
