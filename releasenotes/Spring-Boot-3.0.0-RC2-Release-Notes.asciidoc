@@ -51,14 +51,51 @@ TIP: Check link:Spring-Boot-3.0.0-RC2-Configuration-Changelog[the configuration 
 
 
 
+=== GraalVM
+Spring Boot now requires Graal 22.3 or later and Native Build Tools Plugin 0.9.17 or later
+
+
+
 === Dependency Upgrades
 Spring Boot 3.0.0-RC2 moves to new versions of several Spring projects:
 
-- TBD
+- Spring Batch 5.0.0-RC2
+- Spring Data 2022.0.0-RC2
+- Spring Framework 6.0.0-RC4
+- Spring Integration 6.0.0-RC2
+- Spring Kafka 3.0.0-RC2
+- Spring Security 6.0.0-RC2
+- Spring Session 3.0.0-RC2
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-- TBD
+- Couchbase Client 3.4
+- Elasticsearch Client 8.5
+- Glassfish JAXB 4.0
+- Glassfish JSTL 3.0
+- Hibernate Validator 8.0
+- Jackson 2.14
+- Jakarta Activation 2.1
+- Jakarta Json 2.1
+- Jakarta Json Bind 3.0
+- Jakarta Mail 2.1
+- Jakarta Persistence 3.1
+- Jakarta Servlet 6.0
+- Jakarta Servlet JSP JSTL 3.0
+- Jakarta XML Bind 4.0
+- Jakarta XML SOAP 3.0
+- Jakarta XML WS 4.0
+- Jakarta WebSocket 2.1
+- Jakarta WS RS 3.1
+- Jersey 3.1
+- Micrometer 1.10
+- Micrometer Tracing 1.0
+- Neo4j Java Driver 5.2
+- Reactor 2022.0
+- SAAJ Implements 3.0
+- Tomcat 10.1
+- Undertow 2.3
+- Yasson 3.0
 
 
 
