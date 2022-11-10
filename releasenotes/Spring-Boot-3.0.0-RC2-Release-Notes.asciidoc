@@ -18,6 +18,15 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 2.x
 
+
+== Jakarta EE 10
+Following the https://tomcat.apache.org/tomcat-10.0-eol.html[end of life announcement for Apache Tomcat 10.0], we have upgraded from Jakarta EE 9 to Jakarta EE 10. Where Spring Boot depends upon a Jakarta EE specification, we now use the version that is included in Jakarta EE 10. For example, Spring Boot 3.0 uses the Servlet 6.0 and JPA 3.1 specifications by default. Jakarta EE 9 is still supported and a war-packaged Spring Boot application can be deployed to an EE 9 environment.
+
+=== Jetty
+Jetty does not yet support Servlet 6.0. To use Jetty with Spring Boot 3.0, you will have to downgrade the Servlet API to 5.0. You can use the `jakarta-servlet.version` property to do so.
+
+
+
 == Dependency Management for Hazelcast Hibernate Removed
 Spring Boot does not depend on Hazelcast Hibernate so it need not have an opinion about its version.
 As such, dependency management for Hazelcast Hibernate has been removed.
