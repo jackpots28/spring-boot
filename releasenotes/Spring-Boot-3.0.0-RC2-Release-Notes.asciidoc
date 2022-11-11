@@ -1,4 +1,4 @@
-:version: current-SNAPSHOT
+:version: 3.0.0-RC2
 :docs: https://docs.spring.io/spring-boot/docs/{version}/reference/html
 :actuator-api-docs: https://docs.spring.io/spring-boot/docs/{version}/actuator-api/htmlsingle
 :gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/htmlsingle
