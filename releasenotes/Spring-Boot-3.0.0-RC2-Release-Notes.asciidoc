@@ -113,7 +113,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been some minor tweaks and improvements including:
 
 - `SpanCustomizer` beans for Brave and OpenTelemetry are now auto-configured.
-- Hostnames are no longer logged during application startup. This prevents a network lookup which helps improve startup times.
+- Host names are no longer logged during application startup. This prevents a network lookup which helps improve startup times.
 - Bean implementing the `MeterBinder` interface are now bound to meter registries only after all singleton beans have been initialized.
 
 
