@@ -1,4 +1,4 @@
-This page will document known limitations of generating native images with GraalVM .
+This page documents known limitations of generating native images with GraalVM .
 
 
 == General
