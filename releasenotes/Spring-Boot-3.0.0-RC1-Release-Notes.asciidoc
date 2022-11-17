@@ -127,7 +127,7 @@ Please note that, where available, the `-jakarta` variant of Infinispan's module
 
 
 
-=== Auto-Configuration for Prometheus Examplars
+=== Auto-Configuration for Prometheus Exemplars
 When there is a Micrometer Tracing `Tracer` bean and Prometheus is on the classpath, a `SpanContextSupplier` is now auto-configured.
 This supplier links metrics to traces by making the current trace ID and span ID available to Prometheus.
 
