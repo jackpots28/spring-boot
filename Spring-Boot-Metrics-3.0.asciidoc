@@ -121,3 +121,36 @@ public class CustomMvcObservationConfiguration {
 
 }
 ----
+
+== Disabling specific instrumentations
+
+With the new `Observation` API, many Spring projects now ship observations that were not available before. You can selectively disable observations by contributing `ObservationPredicate` beans that return `false` when the name or the context match the observation we're trying to ignore:
+
+
+[source,java]
+----
+// ignoring observations by matching their name
+@Bean
+ObservationPredicate disableHttpServerObservationsFromName() {
+	return (name, context) -> !name.startsWith("http.server.");
+}
+
+// ignoring observations by matching their context
+@Bean
+ObservationPredicate disableHttpServerObservationsFromContext() {
+	return (name, context) -> !(context instanceof ServerRequestObservationContext);
+}
+----
+
+You can also group several customizations within a single `ObservationRegistryCustomizer`:
+
+[source,java]
+----
+@Bean
+ObservationRegistryCustomizer<ObservationRegistry> ignoreSecurityAndHttpServerObservations() {
+	ObservationPredicate ignoreSecurity = (name, context) -> !name.startsWith("spring.security.");
+	ObservationPredicate ignoreHttpServer = (name, context) -> !(context instanceof ServerRequestObservationContext);
+	return (registry) -> registry.observationConfig().observationPredicate(ignoreSecurity)
+			.observationPredicate(ignoreHttpServer);
+}
+----
