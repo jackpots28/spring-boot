@@ -47,12 +47,12 @@ In our new model, both tag providers and contributors are replaced by observatio
 Let's take the example of the Spring MVC "http.server.requests" metrics instrumentation support in Spring Boot 2.x.
 
 If you are completely overriding the metrics `Tags`, you are probably replacing the `WebMvcTagsProvider` with a custom implementation and contributing it as a bean.
-In this case, you should probably implement the `ServerRequestObservationConvention` for your requirements:
+In this case, you should probably implement the `GlobalObservationConvention` with the observation context that is linked with the observation you're interested in (here, `ServerRequestObservationContext`). You can then implement methods with your requirements in mind:
 
 
 [source,java]
 ----
-public class CustomServerRequestObservationConvention implements ServerRequestObservationConvention {
+public class CustomServerRequestObservationConvention implements GlobalObservationConvention<ServerRequestObservationContext> {
 
 	@Override
 	public String getName() {
@@ -91,7 +91,7 @@ If you are contributing additional `Tags` with `TagContributor` or only partiall
 
 [source,java]
 ----
-public class ExtendedServerRequestObservationConvention extends DefaultServerRequestObservationConvention {
+public class ExtendedServerRequestObservationConvention extends DefaultServerRequestObservationConvention implements GlobalObservationConvention<ServerRequestObservationContext> {
 
 	@Override
 	public KeyValues getLowCardinalityKeyValues(ServerRequestObservationContext context) {
@@ -107,7 +107,7 @@ public class ExtendedServerRequestObservationConvention extends DefaultServerReq
 ----
 
 
-In both cases, you can contribute those as beans to the application context and they will be picked up by the `ObservationRegistry`, effectively replacing the default ones.
+In both cases, you can contribute those as beans to the application context and they will be picked up by the `ObservationRegistry` as global observation conventions, effectively replacing the default ones.
 
 [source,java]
 ----
