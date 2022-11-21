@@ -53,7 +53,9 @@ If you want to revert to the old behavior and use the application `ObjectMapper`
 If you have developed your own endpoints, you might want to ensure that responses implement the `OperationResponseBody` interface.
 This will ensure that the isolated `ObjectMapper` is considered when serializing the response as JSON.
 
+=== Micrometer Metrics and Spring Cloud Sleuth Traces
 
+If your project is using metrics or traces, please refer to the dedicated page for https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-Metrics-3.0[Spring Boot Metrics 3.0].
 
 
 == New and Noteworthy
