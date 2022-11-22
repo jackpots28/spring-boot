@@ -45,3 +45,13 @@
   <version>${tomcat.version}</version>
 </dependency>
 ----
+
+[source,gradle]
+----
+implementation('org.springframework.boot:spring-boot-starter-web') {
+  exclude group: 'org.apache.tomcat.embed', module: 'tomcat-embed-core'
+  exclude group: 'org.apache.tomcat.embed', module: 'tomcat-embed-websocket'
+}
+String tomcatVersion = dependencyManagement.importedProperties['tomcat.version']
+implementation "org.apache.tomcat.experimental:tomcat-embed-programmatic:$tomcatVersion"
+----
