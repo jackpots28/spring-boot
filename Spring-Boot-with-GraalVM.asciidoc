@@ -46,6 +46,8 @@
 </dependency>
 ----
 
+=== Gradle
+
 [source,gradle]
 ----
 implementation('org.springframework.boot:spring-boot-starter-web') {
