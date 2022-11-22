@@ -1,1 +1,1 @@
-* https://github.com/spring-projects/spring-boot/wiki/Known-GraalVM-Native-Image-Limitations[Known GraalVM Native Image Limitations]
+* https://github.com/spring-projects/spring-boot/wiki/Known-GraalVM-Native-Image-Limitations[Known GraalVM Native Image limitations]
