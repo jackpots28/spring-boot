@@ -13,4 +13,35 @@
 * Buildpacks do not yet have https://github.com/buildpacks/lifecycle/issues/435[official support for building images for ARM].
   Instructions for creating your own ARM-compatible builder https://github.com/dashaun/paketo-arm64[are available].
 
-* https://github.com/spring-projects/spring-boot/wiki/Further-GraalVM-tweaking[Further GraalVM tweaking]
+= Further GraalVM tweaking
+
+== Using tomcat-embed-programmatic
+
+=== Motivation
+
+`tomcat-embed-programmatic` is an **experimental** Tomcat dependency designed to lower the memory footprint. Using it produces smaller native images.
+
+=== Maven
+
+[source,xml]
+----
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-web</artifactId>
+  <exclusions>
+    <exclusion>
+      <groupId>org.apache.tomcat.embed</groupId>
+      <artifactId>tomcat-embed-core</artifactId>
+    </exclusion>
+    <exclusion>
+      <groupId>org.apache.tomcat.embed</groupId>
+      <artifactId>tomcat-embed-websocket</artifactId>
+    </exclusion>
+  </exclusions>
+</dependency>
+<dependency>
+  <groupId>org.apache.tomcat.experimental</groupId>
+  <artifactId>tomcat-embed-programmatic</artifactId>
+  <version>${tomcat.version}</version>
+</dependency>
+----
