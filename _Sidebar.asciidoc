@@ -30,7 +30,7 @@ link:IDE-binding-features[**IDE Binding Features**]
 
 link:Building-On-Spring-Boot[**Building on Spring Boot**]
 
-link:Known-GraalVM-Native-Image-Limitations[**Known GraalVM Native Image Limitations**]
+link:Spring-Boot-with-GraalVM[**Spring Boot with GraalVM**]
 
 ## Development Process
 
