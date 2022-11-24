@@ -86,6 +86,7 @@ Some notable dependency upgrades here include:
 * https://docs.liquibase.com/release-notes/home.html[Liquibase 4.13]
 * https://github.com/lettuce-io/lettuce-core/releases/tag/6.2.0.RELEASE[Lettuce 6.2]
 * https://logging.apache.org/log4j/2.x/changes-report.html#a2.18.0[Log4j 2.18]
+* https://logback.qos.ch/news.html[Logback 1.4]
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.10.0[Micrometer 1.10]
 * https://github.com/micrometer-metrics/tracing/releases/tag/v1.0.0[Micrometer Tracing 1.0]
 * Neo4j Java Driver 5.2
@@ -93,6 +94,7 @@ Some notable dependency upgrades here include:
 * https://square.github.io/okhttp/changelogs/changelog_4x/#version-4100[OkHttp 4.10]
 * https://r2dbc.io/2022/04/25/r2dbc-1.0-goes-ga[R2DBC 1.0]
 * https://github.com/reactor/reactor/releases/tag/2022.0.0[Reactor 2022.0]
+* https://www.slf4j.org/news.html[SLF4J 2.0]
 * SnakeYAML 1.32
 * Tomcat 10
 * Thymeleaf 3.1.0.M2
