@@ -137,7 +137,7 @@ Spring Boot 3.0 supports the new observation APIs introduced in Micrometer 1.10.
 The new `ObservationRegistry` interface can be used to create observations which provides a single API for both metrics and traces.
 Spring Boot now auto-configures an instance of `ObservationRegistry` for you.
 
-If `micrometer-core` is on the classpath, a `TimerObservationHandler` is registered on the `ObservationRegistry`, which means that every stopped `Observation` leads to a timer.
+If `micrometer-core` is on the classpath, a `DefaultMeterObservationHandler` is registered on the `ObservationRegistry`, which means that every stopped `Observation` leads to a timer.
 `ObservationPredicate`, `GlobalObservationConvention` and `ObservationHandler` are automatically registered on the `ObservationRegistry`. 
 You can use `ObservationRegistryCustomizer` to further customize the `ObservationRegistry` if you need to.
 
