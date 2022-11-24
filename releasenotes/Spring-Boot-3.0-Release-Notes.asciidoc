@@ -256,6 +256,6 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 * `RestTemplateExchangeTagsProvider`, `WebClientExchangeTagsProvider`, `WebFluxTagsProvider`, `WebMvcTagsProvider` and related classes have been replaced with `ObservationConvention` equivalents.
 * The no-args constructors on `HealthContributor` `@Configuration` base classes have been deprecated.
 * `DefaultTestExecutionListenersPostProcessor` and `SpringBootDependencyInjectionTestExecutionListener` have been deprecated in favor of Spring Framework's `ApplicationContextFailureProcessor`.
-* The properties `management.metrics.export.<product>` are deprecated, the replacement is `management.<product>.metrics.export`. See above for more details.
+* The properties `management.metrics.export.<product>` are deprecated, the replacement is `management.<product>.metrics.export`.
 * The `push` setting of `management.prometheus.metrics.export.pushgateway.shutdown-operation` in favor of `post`.
 * `@AutoConfigureMetrics` has been deprecated in favor of `@AutoConfigureObservability`.
