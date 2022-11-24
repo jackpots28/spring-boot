@@ -138,7 +138,7 @@ The new `ObservationRegistry` interface can be used to create observations which
 Spring Boot now auto-configures an instance of `ObservationRegistry` for you.
 
 If `micrometer-core` is on the classpath, a `TimerObservationHandler` is registered on the `ObservationRegistry`, which means that every stopped `Observation` leads to a timer.
-`ObservationPredicate`, `GlobalTagsProvider` and `ObservationHandler` are automatically registered on the `ObservationRegistry`. 
+`ObservationPredicate`, `GlobalObservationConvention` and `ObservationHandler` are automatically registered on the `ObservationRegistry`. 
 You can use `ObservationRegistryCustomizer` to further customize the `ObservationRegistry` if you need to.
 
 For more details see the {docs}/actuator.html#actuator.observability[new 'Observability' section] of the reference documentation.
