@@ -249,7 +249,7 @@ Apart from the changes listed above, there have also been some minor tweaks and 
 
 
 === Deprecations in Spring Boot 3.0
-* `@ConstructorBinding` has been relcated from the `org.springframework.boot.context.properties` package to `org.springframework.boot.context.properties.bind`.
+* `@ConstructorBinding` has been relocated from the `org.springframework.boot.context.properties` package to `org.springframework.boot.context.properties.bind`.
 * `JsonMixinModule` scanning based constructor has been deprecated.
 * `ClientHttpRequestFactorySupplier` should be replaced with `ClientHttpRequestFactories`.
 * Cookie `comment` properties are no longer supported.
