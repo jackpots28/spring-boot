@@ -45,7 +45,7 @@ Other Spring projects upgraded in this release include:
 * https://github.com/spring-projects/spring-integration/releases/tag/v6.0.0[Spring Integration 6.0].
 * https://github.com/spring-projects/spring-kafka/releases/tag/v3.0.0[Spring Kafka 3.0].
 * https://github.com/spring-projects/spring-ldap/releases/tag/3.0.0[Spring LDAP 3.0].
-* https://github.com/spring-projects/spring-restdocs/releases/tag/v3.0.0[Spring REST Docs 3.0].
+* https://github.com/spring-projects/spring-restdocs/wiki/Spring-REST-Docs-3.0-Release-Notes[Spring REST Docs 3.0].
 * https://github.com/spring-projects/spring-retry/releases/tag/v2.0.0[Spring Retry 2.0].
 * https://github.com/spring-projects/spring-security/releases/tag/6.0.0[Spring Security 6.0] (see also https://docs.spring.io/spring-security/reference/6.0/whats-new.html[what's new]).
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0-Release-Notes[Spring Session 2022.0].
