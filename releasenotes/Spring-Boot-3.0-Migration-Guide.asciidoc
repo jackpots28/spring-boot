@@ -599,6 +599,15 @@ The `fork` attribute of `spring-boot:run` and `spring-boot:start` that was depre
 
 
 
+
+==== Git Commit ID Maven Plugin
+The Git Commit ID Maven Plugin has been updated to version 5 where its coordinates have changed.
+The previous coordinates were `pl.project13.maven:git-commit-id-plugin`.
+The new coordinates are `io.github.git-commit-id:git-commit-id-maven-plugin`.
+Any `<plugin>` declaration in your `pom.xml` file should be updated accordingly.
+
+
+
 === Dependency Management Changes
 The following changes have been made to dependencies managed by Spring Boot.
 
