@@ -646,6 +646,12 @@ Alternatively, consider using `org.hibernate.orm:hibernate-jcache` instead.
 
 
 
+==== Ehcache3
+To support Jakarta EE 9 and later, dependency management for Ehcache's `ehcache` and `ehcache-transactions` modules are now declared with a `jakarta` classifier.
+Dependency declarations in your `pom.xml` or `build.gradle` scripts should be similarly updated.
+
+
+
 ==== Other Removals
 Support for the following dependencies has been removed in Spring Boot 3.0:
 
