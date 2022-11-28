@@ -27,6 +27,14 @@ As your project defines an explicit version for those, you need first to identif
 
 
 
+=== Spring Security
+Spring Boot 3.0 uses Spring Security 6.0.
+The Spring Security team have released Spring Security 5.8 to simplify upgrading to Spring Security 6.0.
+Before upgrading to Spring Boot 3.0, consider upgrading your Spring Boot 2.7 application to Spring Security 5.8.
+The Spring Security team have produced a https://docs.spring.io/spring-security/reference/5.8/migration/index.html[migration guide] that will help you to do so.
+
+
+
 === Review System Requirements
 *Spring Boot 3.0 requires Java 17 or later*. Java 8 is no longer supported.
 It also requires Spring Framework 6.0.
