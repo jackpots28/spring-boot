@@ -15,7 +15,7 @@
 
 == WebJars
 
-* WebJars are not recommended with native images since the `webjars-locator-core` dependency involves unsupported resource scanning at runtime, and since WebJars dependencies lead to the inclusion of unneeded resources from `META-INF/resources/`. Alternative approaches like directly shipping the required frontend resources in the web application, potentially by https://spring.io/blog/2021/12/17/client-side-development-with-spring-boot-applications#building-and-bundling-with-node-js[leveraging Node.js Gradle or Maven integration] if needed, should be preferred.
+* WebJars are not recommended with native images since the `webjars-locator-core` dependency involves unsupported resource scanning at runtime, and since WebJars dependencies lead to the inclusion of unneeded resources from `META-INF/resources/`. Consider alternative approaches like directly shipping the required frontend resources in the web application, potentially by leveraging build plugins like the https://github.com/node-gradle/gradle-node-plugin[gradle-node-plugin] for Gradle or the https://github.com/eirslett/frontend-maven-plugin[frontend-maven-plugin] for Maven (see https://spring.io/blog/2021/12/17/client-side-development-with-spring-boot-applications#building-and-bundling-with-node-js[related blog post]).
 
 = Further GraalVM tweaking
 
