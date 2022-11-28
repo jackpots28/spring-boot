@@ -17,6 +17,18 @@
 
 * WebJars are not recommended with native images since the `webjars-locator-core` dependency involves unsupported resource scanning at runtime, and since WebJars dependencies lead to the inclusion of unneeded resources from `META-INF/resources/`. Consider alternative approaches like directly shipping the required frontend resources in the web application, potentially by leveraging build plugins like the https://github.com/node-gradle/gradle-node-plugin[gradle-node-plugin] for Gradle or the https://github.com/eirslett/frontend-maven-plugin[frontend-maven-plugin] for Maven (see https://spring.io/blog/2021/12/17/client-side-development-with-spring-boot-applications#building-and-bundling-with-node-js[related blog post]).
 
+
+
+== SQL
+
+
+
+=== In-Memory Databases
+HSQLDB is not supported in a native image.
+If you require an in-memory database, please use H2 instead.
+
+
+
 = Further GraalVM tweaking
 
 == Using tomcat-embed-programmatic
