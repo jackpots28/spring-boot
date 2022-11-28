@@ -73,6 +73,7 @@ We've also upgraded to the latest stable releases of third-party jars wherever p
 Some notable dependency upgrades here include:
 
 * Couchbase Client 3.4
+* https://github.com/ehcache/ehcache3/releases/tag/v3.10.0[Ehcache 3.10]
 * Elasticsearch Client 8.5
 * https://flywaydb.org/documentation/learnmore/releaseNotes#9.0.0[Flyway 9]
 * Groovy 4.0
