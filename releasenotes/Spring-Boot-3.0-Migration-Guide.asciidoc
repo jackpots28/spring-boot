@@ -244,7 +244,7 @@ This used to be case only for keys considered to be sensitive.
 
 Instead, this release opts for a more secure default. 
 The keys-based approach has been removed in favor of a role based approach, similar to the health endpoint details.
-Whether unsanitized values are shown or not can be configured using a property `management.endpoint.env.show-values` which can have the following values:
+Whether unsanitized values are shown or not can be configured using the properties `management.endpoint.env.show-values` or `management.endpoint.configprops.show-values` which can have the following values:
 
 * `NEVER` - All values are sanitized (the default).
 * `ALWAYS` - All values are present in the output (sanitizing functions will apply).
