@@ -29,7 +29,7 @@ If you require an in-memory database, please use H2 instead.
 
 
 === Flyway
-Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]
+Automatic detection of Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]
 
 
 = Further GraalVM tweaking
