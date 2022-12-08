@@ -31,6 +31,8 @@ If you require an in-memory database, please use H2 instead.
 === Flyway
 Automatic detection of Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]
 
+== Spring Web Services
+https://github.com/spring-projects/spring-ws/[Spring-WS] does not support AOT and GraalVM Native at the moment.
 
 = Further GraalVM tweaking
 
