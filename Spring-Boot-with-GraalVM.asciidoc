@@ -2,7 +2,7 @@
 
 == General
 
-* Signed JARs are not supported, see https://github.com/spring-projects/spring-framework/issues/29019[spring-framework#29019]. There is https://github.com/Azure/azure-sdk-for-java/issues/30320#issuecomment-1344445807[a workaround available].
+* Signed JARs (used for example in the https://github.com/Azure/azure-sdk-for-java/issues/30320[Azure Java SDK]) are not supported out of the box. See https://github.com/spring-projects/spring-framework/issues/29019#issuecomment-1346133246[this comment on the spring-framework issue] for the proposed workaround.
 
 == Testing
 
