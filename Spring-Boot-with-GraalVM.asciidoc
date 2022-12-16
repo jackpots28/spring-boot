@@ -34,6 +34,10 @@ Automatic detection of Java migrations are not supported in native image, see ht
 == Spring Web Services
 https://github.com/spring-projects/spring-ws/[Spring-WS] does not support AOT and GraalVM Native at the moment.
 
+== Spring Cloud
+
+Please https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-2022.0-Release-Notes#aot-transformations-and-native-image-support[see their dedicated document].
+
 = Further GraalVM tweaking
 
 == Using tomcat-embed-programmatic
