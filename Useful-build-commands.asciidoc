@@ -41,12 +41,29 @@ The following command runs all the tests in the current module that start with `
 |===
 
 == Run bomr
-We use `bomr` to check for new dependency versions. Maven requires `bomr.jar` to be available on the path while Gradle does not. This command should be ran at the root of the repository. Here is an example targeting Spring Boot `2.3.0.M4`:
+We use a custom Gradle task called `bomrUpgrade` to update dependencies.
 
-|===
-| Gradle | Maven
+To run the command, you need to have a `~/.bomr.properties` file containing GitHub details:
 
-| `g --no-scan bomrUpgrade --milestone=2.3.0.M4`
-| `bomr.jar upgrade --milestone=2.3.0.M4`
-|===
+[source,properties]
+----
+bomr.github.username=myusername
+bomr.github.password=ghp_...
+----
 
+Once configured, you run the command with `--milestone` set to the appropriate version.
+For example:
+
+[source,shell]
+----
+$ ./gradlew --no-scan spring-boot-project:spring-boot-dependencies:bomrUpgrade --milestone=2.7.7
+----
+
+When working on a maintenance branch, you would typically merge forward using `--strategy=ours`:
+
+[source,shell]
+----
+$ git merge --no-ff 2.7.x --strategy=ours
+----
+
+Then you can run the command directly again on the later branch.
