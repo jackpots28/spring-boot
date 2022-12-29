@@ -394,11 +394,6 @@ You can contribute `ObservationFilter` beans to your application and Spring Boot
 Micrometer's `JvmInfoMetrics` is now auto-configured. Any manually configured `JvmInfoMetrics` bean definition can be removed.
 
 
-==== Micrometer binders
-The Micrometer team moved the binders to a separate micrometer module named `micrometer-binders`. 
-To prevent split packages, the imports have changed, too. If you are using the old binders, please adjust your imports from `io.micrometer.core.instrument.binder` to `io.micrometer.binder`.
-
-
 
 ==== Actuator Metrics Export Properties
 We have moved the properties controlling the https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#actuator.metrics[actuator metrics export]. 
