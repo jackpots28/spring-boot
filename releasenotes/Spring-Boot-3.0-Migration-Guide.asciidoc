@@ -163,7 +163,7 @@ As of https://github.com/spring-projects/spring-framework/issues/28552[this Spri
 
 Developers should instead configure explicit redirects/rewrites through a proxy, a Servlet/web filter, or even declare the additional route explicitly on the controller handler (like `@GetMapping("/some/greeting", "/some/greeting/")` for more targeted cases.
 
-Until your application fully adapts to this change, you can change the default with the following global configuration:
+Until your application fully adapts to this change, you can change the default with the following global Spring MVC configuration:
 
 [source, java]
 ----
@@ -172,6 +172,21 @@ public class WebConfiguration implements WebMvcConfigurer {
 
     @Override
     public void configurePathMatch(PathMatchConfigurer configurer) {
+      configurer.setUseTrailingSlashMatch(true);
+    }
+  
+}
+----
+
+Or if you're using Spring WebFlux:
+
+[source, java]
+----
+@Configuration
+public class WebConfiguration implements WebFluxConfigurer {
+
+    @Override
+    public void configurePathMatching(PathMatchConfigurer configurer) {
       configurer.setUseTrailingSlashMatch(true);
     }
   
