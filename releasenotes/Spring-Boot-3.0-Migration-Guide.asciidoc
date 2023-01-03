@@ -34,6 +34,10 @@ Before upgrading to Spring Boot 3.0, consider upgrading your Spring Boot 2.7 app
 The Spring Security team have produced a https://docs.spring.io/spring-security/reference/5.8/migration/index.html[migration guide] that will help you to do so. From there, you can follow the https://docs.spring.io/spring-security/reference/6.0/migration/index.html[5.8 to 6.0 migration guide] when upgrading to Spring Boot 3.0.
 
 
+==== Dispatch types
+In Servlet applications, Spring Security 6.0 applies authorization to every dispatch type. To align with this Spring Boot now configures Spring Security's filter to be called for every dispatch type. The types can be configured using the `spring.security.filter.dispatcher-types` property.
+
+
 
 === Review System Requirements
 *Spring Boot 3.0 requires Java 17 or later*. Java 8 is no longer supported.
