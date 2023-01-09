@@ -32,6 +32,13 @@ If you require an in-memory database, please use H2 instead.
 === Flyway
 Automatic detection of Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]
 
+
+
+=== Hibernate
+Gradle projects written in Kotlin will fail with a `ClassCastException` when attempting to configure https://docs.jboss.org/hibernate/orm/6.1/userguide/html_single/Hibernate_User_Guide.html#tooling-gradle-enhancement[Hibernate's bytecode enhancement]. https://hibernate.atlassian.net/browse/HHH-15707[HHH-15707] is tracking the problem.
+
+
+
 == Native libraries needed on Linux / MacOS systems
 
 If `org.glassfish.jaxb:jaxb-runtime` is used (for example, JPA / Hibernate depends on it), you'll need to install the `libfreetype` library on your Linux or MacOS system. That's because https://github.com/eclipse-ee4j/jaxb-ri/blob/1ecf54b28b455d395681e98d01670d613717537f/jaxb-ri/runtime/impl/src/main/java/org/glassfish/jaxb/runtime/v2/model/impl/RuntimeBuiltinLeafInfoImpl.java#L36[a class inside JAXB depends on `javax.imageio`], which will initialize the graphics subsystem.
