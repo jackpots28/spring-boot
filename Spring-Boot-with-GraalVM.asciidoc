@@ -5,6 +5,10 @@
 * Signed JARs (used for example in the https://github.com/Azure/azure-sdk-for-java/issues/30320[Azure Java SDK]) are not supported out of the box. See https://github.com/spring-projects/spring-framework/issues/29019#issuecomment-1346133246[this comment on the spring-framework issue] for the proposed workaround.
 * GraalVM with Truffle (Ruby,JavaScript) as a native image does not work with Spring applications https://github.com/oracle/graal/issues/4473[because this disables inlining support].
 
+== Core container
+
+* Using beans defined as lambdas or instance suppliers with AOT/native is not yet supported. You can track the related issue https://github.com/spring-projects/spring-framework/issues/29555[spring-framework#29555] where some workarounds are described.
+
 == Testing
 
 * Mockito is not supported yet, see https://github.com/spring-projects/spring-boot/issues/32195[#32195]. You can disable tests which rely on Mockito with `@DisabledInNativeImage`.
