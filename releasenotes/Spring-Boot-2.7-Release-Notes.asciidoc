@@ -220,6 +220,11 @@ Alternatively, all candidates can be injected using `List<RequestMappingHandlerM
 
 
 
+=== MySQL JDBC Driver
+The coordinates of the MySQL JDBC driver have changed. 8.0.31 is published to `com.mysql:mysql-connector-j` in addition to `mysql:mysql-connector-java`. In 8.0.32 and later it is only published to `com.mysql:mysql-connector-j`. Spring Boot 2.7.8 upgraded to 8.0.32. If you are using the MySQL JDBC driver, update its coordinates accordingly when upgrading to Spring Boot 2.7.8 and later.
+
+
+
 === Deprecations from Spring Boot 2.5
 Classes, methods and properties that were deprecated in Spring Boot 2.5 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
