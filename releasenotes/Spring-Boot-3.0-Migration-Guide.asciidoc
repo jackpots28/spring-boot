@@ -225,7 +225,7 @@ To use Jetty with Spring Boot 3.0, you will have to downgrade the Servlet API to
 
 
 ==== Apache HttpClient in RestTemplate
-Support for Apache HttpClient has been https://github.com/spring-projects/spring-framework/issues/28925[removed in Spring Framework 6.0], immediately replaced by `org.apache.httpcomponents.client5:httpclient5` (note: this dependency has a different groupId). If your are noticing issues with HTTP client behavior, it could be that `RestTemplate` is falling back to the JDK client. `org.apache.httpcomponents:httpclient` can be brought transitively by other dependencies, so your application might rely on this dependency without declaring it.
+Support for Apache HttpClient has been https://github.com/spring-projects/spring-framework/issues/28925[removed in Spring Framework 6.0], immediately replaced by `org.apache.httpcomponents.client5:httpclient5` (note: this dependency has a different groupId). If you are noticing issues with HTTP client behavior, it could be that `RestTemplate` is falling back to the JDK client. `org.apache.httpcomponents:httpclient` can be brought transitively by other dependencies, so your application might rely on this dependency without declaring it.
 
 
 
