@@ -25,3 +25,4 @@ On `main`:
 * Change `LATEST_GA` to `false` in `ci/pipeline.yml` for both `update-homebrew-tap` and `publish-to-sdkman`
 * Create a new `spring-boot-project/spring-boot-tools/spring-boot-maven-plugin/src/main/xsd/layers-m.n.xsd` file with identical contents to the previous version
 * Update layers XML files beneath `spring-boot-project/spring-boot-tools/spring-boot-maven-plugin/src/` to reference the new XSD. You can use a command similar to `find spring-boot-project/spring-boot-tools/spring-boot-maven-plugin/src -type f | xargs grep -l layers-2.6.xsd` to identify the files to change.
+* Set `bom.upgrade.policy` in https://github.com/spring-projects/spring-boot/blob/main/spring-boot-project/spring-boot-dependencies/build.gradle[`spring-boot-dependencies`] to `same-major-version`.
