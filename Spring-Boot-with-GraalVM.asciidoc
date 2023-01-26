@@ -18,7 +18,7 @@
 == Building Container Images
 
 * Paketo Buildpacks do not yet have https://github.com/buildpacks/lifecycle/issues/435[official support for building images for ARM].
-  Instructions for creating your own ARM-compatible builder https://github.com/dashaun/paketo-arm64[are available]. There are https://github.com/dashaun/paketo-arm64[alternative builders available], too.
+  There are https://github.com/dashaun/paketo-arm64[alternative builders available], too.
 
 == Web
 
