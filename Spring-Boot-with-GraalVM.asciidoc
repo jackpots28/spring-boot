@@ -4,6 +4,7 @@
 
 * Signed JARs (used for example in the https://github.com/Azure/azure-sdk-for-java/issues/30320[Azure Java SDK]) are not supported out of the box. See https://github.com/spring-projects/spring-framework/issues/29019#issuecomment-1346133246[this comment on the spring-framework issue] for the proposed workaround.
 * GraalVM with Truffle (Ruby,JavaScript) as a native image does not work with Spring applications https://github.com/oracle/graal/issues/4473[because this disables inlining support].
+* Groovy, due to its dynamic nature, is not supported at the moment.
 
 == Core container
 
@@ -24,10 +25,6 @@
 === WebJars
 
 * WebJars are not recommended with native images since the `webjars-locator-core` dependency involves unsupported resource scanning at runtime, and since WebJars dependencies lead to the inclusion of unneeded resources from `META-INF/resources/`. Consider alternative approaches like directly shipping the required frontend resources in the web application, potentially by leveraging build plugins like the https://github.com/node-gradle/gradle-node-plugin[gradle-node-plugin] for Gradle or the https://github.com/eirslett/frontend-maven-plugin[frontend-maven-plugin] for Maven (see https://spring.io/blog/2021/12/17/client-side-development-with-spring-boot-applications#building-and-bundling-with-node-js[related blog post]).
-
-=== Groovy View Templates
-
-Using Groovy Views is not supported at the moment.
 
 == SQL
 
