@@ -59,7 +59,7 @@ Please https://github.com/spring-cloud/spring-cloud-release/wiki/AOT-transformat
 
 == Spring Cloud Azure
 
-To use Spring Cloud Azure with GraalVM, you'll need to add [the `spring-cloud-azure-native-reachability` dependency](https://github.com/Azure/azure-sdk-for-java/tree/feature/spring-boot-3/sdk/spring/spring-cloud-azure-native-reachability)
+To use Spring Cloud Azure with GraalVM, you'll need to add https://github.com/Azure/azure-sdk-for-java/tree/feature/spring-boot-3/sdk/spring/spring-cloud-azure-native-reachability[the `spring-cloud-azure-native-reachability` dependency]
 
 == Using tomcat-embed-programmatic
 
