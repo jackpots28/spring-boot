@@ -55,11 +55,11 @@ https://github.com/spring-projects/spring-ws/[Spring-WS] does not support AOT an
 
 Please https://github.com/spring-cloud/spring-cloud-release/wiki/AOT-transformations-and-native-image-support[see their dedicated document].
 
-= Further GraalVM tweaking
-
 == Spring Cloud Azure
 
-To use Spring Cloud Azure with GraalVM, you'll need to add https://github.com/Azure/azure-sdk-for-java/tree/feature/spring-boot-3/sdk/spring/spring-cloud-azure-native-reachability[the `spring-cloud-azure-native-reachability` dependency]
+To use Spring Cloud Azure with GraalVM, you'll need to add https://github.com/Azure/azure-sdk-for-java/tree/feature/spring-boot-3/sdk/spring/spring-cloud-azure-native-reachability[the `spring-cloud-azure-native-reachability` dependency].
+
+= Further GraalVM tweaking
 
 == Using tomcat-embed-programmatic
 
