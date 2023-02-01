@@ -4,7 +4,11 @@
 
 == Upgrading from Spring Boot 3.0
 
+=== Dependency Management for Apache HttpClient 4
 
+Support for Apache HttpClient 4 with `RestTemplate` was https://github.com/spring-projects/spring-framework/issues/28925[removed in Spring Framework 6], in favor of Apache HttpClient 5. Spring Boot 3.0 includes dependency management for both HttpClient 4 and 5. Applications that continue to use HttpClient 4 can experience https://github.com/spring-projects/spring-boot/issues/33515[errors when using `RestTemplate`] that are difficult to diagnose. 
+
+Spring Boot 3.1 removes dependency management for HttpClient 4 to encourage users to move to HttpClient 5 instead. 
 
 === Minimum Requirements Changes
 
