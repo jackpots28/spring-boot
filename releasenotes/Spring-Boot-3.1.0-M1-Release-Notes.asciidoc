@@ -19,7 +19,9 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.1.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Different log levels for file and console
 
+If you're using Logback or Log4j2, there's now the option to have different log levels for console logs and file logs. This can be set using the configuration properties `logging.threshold.console` and `logging.threshold.file`.
 
 === Dependency Upgrades
 Spring Boot 3.1.0-M1 moves to new versions of several Spring projects:
