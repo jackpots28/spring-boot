@@ -504,7 +504,8 @@ Use the new properties under `spring.security.saml2.relyingparty.registration.{i
 
 
 === Spring Batch Changes
-For Spring Batch users, the following updates will be relevant.
+Spring Boot 3.0 has upgraded to Spring Batch 5.0.
+Please review the https://github.com/spring-projects/spring-batch/wiki/Spring-Batch-5.0-Migration-Guide[Spring Batch 6.0 migration guide] in addition to the following section.
 
 
 
