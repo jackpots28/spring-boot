@@ -41,9 +41,8 @@ The following command runs all the tests in the current module that start with `
 |===
 
 == Run bomr
-We use a custom Gradle task called `bomrUpgrade` to update dependencies.
 
-To run the command, you need to have a `~/.bomr.properties` file containing GitHub details:
+To run Bomr, you need to have a `~/.bomr.properties` file containing GitHub details:
 
 [source,properties]
 ----
@@ -51,7 +50,10 @@ bomr.github.username=myusername
 bomr.github.password=ghp_...
 ----
 
-Once configured, you run the command with `--milestone` set to the appropriate version.
+=== Upgrading to New Releases
+To upgrade to new releases, use the `bomrUpgrade` task.
+A milestone must be provided using the `--milestone` option, for example:
+
 For example:
 
 [source,shell]
@@ -67,3 +69,21 @@ $ git merge --no-ff 2.7.x --strategy=ours
 ----
 
 Then you can run the command directly again on the later branch.
+
+
+
+=== Moving to Snapshots
+NOTE: Moving to snapshots is only intended for use on maintenance branches at this time.
+There is no support for mapping a snapshot (such as 6.1.0-SNAPSHOT) to a forthcoming release (such as 6.1.0-M2). Issue titles and commit messages will incorrectly state that the move to snapshots is for an upgrade to the final release version (such as 6.1.0).
+
+To move to snapshots, use the `moveToSnapshots` task.
+A milestone must be provided using the `--milestone` option, for example:
+
+[source,shell]
+----
+$ ./gradlew spring-boot-project:spring-boot-dependencies:moveToSnapshots --no-scan --milestone 2.7.7
+----
+
+New snapshots in line with the configured upgrade policy will be suggested.
+https://calendar.spring.io should be used to determine which snapshots will be released before the next Spring Boot release.
+Those for which a release is not scheduled should be ignored.
