@@ -485,6 +485,12 @@ Any auto-configuration exclusions or ordering should be updated accordingly.
 
 
 
+==== MySQL JDBC Driver
+
+The coordinates of the MySQL JDBC driver have changed from `mysql:mysql-connector-java` to `com.mysql:mysql-connector-j`. If you are using the MySQL JDBC driver, update its coordinates accordingly when upgrading to Spring Boot 3.0.
+
+
+
 === Spring Security Changes
 Spring Boot 3.0 has upgraded to Spring Security 6.0.
 Please review the https://docs.spring.io/spring-security/reference/migration/index.html[Spring Security 6.0 migration guide] in addition to the following section.
