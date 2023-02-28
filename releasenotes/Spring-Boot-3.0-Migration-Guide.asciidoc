@@ -156,7 +156,7 @@ This means that previously, the following controller would match both "GET /some
 public class MyController {
 
   @GetMapping("/some/greeting")
-  public String greeting {
+  public String greeting() {
     return "Hello";
   } 
 
