@@ -229,6 +229,14 @@ Support for Apache HttpClient has been https://github.com/spring-projects/spring
 
 
 
+==== JSPs
+To use JSPs in an application packaged as an executable war file and launched with `java -jar your-application.war`, the `jdk.util.jar.enableMultiRelease` system property must be set to `false`. For example:
+
+```
+$ java -Djdk.util.jar.enableMultiRelease=false -jar your-application.war
+```
+
+
 === Actuator Changes
 If you use Spring Boot's actuator module, you should be aware of the following updates.
 
