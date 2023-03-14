@@ -21,6 +21,11 @@ TIP: Check link:Spring-Boot-3.1.0-M2-Configuration-Changelog[the configuration c
 
 If you're using Wavefront and you want to https://docs.wavefront.com/tracing_customize_spans_and_alerts.html[customize span tags for RED metrics], there's now a new property called `management.wavefront.trace-derived-custom-tag-keys` which allows you to do this. See https://github.com/spring-projects/spring-boot/issues/34194[#34194] for details.
 
+=== Spring for GraphQL exception handling
+`@GraphQlExceptionHandler` methods declared in controllers or `@ControllerAdvice` are now supported out-of-the box by Spring for GraphQL for controller method invocations. Additionally, Spring Boot auto-configures `@ControllerAdvice` exception handling for other (non-controller) `DataFetcher` implementations like `QueryDslDataFetcher`, `QueryByExampleDataFetcher`, and others through configuration of the `GraphQlSource`.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.1.0-M2 moves to new versions of several Spring projects:
 
