@@ -6,7 +6,8 @@ Spring Boot follows the https://tanzu.vmware.com/support/oss[VMware Tanzu OSS su
 
 Commercial support is also available from VMware which offers an extended support period.
 
-All Spring Boot releases are publicly available from Maven Central and https://repo.spring.io.
+All Spring Boot releases are publicly available from Maven Central. 
+Pre-release versions (snapshots, milestones, and release candidates) are publicly available from https://repo.spring.io.
 We do not have a private repository reserved only for paying customers.
 
 
