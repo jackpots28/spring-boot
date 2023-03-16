@@ -11,8 +11,11 @@ For changes in earlier milestones, please refer to:
 
 
 === Minimum Requirements Changes
-
 None.
+
+
+=== Git Commit ID Maven Plugin Version Property
+The property used to override the version of `io.github.git-commit-id:git-commit-id-maven-plugin` has been updated to align with its artifact name. To adapt to this change replace `git-commit-id-plugin.version` with `git-commit-id-maven-plugin.version` in your `pom.xml`.
 
 
 
