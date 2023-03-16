@@ -12,6 +12,8 @@ For changes in earlier milestones, please refer to:
 
 === Minimum Requirements Changes
 
+None.
+
 
 
 == New and Noteworthy
