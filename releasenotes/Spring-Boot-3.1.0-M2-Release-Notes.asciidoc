@@ -17,7 +17,15 @@ None.
 === Git Commit ID Maven Plugin Version Property
 The property used to override the version of `io.github.git-commit-id:git-commit-id-maven-plugin` has been updated to align with its artifact name. To adapt to this change replace `git-commit-id-plugin.version` with `git-commit-id-maven-plugin.version` in your `pom.xml`.
 
+=== Spring Kafka Retry Topic Auto-configuration
 
+When using Apache Kafka with auto-configured retryable topic configuration (`spring.kafka.retry.topic.enabled: true`), with an exponential back off with a `maxDelay`, all retries at the `maxDelay` level are now sent to the same topic. 
+Previously a separate topic was used for each retry, even if the max delay was exceeded.
+
+For example, with a max retry attempts of `5`, delay of `1s`, a multiplier of `2`, and a max delay of `3s`, after the initial failure, retries will be performed at 1s, 2s, 3s, 3s. 
+With previous versions of Spring Boot, the framework would create 6 topics: `someTopic`, `someTopic-retry-0`, `someTopic-retry-1`, `someTopic-retry-2`, `someTopic-retry-3`, and `someTopic-dlt`.
+With this change, the `someTopic-retry-3` topic will not be created, but instead all 3 second retries will be in `someTopic-retry-2`.
+After migrating from an earlier Spring Boot version, you can safely delete the `someTopic-retry-3` topic after all records have been consumed. 
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.1.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
