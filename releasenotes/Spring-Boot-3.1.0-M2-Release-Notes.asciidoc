@@ -37,6 +37,9 @@ If you're using Wavefront and you want to https://docs.wavefront.com/tracing_cus
 === Spring for GraphQL Exception Handling
 `@GraphQlExceptionHandler` methods declared in controllers or `@ControllerAdvice` are now supported out-of-the box by Spring for GraphQL for controller method invocations. Additionally, Spring Boot auto-configures `@ControllerAdvice` exception handling for other (non-controller) `DataFetcher` implementations like `QueryDslDataFetcher`, `QueryByExampleDataFetcher`, and others through configuration of the `GraphQlSource`.
 
+=== Auto-configuration for Spring Authorization Server
+This release ships support for https://spring.io/projects/spring-authorization-server[the Spring Authorization Server] project along with a new `spring-boot-starter-oauth2-authorization-server` starter. More information can be found in the https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/web.html#web.security.oauth2.authorization-server[Authorization Server section of the Spring Boot reference documentation]. 
+
 
 
 === Dependency Upgrades
