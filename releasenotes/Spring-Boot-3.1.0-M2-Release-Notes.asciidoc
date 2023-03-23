@@ -42,6 +42,13 @@ This release ships support for https://spring.io/projects/spring-authorization-s
 
 
 
+=== Reverted support for JoranConfigurators in AOT processing
+The support for using JoranConfigurator beans in AOT processing that was added in 3.1.0-M1 has been reverted.
+With hindsight, this change moved things in the wrong direction.
+More time is required to provide comprehensive support for programmatic configuration of Logback.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.1.0-M2 moves to new versions of several Spring projects:
 
