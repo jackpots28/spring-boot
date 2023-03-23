@@ -76,11 +76,21 @@ More time is required to provide comprehensive support for programmatic configur
 === Dependency Upgrades
 Spring Boot 3.1.0-M2 moves to new versions of several Spring projects:
 
-* …
+* https://github.com/spring-projects/spring-data-bom/releases/tag/2023.0.0-M3[Spring Data 2023.0.0-M3]
+* https://github.com/spring-projects/spring-graphql/releases/tag/v1.2.0-M1[Spring GraphQL 1.2.0-M1]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/2.1.0-M1[Spring HATEOAS 2.1.0-M1]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.1.0-M2[Spring Integration 6.1.0-M2]
+* https://github.com/spring-projects/spring-security/releases/tag/6.1.0-M2[Spring Security 6.1.0-M2]
+* https://github.com/spring-projects/spring-session/releases/tag/3.1.0-M1[Spring Session 3.1.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* https://github.com/graphql-java/graphql-java/releases/tag/v20.1[GraphQL Java 20.1]
+* https://forum.liquibase.org/t/liquibase-4-20-released/7874[Liquibase 4.20]
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.11.0-M2[Micrometer 1.11.0-M2]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.1.0-M2[Micrometer Tracing 1.1.0-M2]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.24.0[OpenTelemetry 1.24.0]
+* https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.17.0[Rabbit AMQP Client 5.17.0]
 
 
 
