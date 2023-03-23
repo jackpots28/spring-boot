@@ -97,7 +97,11 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* …
+* A `withSanitizedValue` utility method has been added to `SanitizableData`
+* `RabbitTemplateCustomizer` has been introduced. Beans of this type will customize the auto-configured `RabbitTemplate`
+* CNB Platform API 0.11 is now supported
+* `spring-boot-starter-parent` sets `maven.compiler.release` to the configured Java version
+* `build-info` goal can now be skipped by setting `-Dspring-boot.build-info.skip`
 
 
 
