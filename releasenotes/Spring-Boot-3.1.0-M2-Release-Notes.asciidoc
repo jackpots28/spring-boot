@@ -1,3 +1,5 @@
+:reference-docs: https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/
+
 = Spring Boot 3.1.0-M2 Release Notes
 
 For changes in earlier milestones, please refer to:
@@ -40,11 +42,65 @@ If necessary, the version that is managed by Spring Boot can be overridden using
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.1.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-=== Wavefront Span Tag Customization
 
+
+=== Auto-configuration for Spring Authorization Server
+This release ships support for https://spring.io/projects/spring-authorization-server[the Spring Authorization Server] project along with a new `spring-boot-starter-oauth2-authorization-server` starter. More information can be found in the {reference-docs}web.html#web.security.oauth2.authorization-server[Authorization Server section of the Spring Boot reference documentation]. 
+
+
+
+=== Service Connections
+A new service connection concept has been introduced.
+Such connections are represented in an application by `ConnectionDetails` beans.
+These beans provide the necessary details to establish a connection to a remove service and Spring Boot's auto-configuration has been updated to consume `ConnectionDetails` beans.
+When such beans are available, they will take precedence over any connection-related configuration properties.
+Configuration properties that are not related to the connection itself, such as properties that control the size and behavior of a connection pool, will still used.
+
+This low-level feature is intended as a building block for other higher-level features that auto-configure service connections by defining `ConnectionDetails` beans. The first such feature is improved Testcontainers integration.
+
+
+
+==== Testcontainers Service Connections
+When using Testcontainers, `@DynamicPropertySource` is commonly used to configure application properties based on the container's settings:
+
+[source,java]
+----
+@Container
+static GenericContainer redis = new GenericContainer(DockerImageName.parse("redis").withTag("4.0.14"));
+
+// …
+
+@DynamicPropertySource
+static void redisProperties(DynamicPropertyRegistry registry) {
+	registry.add("spring.data.redis.host", redis::getHost);
+	registry.add("spring.data.redis.port", redis::getFirstMappedPort);
+}
+----
+
+This can now be samplified to the following
+
+[source,java]
+----
+@Container
+@RedisServiceConnection
+static GenericContainer redis = new GenericContainer(DockerImageName.parse("redis").withTag("4.0.14"));
+----
+
+Here, @RedisServiceConnection indicates that the container should be used a source of Redis connection details. `spring-boot-test-autoconfigure, which provides the `@RedisServiceConnection` annotation, will extract those details from the container while still allowing the Testcontainers API to be used to define and configure it.
+
+Please see the {reference-docs}/howto.html#howto.testing.testcontainers.service-connections[updated reference documentation] for a complete list of the currently supported `@…ServiceConnection` annotations.
+Note that a single container can provide multiple connections. For example, a `PostgreSQLContainer` could be annotated with both `@JdbcServiceConnection` and `@R2dbcServiceConnection`.
+
+
+
+=== Wavefront Span Tag Customization
 If you're using Wavefront and you want to https://docs.wavefront.com/tracing_customize_spans_and_alerts.html[customize span tags for RED metrics], there's now a new property called `management.wavefront.trace-derived-custom-tag-keys` which allows you to do this. See https://github.com/spring-projects/spring-boot/issues/34194[#34194] for details.
 
+
+
 === Spring for GraphQL 
+
+
 
 ==== Exception Handling
 `@GraphQlExceptionHandler` methods declared in controllers or `@ControllerAdvice` are now supported out-of-the box by Spring for GraphQL for controller method invocations. Additionally, Spring Boot auto-configures `@ControllerAdvice` exception handling for other (non-controller) `DataFetcher` implementations like `QueryDslDataFetcher`, `QueryByExampleDataFetcher`, and others through configuration of the `GraphQlSource`.
@@ -60,9 +116,6 @@ When Spring Data is on the classpath, Spring for GraphQL is now auto-configured 
 The `GraphQlSource` is now auto-configured with a `ConnectionTypeDefinitionConfigurer`.
 It generates "Connection" types by looking for fields whose type definition name ends in "Connection", considered by the
 https://relay.dev/graphql/connections.htm[GraphQL Cursor Connections Specification] to be a `Connection Type`, and adding the required type definitions if they don't already exist.
-
-=== Auto-configuration for Spring Authorization Server
-This release ships support for https://spring.io/projects/spring-authorization-server[the Spring Authorization Server] project along with a new `spring-boot-starter-oauth2-authorization-server` starter. More information can be found in the https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/web.html#web.security.oauth2.authorization-server[Authorization Server section of the Spring Boot reference documentation]. 
 
 
 
@@ -107,4 +160,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.1.0-M2
 
-None.
+* `MongoPropertiesClientSettingsBuilderCustomizer` in favor of `StandardMongoClientSettingsBuilderCustomizer`
