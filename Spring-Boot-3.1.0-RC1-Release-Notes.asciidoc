@@ -20,6 +20,16 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.1.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Docker Image Building
+
+==== Image Created Date and Time
+
+The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now have a `createdDate` configuration option that can be used to set the value of the `Created` field in the generated image's metadata to a user-specified date or to `now` to use the current date and time. See the https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.customization[Gradle] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.customization[Maven] plugin documentation for more information. 
+
+==== Image Application Directory
+
+The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now have an `applicationDirectory` configuration option that can be used to set the location in the builder image that application content will be uploaded to for buildpacks to consume. This will also be the location of the application content in the generated image. See the https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.customization[Gradle] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.customization[Maven] plugin documentation for more information. 
+
 
 === Dependency Upgrades
 Spring Boot 3.1.0-RC1 moves to new versions of several Spring projects:
