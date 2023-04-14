@@ -442,6 +442,11 @@ An application that defines `Callback` and `JavaMigration` beans and adds callba
 
 
 
+==== Liquibase
+Spring Boot 3.0 uses Liquibase 4.17.x by default. Some users have https://github.com/spring-projects/spring-boot/issues/35010[reported problems with 4.17.x]. If your application is affected, consider overriding the Liquibase version to meet your application's needs.
+
+
+
 ==== Hibernate 6.1
 Spring Boot 3.0 uses Hibernate 6.1 by default.
 Please see the Hibernate https://docs.jboss.org/hibernate/orm/6.0/migration-guide/migration-guide.html[6.0] and https://docs.jboss.org/hibernate/orm/6.1/migration-guide/migration-guide.html[6.1] migration guides to learn how this may affect your application.
