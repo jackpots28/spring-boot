@@ -84,7 +84,7 @@ Some notable dependency upgrades here include:
 * Jetty 11
 * jOOQ 3.16
 * Kotlin 1.7.20
-* https://docs.liquibase.com/release-notes/home.html[Liquibase 4.13]
+* https://docs.liquibase.com/release-notes/home.html[Liquibase 4.17]
 * https://github.com/lettuce-io/lettuce-core/releases/tag/6.2.0.RELEASE[Lettuce 6.2]
 * https://logging.apache.org/log4j/2.x/changes-report.html#a2.18.0[Log4j 2.18]
 * https://logback.qos.ch/news.html[Logback 1.4]
