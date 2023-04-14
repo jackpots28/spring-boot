@@ -28,7 +28,14 @@ The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now ha
 
 ==== Image Application Directory
 
-The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now have an `applicationDirectory` configuration option that can be used to set the location in the builder image that application content will be uploaded to for buildpacks to consume. This will also be the location of the application content in the generated image. See the https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.customization[Gradle] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.customization[Maven] plugin documentation for more information. 
+The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now have an `applicationDirectory` configuration option that can be used to set the location in the builder image that application content will be uploaded to for buildpacks to consume. This will also be the location of the application content in the generated image. See the https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.customization[Gradle] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.customization[Maven] plugin documentation for more information.
+
+
+
+=== Property-based ConnectionDetails Beans
+In the absence of an appropriate `…ConnectionDetails` bean being defined elsewhere, Spring Boot's auto-configurations have been updated to define their own based backed by the relevant configuration properties.
+This allows `…ConnectionDetails` to be injected without having to handle the case where no such bean is available and a fallback to property-based configuration is required.
+
 
 
 === Dependency Upgrades
