@@ -50,7 +50,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* Aggregation temporality configuration support for Micrometer's `OtlpMeterRegistry`
+* Aggregation temporality configuration support for Micrometer's `OtlpMeterRegistry`.
+* Support for additional colors in Log4j2 and Logback.
 
 == Deprecations in Spring Boot 3.1.0-RC1
 
