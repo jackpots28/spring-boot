@@ -88,7 +88,7 @@ static GenericContainer redis = new GenericContainer(DockerImageName.parse("redi
 
 Here, `@RedisServiceConnection` indicates that the container should be used a source of Redis connection details. `spring-boot-test-autoconfigure`, which provides the `@RedisServiceConnection` annotation, will extract those details from the container while still allowing the Testcontainers API to be used to define and configure it.
 
-Please see the {reference-docs}/howto.html#howto.testing.testcontainers.service-connections[updated reference documentation] for a complete list of the currently supported `@…ServiceConnection` annotations.
+Please see the {reference-docs}features.html#features.testing.testcontainers.service-connections[updated reference documentation] for a complete list of the currently supported `@…ServiceConnection` annotations.
 Note that a single container can provide multiple connections. For example, a `PostgreSQLContainer` could be annotated with both `@JdbcServiceConnection` and `@R2dbcServiceConnection`.
 
 
