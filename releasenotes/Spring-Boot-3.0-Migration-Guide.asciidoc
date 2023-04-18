@@ -322,7 +322,7 @@ If you are significantly changing metrics `Tags`, you are probably replacing the
 
 [source,java]
 ----
-public class CustomServerRequestObservationConvention implements ServerRequestObservationContext {
+public class CustomServerRequestObservationConvention implements ServerRequestObservationConvention {
 
   @Override
   public String getName() {
