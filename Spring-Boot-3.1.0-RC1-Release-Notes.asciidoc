@@ -64,7 +64,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Support for additional colors in Log4j2 and Logback.
 * Dependency management for the R2DBC MySQL driver (`io.asyncer:r2dbc-mysql`) has been added.
 * Dependency management for the R2DBC MariaDB driver (`org.mariadb:r2dbc-mariadb`) has been added.
-* When using OpenTelemetry, the `SdkTracerProviderBuilder` that is used to create the auto-configured `SdkTracerProvider` can be customised by defining an `SdkTracerProviderBuilderCustomizer` bean
+* When using OpenTelemetry, the `SdkTracerProviderBuilder` that is used to create the auto-configured `SdkTracerProvider` can be customised by defining an `SdkTracerProviderBuilderCustomizer` bean.
+* `MockServerRestTemplateCustomizer` now supports enable content buffering through a new `setBufferContent` method.
 
 == Deprecations in Spring Boot 3.1.0-RC1
 
