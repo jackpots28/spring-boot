@@ -40,6 +40,13 @@ https://github.com/mockito/mockito/releases/tag/v5.0.0[Mockito release notes] to
 
 
 
+=== Health Group Membership Validation
+The configured membership of a health group is now validated on startup.
+If a health indicator that does not exist has been included or excluded, startup will fail.
+This validation can be disabled, restoring the behavior of earlier versions, by setting `management.endpoint.health.validate-group-membership` to `false`.
+
+
+
 === Minimum Requirements Changes
 None.
 
