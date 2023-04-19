@@ -97,6 +97,12 @@ Three new properties have been introduced under `spring.security.oauth2.authoriz
 
 
 
+=== Support for Exporting Traces Using OTLP
+When `io.opentelemetry:opentelemetry-exporter-otlp` is on the classpath, an `OtlpHttpSpanExporter` will be auto-configured.
+The configuration of the exporter can be customized using the `management.otlp.tracing.*` configuration properties.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.1.0-RC1 moves to new versions of several Spring projects:
 
