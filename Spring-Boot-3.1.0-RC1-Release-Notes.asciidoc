@@ -36,7 +36,7 @@ Jackson2ObjectMapperBuilderCustomizer customStreamReadConstraints() {
 
 === Mockito 5
 Spring Boot 3.1 upgrades to Mockito 5, specifically 5.3. Please refer to the
-https://github.com/mockito/mockito/releases/tag/v5.0.0[Mockito release notes] to learn about the notable changing in the 5.x line of Mockito.
+https://github.com/mockito/mockito/releases/tag/v5.0.0[Mockito release notes] to learn about the notable changes in the 5.x line of Mockito.
 
 
 
