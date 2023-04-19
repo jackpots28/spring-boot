@@ -47,6 +47,28 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.1.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+
+
+=== Testcontainers
+
+
+
+==== Using Testcontainers at Development Time
+Support for using Testcontainers to manage external services at development time has been introduced. Please refer to the 
+https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/features.html#features.testing.testcontainers.at-development-time[updated reference documentation[ for further details.
+
+
+
+==== Service Connections
+The support for creating service connections from TestContainers-managed containers, https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.1.0-M2-Release-Notes#testcontainers-service-connections[introduced in M2], has been improved:
+
+- Service-specific annotations are now longer required and the general-purpose `@ServiceConnection` annotation can now be used on `@Container` fields.
+- `RedpandaContainer` is now supported.
+- `OracleContainer` can now be used with R2DBC.
+
+As part of these enhancements, the support has moved to a new `spring-boot-testcontainers` module.
+Please refer to the {reference-docs}features.html#features.testing.testcontainers.service-connections[updated reference documentation] for further details.
+
 === Docker Image Building
 
 ==== Image Created Date and Time
