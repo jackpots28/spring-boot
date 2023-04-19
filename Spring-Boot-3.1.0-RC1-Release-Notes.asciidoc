@@ -62,6 +62,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * Aggregation temporality configuration support for Micrometer's `OtlpMeterRegistry`.
 * Support for additional colors in Log4j2 and Logback.
+* Dependency management for the R2DBC MariaDB driver (`io.asyncer:r2dbc-mysql`) has been added.
 
 == Deprecations in Spring Boot 3.1.0-RC1
 
