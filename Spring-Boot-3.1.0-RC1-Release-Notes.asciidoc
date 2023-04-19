@@ -131,6 +131,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Dependency management for the R2DBC MariaDB driver (`org.mariadb:r2dbc-mariadb`) has been added.
 * When using OpenTelemetry, the `SdkTracerProviderBuilder` that is used to create the auto-configured `SdkTracerProvider` can be customised by defining an `SdkTracerProviderBuilderCustomizer` bean.
 * `MockServerRestTemplateCustomizer` now supports enable content buffering through a new `setBufferContent` method.
+* The conversion service using by Spring Batch when it is auto-configured can now be customised by defining a `BatchConversionServiceCustomizer` bean.
+
+
 
 == Deprecations in Spring Boot 3.1.0-RC1
 
