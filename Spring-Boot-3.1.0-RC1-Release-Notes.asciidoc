@@ -62,7 +62,7 @@ TIP: Check link:Spring-Boot-3.1.0-RC1-Configuration-Changelog[the configuration 
 
 ==== Using Testcontainers at Development Time
 Support for using Testcontainers to manage external services at development time has been introduced. Please refer to the 
-https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/features.html#features.testing.testcontainers.at-development-time[updated reference documentation[ for further details.
+https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/features.html#features.testing.testcontainers.at-development-time[updated reference documentation] for further details.
 
 
 
