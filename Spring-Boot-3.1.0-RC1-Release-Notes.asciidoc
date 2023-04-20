@@ -105,7 +105,10 @@ The following services are supported:
 - Redis
 - Zipkin
 
+=== SSL Configuration
 
+SSL trust material such as Java KeyStores and PEM-encoded certificates can now be configured using properties and applied to connections of various types such as embedded web servers and data services in a more consistent manner.
+Please refer to the https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/features.html#features.ssl[updated reference documentation] for more information.  
 
 === Docker Image Building
 
