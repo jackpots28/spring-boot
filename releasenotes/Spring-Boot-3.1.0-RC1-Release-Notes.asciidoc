@@ -105,19 +105,27 @@ The following services are supported:
 - Redis
 - Zipkin
 
-=== SSL Configuration
+Please refer to the {reference-docs}features.html#features.docker-compose[updated reference documentation] for further details.
 
-SSL trust material such as Java KeyStores and PEM-encoded certificates can now be configured using properties and applied to connections of various types such as embedded web servers and data services in a more consistent manner.
+
+
+=== SSL Configuration
+SSL trust material such as Java KeyStores and PEM-encoded certificates can now be configured using properties and applied to connections of various types such as embedded web servers, data services, `RestTemplate` and `WebClient` in a more consistent manner.
+
 Please refer to the https://docs.spring.io/spring-boot/docs/3.1.0-SNAPSHOT/reference/html/features.html#features.ssl[updated reference documentation] for more information.  
+
+
 
 === Docker Image Building
 
-==== Image Created Date and Time
 
+
+==== Image Created Date and Time
 The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now have a `createdDate` configuration option that can be used to set the value of the `Created` field in the generated image's metadata to a user-specified date or to `now` to use the current date and time. See the https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.customization[Gradle] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.customization[Maven] plugin documentation for more information. 
 
-==== Image Application Directory
 
+
+==== Image Application Directory
 The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now have an `applicationDirectory` configuration option that can be used to set the location in the builder image that application content will be uploaded to for buildpacks to consume. This will also be the location of the application content in the generated image. See the https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/gradle-plugin/reference/htmlsingle/#build-image.customization[Gradle] and https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/maven-plugin/reference/htmlsingle/#build-image.customization[Maven] plugin documentation for more information.
 
 
@@ -185,5 +193,5 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 
 == Deprecations in Spring Boot 3.1.0-RC1
-
 * `org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientPropertiesRegistrationAdapter` in favor of `org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientPropertiesMapper`.
+* `org.springframework.boot.web.server.SslStoreProvider` has been deprecated in favor of SSL bundles.
