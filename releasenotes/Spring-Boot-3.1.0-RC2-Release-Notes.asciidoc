@@ -39,8 +39,6 @@ SSL configuration using SSL bundles has been added to Redis and Elasticsearch au
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* Elasticsearch's REST client can now be configured to use trust material from an SSL bundle
-* Redis clients (both Jedis and Lettuce) can now be configured to use trust material from an SSL bundle
 * Dependency management for `io.r2dbc:r2dbc-mssql` has been reinstated
 
 
