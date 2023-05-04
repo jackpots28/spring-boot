@@ -40,6 +40,7 @@ SSL configuration using SSL bundles has been added to Redis and Elasticsearch au
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Dependency management for `io.r2dbc:r2dbc-mssql` has been reinstated
+* Logback's root log level is now defaulted to `INFO` as early as possible
 
 
 == Deprecations in Spring Boot 3.1.0-RC2
