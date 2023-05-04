@@ -32,6 +32,8 @@ TIP: Check link:Spring-Boot-3.1.0-RC2-Configuration-Changelog[the configuration 
 More services, with both Docker Compose and Testcontainers, are now supported.
 Please see the reference documentation for a complete list of services supported with {reference-docs}/features.html#features.docker-compose.service-connections[Docker Compose] and {reference-docs}/features.html#features.testing.testcontainers.service-connections[Testcontainers].
 
+=== SSL Configuration
+SSL configuration using SSL bundles has been added to Redis and Elasticsearch auto-configuration. 
 
 
 === Miscellaneous
