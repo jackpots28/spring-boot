@@ -24,6 +24,16 @@ TIP: Check link:Spring-Boot-3.1.0-RC2-Configuration-Changelog[the configuration 
 
 
 
+=== Service Connections
+
+
+
+==== Supported Services
+More services, with both Docker Compose and Testcontainers, are now supported.
+Please see the reference documentation for a complete list of services supported with {reference-docs}/features.html#features.docker-compose.service-connections[Docker Compose] and {reference-docs}/features.html#features.testing.testcontainers.service-connections[Testcontainers].
+
+
+
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
