@@ -155,7 +155,7 @@ static GenericContainer redis = new GenericContainer(DockerImageName.parse("redi
 
 Here, `@ServiceConnection` indicates that the container should be used a source of Redis connection details. The `spring-boot-testcontainers` module, which provides the `@ServiceConnection` annotation, will extract those details from the container while still allowing the Testcontainers API to be used to define and configure it.
 
-Please see the {reference-docs}features.html#features.testing.testcontainers.service-connections[reference documentation] for a complete list of the services that are currently supported by the `@ServiceConnection` annotation.
+Please see the {reference-docs}/features.html#features.testing.testcontainers.service-connections[reference documentation] for a complete list of the services that are currently supported by the `@ServiceConnection` annotation.
 
 
 
@@ -182,7 +182,7 @@ Please refer to the {reference-docs}/features.html#features.docker-compose[refer
 === SSL Configuration
 SSL trust material such as Java KeyStores and PEM-encoded certificates can now be configured using properties and applied to connections of various types such as embedded web servers, data services, `RestTemplate` and `WebClient` in a more consistent manner.
 
-Please refer to the {reference-docs}/features.html#features.ssl[updated reference documentation] for more information.  
+Please refer to the {reference-docs}/features.html#features.ssl[reference documentation] for more information.  
 
 
 
