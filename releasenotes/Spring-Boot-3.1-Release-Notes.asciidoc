@@ -225,16 +225,6 @@ https://relay.dev/graphql/connections.htm[GraphQL Cursor Connections Specificati
 
 
 
-=== Support for Device Grants with Spring Authorization Server
-Support for device grants has been added to the auto-configuration for Spring Authorization Server.
-Three new properties have been introduced under `spring.security.oauth2.authorizationserver.client.[registration-id]`:
-
-- `endpoint.device-authorization-uri`
-- `endpoint.device-verification-uri`
-- `token.device-code-time-to-live`
-
-
-
 === Support for Exporting Traces Using OTLP
 When `io.opentelemetry:opentelemetry-exporter-otlp` is on the classpath, an `OtlpHttpSpanExporter` will be auto-configured.
 The configuration of the exporter can be customized using the `management.otlp.tracing.*` configuration properties.
