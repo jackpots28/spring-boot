@@ -252,31 +252,40 @@ By default, response headers are limited to `8kb`.
 === Dependency Upgrades
 Spring Boot 3.1.0 moves to new versions of several Spring projects:
 
+* https://github.com/spring-projects/spring-authorization-server/releases/tag/1.1.0[Spring Authorization Server 1.1.0]
+* https://github.com/spring-projects/spring-batch/releases/tag/v5.0.2[Spring Batch 5.0.2]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2023.0.0[Spring Data 2023.0.0]
+* https://github.com/spring-projects/spring-framework/releases/tag/v6.0.9[Spring Framework 6.0.9]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v1.2.0[Spring GraphQL 1.2.0]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/2.1.0[Spring HATEOAS 2.1.0]
 * https://github.com/spring-projects/spring-integration/releases/tag/v6.1.0[Spring Integration 6.1.0]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v3.0.7[Spring Kafka 3.0.7]
 * https://github.com/spring-projects/spring-ldap/releases/tag/3.1.0-RC1[Spring LDAP 3.1.0]
 * https://github.com/spring-projects/spring-security/releases/tag/6.1.0[Spring Security 6.1.0]
 * https://github.com/spring-projects/spring-session/releases/tag/3.1.0[Spring Session 3.1.0]
-* https://github.com/spring-projects/spring-authorization-server/releases/tag/1.1.0[Spring Authorization Server 1.1.0]
+* https://github.com/spring-projects/spring-ws/releases/tag/v4.0.4[Spring Web Services 4.0.4]
 
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* Kafka 3.4.0
-* Kotlin 1.8.10
-* https://github.com/graphql-java/graphql-java/releases/tag/v20.1[GraphQL Java 20.1]
-* https://forum.liquibase.org/t/liquibase-4-20-released/7874[Liquibase 4.20]
-* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.11.0-M2[Micrometer 1.11.0]
-* https://github.com/micrometer-metrics/tracing/releases/tag/v1.1.0-M2[Micrometer Tracing 1.1.0]
-* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.24.0[OpenTelemetry 1.24.0]
-* https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.17.0[Rabbit AMQP Client 5.17.0]
+* https://docs.couchbase.com/java-sdk/current/project-docs/sdk-release-notes.html#version-3-4-6-4-may-2023[Couchbase Java Client 3.4.6]
 * https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/current/release-highlights.html#_version_8_7[Elasticsearch Client 8.7]
 * https://in.relation.to/2023/03/30/orm-62-final/[Hibernate 6.2]
-* https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15#changes-compatibility[Jackson 2.15.0-rc3]
+* https://github.com/graphql-java/graphql-java/releases/tag/v20.1[GraphQL Java 20.1]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15#changes-compatibility[Jackson 2.15.0]
+* https://downloads.apache.org/kafka/3.4.0/RELEASE_NOTES.html[Kafka 3.4.0]
+* https://github.com/JetBrains/kotlin/releases/tag/v1.8.21[Kotlin 1.8.21]
+* https://forum.liquibase.org/t/liquibase-4-20-released/7874[Liquibase 4.20]
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.11.0[Micrometer 1.11.0]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.1.1[Micrometer Tracing 1.1.1]
 * https://github.com/mockito/mockito/releases/tag/v5.3.0[Mockito 5.3]
+* https://github.com/graalvm/native-build-tools/releases/tag/0.9.22[Native Build Tools 0.9.22]
+* https://github.com/neo4j/neo4j-java-driver/releases/tag/5.8.0[Neo4j Java Driver 5.8.0]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.24.0[OpenTelemetry 1.24.0]
+* https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.17.0[Rabbit AMQP Client 5.17.0]
+* https://github.com/reactor/reactor/releases/tag/2022.0.7[Reactor BOM 2022.0.7]
 * https://github.com/testcontainers/testcontainers-java/releases/tag/1.18.0[Testcontainers 1.18]
+* Undertow 2.3.6.Final
 
 
 
