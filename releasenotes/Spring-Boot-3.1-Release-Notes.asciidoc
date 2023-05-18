@@ -26,7 +26,6 @@ The property used to override the version of `io.github.git-commit-id:git-commit
 
 
 === Spring Kafka Retry Topic Auto-configuration
-
 When using Apache Kafka with auto-configured retryable topic configuration (`spring.kafka.retry.topic.enabled: true`), with an exponential back off with a `maxDelay`, all retries at the `maxDelay` level are now sent to the same topic. 
 Previously a separate topic was used for each retry, even if the max delay was exceeded.
 
@@ -315,6 +314,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Dependency management for `io.r2dbc:r2dbc-mssql` has been reinstated
 * Logback's root log level is now defaulted to `INFO` as early as possible
 * By default, Docker Compose is now stopped using `stop` rather than `down`
+
 
 
 == Deprecations in Spring Boot 3.1.0
