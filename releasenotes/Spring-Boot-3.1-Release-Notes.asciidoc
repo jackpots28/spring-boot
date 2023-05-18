@@ -174,7 +174,7 @@ By default, the services declared in the configuration file will be started up u
 When the application stops, the services will then be shut down using `docker compose down`.
 This lifecycle management and the commands used to start up and shut down the services can be customized using the `spring.docker.compose.lifecycle-management`, `spring.docker.compose.startup.command`, and `spring.docker.compose.shutdown.command` configuration properties.
 
-Please refer to the {reference-docs}features.html#features.docker-compose[reference documentation] for further details, including the list of services that are currently supported.
+Please refer to the {reference-docs}/features.html#features.docker-compose[reference documentation] for further details, including the list of services that are currently supported.
 
 
 
@@ -261,7 +261,6 @@ By default, response headers are limited to `8kb`.
 === Dependency Upgrades
 Spring Boot 3.1.0 moves to new versions of several Spring projects:
 
-* TBD
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2023.0.0[Spring Data 2023.0.0]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v1.2.0[Spring GraphQL 1.2.0]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/2.1.0[Spring HATEOAS 2.1.0]
@@ -274,7 +273,6 @@ Spring Boot 3.1.0 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* TBD
 * Kafka 3.4.0
 * Kotlin 1.8.10
 * https://github.com/graphql-java/graphql-java/releases/tag/v20.1[GraphQL Java 20.1]
