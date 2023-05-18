@@ -253,7 +253,7 @@ Spring Boot 3.1.0 moves to new versions of several Spring projects:
 
 * https://github.com/spring-projects/spring-authorization-server/releases/tag/1.1.0[Spring Authorization Server 1.1.0]
 * https://github.com/spring-projects/spring-batch/releases/tag/v5.0.2[Spring Batch 5.0.2]
-* https://github.com/spring-projects/spring-data-bom/releases/tag/2023.0.0[Spring Data 2023.0.0]
+* https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.0-%28Ullman%29-Release-Notes[Spring Data 2023.0.0]
 * https://github.com/spring-projects/spring-framework/releases/tag/v6.0.9[Spring Framework 6.0.9]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v1.2.0[Spring GraphQL 1.2.0]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/2.1.0[Spring HATEOAS 2.1.0]
