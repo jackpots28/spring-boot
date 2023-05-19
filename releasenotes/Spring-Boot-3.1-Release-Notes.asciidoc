@@ -14,7 +14,7 @@ Spring Boot 3.1 removes dependency management for HttpClient 4 to encourage user
 
 
 
-=== Servet and Filter Registrations
+=== Servlet and Filter Registrations
 The `ServletRegistrationBean` and `FilterRegistrationBean` classes will now fail with an `IllegalStateException` rather than logging a warning if registration fails.
 If you need the old behavior, you should call `setIgnoreRegistrationFailure(true)` on your registration bean.
 
