@@ -247,6 +247,8 @@ For Tomcat you can use the `server.tomcat.max-http-response-header-size` propert
 By default, response headers are limited to `8kb`.
 
 
+=== ActiveMQ Support
+Support for auto-configuration of ActiveMQ, which was removed in Spring Boot 3.0, has been restored. 
 
 === Dependency Upgrades
 Spring Boot 3.1.0 moves to new versions of several Spring projects:
