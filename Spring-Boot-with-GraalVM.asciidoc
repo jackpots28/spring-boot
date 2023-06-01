@@ -16,6 +16,7 @@
 
 * Log4j2 is not supported in native images.
 * Logback is supported, including XML configuration. XML configuration is loaded at build time during AOT processing and translated into a fixed, native-friendly format. As a result, loading different XML configuration at runtime is not supported.
+* Commons Logging should be excluded in Spring Applications as `spring-jcl` provides its own version and having both leads to duplicated classpath entries.
 
 == Testing
 
