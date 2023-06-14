@@ -15,7 +15,13 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.2.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Observability improvements
 
+Observations starting with a prefix can now be disabled via properties. For example, to prevent Spring Security from reporting observations, set `management.observations.enable.spring.security=false`.
+
+A property named `management.observations.http.server.filter.order` can be used to specify the order of the `ServerHttpObservationFilter`, which creates observations in WebFlux applications.
+
+The property `management.observations.key-values.*` can be used to automatically apply low-cardinality key-values to all observations. For example setting `management.observations.key-values.region=us-west` will add the key `region` with value `us-west` to all observations.
 
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
@@ -37,4 +43,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.2.0-M1
 
-* …
+* Deprecated `management.metrics.tags.*`, please use `management.observations.key-values.*` instead
