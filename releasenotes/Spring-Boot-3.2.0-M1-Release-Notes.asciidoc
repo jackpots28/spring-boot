@@ -23,6 +23,8 @@ A property named `management.observations.http.server.filter.order` can be used 
 
 The property `management.observations.key-values.*` can be used to automatically apply low-cardinality key-values to all observations. For example setting `management.observations.key-values.region=us-west` will add the key `region` with the value `us-west` to all observations.
 
+The default value of `management.otlp.tracing.endpoint` has been removed. The `OtlpHttpSpanExporter` bean is now only auto-configured if `management.otlp.tracing.endpoint` has a value. To restore the old behavior, set `management.otlp.tracing.endpoint=http://localhost:4318/v1/traces`.
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
 
