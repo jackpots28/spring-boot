@@ -21,7 +21,7 @@ Observations starting with a prefix can now be disabled via properties. For exam
 
 A property named `management.observations.http.server.filter.order` can be used to specify the order of the `ServerHttpObservationFilter`, which creates observations in WebFlux applications.
 
-The property `management.observations.key-values.*` can be used to automatically apply low-cardinality key-values to all observations. For example setting `management.observations.key-values.region=us-west` will add the key `region` with value `us-west` to all observations.
+The property `management.observations.key-values.*` can be used to automatically apply low-cardinality key-values to all observations. For example setting `management.observations.key-values.region=us-west` will add the key `region` with the value `us-west` to all observations.
 
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
