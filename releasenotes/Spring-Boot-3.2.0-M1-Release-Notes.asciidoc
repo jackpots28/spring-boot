@@ -17,7 +17,7 @@ TIP: Check link:Spring-Boot-3.2.0-M1-Configuration-Changelog[the configuration c
 
 === Support for Virtual Threads
 
-Spring Boot 3.2 ships support for virtual threads. To use virtual threads, you need to run on Java 21 and set the property `spring.threads.virtual.enabled` to `true`. Spring Boot will then use virtual threads for:
+Spring Boot 3.2 ships support for https://openjdk.org/jeps/444[virtual threads]. To use virtual threads, you need to run on Java 21 and set the property `spring.threads.virtual.enabled` to `true`. Spring Boot will then use virtual threads for:
 
 * Tomcat server
 * Jetty server
