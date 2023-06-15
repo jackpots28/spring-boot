@@ -15,6 +15,12 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.2.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Virtual threads
+
+Spring Boot 3.2 ships support for virtual threads. To use virtual threads, you need to run on Java 21 and set the property `spring.threads.virtual.enabled` to `true`. Spring Boot will then use virtual threads for:
+
+* Tomcat
+
 === Observability improvements
 
 Observations starting with a prefix can now be disabled via properties. For example, to prevent Spring Security from reporting observations, set `management.observations.enable.spring.security=false`.
