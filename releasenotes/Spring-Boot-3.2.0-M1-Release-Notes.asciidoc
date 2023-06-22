@@ -1,8 +1,16 @@
+:reference-docs: https://docs.spring.io/spring-boot/docs/3.2.0-M1/reference/html/
+
 = Spring Boot 3.2.0-M1 Release Notes
 
 
 
 == Upgrading from Spring Boot 3.1
+
+
+
+=== Logged Application Name
+The default log output now includes your application name whever you have a `spring.application.name` property set.
+If you prefer the previous format, you can set `logging.include-application-name` to `false`.
 
 
 
@@ -45,6 +53,11 @@ This has been reworked: only the minimum number of beans are disabled so that no
 If you have custom Brave `SpanHandler` or OpenTelemetry `SpanExporter` beans, please make sure to annotate them with `@ConditionalOnEnabledTracing` so that they won't be created when running integration tests with observability switched off.
 
 In case you want to run your integration tests with observability enabled, you can https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#features.testing.spring-boot-applications.tracing[use the `@AutoConfigureObservability` annotation] on the test class.
+
+
+=== Logging Correlation IDs
+Spring Boot will now automatically log correlation ID whenever you are using Micrometer tracing.
+See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updated documenation] for details.
 
 
 
