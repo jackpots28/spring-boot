@@ -11,7 +11,7 @@
 
 * Using beans defined as lambdas or instance suppliers with AOT/native is not yet supported (for example when using a functional router with WebFlux). You can track the related issue https://github.com/spring-projects/spring-framework/issues/29555[spring-framework#29555] where some workarounds are described.
 * Loading external resources using the `"jar"` protocol is not supported by default, as https://www.graalvm.org/latest/reference-manual/native-image/dynamic-features/URLProtocols/[it's not enabled by default]. You can enable this in your build with the `buildArgs.add('--enable-url-protocols=jar')` option with the https://graalvm.github.io/native-build-tools/latest/gradle-plugin.html#configuration-options[native build tools build plugin].
-* Field injection with `@Resource` [does not work](https://github.com/spring-projects/spring-framework/issues/29614). Please use constructor injection or `@Autowired`-based field injection instead.
+* Field injection with `@Resource` https://github.com/spring-projects/spring-framework/issues/29614[does not work]. Please use constructor injection or `@Autowired`-based field injection instead.
 
 == Logging
 
