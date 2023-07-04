@@ -61,6 +61,11 @@ See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updat
 
 
 
+=== RestTemplate HTTP Clients
+When Jetty's `HttpClient` is on the classpath, Spring Boot's HTTP client auto-detection will now configure `RestTemplateBuilder` to use the new `JettyClientHttpRequestFactory` that was introduced in Spring Framework 6.1.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
 
