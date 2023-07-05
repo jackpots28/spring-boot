@@ -66,6 +66,11 @@ When Jetty's `HttpClient` is on the classpath, Spring Boot's HTTP client auto-de
 
 
 
+=== Additional OAuth2 Token Validators
+The auto-configured `JwtDecoder` or `ReactiveJwtDecoder` will now use any `OAuth2TokenValidator<Jwt>` beans for token validation. They are included in a `DelegatingOAuth2TokenValidator` that is configured as the decoder's validator.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
 
