@@ -21,7 +21,7 @@
 
 == Testing
 
-* Mockito is not supported yet, see https://github.com/spring-projects/spring-boot/issues/32195[#32195]. You can disable tests which rely on Mockito with `@DisabledInNativeImage`.
+* Mockito is not supported yet, see https://github.com/spring-projects/spring-boot/issues/32195[#32195]. You can disable tests which rely on Mockito (this includes tests that use `@MockBean` and `@SpyBean`) with `@DisabledInNativeImage`. 
 
 == Building Container Images
 
