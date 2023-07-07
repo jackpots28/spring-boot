@@ -64,6 +64,18 @@ See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updat
 === RestTemplate HTTP Clients
 When Jetty's `HttpClient` is on the classpath, Spring Boot's HTTP client auto-detection will now configure `RestTemplateBuilder` to use the new `JettyClientHttpRequestFactory` that was introduced in Spring Framework 6.1.
 
+Support for `JdkClientHttpRequestFactory` has been added to `ClientHttpRequestFactories`.
+Unlike `JettyClientHttpRequestFactory` it has not been added to the auto-detection. To use `JdkClientHttpRequestFactory` you must opt in:
+
+```
+@Bean
+RestTemplateBuilder restTemplateBuilder(RestTemplateBuilderConfigurer configurer) {
+    return configurer.configure(new RestTemplateBuilder())
+        .requestFactory(
+                (settings) -> ClientHttpRequestFactories.get(JdkClientHttpRequestFactory.class, settings));
+}
+```
+
 
 
 === Additional OAuth2 Token Validators
