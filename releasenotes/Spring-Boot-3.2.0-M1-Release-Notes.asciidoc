@@ -126,6 +126,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Added a property to configure the maximum amount of connections for Jetty servers
 * When registering `ObservationHandler`, custom handlers are now registered after the infrastructure handlers. See https://github.com/spring-projects/spring-boot/issues/34399[#34399] for details.
 * The port information logged when an embedded WebServer starts has been improved and made more consistent.
+* Added a property to configure the base `TimeUnit` of exported metrics in OTLP registry.
 
 
 
