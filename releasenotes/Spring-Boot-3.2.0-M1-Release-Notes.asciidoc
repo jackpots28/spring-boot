@@ -74,6 +74,15 @@ Spring Boot will now automatically log correlation ID whenever you are using Mic
 See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updated documenation] for details.
 
 
+=== RestClient Support
+Spring Boot 3.2 includes support for the new `RestClient` interface which has been introduced in Spring Framework 6.1.
+This interface provides a functional style blocking HTTP API with a similar to design to `WebClient`.
+
+Existing and new application might want to consider using `RestClient` as an alternative to `RestTemplate`.
+
+See {reference-docs}/io.html#io.rest-client.restclient[the updated reference documentation] for details.
+
+
 
 === RestTemplate HTTP Clients
 When Jetty's `HttpClient` is on the classpath, Spring Boot's HTTP client auto-detection will now configure `RestTemplateBuilder` to use the new `JettyClientHttpRequestFactory` that was introduced in Spring Framework 6.1.
