@@ -33,10 +33,20 @@ TIP: Check link:Spring-Boot-3.2.0-M1-Configuration-Changelog[the configuration c
 === Support for Virtual Threads
 Spring Boot 3.2 ships support for https://openjdk.org/jeps/444[virtual threads].
 To use virtual threads, you need to run on Java 21 and set the property `spring.threads.virtual.enabled` to `true`.
-Spring Boot will then use virtual threads for:
 
-* Tomcat server
-* Jetty server
+
+
+==== Servlet Web Servers
+When virtual threads are enabled, Tomcat and Jetty will use virtual threads for request processing.
+This means that your application code that is handling a web request, such as a method in a controller, will run on a virtual thread.
+
+
+
+==== Task Execution
+When virtual threads are enabled, the `applicationTaskExectuor` bean will be a `SimpleAsyncTaskExecutor` configured to use virtual threads.
+Anywhere that uses the application task executor, such as `@EnableAsync` when calling `@Async` methods and Spring MVC's asynchronous request processing, will now utilize virtual threads.
+As before, any `TaskDecorator` bean is applied to the auto-configured executor and the `spring.task.execution.thread-name-prefix` property is applied.
+Other `spring.task.execution.*` properties are ignored as they are specific to a pool-based executor.
 
 
 
