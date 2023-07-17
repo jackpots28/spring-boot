@@ -48,6 +48,9 @@ Anywhere that uses the application task executor, such as `@EnableAsync` when ca
 As before, any `TaskDecorator` bean is applied to the auto-configured executor and the `spring.task.execution.thread-name-prefix` property is applied.
 Other `spring.task.execution.*` properties are ignored as they are specific to a pool-based executor.
 
+When virtual threads are enabled, Spring MVC's `WebAsyncManager` will log a warning the first time that a controller method that returns `Callable` is invoked. 
+It will be addressed in https://github.com/spring-projects/spring-framework/issues/30902 and can be ignored.
+
 
 
 === Observability Improvements
