@@ -38,8 +38,6 @@ Spring Boot will then use virtual threads for:
 Observations starting with a prefix can now be disabled via properties.
 For example, to prevent Spring Security from reporting observations, set `management.observations.enable.spring.security=false`.
 
-A property named `management.observations.http.server.filter.order` can be used to specify the order of the `ServerHttpObservationFilter`, which creates observations in WebFlux applications.
-
 The property `management.observations.key-values.*` can be used to automatically apply low-cardinality key-values to all observations.
 For example setting `management.observations.key-values.region=us-west` will add the key `region` with the value `us-west` to all observations.
 
