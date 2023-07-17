@@ -134,3 +134,5 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Deprecated `management.metrics.tags.*`, please use `management.observations.key-values.*` instead
 * Most constants defined in `LoggingSystemProperties` and `LogbackLoggingSystemProperties` have been deprecated in favor of enum values
 * Support for enabled request buffering in `ClientHttpRequestFactorySettings` and `RestTemplateBuilder` has been deprecated. While the API remains in deprecated form, configuring it will have no effect following similar changes in Spring Framework 6.1.
+* Registering additional `ApplicationContextInitializer` using the `context.initializer.classes` environment property is deprecated in favor of registering each delegate programatically or in spring.factories.
+* Registering additional `ApplicationListener` using the `context.listener.classes` environment property is deprecated in favor of registering each delegate programatically or in spring.factories.
