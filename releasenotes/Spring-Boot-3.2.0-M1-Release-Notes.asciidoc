@@ -51,7 +51,7 @@ The default value of `management.otlp.tracing.endpoint` has been removed. The `O
 
 
 
-==== Observability in tests
+==== Observability in Tests
 Before Spring Boot 3.2 the whole Micrometer Tracing, Brave and OpenTelemetry infrastructure has been disabled when running integration tests.
 This has been reworked: only the minimum number of beans are disabled so that no spans are sent to backends (see https://github.com/spring-projects/spring-boot/issues/35354[#35354] for the list of beans which will be disabled).
 If you have custom Brave `SpanHandler` or OpenTelemetry `SpanExporter` beans, please make sure to annotate them with `@ConditionalOnEnabledTracing` so that they won't be created when running integration tests with observability switched off.
