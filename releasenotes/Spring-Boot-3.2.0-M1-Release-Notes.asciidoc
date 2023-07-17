@@ -62,6 +62,7 @@ For example setting `management.observations.key-values.region=us-west` will add
 
 The default value of `management.otlp.tracing.endpoint` has been removed. The `OtlpHttpSpanExporter` bean is now only auto-configured if `management.otlp.tracing.endpoint` has a value. To restore the old behavior, set `management.otlp.tracing.endpoint=http://localhost:4318/v1/traces`.
 
+If you are using AspectJ, `ObservedAspect` is now auto-configured to intercept types or methods annotated with `@Observed`.
 
 
 ==== Observability in Tests
