@@ -140,6 +140,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * When registering `ObservationHandler`, custom handlers are now registered after the infrastructure handlers. See https://github.com/spring-projects/spring-boot/issues/34399[#34399] for details.
 * The port information logged when an embedded WebServer starts has been improved and made more consistent.
 * Added a property to configure the base `TimeUnit` of exported metrics in OTLP registry.
+* Add support for flyway.postgresql.transactional.lock.
 
 
 
@@ -149,3 +150,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Support for enabled request buffering in `ClientHttpRequestFactorySettings` and `RestTemplateBuilder` has been deprecated. While the API remains in deprecated form, configuring it will have no effect following similar changes in Spring Framework 6.1.
 * Registering additional `ApplicationContextInitializer` using the `context.initializer.classes` environment property is deprecated in favor of registering each delegate programatically or in spring.factories.
 * Registering additional `ApplicationListener` using the `context.listener.classes` environment property is deprecated in favor of registering each delegate programatically or in spring.factories.
+* Flyway properties that are managed by an extension have moved to a dedicated namespace. As a result, flyway.oracle*` properties have moved to `flyway.oracle`. Similarly, the `spring.flyway.sql-server-kerberos-login-file` has moved to `spring.flyway.sqlserver.kerberos-login-file`.
