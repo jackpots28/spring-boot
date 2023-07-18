@@ -30,10 +30,6 @@ TIP: Check link:Spring-Boot-3.2.0-M1-Configuration-Changelog[the configuration c
 
 
 
-=== Blocking Execution with Spring WebFlux
-Spring WebFlux's support for block execution is auto-configured to use the `applicationTaskExecutor` bean when it is an `AsyncTaskExecutor`. The `applicationTaskExecutor` is an `AsyncTaskExecutor` both by default and when virtual threads are enabled.
-
-
 === Support for Virtual Threads
 Spring Boot 3.2 ships support for https://openjdk.org/jeps/444[virtual threads].
 To use virtual threads, you need to run on Java 21 and set the property `spring.threads.virtual.enabled` to `true`.
@@ -54,6 +50,17 @@ Other `spring.task.execution.*` properties are ignored as they are specific to a
 
 When virtual threads are enabled, Spring MVC's `WebAsyncManager` will log a warning the first time that a controller method that returns `Callable` is invoked. 
 It will be addressed in https://github.com/spring-projects/spring-framework/issues/30902 and can be ignored.
+
+
+
+=== Blocking Execution with Spring WebFlux
+Spring WebFlux's support for block execution is auto-configured to use the `applicationTaskExecutor` bean when it is an `AsyncTaskExecutor`. The `applicationTaskExecutor` is an `AsyncTaskExecutor` both by default and when virtual threads are enabled.
+
+
+
+=== Spring for GraphQL's Callable Support
+Spring for GraphQL is now auto-configured to use the `applicationTaskExecutor`.
+This enables out of the box support for controller methods that return `Callable`.
 
 
 
