@@ -64,7 +64,7 @@ The default value of `management.otlp.tracing.endpoint` has been removed. The `O
 
 If you are using AspectJ, `ObservedAspect` is now auto-configured to intercept types or methods annotated with `@Observed`.
 
-If you're using OpenTelemetry and you want more control over the applied `SpanProcessor`, you can now define a bean of type `SpanProcessors`. By default, all available `SpanProcessor` beans are applied.
+If you're using OpenTelemetry and you want more control over the applied `SpanProcessor`, you can now define a bean of type `SpanProcessors`. By default, all available `SpanProcessor` beans are applied. The same works with OpenTelemetry's `SpanExporter`, the "collection" bean is named `SpanExporters`. By default it applies all available `SpanExporter` beans.
 
 If an OpenTelemetry `MeterProvider` bean is found, it is automatically registered on the `BatchSpanProcessor`.
 
