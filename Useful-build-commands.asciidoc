@@ -47,8 +47,13 @@ To run Bomr, you need to have a `~/.bomr.properties` file containing GitHub deta
 [source,properties]
 ----
 bomr.github.username=myusername
-bomr.github.password=ghp_...
+bomr.github.password=github_pat_…
 ----
+
+`bomr.github.password` should be a https://github.blog/2022-10-18-introducing-fine-grained-personal-access-tokens-for-github/[fine-grained personal access token].
+The token should have `spring-projects` as the resource owner, grant access to `spring-projects/spring-boot` with read and write permissions for issues and nothing more.
+
+
 
 === Upgrading to New Releases
 To upgrade to new releases, use the `bomrUpgrade` task.
