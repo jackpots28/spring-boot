@@ -1,4 +1,7 @@
-:reference-docs: https://docs.spring.io/spring-boot/docs/3.2.0-M1/reference/html/
+:version: 3.2.0-M1
+:reference-docs: https://docs.spring.io/spring-boot/docs/{version}/reference/html/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
+:maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
 
 = Spring Boot 3.2.0-M1 Release Notes
 
@@ -124,6 +127,14 @@ RestTemplateBuilder restTemplateBuilder(RestTemplateBuilderConfigurer configurer
 }
 ----
 
+
+
+=== Docker Image Building
+
+
+==== Docker Host Configuration
+The `spring-boot:build-image` Maven goal and `bootBuildImage` Gradle task now use Docker CLI configuration files to determine the host address and other connection details for the Docker daemon that should be used by default. 
+See the {gradle-plugin-docs}/#build-image.docker-daemon[Gradle] and {maven-plugin-docs}/#build-image.docker-daemon[Maven] plugin documentation for more information. 
 
 
 === Additional OAuth2 Token Validators
