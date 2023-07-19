@@ -81,6 +81,8 @@ If an OpenTelemetry `MeterProvider` bean is found, it is automatically registere
 
 Micrometer Tracing's `ObservationHandler` beans are automatically registered on the `ObservationConfig`. Before Spring Boot 3.2.0, uncategorized handlers have been registered before the categorized ones. This has been flipped, categorized handlers are now registered before the uncategorized ones. See https://github.com/spring-projects/spring-boot/issues/34399[#34399] for details.
 
+The default format for B3 trace propagation has been changed from single-no-parent to https://github.com/openzipkin/b3-propagation#single-header[single].
+
 ==== Observability in Tests
 Before Spring Boot 3.2 the whole Micrometer Tracing, Brave and OpenTelemetry infrastructure has been disabled when running integration tests.
 This has been reworked: only the minimum number of beans are disabled so that no spans are sent to backends (see https://github.com/spring-projects/spring-boot/issues/35354[#35354] for the list of beans which will be disabled).
