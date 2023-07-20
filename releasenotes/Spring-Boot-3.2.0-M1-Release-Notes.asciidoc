@@ -156,7 +156,6 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Added a property to configure the maximum amount of connections for Jetty servers.
-* When registering `ObservationHandler`, custom handlers are now registered after the infrastructure handlers. See https://github.com/spring-projects/spring-boot/issues/34399[#34399] for details.
 * The port information logged when an embedded WebServer starts has been improved and made more consistent.
 * Added a property to configure the base `TimeUnit` of exported metrics in OTLP registry.
 * A new property, `flyway.postgresql.transactional-lock` can be used to configure Flyway's use of transactional locks with PostgreSQL.
