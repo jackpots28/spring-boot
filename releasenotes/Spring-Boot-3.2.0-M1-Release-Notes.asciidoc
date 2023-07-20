@@ -150,7 +150,15 @@ The integration uses the `symptoma/activemq` image.
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
 
-* …
+* https://github.com/spring-projects/spring-batch/releases/tag/v5.1.0-M1[Spring Batch 5.1.0-M1]
+* https://github.com/spring-projects/spring-data-bom/releases/tag/2023.1.0-M1[Spring Data 2023.1.0-M1]
+* https://github.com/spring-projects/spring-framework/releases/tag/v6.1.0-M3[Spring Framework 6.1.0-M3]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/2.2.0-M2[Spring HATEOAS 2.2.0-M2]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.2.0-M1[Spring Integration 6.2.0-M1]
+* https://github.com/spring-projects/spring-ldap/releases/tag/3.2.0-M1[Spring LDAP 3.2.0-M1]
+* https://github.com/spring-projects/spring-security/releases/tag/6.2.0-M1[Spring Security 6.2.0-M1]
+* https://github.com/spring-projects/spring-session/releases/tag/3.2.0-M1[Spring Session 3.2.0-M1]
+
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
