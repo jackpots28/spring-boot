@@ -141,6 +141,12 @@ The auto-configured `JwtDecoder` or `ReactiveJwtDecoder` will now use any `OAuth
 
 
 
+=== Service Connection Support for ActiveMQ
+Support for `ServiceConnection` has been added for ActiveMQ, with integration for both Testcontainers and Docker Compose.
+The integration uses the `symptoma/activemq` image.
+
+
+ 
 === Dependency Upgrades
 Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
 
