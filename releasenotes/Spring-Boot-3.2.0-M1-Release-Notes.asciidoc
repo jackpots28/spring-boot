@@ -86,6 +86,8 @@ Micrometer Tracing's `ObservationHandler` beans are automatically registered on 
 
 The default format for B3 trace propagation has been changed from single-no-parent to https://github.com/openzipkin/b3-propagation#single-header[single].
 
+`@Scheduled` methods are now instrumented for observability.
+
 ==== Observability in Tests
 Before Spring Boot 3.2 the whole Micrometer Tracing, Brave and OpenTelemetry infrastructure has been disabled when running integration tests.
 This has been reworked: only the minimum number of beans are disabled so that no spans are sent to backends (see https://github.com/spring-projects/spring-boot/issues/35354[#35354] for the list of beans which will be disabled).
