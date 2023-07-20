@@ -162,8 +162,23 @@ Spring Boot 3.2.0-M1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
-
+* https://activemq.apache.org/components/artemis/download/release-notes-2.29.0[Artemis 2.29]
+* https://github.com/openzipkin/brave/releases/tag/5.16.0[Brave 5.16]
+* Flyway 9.20
+* https://downloads.apache.org/kafka/3.5.0/RELEASE_NOTES.html[Kafka 3.5]
+* https://kotlinlang.org/docs/whatsnew19.html[Kotlin 1.9]
+* https://forum.liquibase.org/t/liquibase-4-23-0-released/8384[Liquibase 4.23]
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.12.0-M1[Micrometer 1.12.0-M1]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.2.0-M1[Micrometer Tracing 1.2.0-M1]
+* https://github.com/mockito/mockito/releases/tag/v5.4.0[Mockito 5.4]
+* https://dev.mysql.com/doc/relnotes/connector-j/8.1/en/[MySQL 8.1]
+* https://github.com/neo4j/neo4j-java-driver/releases/tag/5.10.0[Neo4j Java Driver 5.10]
+* OkHttp 4.11
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.28.0[OpenTelemetry 1.28]
+* Rabbit AMQP Client 5.18.0
+* https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v0.11.0[Rabbit Stream Client 0.11]
+* https://github.com/reactor/reactor/releases/tag/2023.0.0-M1[Reactor 2023.0.0-M1]
+* SnakeYAML 2.0
 
 
 === Miscellaneous
