@@ -94,6 +94,8 @@ With the requisite Eclipse plugins installed you can select `Gradle -> Existing 
 
 
 == Importing into IntelliJ IDEA
+The repository contains a `.idea` folder with useful settings such as code style, copyright headers. These are taken into account automatically.
+
 If you have performed a checkout of this repository already, use "`File`" -> "`Open`" and then select the root `build.gradle` file to import the code.
 
 Alternatively, you can let IntelliJ IDEA checkout the code for you. Use "`File`" -> "`New`" -> "`Project from Version Control`" and `https://github.com/spring-projects/spring-boot` for the URL.
@@ -109,16 +111,6 @@ If you haven't done so, install the formatter plugin so that proper formatting r
 * Select "`Plugins`".
 * Select the wheel and "`Install Plugin from Disk...`".
 * Select the jar file you've downloaded.
-
-
-
-=== Import additional code style
-The formatter does not cover all rules (such as order of imports) and an additional file needs to be added.
-
-* Select "`IntelliJ IDEA`" -> "`Preferences`".
-* Select "`Editor`" -> "`Code Style`".
-* Select the wheel and "`Import Scheme`" -> "`IntelliJ IDEA code style XML`".
-* Select `idea/codeStyleConfig.xml` from this repository.
 
 
 
