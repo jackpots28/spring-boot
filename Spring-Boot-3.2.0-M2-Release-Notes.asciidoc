@@ -29,7 +29,9 @@ Classes, methods, and properties that were deprecated in Spring Boot 3.0 have be
 TIP: Check link:Spring-Boot-3.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Observability improvements
 
+Observability for R2DBC has been added. To enable it, include the `io.r2dbc:r2dbc-proxy` dependency in your project.
 
 === Dependency Upgrades
 Spring Boot 3.2.0-M2 moves to new versions of several Spring projects:
