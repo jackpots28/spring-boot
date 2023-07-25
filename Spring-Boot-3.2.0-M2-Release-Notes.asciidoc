@@ -1,0 +1,49 @@
+:version: 3.2.0-M2
+:reference-docs: https://docs.spring.io/spring-boot/docs/{version}/reference/html/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
+:maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
+
+= Spring Boot 3.2.0-M2 Release Notes
+
+
+
+== Upgrading from Spring Boot 3.1
+
+
+
+=== Minimum Requirements Changes
+None.
+
+
+
+=== Deprecations from Spring Boot 3.0
+
+Classes, methods, and properties that were deprecated in Spring Boot 3.0 have been removed in this release. Please ensure that you aren’t calling deprecated methods before upgrading.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-3.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+
+=== Dependency Upgrades
+Spring Boot 3.2.0-M2 moves to new versions of several Spring projects:
+
+* TBD
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+* TBD
+
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+* TBD
+
+
+== Deprecations in Spring Boot 3.2.0-M2
+
+* TBD
