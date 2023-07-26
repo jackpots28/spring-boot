@@ -3,4 +3,4 @@ For now you can check out the release notes for the individual milestones:
 
 - https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.2.0-M2-Release-Notes[v3.2.0-M2 (preview)]
 
-- https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.2.0-M1-Release-Notes[v3.2.0-M1 (preview)]
+- https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.2.0-M1-Release-Notes[v3.2.0-M1]
