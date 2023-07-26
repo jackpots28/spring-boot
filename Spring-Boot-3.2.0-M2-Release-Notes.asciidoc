@@ -54,8 +54,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Add support for RabbitMQ container `forceStop` property.
-* Add support for Kafka `changeConsumerThreadName` property.
-* Auto-configure `Function<MessageListenerContainer, String>` bean to Kafka's `threadNameSupplier`.
+* Add support for Kafka MessageListenerContainer `changeConsumerThreadName` property.
+* Auto-configure `Function<MessageListenerContainer, String>` bean to Kafka MessageListenerContainer's `threadNameSupplier`.
 
 == Deprecations in Spring Boot 3.2.0-M2
 
