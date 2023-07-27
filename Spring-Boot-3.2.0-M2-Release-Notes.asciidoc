@@ -33,6 +33,8 @@ TIP: Check link:Spring-Boot-3.2.0-M2-Configuration-Changelog[the configuration c
 
 Observability for R2DBC has been added. To enable it, include the `io.r2dbc:r2dbc-proxy` dependency in your project.
 
+The auto-configuration for OpenTelemetry has been improved. If there's a bean of type `SdkLoggerProvider` or `SdkMeterProvider` in the context, it will automatically get registered on the `OpenTelemetry` bean.
+Additionally, OpenTelemetry's `Resource` is now exposed as a bean, and there's a new configuration property `management.opentelemetry.resource-attributes` which configure the resource attributes.
 
 
 === WebSocketServerSpec configuration
