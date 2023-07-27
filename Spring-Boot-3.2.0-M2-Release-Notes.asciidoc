@@ -28,6 +28,11 @@ Classes, methods, and properties that were deprecated in Spring Boot 3.0 have be
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Virtual threads
+
+If virtual threads are enabled, a virtual thread executor is auto-configured for the RabbitMQ listener.
+
+
 
 === Observability improvements
 
