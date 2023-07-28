@@ -30,8 +30,6 @@ TIP: Check link:Spring-Boot-3.2.0-M2-Configuration-Changelog[the configuration c
 
 === Support for Virtual Threads
 
-If virtual threads are enabled, a `VirtualThreads` bean will get auto-configured into the context. It can be used to get access to the virtual thread executor.
-
 A virtual thread executor is now auto-configured for the RabbitMQ listener if virtual threads are enabled.
 
 
@@ -65,6 +63,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Add support for RabbitMQ container `forceStop` property.
 * Add support for Kafka MessageListenerContainer `changeConsumerThreadName` property.
 * Auto-configure `Function<MessageListenerContainer, String>` bean to Kafka MessageListenerContainer's `threadNameSupplier`.
+* `@ConditionalOnVirtualThreads` has been superseded by `@ConditionalOnThreading(Threading.VIRTUAL)`.
 
 == Deprecations in Spring Boot 3.2.0-M2
 
