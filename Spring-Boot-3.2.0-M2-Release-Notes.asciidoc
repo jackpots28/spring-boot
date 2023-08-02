@@ -49,6 +49,13 @@ The `WebSocketServerSpec` used by the auto-configuration can be customized using
 
 
 
+=== Neo4j `AuthTokenManager`
+If an `AuthTokenManager` bean is defined, it will be used for authentication with Neo4j.
+Such a bean takes precedence over the `spring.neo4j.authentication.*` properties.
+An `AuthTokenManager` bean is ignored if custom `Neo4jConnectionDetails` are defined, for example for a service connection to a Testcontainers or Docker Compose managed database.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M2 moves to new versions of several Spring projects:
 
