@@ -77,6 +77,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Add support for Kafka MessageListenerContainer `changeConsumerThreadName` property.
 * Auto-configure `Function<MessageListenerContainer, String>` bean to Kafka MessageListenerContainer's `threadNameSupplier`.
 * `@ConditionalOnVirtualThreads` has been superseded by `@ConditionalOnThreading(Threading.VIRTUAL)`.
+* When using GraalVM, resource hints for `messages.properties` and `messages_*.properties` are now provided automatically.
+
+
 
 == Deprecations in Spring Boot 3.2.0-M2
 
