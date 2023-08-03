@@ -30,6 +30,8 @@ TIP: Check link:Spring-Boot-3.2.0-M2-Configuration-Changelog[the configuration c
 
 === Support for Virtual Threads
 
+The `synchronized` blocks in Spring Boot have been revised and switched to `Lock` when they guard long-running operations.
+
 A virtual thread executor is now auto-configured for the RabbitMQ listener if virtual threads are enabled.
 
 A virtual thread executor is now auto-configured for the Kafka listener if virtual threads are enabled.
