@@ -48,6 +48,19 @@ The auto-configuration for OpenTelemetry has been improved. If there's a bean of
 Additionally, OpenTelemetry's `Resource` is now exposed as a bean, and there's a new configuration property `management.opentelemetry.resource-attributes` which configures the resource attributes.
 
 
+=== Docker Image Building
+
+==== Default CNB Builders Upgraded
+
+The default CNB builders used when building images with the Maven and Gradle plugin have changed. 
+When the GraalVM plugin is applied to the build, the new default builder is `paketobuildpacks:builder-jammy-tiny`. 
+Otherwise, the new default builder is `paketobuildpacks:builder-jammy-base`.
+See the https://paketo.io/docs/reference/builders-reference/[Paketo documentation] for more information on these builders. 
+
+The previous default builders included a run image based on Ubuntu 18.04, and the new defaults include a run image based on Ubuntu 22.04. 
+This means that any images built with the new defaults will be based on Ubuntu 22.04.
+
+
 === WebSocketServerSpec configuration
 The `WebSocketServerSpec` used by the auto-configuration can be customized using properties of the `spring.rsocket.server.spec` namespace.
 
