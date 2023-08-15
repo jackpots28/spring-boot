@@ -30,7 +30,7 @@ There is no open source version of jOOQ that is compatible with both Java 8 and 
 
 
 
-=== Microsoft SQL Server JDBC Drive 10
+=== Microsoft SQL Server JDBC Driver 10
 Spring Boot 2.7 has upgrade the MSSQL driver from v9 to v10.
 The updated driver now enables encryption by default which may break existing applications.
 You can read about the change in the "Breaking Changes" section of https://thewindowsupdate.com/2022/02/01/jdbc-driver-10-2-for-sql-server-released/[this article].
