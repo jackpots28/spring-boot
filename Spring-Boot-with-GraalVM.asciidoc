@@ -41,7 +41,7 @@ To work around the problem, apply Kotlin's Gradle plugin first.
 
 * WebJars are not recommended with native images since the `webjars-locator-core` dependency involves unsupported resource scanning at runtime, and since WebJars dependencies lead to the inclusion of unneeded resources from `META-INF/resources/`. Consider alternative approaches like directly shipping the required frontend resources in the web application, potentially by leveraging build plugins like the https://github.com/node-gradle/gradle-node-plugin[gradle-node-plugin] for Gradle or the https://github.com/eirslett/frontend-maven-plugin[frontend-maven-plugin] for Maven (see https://spring.io/blog/2021/12/17/client-side-development-with-spring-boot-applications#building-and-bundling-with-node-js[related blog post]).
 
-== SQL
+== Databases
 
 
 
@@ -57,6 +57,11 @@ Automatic detection of Java migrations are not supported in native image, see ht
 
 === Hibernate
 Gradle projects written in Kotlin will fail with a `ClassCastException` when attempting to configure https://docs.jboss.org/hibernate/orm/6.1/userguide/html_single/Hibernate_User_Guide.html#tooling-gradle-enhancement[Hibernate's bytecode enhancement]. https://hibernate.atlassian.net/browse/HHH-15707[HHH-15707] is tracking the problem.
+
+
+=== Cassandra
+
+The Datastax Cassandra driver starting with 4.17.0 supports GraalVM's native image. To get this version of the driver with Spring Boot 3.0.x or 3.1.x, you'll need to override the `cassandra-driver.version` property in your build file.
 
 
 
