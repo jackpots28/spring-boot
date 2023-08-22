@@ -36,11 +36,11 @@ A virtual thread executor is now auto-configured for the RabbitMQ listener if vi
 
 A virtual thread executor is now auto-configured for the Kafka listener if virtual threads are enabled.
 
-==== Task execution
+==== Task Execution
 
 A `SimpleAsyncTaskExecutorBuilder` is now available in the application context and can be used to build a `SimpleAsyncTaskExecutor`. `SimpleAsyncTaskExecutorCustomizer` beans can be used to customize the built `SimpleAsyncTaskExecutor`. If virtual threads are enabled, the builder is auto-configured to use them.
 
-==== Task scheduling
+==== Task Scheduling
 
 A `SimpleAsyncTaskSchedulerBuilder` is now available in the application context and can be used to build `SimpleAsyncTaskScheduler`.
 `SimpleAsyncTaskSchedulerCustomizer` beans can be used to customize the built `SimpleAsyncTaskScheduler`. If virtual threads are enabled, the builder is auto-configured to use them.
@@ -49,7 +49,7 @@ When virtual threads are enabled, the `taskScheduler` bean will be a `SimpleAsyn
 The `spring.task.scheduling.thread-name-prefix` property and `spring.task.scheduling.simple.*` properties are applied.
 Other `spring.task.scheduling.*` properties are ignored as they are specific to a pool-based scheduler.
 
-=== Observability improvements
+=== Observability Improvements
 
 Observability for R2DBC has been added. To enable it, include the `io.r2dbc:r2dbc-proxy` dependency in your project.
 
@@ -71,13 +71,20 @@ This means that any images built with the new defaults will be based on Ubuntu 2
 
 
 
+==== Bind Mounts for Caches
+The build and launch caches used by CNB builders and buildpacks can now be configured to use bind mounts instead of named volumes. 
+This feature has been requested by users of BitBucket CI, which do not allow volumes to be accessed from CI pipelines. 
+See the {maven-plugin-docs}/#build-image.examples.caches[Maven] and {gradle-plugin-docs}/#build-image.examples.caches[Gradle] documentation for more information and examples. 
+
+
+
 === Support for `JdbcClient`
 Auto-configuration for {reference-docs}/data.html#data.sql.jdbc-client[`JdbcClient`] has been added, based on the presence of a `NamedParameterJdbcTemplate`.
 If the latter is auto-configured, properties of `spring.jdbc.template.*` are taken into account.
 
 
 
-=== WebSocketServerSpec configuration
+=== WebSocketServerSpec Configuration
 The `WebSocketServerSpec` used by the auto-configuration can be customized using properties of the `spring.rsocket.server.spec` namespace.
 
 
