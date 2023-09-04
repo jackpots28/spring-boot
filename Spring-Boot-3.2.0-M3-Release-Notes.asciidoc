@@ -32,7 +32,10 @@ Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* Micrometer 1.12.0-M2
+  ** This release includes a feature to https://github.com/micrometer-metrics/micrometer/pull/3996[widen the exemplar support].
+    Exemplars for all time series https://github.com/prometheus/prometheus/pull/11984[has been added in Prometheus 2.43.0].
+    If you're using a Prometheus version older than 2.43.0 and you're using Micrometer Tracing, please upgrade to Prometheus >= 2.43.0, otherwise metrics won't show up anymore.
 
 
 
