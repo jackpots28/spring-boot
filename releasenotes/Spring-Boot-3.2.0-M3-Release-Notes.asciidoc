@@ -48,7 +48,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* …
+* There's now virtual host support for RabbitMQ Stream. The virtual host for RabbitMQ Stream automatically uses the configured virtual host for RabbitMQ if not set explicitly. If that's not suitable for you, please set `spring.rabbitmq.stream.virtual-host` explicitly.
 
 
 
