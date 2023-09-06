@@ -50,7 +50,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * There's now virtual host support for RabbitMQ Stream. The virtual host for RabbitMQ Stream automatically uses the configured virtual host for RabbitMQ if not set explicitly. If that's not suitable for you, please set `spring.rabbitmq.stream.virtual-host` explicitly.
 
-
+* The handler for the welcome page now falls back to all MIME types when encountering an invalid `Accept` header. It further has the severity of the log message reduced to warn, and it will only log the stacktrace if the logger is configured for debug level.
 
 == Deprecations in Spring Boot 3.2.0-M3
 
