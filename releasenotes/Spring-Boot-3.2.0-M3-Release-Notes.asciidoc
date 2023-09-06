@@ -25,6 +25,12 @@ TIP: Check link:Spring-Boot-3.2.0-M3-Configuration-Changelog[the configuration c
 
 
 
+=== Spring for Apache Pulsar Support
+Spring Boot now includes auto-configuration support and starter POMs for the https://github.com/spring-projects/spring-pulsar[Spring for Apache Pulsar project].
+See the {reference-docs}messaging.html#messaging.pulsar[updated reference documentation] for full details.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
