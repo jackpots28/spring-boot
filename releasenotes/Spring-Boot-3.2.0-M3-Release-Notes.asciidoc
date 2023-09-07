@@ -13,11 +13,13 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 3.1
 
+=== Jetty 12
+Spring Boot now supports Jetty 12. Jetty 12 supports the Servlet 6.0 API, aligning it with both Tomcat and Undertow. Previously, if you were using Jetty with Spring Boot 3.x, the Servlet API had to be downgraded to 5.0. This is no longer necessary. Remove any override of the Servlet API version when upgrading.
+
 
 
 === Minimum Requirements Changes
-
-
+None.
 
 
 == New and Noteworthy
@@ -28,11 +30,6 @@ TIP: Check link:Spring-Boot-3.2.0-M3-Configuration-Changelog[the configuration c
 === Spring for Apache Pulsar Support
 Spring Boot now includes auto-configuration support and starter POMs for the https://github.com/spring-projects/spring-pulsar[Spring for Apache Pulsar project].
 See the {reference-docs}messaging.html#messaging.pulsar[updated reference documentation] for full details.
-
-
-
-=== Jetty 12
-Spring Boot now supports Jetty 12. Jetty 12 supports the Servlet 6.0 API, aligning it with both Tomcat and Undertow. Previously, if you were using Jetty with Spring Boot 3.x, the Servlet API had to be downgraded to 5.0. This is no longer necessary. Remove any override of the Servlet API version when upgrading.
 
 
 
