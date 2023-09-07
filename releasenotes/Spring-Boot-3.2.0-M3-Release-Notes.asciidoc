@@ -33,6 +33,12 @@ See the {reference-docs}messaging.html#messaging.pulsar[updated reference docume
 
 
 
+=== Broader Examplar Support in Micrometer 1.12
+Micrometer 1.12 includes a feature to https://github.com/micrometer-metrics/micrometer/pull/3996[broaden the exemplar support] that
+https://github.com/prometheus/prometheus/pull/11984[requires Prometheus 2.43 or later]. If you're using a Prometheus version older than 2.43.0 and you're using Micrometer Tracing, please upgrade to Prometheus >= 2.43.0, otherwise metrics won't show up anymore.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
@@ -40,10 +46,7 @@ Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* Micrometer 1.12.0-M2
-  ** This release includes a feature to https://github.com/micrometer-metrics/micrometer/pull/3996[widen the exemplar support].
-    Exemplars for all time series https://github.com/prometheus/prometheus/pull/11984[has been added in Prometheus 2.43.0].
-    If you're using a Prometheus version older than 2.43.0 and you're using Micrometer Tracing, please upgrade to Prometheus >= 2.43.0, otherwise metrics won't show up anymore.
+* …
 
 
 
@@ -51,7 +54,6 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * There's now virtual host support for RabbitMQ Stream. The virtual host for RabbitMQ Stream automatically uses the configured virtual host for RabbitMQ if not set explicitly. If that's not suitable for you, please set `spring.rabbitmq.stream.virtual-host` explicitly.
-
 * The handler for the welcome page now falls back to all MIME types when encountering an invalid `Accept` header. It further has the severity of the log message reduced to warn, and it will only log the stacktrace if the logger is configured for debug level.
 
 == Deprecations in Spring Boot 3.2.0-M3
