@@ -61,7 +61,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The handler for the welcome page now falls back to all MIME types when encountering an invalid `Accept` header. It further has the severity of the log message reduced to warn, and it will only log the stacktrace if the logger is configured for debug level.
 * Dependency management for Kotlin Serialization is now provided.
 * The auto-configured `JdbcClient` bean is now available in tests using `@JdbcTest` and `@DataJpaTest`.
-* `RestClientBuilderConfigurer`, that can be used to apply Spring Boot's defaults to a `RestClient.Builder` has been added.
+* `RestClientBuilderConfigurer`, that can be used to apply Spring Boot's defaults to a `RestClient.Builder`, has been added.
 
 
 
