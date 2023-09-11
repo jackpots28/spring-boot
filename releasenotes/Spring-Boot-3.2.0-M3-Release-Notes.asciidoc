@@ -62,6 +62,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Dependency management for Kotlin Serialization is now provided.
 * The auto-configured `JdbcClient` bean is now available in tests using `@JdbcTest` and `@DataJpaTest`.
 * `RestClientBuilderConfigurer`, that can be used to apply Spring Boot's defaults to a `RestClient.Builder`, has been added.
+* `spring.application.name` is now used for OpenTelemetry's `service.name` if no `service.name` has been set explicitly.
 
 
 
