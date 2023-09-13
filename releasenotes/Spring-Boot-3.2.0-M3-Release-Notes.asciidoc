@@ -63,7 +63,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The auto-configured `JdbcClient` bean is now available in tests using `@JdbcTest` and `@DataJpaTest`.
 * `RestClientBuilderConfigurer`, that can be used to apply Spring Boot's defaults to a `RestClient.Builder`, has been added.
 * `spring.application.name` is now used for OpenTelemetry's `service.name` if no `service.name` has been set explicitly.
-
+* The new property `spring.servlet.multipart.strict-servlet-compliance` sets whether multipart handling is only used for `multipart/form-data` requests.
 
 
 == Deprecations in Spring Boot 3.2.0-M3
