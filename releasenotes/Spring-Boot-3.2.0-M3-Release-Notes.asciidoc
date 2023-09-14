@@ -49,6 +49,9 @@ Spring Boot's Docker Compose integration now supports Neo4j.
 You must configure the `NEO4J_AUTH` environment variable in your compose YAML to disable authentication (a value of `none`) or to set a password for the `neo4j` user (a value of `neo4j/your-password`).
 
 
+=== Virtual threads
+
+* Spring Data Redis' `ClusterCommandExecutor` will now use virtual threads if enabled.
 
 === Dependency Upgrades
 Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
