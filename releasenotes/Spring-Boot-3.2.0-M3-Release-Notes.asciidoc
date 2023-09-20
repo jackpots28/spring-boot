@@ -53,6 +53,19 @@ You must configure the `NEO4J_AUTH` environment variable in your compose YAML to
 
 * Spring Data Redis' `ClusterCommandExecutor` will now use virtual threads if enabled.
 
+
+
+=== Docker Image Building
+
+==== Build Workspace Configuration
+The temporary build workspace used by CNB builders and buildpacks can now be configured to use a bind mount or a custom named volumes. 
+See the {maven-plugin-docs}/#build-image.examples.caches[Maven] and {gradle-plugin-docs}/#build-image.examples.caches[Gradle] documentation for more information and examples. 
+
+==== Security Options Configuration
+Security options that are applied to the CNB builder container can now be customized to support Docker environments that do now allow the default Linux security option `label=disable` to be used.
+See the {maven-plugin-docs}/#build-image.customization[Maven] and {gradle-plugin-docs}/#build-image.customization[Gradle] documentation for more information. 
+
+
 === Dependency Upgrades
 Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
