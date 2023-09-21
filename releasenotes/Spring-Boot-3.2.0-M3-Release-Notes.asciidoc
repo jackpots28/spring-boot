@@ -33,7 +33,7 @@ See the {reference-docs}messaging.html#messaging.pulsar[updated reference docume
 
 
 
-=== Broader Examplar Support in Micrometer 1.12
+=== Broader Exemplar Support in Micrometer 1.12
 Micrometer 1.12 includes a feature to https://github.com/micrometer-metrics/micrometer/pull/3996[broaden the exemplar support] that
 https://github.com/prometheus/prometheus/pull/11984[requires Prometheus 2.43 or later]. If you're using a Prometheus version older than 2.43.0 and you're using Micrometer Tracing, please upgrade to Prometheus >= 2.43.0, otherwise metrics won't show up anymore.
 
