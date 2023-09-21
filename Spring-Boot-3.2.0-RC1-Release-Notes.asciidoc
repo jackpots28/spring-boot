@@ -1,0 +1,46 @@
+:version: 3.2.0-RC1
+:reference-docs: https://docs.spring.io/spring-boot/docs/{version}/reference/html/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
+:maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
+
+= Spring Boot 3.2.0-RC1 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+- link:Spring-Boot-3.2.0-M3-Release-Notes[v3.2.0-M3]
+
+
+== Upgrading from Spring Boot 3.1
+
+
+
+=== Minimum Requirements Changes
+None.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-3.2.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+TODO
+
+
+
+=== Dependency Upgrades
+Spring Boot 3.2.0-RC1 moves to new versions of several Spring projects:
+
+TODO
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+TODO
+
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+TODO
+
+== Deprecations in Spring Boot 3.2.0-RC1
+
+TODO
