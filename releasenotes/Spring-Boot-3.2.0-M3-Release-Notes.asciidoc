@@ -69,7 +69,19 @@ See the {maven-plugin-docs}/#build-image.customization[Maven] and {gradle-plugin
 === Dependency Upgrades
 Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
-* …
+* Spring AMQP 3.1.0
+* Spring Authorization Server 1.2.0-M1
+* Spring Batch 5.1.0-M3
+* Spring Data Bom 2023.1.0-M3
+* Spring Framework 6.1.0-RC1
+* Spring GraphQL 1.2.3
+* Spring Integration 6.2.0-M3
+* Spring Kafka 3.1.0-M1
+* Spring LDAP 3.2.0
+* Spring Pulsar 1.0.0-M2
+* Spring Retry 2.0.3
+* Spring Security 6.2.0
+* Spring WS 4.0.6
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
