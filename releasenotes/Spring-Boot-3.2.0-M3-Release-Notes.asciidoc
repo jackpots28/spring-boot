@@ -51,7 +51,7 @@ You must configure the `NEO4J_AUTH` environment variable in your compose YAML to
 
 === Virtual threads
 
-* Spring Data Redis' `ClusterCommandExecutor` will now use virtual threads if enabled.
+Spring Data Redis' `ClusterCommandExecutor` will now use virtual threads if enabled.
 
 
 
