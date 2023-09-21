@@ -85,7 +85,14 @@ Spring Boot 3.2.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* Elasticsearch Client 8.10.1
+* Flyway 9.22.1
+* GraphQL Java 21.1
+* Hibernate 6.3.1.Final
+* MariaDB 3.2.0
+* Micrometer 1.12.0-M3
+* Micrometer Tracing 1.2.0-M3
+* SnakeYAML 2.2
 
 
 
@@ -99,7 +106,3 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `spring.application.name` is now used for OpenTelemetry's `service.name` if no `service.name` has been set explicitly.
 * The new property `spring.servlet.multipart.strict-servlet-compliance` sets whether multipart handling is only used for `multipart/form-data` requests.
 * There's now connection details support for OTLP metrics and traces. A connection details bean is automatically created if using Testcontainers or Docker Compose with the `otel/opentelemetry-collector-contrib` image.
-
-== Deprecations in Spring Boot 3.2.0-M3
-
-* …
