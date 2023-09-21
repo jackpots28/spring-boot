@@ -79,7 +79,7 @@ Configuration property changes between `3.2.0-M2` and `3.2.0-M3`
 
 | `spring.pulsar.admin.service-url`
 | `http://localhost:8080`
-| Pulsar web URL for the admin endpoint in the format '(http|https)://host:port'.
+| Pulsar web URL for the admin endpoint in the format '(http or https)://host:port'.
 
 | `spring.pulsar.client.authentication.param`
 |
@@ -103,7 +103,7 @@ Configuration property changes between `3.2.0-M2` and `3.2.0-M3`
 
 | `spring.pulsar.client.service-url`
 | `pulsar://localhost:6650`
-| Pulsar service URL in the format '(pulsar|pulsar+ssl)://host:port'.
+| Pulsar service URL in the format '(pulsar or pulsar+ssl)://host:port'.
 
 | `spring.pulsar.consumer.dead-letter-policy.dead-letter-topic`
 |
