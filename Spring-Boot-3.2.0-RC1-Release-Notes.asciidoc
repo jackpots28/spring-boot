@@ -14,6 +14,15 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== Auto-configured User Details Service
+The auto-configured `InMemoryUserDetailsManager` now backs off when one or more of `spring-security-oauth2-client`, `spring-security-oauth2-resource-server`, and `spring-security-saml2-service-provider` is on the classpath.
+Similarly, in reactive applications, the auto-configured `MapReactiveUserDetailsService` now backs off when one or more of `spring-security-oauth2-client` and `spring-security-oauth2-resource-server` is one the classpath.
+
+If you are using one of the above dependencies yet still require an `InMemoryUserDetailsManager` or `MapReactiveUserDetailsService` in your application, define the required bean in your application.
+
+
+
+
 === Minimum Requirements Changes
 None.
 
