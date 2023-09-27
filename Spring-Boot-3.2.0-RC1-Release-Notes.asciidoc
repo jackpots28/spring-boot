@@ -22,7 +22,6 @@ If you are using one of the above dependencies yet still require an `InMemoryUse
 
 
 
-
 === Minimum Requirements Changes
 None.
 
@@ -42,6 +41,12 @@ New properties have been introduced for configuring the sessions created by the 
 Similarly, a `spring.jms.listener.session.transacted` property has been introduced for the auto-configured `JmsMessageListenerContainer`.
 
 To align with these new properties, please note that the existing `spring.jms.listener.acknowledge-mode` property has been deprecated and `spring.jms.listener.session.acknowledge-mode` has been introduced as a replacement.
+
+
+
+=== Limited Message Body Size with RabbitMQ
+Recent versions of the Java client for RabbitMQ limit the maximum size of the body of an inbound message to 64MB by default.
+For the customization of this limit, the `spring.rabbitmq.max-inbound-message-body-size` configuration property has been introduced.
 
 
 
