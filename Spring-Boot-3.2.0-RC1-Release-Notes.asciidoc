@@ -40,7 +40,8 @@ New properties have been introduced for configuring the sessions created by the 
 - `spring.jms.template.session.transacted`
 
 Similarly, a `spring.jms.listener.session.transacted` property has been introduced for the auto-configured `JmsMessageListenerContainer`.
-Please note that, to align with these new properties, the existing `spring.jms.listener.acknowledge-mode` property has been deprecated with `spring.jms.listener.session.acknowledge-mode` introduced as a replacement.
+
+To align with these new properties, please note that the existing `spring.jms.listener.acknowledge-mode` property has been deprecated and `spring.jms.listener.session.acknowledge-mode` has been introduced as a replacement.
 
 
 
