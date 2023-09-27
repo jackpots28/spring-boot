@@ -31,7 +31,13 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.2.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-TODO
+
+
+=== Configuring Session Created By The Auto-configured JmsTemplate
+Two new properties have been introduced for configuring the sessions created by the auto-configured `JmsTemplate`:
+
+- `spring.jms.template.session.acknowledge-mode`
+- `spring.jms.template.session.transacted`
 
 
 
