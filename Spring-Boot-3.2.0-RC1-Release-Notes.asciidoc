@@ -58,4 +58,5 @@ TODO
 
 == Deprecations in Spring Boot 3.2.0-RC1
 
-* Deprecated configuration property `spring.jms.listener.concurrency`, please use `spring.jms.listener.min-concurrency` as replacement.
+* Configuration property `spring.jms.listener.concurrency` with replacement `spring.jms.listener.min-concurrency`.
+* Configuration property `spring.jms.listener.acknowledge-mode` with replacement `spring.jms.listener.session.acknowledge-mode`.
