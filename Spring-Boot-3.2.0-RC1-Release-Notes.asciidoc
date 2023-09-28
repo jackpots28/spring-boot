@@ -50,10 +50,16 @@ For the customization of this limit, the `spring.rabbitmq.max-inbound-message-bo
 
 
 === Connection validation on Oracle UCP datasources
-
 The default for connection validation on Oracle UCP datasources has been removed.
 Before 3.2.0-RC1 connection validation was enabled by default, this is no longer the case.
 If you need connection validation, set the configuration property `spring.datasource.oracleucp.validate-connection-on-borrow` to `true`.
+
+
+
+=== testAndDevelopmentOnly Gradle Configuration
+In addition to `developmentOnly`, Spring Boot's Gradle plugin now also creates a `testAndDevelopmentOnly` configuration.
+Unlike `developmentOnly`, dependencies in this new configuration are included in the test compile and runtime classpaths.
+It is primarily intended for applications that are using {reference-docs}features.html#features.testing.testcontainers.at-development-time[Testcontainers at development time].
 
 
 
