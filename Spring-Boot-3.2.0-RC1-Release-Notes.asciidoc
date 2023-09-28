@@ -49,6 +49,13 @@ Recent versions of the Java client for RabbitMQ limit the maximum size of the bo
 For the customization of this limit, the `spring.rabbitmq.max-inbound-message-body-size` configuration property has been introduced.
 
 
+=== Connection validation on Oracle UCP datasources
+
+The default for connection validation on Oracle UCP datasources has been removed.
+Before 3.2.0-RC1 connection validation was enabled by default, this is no longer the case.
+If you need connection validation, set the configuration property `spring.datasource.oracleucp.validate-connection-on-borrow` to `true`.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.2.0-RC1 moves to new versions of several Spring projects:
