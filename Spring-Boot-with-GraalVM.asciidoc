@@ -5,7 +5,8 @@
 * Signed JARs (used for example in the https://github.com/Azure/azure-sdk-for-java/issues/30320[Azure Java SDK]) are not supported out of the box. See https://github.com/spring-projects/spring-framework/issues/29019#issuecomment-1346133246[this comment on the spring-framework issue] for the proposed workaround.
 * GraalVM with Truffle (Ruby,JavaScript) as a native image does not work with Spring applications https://github.com/oracle/graal/issues/4473[because this disables inlining support].
 * Groovy, due to its dynamic nature, is not supported at the moment.
-* If a library dynamically loads a charset that's not detected during image build, this could result in a `UnsupportedEncodingException` at runtime. To work around that, you can add the `buildArgs.add('-H:+AddAllCharsets')` build option to the https://graalvm.github.io/native-build-tools/latest/gradle-plugin.html#configuration-options[native build tools build plugin configuration]. 
+* If a library dynamically loads a charset that's not detected during image build, this could result in a `UnsupportedEncodingException` at runtime. To work around that, you can add the `buildArgs.add('-H:+AddAllCharsets')` build option to the https://graalvm.github.io/native-build-tools/latest/gradle-plugin.html#configuration-options[native build tools build plugin configuration].
+* Coordinated Restore at Checkpoint (CRaC) and GraalVM are not supported in combination. A dependency on `org.crac:crac` should be avoided as it will make reachable code paths that do not work in a native image.
 
 == Kotlin
 
