@@ -18,6 +18,14 @@ Spring Boot now supports Jetty 12. Jetty 12 supports the Servlet 6.0 API, aligni
 
 
 
+=== H2 2.2
+Spring Boot now uses H2 2.2 by default.
+To continue using a database from earlier version of H2 it may be necessary to perform a data migration.
+Before upgrading, export the database using the `SCRIPT` command.
+Create an empty database with the new version of H2 and then import the data using the `RUNSCRIPT` command.
+
+
+
 === Minimum Requirements Changes
 None.
 
