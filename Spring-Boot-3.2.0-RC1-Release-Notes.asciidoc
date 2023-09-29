@@ -78,7 +78,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The `WebClient` based Zipkin sender now honors the timeouts set through the configuration properties.
 * Any `TransactionExecutionListener` beans are now added to the auto-configured transaction manager.
-* Transaction manager customization now applies to any type of `TransactionManager`, not just `PlatformTransactionManager`
+* Transaction manager customization now applies to any type of `TransactionManager`, not just `PlatformTransactionManager`.
+* https://github.com/awaitility/awaitility[Awaitility] (`org.awaitility:awaitility`) is now part of `spring-boot-starter-test`.
 
 
 == Deprecations in Spring Boot 3.2.0-RC1
