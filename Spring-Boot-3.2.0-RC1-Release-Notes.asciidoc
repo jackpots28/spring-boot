@@ -76,7 +76,7 @@ TODO
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-TODO
+* The `WebClient` based Zipkin sender now honors the timeouts set through the configuration properties.
 
 == Deprecations in Spring Boot 3.2.0-RC1
 
