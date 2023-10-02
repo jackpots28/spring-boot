@@ -64,6 +64,7 @@ It is primarily intended for applications that are using {reference-docs}feature
 
 === Observability improvements
 You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`] and `@Counted` annotations.
+The aspects for them are now auto-configured.
 
 
 
