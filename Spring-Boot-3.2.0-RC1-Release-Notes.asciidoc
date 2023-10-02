@@ -62,6 +62,10 @@ Unlike `developmentOnly`, dependencies in this new configuration are included in
 It is primarily intended for applications that are using {reference-docs}features.html#features.testing.testcontainers.at-development-time[Testcontainers at development time].
 
 
+=== Observability improvements
+You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`] and `@Counted` annotations.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.2.0-RC1 moves to new versions of several Spring projects:
