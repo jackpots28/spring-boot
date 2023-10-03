@@ -490,3 +490,4 @@ It can be used to detect when an application has been deployed as a war to a Ser
 - `SpringApplication#refresh(ApplicationContext)` has been deprecated in favour of `SpringApplication#refresh(ConfigurableApplicationContext)`.
 - The `ON_TRACE_PARAM` used with the `server.error.include-stacktrace` property has been renamed to `ON_PARAM`.
 - `org.springframework.boot.autoconfigure.elasticsearch.rest.RestClientBuilderCustomizer` has been deprecated in favor of `org.springframework.boot.autoconfigure.elasticsearch.RestClientBuilderCustomizer`
+- The `getErrorPath()` method on `org.springframework.boot.web.servlet.error.ErrorController` has been deprecated in favor of settings the `server.error.path` property
