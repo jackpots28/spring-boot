@@ -66,6 +66,9 @@ It is primarily intended for applications that are using {reference-docs}feature
 You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`] and `@Counted` annotations.
 The aspects for them are now auto-configured if you have AspectJ on the classpath.
 
+There's a new configuration property `spring.reactor.context-propagation`, which controls the context propagation in reactive pipelines.
+To automatically propagate observations, trace ids and span ids in your reactive pipelines, set the property to `auto`.
+
 
 
 === Dependency Upgrades
