@@ -63,7 +63,7 @@ It is primarily intended for applications that are using {reference-docs}feature
 
 
 === Observability improvements
-You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`] and `@Counted` annotations.
+You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`], `@Counted`, `@NewSpan` and `@ContinueSpan` annotations.
 The aspects for them are now auto-configured if you have AspectJ on the classpath.
 
 There's a new configuration property named `spring.reactor.context-propagation`, which controls the context propagation in reactive pipelines.
