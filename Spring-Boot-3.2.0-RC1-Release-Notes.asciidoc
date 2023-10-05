@@ -88,7 +88,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Any `TransactionExecutionListener` beans are now added to the auto-configured transaction manager.
 * Transaction manager customization now applies to any type of `TransactionManager`, not just `PlatformTransactionManager`.
 * https://github.com/awaitility/awaitility[Awaitility] (`org.awaitility:awaitility`) is now part of `spring-boot-starter-test`.
-
+* Add property to verify keys when using PEM SSL bundles.
+* Add support for CSP authentication when using Wavefront.
 
 == Deprecations in Spring Boot 3.2.0-RC1
 * Configuration property `spring.jms.listener.concurrency` with replacement `spring.jms.listener.min-concurrency`.
