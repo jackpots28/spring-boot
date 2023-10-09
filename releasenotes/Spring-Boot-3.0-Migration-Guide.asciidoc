@@ -287,7 +287,7 @@ If your application gathers and exports metrics, you should be aware of the foll
 ==== Deprecation of the Spring Boot 2.x instrumentation
 
 As a result of the integration with the Observation support, we are now deprecating the previous instrumentation.
-The filters, interceptors performing the actual instrumentation have been removed entirely, as entire classes of bugs could not be resolved and the risk of duplicate instrumentation was too high. For example, the `WebMvcMetricsFilter` has been deleted entirely and is effectively replaced by Spring Framework's `ServerHttpObservationFilter`.
+The filters, interceptors performing the actual instrumentation have been removed entirely, as entire classes of bugs could not be resolved and the risk of duplicate instrumentation was too high. For example, the `WebMvcMetricsFilter` has been deleted entirely and is effectively replaced by Spring Framework's `ServerHttpObservationFilter`. On the client side, the `MetricsRestTemplateCustomizer` has been removed and a `ObservationRestTemplateCustomizer` is applied instead on the `RestTemplateBuilder` bean.
 The corresponding `*TagProvider` `*TagContributor` and `*Tags` classes have been deprecated.
 They are not used by default anymore by the observation instrumentation.
 We are keeping them around during the deprecation phase so that developers can migrate their existing infrastructure to the new one.
