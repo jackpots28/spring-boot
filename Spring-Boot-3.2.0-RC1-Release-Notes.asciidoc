@@ -33,7 +33,7 @@ TIP: Check link:Spring-Boot-3.2.0-RC1-Configuration-Changelog[the configuration 
 
 
 === Virtual threads
-There's a new property called `spring.main.keep-alive`. When set to `true`, the JVM is kept alive, even if all other threads are virtual threads.
+There's a new property called `spring.main.keep-alive`. When set to `true`, the JVM is kept alive, even if all other threads are virtual (or daemon) threads.
 
 
 
