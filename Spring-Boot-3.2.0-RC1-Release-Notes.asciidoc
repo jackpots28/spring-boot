@@ -76,7 +76,24 @@ To automatically propagate observations, trace ids and span ids in your reactive
 
 
 
-=== SSL Bundle support for RabbitMQ
+=== SSL Bundles
+
+==== Reloading
+SSL bundles can now be automatically reloaded when the trust material changes.
+A bundle must opt in to this functionality by settings its `reload-on-update` property to `true`.
+The consumer of the bundle must also support reloading.
+
+Consumers that support reloading are:
+
+- Netty web server
+- Tomcat web server
+
+More information about reloading of SSL bundles can be found {reference-docs}features.html#features.ssl.reloading[in the reference documentation].
+
+
+
+
+==== Support for RabbitMQ
 RabbitMQ connections can now be configured to use SSL trust material from an SSL bundle with a `spring.rabbitmq.ssl.bundle` property, as an alternative to providing trust material as Java keystore files using `spring.rabbitmq.ssl.key-store`, `spring.rabbitmq.ssl.trust-store`, and related properties. 
 
 
