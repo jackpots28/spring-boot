@@ -119,6 +119,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `restTemplateBuilderConfigurer` bean is no longer backing off on user-defined beans. If you had your own `restTemplateBuilderConfigurer` bean, please remove it. 
   See https://github.com/spring-projects/spring-boot/issues/36264[#36264] for details.
 * The features declared in Jackson's `EnumFeature` and `JsonNodeFeature` can now be enabled and disabled using the configuration properties `spring.jackson.datatype.enum.*` and `spring.jackson.datatype.jsonnode.*` respectively.
+* Additional build info properties can now have lazy values by using a `Provider`.
 
 == Deprecations in Spring Boot 3.2.0-RC1
 * Configuration property `spring.jms.listener.concurrency` with replacement `spring.jms.listener.min-concurrency`.
