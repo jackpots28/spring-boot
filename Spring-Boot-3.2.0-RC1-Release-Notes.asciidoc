@@ -105,6 +105,7 @@ More information about reloading of SSL bundles can be found {reference-docs}fea
 RabbitMQ connections can now be configured to use SSL trust material from an SSL bundle with a `spring.rabbitmq.ssl.bundle` property, as an alternative to providing trust material as Java keystore files using `spring.rabbitmq.ssl.key-store`, `spring.rabbitmq.ssl.trust-store`, and related properties. 
 
 
+
 === Dependency Upgrades
 Spring Boot 3.2.0-RC1 moves to new versions of several Spring projects:
 
@@ -128,6 +129,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
   See https://github.com/spring-projects/spring-boot/issues/36264[#36264] for details.
 * The features declared in Jackson's `EnumFeature` and `JsonNodeFeature` can now be enabled and disabled using the configuration properties `spring.jackson.datatype.enum.*` and `spring.jackson.datatype.jsonnode.*` respectively.
 * Additional build info properties can now have lazy values by using a `Provider`.
+* When auto-configuring `MockMvc`, filters are now registered using the dispatcher types and init parameters from their registration bean.
 
 == Deprecations in Spring Boot 3.2.0-RC1
 * Configuration property `spring.jms.listener.concurrency` with replacement `spring.jms.listener.min-concurrency`.
