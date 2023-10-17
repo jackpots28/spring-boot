@@ -33,7 +33,15 @@ TIP: Check link:Spring-Boot-3.2.0-RC1-Configuration-Changelog[the configuration 
 
 
 === Virtual threads
+
+==== Keeping the JVM Alive
 There's a new property called `spring.main.keep-alive`. When set to `true`, the JVM is kept alive, even if all other threads are virtual (or daemon) threads.
+
+
+
+==== Spring for Apache Pulsar
+When virtual threads are enabled, Spring for Apache Pulsar will now be configured to use them.
+Specially the auto-configured `ConcurrentPulsarListenerContainerFactory` will use a `VirtualThreadTaskExector` for its consumer task executor. Similarly, the auto-configured `DefaultPulsarReaderContainerFactory` will use a `VirtualThreadTaskExecutor` for its reader task executor.
 
 
 
