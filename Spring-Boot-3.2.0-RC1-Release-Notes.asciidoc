@@ -101,8 +101,8 @@ More information about reloading of SSL bundles can be found {reference-docs}fea
 
 
 
-==== Support for RabbitMQ
-RabbitMQ connections can now be configured to use SSL trust material from an SSL bundle with a `spring.rabbitmq.ssl.bundle` property, as an alternative to providing trust material as Java keystore files using `spring.rabbitmq.ssl.key-store`, `spring.rabbitmq.ssl.trust-store`, and related properties. 
+==== Support for RabbitMQ and Apache Kafka
+RabbitMQ and Apache Kafka connections can now be configured to use SSL trust material from an SSL bundle with `spring.rabbitmq.ssl.bundle` and `spring.kafka.ssl.bundle` properties, as an alternative to providing trust material as Java keystore files using existing `spring.rabbitmq.ssl` and `spring.kafka.ssl` properties. 
 
 
 
