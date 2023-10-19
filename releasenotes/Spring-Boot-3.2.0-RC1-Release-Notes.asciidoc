@@ -22,6 +22,12 @@ If you are using one of the above dependencies yet still require an `InMemoryUse
 
 
 
+=== Oracle UCP DataSource
+The Oracle UCP DataSource no longer sets `validateConnectionOnBorrow` to `true` by default.
+If you need to restore the old behavior you can set the `spring.datasource.oracleucp.validate-connection-on-borrow` application property to `true`.
+
+
+
 === Minimum Requirements Changes
 None.
 
