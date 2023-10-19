@@ -34,6 +34,8 @@ TIP: Check link:Spring-Boot-3.2.0-RC1-Configuration-Changelog[the configuration 
 
 === Virtual threads
 
+
+
 ==== Keeping the JVM Alive
 There's a new property called `spring.main.keep-alive`. When set to `true`, the JVM is kept alive, even if all other threads are virtual (or daemon) threads.
 
@@ -62,6 +64,7 @@ Recent versions of the Java client for RabbitMQ limit the maximum size of the bo
 For the customization of this limit, the `spring.rabbitmq.max-inbound-message-body-size` configuration property has been introduced.
 
 
+
 === Connection validation on Oracle UCP datasources
 The default for connection validation on Oracle UCP datasources has been removed.
 Before 3.2.0-RC1 connection validation was enabled by default, this is no longer the case.
@@ -75,6 +78,7 @@ Unlike `developmentOnly`, dependencies in this new configuration are included in
 It is primarily intended for applications that are using {reference-docs}features.html#features.testing.testcontainers.at-development-time[Testcontainers at development time].
 
 
+
 === Observability improvements
 You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`], `@Counted`, `@NewSpan` and `@ContinueSpan` annotations.
 The aspects for them are now auto-configured if you have AspectJ on the classpath.
@@ -85,6 +89,8 @@ To automatically propagate observations, trace ids and span ids in your reactive
 
 
 === SSL Bundles
+
+
 
 ==== Reloading
 SSL bundles can now be automatically reloaded when the trust material changes.
@@ -97,7 +103,6 @@ Consumers that support reloading are:
 - Tomcat web server
 
 More information about reloading of SSL bundles can be found {reference-docs}features.html#features.ssl.reloading[in the reference documentation].
-
 
 
 
@@ -116,6 +121,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 TODO
 
 
+
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
@@ -130,6 +136,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The features declared in Jackson's `EnumFeature` and `JsonNodeFeature` can now be enabled and disabled using the configuration properties `spring.jackson.datatype.enum.*` and `spring.jackson.datatype.jsonnode.*` respectively.
 * Additional build info properties can now have lazy values by using a `Provider`.
 * When auto-configuring `MockMvc`, filters are now registered using the dispatcher types and init parameters from their registration bean.
+
+
 
 == Deprecations in Spring Boot 3.2.0-RC1
 * Configuration property `spring.jms.listener.concurrency` with replacement `spring.jms.listener.min-concurrency`.
