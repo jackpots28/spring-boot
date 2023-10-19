@@ -192,7 +192,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The features declared in Jackson's `EnumFeature` and `JsonNodeFeature` can now be enabled and disabled using the configuration properties `spring.jackson.datatype.enum.*` and `spring.jackson.datatype.jsonnode.*` respectively.
 * Additional build info properties can now have lazy values by using a `Provider`.
 * When auto-configuring `MockMvc`, filters are now registered using the dispatcher types and init parameters from their registration bean.
-
+* Testcontainers can now be initialized in parallel. For this, set `spring.testcontainers.beans.startup` to `parallel`.
 
 
 == Deprecations in Spring Boot 3.2.0-RC1
