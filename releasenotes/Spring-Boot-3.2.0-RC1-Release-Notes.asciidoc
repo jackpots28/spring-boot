@@ -170,7 +170,19 @@ RabbitMQ and Apache Kafka connections can now be configured to use SSL trust mat
 === Dependency Upgrades
 Spring Boot 3.2.0-RC1 moves to new versions of several Spring projects:
 
-TODO
+- Spring AMQP 3.1.0-RC1
+- Spring Authorization Server 1.2.0-RC1
+- Spring Batch 5.1.0-RC1
+- Spring Data 2023.1.0-RC1
+- Spring Framework 6.1.0-RC1
+- Spring HATEOAS 2.2.0-RC1
+- Spring Integration 6.2.0-RC1
+- Spring LDAP 3.2.0-RC1
+- Spring Kafka 3.1.0-RC1
+- Spring Pulsar 1.0.0-RC1
+- Spring Security 6.2.0-RC1
+- Spring Session 3.2.0-RC1
+
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
