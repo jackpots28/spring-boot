@@ -186,16 +186,16 @@ Spring Boot 3.2.0-RC1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-- Jedis 5.0
-- Kafka 3.6
-- Logj42 2.21
-- Micrometer 1.12.0-RC1
-- Micrometer Tracing 1.2.0-RC1
-- Mongo DB 4.11
-- OkHttp 4.12
-- Reactor 2023.0.0-RC1
-- Selenium 4.14
-- Selenium HtmlUnit 4.13
+- https://github.com/redis/jedis/releases/tag/v5.0.0[Jedis 5.0]
+- https://www.confluent.io/en-gb/blog/introducing-apache-kafka-3-6/[Kafka 3.6]
+- https://logging.apache.org/log4j/2.x/release-notes.html#release-notes-2-21-0[Log4j 2.21]
+- https://github.com/micrometer-metrics/micrometer/releases/tag/v1.12.0-RC1[Micrometer 1.12.0-RC1]
+- https://github.com/micrometer-metrics/tracing/releases/tag/v1.2.0-RC1[Micrometer Tracing 1.2.0-RC1]
+- https://www.mongodb.com/community/forums/t/mongodb-java-driver-4-11-released/248657[Mongo Java Driver 4.11]
+- https://square.github.io/okhttp/changelogs/changelog_4x/#version-4120[OkHttp 4.12]
+- https://github.com/reactor/reactor/releases/tag/2023.0.0-RC1[Reactor 2023.0.0-RC1]
+- https://www.selenium.dev/blog/2023/selenium-4-14-released/[Selenium 4.14]
+- https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit3-driver-4.13.0[Selenium HtmlUnit 4.13]
 
 
 
