@@ -208,6 +208,19 @@ The property only applies when `spring.kafka.listener.async-mode` is set to `man
 Auto-configuration for the https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/8.3/index.html[new Elasticsearch Java Client] has been introduced.
 It can be configured using the existing `spring.elasticsearch.*` configuration properties.
 
+The auto-configuration for the new client does not use the auto-configured `ObjectMapper` for JSON mapping.
+This is to prevent clashes between the needs of the application and the needs of Elasticsearch.
+To control the `ObjectMapper` that is used, define a `JacksonJsonpMapper` bean.
+For example, the following configuration will result in the Elastic client using the context's `ObjectMapper`:
+
+[source,java]
+----
+@Bean
+JacksonJsonpMapper jacksonJsonpMapper(ObjectMapper objectMapper) {
+	return new JacksonJsonpMapper(objectMapper);
+}
+----
+
 
 
 ==== Auto-configuration of JdkClientHttpConnector
