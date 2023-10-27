@@ -75,6 +75,9 @@ If a health indicator that does not exist has been included or excluded, startup
 This validation can be disabled, restoring the behavior of earlier versions, by setting `management.endpoint.health.validate-group-membership` to `false`.
 
 
+=== Switch to `maven.compiler.release`
+
+The `spring-boot-starter-parent` now uses `maven.compiler.release` instead of `maven.compiler.source` and `maven.compiler.target`. The `source` and `target` properties have been removed. If you use them somewhere in your build, please migrate to `maven.compiler.release`.
 
 === Minimum Requirements Changes
 None.
