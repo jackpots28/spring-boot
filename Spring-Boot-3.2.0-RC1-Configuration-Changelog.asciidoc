@@ -1,0 +1,100 @@
+Configuration property changes between `3.2.0-M3` and `3.2.0-RC1`
+
+
+
+== Deprecated in 3.2.0-RC1
+|======================
+| Key | Replacement | Reason
+
+| `spring.jms.listener.acknowledge-mode`
+| `spring.jms.listener.session.acknowledge-mode`
+|
+
+| `spring.jms.listener.concurrency`
+| `spring.jms.listener.min-concurrency`
+|
+|======================
+
+
+
+== Added in 3.2.0-RC1
+|======================
+| Key | Default value | Description
+
+| `management.wavefront.api-token-type`
+|
+| Type of the API token.
+
+| `spring.jackson.datatype.enum`
+|
+| Jackson on/off features for enums.
+
+| `spring.jackson.datatype.json-node`
+|
+| Jackson on/off features for JsonNodes.
+
+| `spring.jms.listener.min-concurrency`
+|
+| Minimum number of concurrent consumers.
+
+| `spring.jms.listener.session.acknowledge-mode`
+| `auto`
+| Acknowledge mode of the listener container.
+
+| `spring.jms.listener.session.transacted`
+|
+| Whether the listener container should use transacted JMS sessions.
+
+| `spring.jms.template.session.acknowledge-mode`
+| `auto`
+| Acknowledge mode used when creating sessions.
+
+| `spring.jms.template.session.transacted`
+| `false`
+| Whether to use transacted sessions.
+
+| `spring.kafka.admin.ssl.bundle`
+|
+| Name of the SSL bundle to use.
+
+| `spring.kafka.consumer.ssl.bundle`
+|
+| Name of the SSL bundle to use.
+
+| `spring.kafka.producer.ssl.bundle`
+|
+| Name of the SSL bundle to use.
+
+| `spring.kafka.ssl.bundle`
+|
+| Name of the SSL bundle to use.
+
+| `spring.kafka.streams.ssl.bundle`
+|
+| Name of the SSL bundle to use.
+
+| `spring.main.keep-alive`
+| `false`
+| Whether to keep the application alive even if there are no more non-daemon threads.
+
+| `spring.rabbitmq.max-inbound-message-body-size`
+| `64MB`
+| Maximum size of the body of inbound (received) messages.
+
+| `spring.rabbitmq.ssl.bundle`
+|
+| SSL bundle name.
+
+| `spring.reactor.context-propagation`
+| `limited`
+| Context Propagation support mode for Reactor operators.
+
+| `spring.ssl.bundle.watch.file.quiet-period`
+| `10s`
+| Quiet period, after which changes are detected.
+|======================
+
+
+
+== Removed in 3.2.0-RC1
+_None_.
