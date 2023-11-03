@@ -44,7 +44,10 @@ Third-party dependencies have also been updated, the more noteworthy of which ar
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* TBD
+* Fixing several nested JAR bugs that were identified in RC1
+* Updating some internals of our SSL bundle support
+* Supporting SSL verification on a per-store basis
+* Support for an `spring.kafka.template.observation-enabled` property to support Micrometer observations
 
 
 == Deprecations in Spring Boot 3.2.0-RC2
