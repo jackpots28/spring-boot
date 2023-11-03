@@ -37,7 +37,21 @@ The previous URL format of `jar:file:/dir/myjar.jar:BOOT-INF/lib/nested.jar!/com
 The updated code also makes use of `java.lang.ref.Cleaner` (which was part of JDK 9) for resource management.
 
 We have made every effort to ensure that, as much as possible, the new code is a transparent replacement for the previous implementation.
-We do not anticipate that most users will even notice the change.
+We do not anticipate that most users will even notice the change. One area where you may notice a change is if you were referring to one of the launcher classes directly as they have new names in the new default launcher:
+
+[cols="1,1"]
+|===
+|New | Classic
+
+| `org.springframework.boot.loader.launch.JarLauncher`
+| `org.springframework.boot.loader.JarLauncher`
+
+| `org.springframework.boot.loader.launch.PropertiesLauncher`
+| `org.springframework.boot.loader.PropertiesLauncher`
+
+| `org.springframework.boot.loader.launch.WarLauncher`
+| `org.springframework.boot.loader.WarLauncher`
+|===
 
 If you do find issues with the new implementation, however, we have provided a fallback option that will allow you to use the old code.
 
