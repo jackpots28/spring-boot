@@ -1,3 +1,7 @@
+Configuration property changes between `3.2.0-RC1` and `3.2.0-RC2`
+
+
+
 == Deprecated in 3.2.0-RC2
 |======================
 | Key | Replacement | Reason
