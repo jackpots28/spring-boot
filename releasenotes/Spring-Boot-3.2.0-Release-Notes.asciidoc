@@ -30,8 +30,8 @@ To restore the old behavior, set `management.otlp.tracing.endpoint=http://localh
 
 
 
-=== H2 2.2
-Spring Boot now uses H2 2.2 by default.
+=== H2 Version 2.2
+Spring Boot now uses version 2.2 of H2 by default.
 To continue using a database from earlier version of H2 it may be necessary to perform a data migration.
 Before upgrading, export the database using the `SCRIPT` command.
 Create an empty database with the new version of H2 and then import the data using the `RUNSCRIPT` command.
@@ -198,7 +198,7 @@ This means that your application code that is handling a web request, such as a 
 
 
 
-=== Blocking Execution with Spring WebFlux
+==== Blocking Execution with Spring WebFlux
 Spring WebFlux's support for block execution is auto-configured to use the `applicationTaskExecutor` bean when it is an `AsyncTaskExecutor`. 
 The `applicationTaskExecutor` is an `AsyncTaskExecutor` both by default and when virtual threads are enabled.
 
