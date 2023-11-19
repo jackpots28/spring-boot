@@ -204,7 +204,7 @@ The `applicationTaskExecutor` is an `AsyncTaskExecutor` both by default and when
 
 
 ==== Task Execution
-When virtual threads are enabled, the `applicationTaskExectuor` bean will be a `SimpleAsyncTaskExecutor` configured to use virtual threads.
+When virtual threads are enabled, the `applicationTaskExecutor` bean will be a `SimpleAsyncTaskExecutor` configured to use virtual threads.
 Anywhere that uses the application task executor, such as `@EnableAsync` when calling `@Async` methods, Spring MVC's asynchronous request processing, and Spring WebFlux's blocking execution support will now utilize virtual threads.
 As before, any `TaskDecorator` bean is applied to the auto-configured executor and the `spring.task.execution.thread-name-prefix` property is applied.
 Other `spring.task.execution.*` properties are ignored as they are specific to a pool-based executor.
