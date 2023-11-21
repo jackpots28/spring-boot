@@ -7,6 +7,7 @@
 * Groovy, due to its dynamic nature, is not supported at the moment.
 * If a library dynamically loads a charset that's not detected during image build, this could result in a `UnsupportedEncodingException` at runtime. To work around that, you can add the `buildArgs.add('-H:+AddAllCharsets')` build option to the https://graalvm.github.io/native-build-tools/latest/gradle-plugin.html#configuration-options[native build tools build plugin configuration].
 * Coordinated Restore at Checkpoint (CRaC) and GraalVM are not supported in combination. A dependency on `org.crac:crac` should be avoided as it will make reachable code paths that do not work in a native image.
+* Application context hierarchies are not supported by AOT processing or in a native image.
 
 == Kotlin
 
