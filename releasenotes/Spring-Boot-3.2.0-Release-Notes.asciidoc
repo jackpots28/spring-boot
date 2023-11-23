@@ -256,7 +256,7 @@ More information about reloading of SSL bundles can be found {reference-docs}fea
 
 
 === Observability Improvements
-You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`], `@Counted`, `@NewSpan`, `@ContinueSpan` and `@Observed` annotations.
+You can now use Micrometer's https://micrometer.io/docs/concepts#_the_timed_annotation[`@Timed`], `@Counted`, `@NewSpan`, `@ContinueSpan` and https://micrometer.io/docs/observation#_using_annotations_with_observed[`@Observed`] annotations.
 The aspects for them are now auto-configured if you have AspectJ on the classpath.
 
 Micrometer Tracing's `ObservationHandler` beans are automatically registered on the `ObservationConfig`.
