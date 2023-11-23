@@ -241,6 +241,10 @@ When virtual threads are enabled, the following technology specific integrations
 
 
 
+=== Initial support for JVM Checkpoint Restore
+Spring Boot 3.2 ships initial support for JVM Checkpoint Restore (https://openjdk.org/projects/crac/[Project CRaC]). See the https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#deployment.efficient.checkpoint-restore[related documentation] for more details.
+
+
 === SSL Bundle Reloading
 SSL bundles can now be automatically reloaded when the trust material changes.
 A bundle must opt in to this functionality by settings its `reload-on-update` property to `true`.
