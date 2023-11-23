@@ -275,7 +275,7 @@ Configuration property changes between `3.1.6` and `3.2.0`
 
 | `spring.pulsar.admin.service-url`
 | `http://localhost:8080`
-| Pulsar web URL for the admin endpoint in the format '(http|https)://host:port'.
+| Pulsar web URL for the admin endpoint in the format '(http or https)://host:port'.
 
 | `spring.pulsar.client.authentication.param`
 |
