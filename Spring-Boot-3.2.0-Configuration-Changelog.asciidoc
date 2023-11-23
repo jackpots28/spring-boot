@@ -299,7 +299,7 @@ Configuration property changes between `3.1.6` and `3.2.0`
 
 | `spring.pulsar.client.service-url`
 | `pulsar://localhost:6650`
-| Pulsar service URL in the format '(pulsar|pulsar+ssl)://host:port'.
+| Pulsar service URL in the format '(pulsar or pulsar+ssl)://host:port'.
 
 | `spring.pulsar.consumer.dead-letter-policy.dead-letter-topic`
 |
