@@ -11,7 +11,7 @@
 
 === Parameter Name Discovery
 The version of Spring Framework used by Spring Boot 3.2 no longer attempts to deduce parameter names by parsing bytecode.
-If you experience issues with dependency injection or property binding, you should double check that you are compiling with the `-parameters` option. See [this section of the "Upgrading to Spring Framework 6.x" wiki](https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-6.x#core-container) for more details.
+If you experience issues with dependency injection or property binding, you should double check that you are compiling with the `-parameters` option. See https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-6.x#core-container[this section of the "Upgrading to Spring Framework 6.x" wiki] for more details.
 
 
 
