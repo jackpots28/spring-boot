@@ -10,7 +10,7 @@
 
 
 === Logged Application Name
-The default log output now includes your application name whever you have a `spring.application.name` property set.
+The default log output now includes your application name whenever you have a `spring.application.name` property set.
 If you prefer the previous format, you can set `logging.include-application-name` to `false`.
 
 
