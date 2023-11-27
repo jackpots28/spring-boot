@@ -1,25 +1,29 @@
 == Spring Boot Support Policy
 Spring Boot follows the https://tanzu.vmware.com/support/oss[VMware Tanzu OSS support policy] for critical bugs and security issues.
+Dates for the support period of each Spring Boot branch can be found on the project's https://spring.io/projects/spring-boot#support[support page].
+
+In general terms, the OSS support policy means that:
 
 * Major versions will be supported for at least 3 years from the release date (but you must run a supported minor version).
 * Minor versions will be supported for at least 12 months.
 
 Commercial support is also available from VMware which offers an extended support period.
 
-All Spring Boot releases are publicly available from Maven Central. 
+Spring Boot OSS releases are publicly available from Maven Central. 
 Pre-release versions (snapshots, milestones, and release candidates) are publicly available from https://repo.spring.io.
-We do not have a private repository reserved only for paying customers.
 
 
 
-=== End of Life
-Spring Boot releases are marked as "end of life" when they are no longer supported or released in any form.
-If you are running an EOL version, you should upgrade as soon as possible.
+=== End of Support
+The project's https://spring.io/projects/spring-boot#support[support page] shows when support ends for each branch.
+When the end of support date is reached, no more OSS releases will be made and you should upgrade as soon as possible.
+If you are unable to upgrade, commercial support is also available.
 
-Spring Boot releases are usually marked end of life 27 months after they were released.
 
-Please note that a version can be out of support before it is end of life.
-During this time you should only expect releases for critical bugs or security issues.
+
+=== End of Commercial Support
+The project's https://spring.io/projects/spring-boot#support[support page] shows when commercial support ends for each branch.
+At this time, no further releases will be made and you should upgrade as soon as possible.
 
 
 
