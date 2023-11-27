@@ -1,4 +1,4 @@
-:version: 3.2.0-SNAPSHOT
+:version: 3.2.0
 :reference-docs: https://docs.spring.io/spring-boot/docs/{version}/reference/html/
 :gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
 :maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
