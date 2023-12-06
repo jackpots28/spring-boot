@@ -41,7 +41,7 @@ To work around the problem, apply Kotlin's Gradle plugin first.
 
 === Web MVC and WebFlux
 
-The optional usage of `@ModelAttribute` as supported by https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann-methods/modelattrib-method-args.html[Spring MVC] and https://docs.spring.io/spring-framework/reference/web/webflux/controller/ann-methods/modelattrib-method-args.html[Spring WebFlux] does not allow ahead-of-time inference of the needed data binding reflection hints. As a consequence, it is recommended to explicitly annotate the method parameters with `@ModelAttribute` where binding is required.
+* The optional usage of `@ModelAttribute` as supported by https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann-methods/modelattrib-method-args.html[Spring MVC] and https://docs.spring.io/spring-framework/reference/web/webflux/controller/ann-methods/modelattrib-method-args.html[Spring WebFlux] does not allow ahead-of-time inference of the needed data binding reflection hints. As a consequence, it is recommended to explicitly annotate the method parameters with `@ModelAttribute` where binding is required.
 
 === WebJars
 
