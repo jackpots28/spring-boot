@@ -154,7 +154,7 @@ See the {reference-docs}messaging.html#messaging.pulsar[updated reference docume
 
 === Logging Correlation IDs
 Spring Boot will now automatically log correlation ID whenever you are using Micrometer tracing.
-See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updated documenation] for details.
+See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updated documentation] for details.
 
 
 
