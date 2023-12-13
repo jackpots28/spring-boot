@@ -6,10 +6,6 @@ Configuration property changes between `3.1.6` and `3.2.0`
 |======================
 | Key | Replacement | Reason
 
-| `management.metrics.tags`
-| `management.observations.key-values`
-|
-
 | `management.otlp.metrics.export.resource-attributes`
 | `management.opentelemetry.resource-attributes`
 |
