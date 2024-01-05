@@ -30,7 +30,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* …
+* `spring.config.activate.on-cloud-platform=none` will now match when the active cloud platform is null
 
 
 
