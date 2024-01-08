@@ -1,5 +1,10 @@
 = Spring Boot 3.3.0-M1 Release Notes
 
+== Dependency Management for Dropwizard Metrics Removed
+Dependency management for Dropwizard Metrics has been removed.
+Spring Boot does not depend directly upon Dropwizard Metrics and, therefore, does not require a specific version.
+If your application depends on Dropwizard Metrics directly, update your build configuration to specify a version that meets its needs.
+
 
 
 == Upgrading from Spring Boot 3.2
