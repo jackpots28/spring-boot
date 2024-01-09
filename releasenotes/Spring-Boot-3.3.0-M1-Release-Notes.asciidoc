@@ -45,7 +45,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `spring.config.activate.on-cloud-platform=none` will now match when the active cloud platform is null
 * Added a configuration option for "path" field inclusion in error responses. This can be controlled by the `server.error.include-path` property. It defaults to `always`
 * The WebFlux `DefaultErrorAttributes` now use `request.requestPath().value()` to populate path error attribute
-* Added a property to configure the maximum queue size for the Tomcat web server connector
+* Added the property `server.tomcat.threads.max-queue-capacity` to configure the maximum queue size for the Tomcat web server connector
 
 == Deprecations in Spring Boot 3.3.0-M1
 
