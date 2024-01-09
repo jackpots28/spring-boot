@@ -26,7 +26,8 @@ Observations can now be enabled for the simple, direct and stream listener and o
 
 Support for the Micrometer `@SpanTag` annotation has been added.
 
-Added support for tagged fields for both Brave and OpenTelemetry. Added support for local fields for Brave.
+Added support for tagged fields for both Brave and OpenTelemetry.
+Support for local fields has been added for Brave.
 
 
 === Dependency Upgrades
