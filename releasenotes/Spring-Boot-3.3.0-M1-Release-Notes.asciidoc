@@ -24,6 +24,8 @@ TIP: Check link:Spring-Boot-3.3.0-M1-Configuration-Changelog[the configuration c
 === Observability improvements
 Observations can now be enabled for the simple, direct and stream listener and on the RabbitTemplate via properties.
 
+
+
 === Dependency Upgrades
 Spring Boot 3.3.0-M1 moves to new versions of several Spring projects:
 
