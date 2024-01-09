@@ -43,7 +43,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * `spring.config.activate.on-cloud-platform=none` will now match when the active cloud platform is null
-* There's an added configuration option for "path" field inclusion in error responses. This can be controlled by the `server.error.include-path` property. It defaults to `always`.
+* There's an added configuration option for "path" field inclusion in error responses. This can be controlled by the `server.error.include-path` property. It defaults to `always`
 * The WebFlux `DefaultErrorAttributes` now use `request.requestPath().value()` to populate path error attribute
 
 
