@@ -53,6 +53,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Added a property named `spring.task.execution.pool.shutdown.accept-tasks-after-context-close` to control if the `ThreadPoolTaskExecutor` accepts tasks after the context shutdown has been initiated.
 * Added the property `server.reactive.session.max-sessions` to control the number of maximum sessions when using WebFlux.
 * `ExecutionContextSerializer` beans are now automatically applied to the Spring Batch configuration.
+  If none is provided, `DefaultExecutionContextSerializer` is used.
 
 == Deprecations in Spring Boot 3.3.0-M1
 
