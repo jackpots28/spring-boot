@@ -50,6 +50,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The WebFlux `DefaultErrorAttributes` now use `request.requestPath().value()` to populate path error attribute.
 * Added the property `server.tomcat.threads.max-queue-capacity` to configure the maximum queue size for the Tomcat web server connector.
 * The configuration processor now checks the `additional-spring-configuration-metadata.json` for superfluous keys and fails if it encounters any.
+* Added a property named `spring.task.execution.pool.shutdown.accept-tasks-after-context-close` to control if the `ThreadPoolTaskExecutor` accepts tasks after the context shutdown has been initiated.
 
 == Deprecations in Spring Boot 3.3.0-M1
 
