@@ -57,6 +57,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Added the property `server.reactive.session.max-sessions` to control the number of maximum sessions when using WebFlux.
 * `ExecutionContextSerializer` beans are now automatically applied to the Spring Batch configuration.
   If none is provided, `DefaultExecutionContextSerializer` is used.
+* The started log messages produced by the four supported web servers (Jetty, Netty, Tomcat, and Undertow) are now more consistent.
 
 == Deprecations in Spring Boot 3.3.0-M1
 
