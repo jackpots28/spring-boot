@@ -29,6 +29,7 @@ Support for the Micrometer `@SpanTag` annotation has been added.
 Added support for tagged fields for both Brave and OpenTelemetry.
 Support for local fields has been added for Brave.
 
+Added a process `InfoContributor`, which can be enabled with `management.info.process.enabled=true`.
 
 === Dependency Upgrades
 Spring Boot 3.3.0-M1 moves to new versions of several Spring projects:
