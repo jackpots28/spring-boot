@@ -37,8 +37,16 @@ This aligns the Spring Boot default to the OpenTelemetry specification.
 
 
 === Apache Pulsar Improvements
-
 There are now properties to configure cluster-level failover for Pulsar under the `spring.pulsar.client.failover` namespace.
+
+
+
+=== Spring Security Improvements
+A `JwtAuthenticationConverter` (or a `ReactiveJwtAuthenticationConverter`) is now auto-configured if one of the properties is set:
+
+* `spring.security.oauth2.resourceserver.jwt.authority-prefix`
+* `spring.security.oauth2.resourceserver.jwt.principal-claim-name`
+* `spring.security.oauth2.resourceserver.jwt.authorities-claim-name`
 
 
 
