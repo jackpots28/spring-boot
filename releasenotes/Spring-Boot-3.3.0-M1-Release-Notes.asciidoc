@@ -49,6 +49,10 @@ A `JwtAuthenticationConverter` (or a `ReactiveJwtAuthenticationConverter`) is no
 * `spring.security.oauth2.resourceserver.jwt.authorities-claim-name`
 
 
+=== Virtual threads
+The Undertow web server is now using virtual threads, if enabled.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.3.0-M1 moves to new versions of several Spring projects:
