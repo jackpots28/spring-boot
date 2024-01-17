@@ -79,6 +79,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
   If none is provided, `DefaultExecutionContextSerializer` is used.
 * The started log messages produced by the four supported web servers (Jetty, Netty, Tomcat, and Undertow) are now more consistent.
 * Added `client-id` and `subscription-durable` properties for JMS connections.
+* If a class implements multiple servlet interfaces, like `Filter` or `Servlet`, it will now be registered for all of the interfaces (e.g. one registration for a filter and one for a servlet).
 
 == Deprecations in Spring Boot 3.3.0-M1
 
