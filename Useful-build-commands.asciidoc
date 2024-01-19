@@ -90,5 +90,4 @@ $ ./gradlew spring-boot-project:spring-boot-dependencies:moveToSnapshots --no-sc
 ----
 
 New snapshots in line with the configured upgrade policy will be suggested.
-https://calendar.spring.io should be used to determine which snapshots will be released before the next Spring Boot release.
-Those for which a release is not scheduled should be ignored.
+https://calendar.spring.io is used to determine which snapshots will be released before the next Spring Boot release, filtering from the suggestions those that will not be released in time.
