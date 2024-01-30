@@ -29,8 +29,9 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* The new reactive `sessions` actuator endpoint can now return sessions for a given username
-* The environment's default profiles are now included in the env actuator endpoint's response
+* The new reactive `sessions` actuator endpoint can now return sessions for a given username.
+* The environment's default profiles are now included in the env actuator endpoint's response.
+* Added the new property `spring.liquibase.ui-service` to specify the default UI service logger used by Liquibase.
 
 == Deprecations in Spring Boot 3.3.0-M2
 
