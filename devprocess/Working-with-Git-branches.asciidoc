@@ -10,16 +10,6 @@ $ ln -s ../../git/hooks/prepare-forward-merge prepare-commit-msg
 
 NOTE: To allow Git to find the hook, the symlink must be created from the `.git/hooks` directory using a relative path.
 
-When using https://git-scm.com/docs/git-worktree[git worktrees] to manage multiple branches, `.git` in the repository root is a file instead of a directory. In a worktree directory, create an alternate hooks directory for the symlinks and configure git to use it instead of `.git/hooks`: 
-
-----
-$ mkdir .git-hooks
-$ cd .git-hooks
-$ ln -s ../git/hooks/forward-merge commit-msg
-$ ln -s ../git/hooks/prepare-forward-merge prepare-commit-msg
-$ git config core.hooksPath ./.git-hooks
-----
-
 The forward-merge hook uses a file, `~/.spring-boot/forward-merge.yml`, as the source of the GitHub credentials used to create new issues. Create the file with contents similar to the following:
 
 ----
