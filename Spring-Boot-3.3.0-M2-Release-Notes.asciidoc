@@ -17,6 +17,13 @@ TIP: Check link:Spring-Boot-3.3.0-M2-Configuration-Changelog[the configuration c
 
 
 
+=== Service connection support for Apache ActiveMQ Artemis
+Service connection support for Apache ActiveMQ Artemis has been added.
+The Testcontainers support works with the `ArtemisContainer` container.
+The Docker Compose support works with the `apache/activemq-artemis` image.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.3.0-M2 moves to new versions of several Spring projects:
 
