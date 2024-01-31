@@ -25,7 +25,7 @@ The Testcontainers support works with the `ArtemisContainer` container, the Dock
 
 === Observability
 
-The property `spring.pulsar.listener.observation-enabled` and `spring.pulsar.template.observations-enabled` changed their default value from `true` to `false`. This has been done to unify the `observation-enabled` properties, all of which now default to `false`. If you were relying on Pulsar observations and didn't enable them explicitly, add the properties `spring.pulsar.listener.observation-enabled=true` and `spring.pulsar.template.observations-enabled=true` to your configuration to restore the old behavior.
+The properties `spring.pulsar.listener.observation-enabled` and `spring.pulsar.template.observations-enabled` changed their default value from `true` to `false`. This has been done to unify the `observation-enabled` properties, all of which now default to `false`. If you were relying on Pulsar observations and didn't enable them explicitly, add the properties `spring.pulsar.listener.observation-enabled=true` and `spring.pulsar.template.observations-enabled=true` to your configuration to restore the old behavior.
 
 
 
