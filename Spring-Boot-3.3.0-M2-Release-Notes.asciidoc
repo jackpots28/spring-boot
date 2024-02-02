@@ -24,7 +24,7 @@ Service connection support for Apache ActiveMQ Artemis has been added.
 The Testcontainers support works with the `ArtemisContainer` container, the Docker Compose support works with the `apache/activemq-artemis` image.
 
 ==== Support for the official ActiveMQ Classic images
-The ActiveMQ service connection now supports the docker image `apache/activemq-classic` and the `ActiveMQContainer` testcontainer.
+The ActiveMQ service connection now supports the `apache/activemq-classic` docker image and the `ActiveMQContainer` testcontainer.
 
 
 === Observability
