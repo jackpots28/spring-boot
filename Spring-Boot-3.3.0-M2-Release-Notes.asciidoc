@@ -8,7 +8,21 @@
 
 === Minimum Requirements Changes
 
-If you're using the Native Build Tools to build your project with GraalVM, make sure you're using at least version 0.10.0, see https://github.com/spring-projects/spring-boot/issues/39068[#39068] for details.
+If you're using the Native Build Tools to build your project with GraalVM, make sure you're using at least version 0.10.0 of the plugin.
+Maven users should get the correct version automatically when using the Spring Boot parent.
+
+Gradle users should update the plugin version in the `plugins` block:
+
+[source,groovy]
+----
+plugins {
+  // ...
+  id 'org.graalvm.buildtools.native' version '0.10.0'
+  // ...
+}
+----
+
+See https://github.com/spring-projects/spring-boot/issues/39068[#39068] for details.
 
 
 
