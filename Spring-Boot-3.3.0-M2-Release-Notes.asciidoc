@@ -64,6 +64,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The environment's default profiles are now included in the env actuator endpoint's response.
 * Added the new property `spring.liquibase.ui-service` to specify the default UI service logger used by Liquibase.
 * Added the new property `spring.security.saml2.relyingparty.registration.*.name-id-format` to specify the NameID format of a SAML registration.
+* Added the new property `server.mime-mappings` which allows to configure custom MIME type mappings.
 
 == Deprecations in Spring Boot 3.3.0-M2
 
