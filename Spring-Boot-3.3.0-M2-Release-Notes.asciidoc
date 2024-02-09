@@ -8,6 +8,9 @@
 
 === Minimum Requirements Changes
 
+
+
+==== Native Build Tools
 If you're using the Native Build Tools to build your project with GraalVM, make sure you're using at least version 0.10.0 of the plugin.
 Maven users should get the correct version automatically when using the Spring Boot parent.
 
