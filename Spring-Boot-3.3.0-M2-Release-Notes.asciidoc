@@ -1,3 +1,10 @@
+:version: 3.3.0-SNAPSHOT
+:reference-docs: https://docs.spring.io/spring-boot/docs/{version}/reference/htmlsingle/
+:gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
+:maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
+
+
+
 = Spring Boot 3.3.0-M2 Release Notes
 
 
@@ -44,7 +51,7 @@ TIP: Check link:Spring-Boot-3.3.0-M2-Configuration-Changelog[the configuration c
 
 
 
-=== Service connection improvements
+=== Service Connections
 
 ==== Support for Apache ActiveMQ Artemis
 Service connection support for Apache ActiveMQ Artemis has been added.
@@ -53,6 +60,8 @@ The Testcontainers support works with the `ArtemisContainer` container, the Dock
 ==== Support for the official ActiveMQ Classic images
 The ActiveMQ service connection now supports the `apache/activemq-classic` docker image and the `ActiveMQContainer` testcontainer.
 
+==== Bitnami Container Images
+The Spring Boot support for Docker Compose will detect and configure containers from https://bitnami.com/[Bitnami] in addition to official images for several of the supported technologies, including Cassandra, Elasticsearch, MariaDB, MySQL, MongoDB, Neo4j, PostgreSQL, RabbitMQ, and Redis. See the {reference-docs}#features.docker-compose[updated reference documentation] for more information.
 
 === Observability
 
