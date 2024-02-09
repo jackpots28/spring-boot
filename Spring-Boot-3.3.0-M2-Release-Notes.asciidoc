@@ -6,6 +6,15 @@
 
 
 
+=== Jersey Metrics
+Micrometer 1.13 has deprecated its Jersey support in favor of Jersey's `jersey-micrometer` module.
+If you application uses Jersey metrics, add a dependency on `org.glassfish.jersey.ext:jersey-micrometer` when upgrading.
+
+Custom provision of tags should now be done by implementing `org.glassfish.jersey.micrometer.server.JerseyTagsProvider`.
+In the absence of such a bean, a bean that implements Micrometer's `io.micrometer.core.instrument.binder.jersey.server.JerseyTagsProvider` interface will still be used but this support is deprecated and will be removed in a future release.
+
+
+
 === Minimum Requirements Changes
 
 
