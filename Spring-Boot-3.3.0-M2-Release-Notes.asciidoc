@@ -73,7 +73,7 @@ The properties `spring.pulsar.listener.observation-enabled` and `spring.pulsar.t
 ==== Brave and Zipkin
 Brave has been updated to 6.0, and Zipkin to 3.0. With that upgrade, the Zipkin support in Spring Boot got new features, like specifying the encoding in which data is reported to the Zipkin API. See https://github.com/spring-projects/spring-boot/pull/39049[#39049] for details.
 
-A new JDK `HttpClient` based Zipkin sender has been implemented. This sender only depends on the JDK and will be the default sender in Spring Boot 3.5.0, removing the `WebClient` and `RestTemplate` sender implementations.
+A new JDK `HttpClient` based Zipkin sender has been implemented. This sender only depends on the JDK and will be the default sender in Spring Boot 3.5.0, superseding the `WebClient` and `RestTemplate` sender implementations.
 
 
 === Virtual threads
