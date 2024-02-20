@@ -69,6 +69,12 @@ The properties `spring.pulsar.listener.observation-enabled` and `spring.pulsar.t
 
 
 
+=== Virtual threads
+
+An `AsyncTaskExecutor` is now registered on the websocket `ChannelRegistration`.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.3.0-M2 moves to new versions of several Spring projects:
 
