@@ -65,7 +65,13 @@ The Spring Boot support for Docker Compose will detect and configure containers 
 
 === Observability
 
+==== Spring Pulsar
 The properties `spring.pulsar.listener.observation-enabled` and `spring.pulsar.template.observations-enabled` changed their default value from `true` to `false`. This has been done to unify the `observation-enabled` properties, all of which now default to `false`. If you were relying on Pulsar observations and didn't enable them explicitly, add the properties `spring.pulsar.listener.observation-enabled=true` and `spring.pulsar.template.observations-enabled=true` to your configuration to restore the old behavior.
+
+
+
+==== Brave and Zipkin
+Brave has been updated to 6.0, and Zipkin to 3.0. With that upgrade, the Zipkin support in Spring Boot got new features, like specifying the encoding in which data is reported to the Zipkin API. See https://github.com/spring-projects/spring-boot/pull/39049[#39049] for details.
 
 
 
