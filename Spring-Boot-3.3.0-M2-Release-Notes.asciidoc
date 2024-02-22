@@ -1,4 +1,4 @@
-:version: 3.3.0-SNAPSHOT
+:version: 3.3.0-M2
 :reference-docs: https://docs.spring.io/spring-boot/docs/{version}/reference/htmlsingle/
 :gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
 :maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
@@ -79,12 +79,15 @@ Brave has been updated to 6.0, and Zipkin to 3.0. With that upgrade, the Zipkin 
 A new JDK `HttpClient` based Zipkin sender has been implemented. This sender only depends on the JDK and will be the default sender in Spring Boot 3.5.0, superseding the `WebClient` and `RestTemplate` sender implementations.
 
 
-=== Virtual threads
+=== Virtual Threads
 
 If a `AsyncTaskExecutor` is available in the context, it is now registered on the websocket `ChannelRegistration`.
 If using virtual threads, this will usually be a virtual threads enabled `SimpleAsyncTaskExecutor`, making Websockets virtual thread capable.
 
 
+=== Batch Transaction Manager
+A `@BatchTransactionManager` annotation has been introduced to make it easier to configure Spring Batch to use a custom transaction manager. 
+See the {reference-docs}#howto.batch.specifying-a-transaction-manager[updated documentation] for more information. 
 
 === Dependency Upgrades
 Spring Boot 3.3.0-M2 moves to new versions of several Spring projects:
