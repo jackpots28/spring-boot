@@ -60,6 +60,9 @@ The Testcontainers support works with the `ArtemisContainer` container, the Dock
 ==== Support for the official ActiveMQ Classic images
 The ActiveMQ service connection now supports the `apache/activemq-classic` docker image and the `ActiveMQContainer` testcontainer.
 
+==== Support for LDAP
+Service connection support for LDAP with the `osixia/openldap` container has been added
+
 ==== Bitnami Container Images
 The Spring Boot support for Docker Compose will detect and configure containers from https://bitnami.com/[Bitnami] in addition to official images for several of the supported technologies, including Cassandra, Elasticsearch, MariaDB, MySQL, MongoDB, Neo4j, PostgreSQL, RabbitMQ, and Redis. See the {reference-docs}#features.docker-compose[updated reference documentation] for more information.
 
