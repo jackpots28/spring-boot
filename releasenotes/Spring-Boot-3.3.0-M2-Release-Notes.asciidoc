@@ -7,6 +7,10 @@
 
 = Spring Boot 3.3.0-M2 Release Notes
 
+For changes in earlier milestones, please refer to:
+
+- link:Spring-Boot-3.3.0-M1-Release-Notes[v3.3.0-M1]
+
 
 
 == Upgrading from Spring Boot 3.2
