@@ -36,7 +36,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * `jakarta.inject:jakarta.inject-api` is now included in Spring Boot's dependency management.
-* The date format of the `git-commit-id-maven-plugin` has been changed to `yyyy-MM-dd'T'HH:mm:ssXXX` to allow reproducable builds. See https://github.com/spring-projects/spring-boot/pull/39606[#39606] for details.
+* The date format of the `git-commit-id-maven-plugin` has been changed to `yyyy-MM-dd'T'HH:mm:ssXXX` to allow reproducible builds. See https://github.com/spring-projects/spring-boot/pull/39606[#39606] for details.
 
 
 
