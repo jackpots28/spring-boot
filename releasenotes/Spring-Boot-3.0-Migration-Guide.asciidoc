@@ -127,6 +127,8 @@ The `LOG_DATEFORMAT_PATTERN` environment variable or `logging.pattern.dateformat
 `@ConstructorBinding` is no longer needed at the type level on `@ConfigurationProperties` classes and should be removed.
 When a class or record has multiple constructors, it may still be used on a constructor to indicate which one should be used for property binding.
 
+If you were relying on autowiring of a dependency into the constructor of a `@ConfigurationProperties` class, you must now annotate it with `@Autowired` to prevent it being identified as a target for property binding.
+
 
 
 ==== YamlJsonParser Has Been Removed
