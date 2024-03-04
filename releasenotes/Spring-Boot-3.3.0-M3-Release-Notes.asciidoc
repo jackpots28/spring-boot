@@ -21,6 +21,12 @@ TIP: Check link:Spring-Boot-3.3.0-M3-Configuration-Changelog[the configuration c
 
 
 
+=== Virtual threads
+
+We had to revert the virtual threads support for Undertow as it leaks memory. See https://github.com/spring-projects/spring-boot/issues/39812[#39812] for details.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.3.0-M3 moves to new versions of several Spring projects:
 
