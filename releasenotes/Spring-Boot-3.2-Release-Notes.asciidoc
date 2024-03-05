@@ -56,6 +56,8 @@ Previously, if you were using Jetty with Spring Boot 3.x, the Servlet API had to
 This is no longer necessary.
 Remove any override of the Servlet API version when upgrading.
 
+Due to significant API differences between Jetty 11 and Jetty 12, Jetty 11 is no longer supported as an embedded web server.
+
 
 
 === Kotlin 1.9.0 and Gradle
