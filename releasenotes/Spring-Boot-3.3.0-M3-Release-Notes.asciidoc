@@ -30,6 +30,11 @@ java -Djarmode=tools -jar your-application.jar extract
 
 This creates a `runner.jar` and the needed libraries in a `lib` folder. The runner can then be executed with `java -jar runner.jar`.
 
+The `tools` jarmode supports two commands at the moment:
+
+* `extract`, as shown above. This supersedes `-Djarmode=layertools extract`.
+* `list-layers`, which supersedes `-Djarmode=layertools list-layers`.
+
 
 
 === Virtual threads
