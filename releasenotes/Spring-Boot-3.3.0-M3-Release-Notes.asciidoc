@@ -43,6 +43,10 @@ java -Djarmode=tools -jar your-application.jar help <command>
 
 to get more details.
 
+If you have used `layers.enabled = false` or `<layers><enabled>false</enabled></layers>`, please note that disabling layers no longer prevents the inclusion of the jarmode JAR. Use `includeTools` on the `BootJar` or `BootWar` task or `<configuration><includeTools>false</includeTools></configuration>` on the `spring-boot-maven-plugin` for that.
+
+
+
 === Virtual threads
 
 We had to revert the virtual threads support for Undertow as it leaks memory. See https://github.com/spring-projects/spring-boot/issues/39812[#39812] for details.
@@ -72,3 +76,5 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * `-Djarmode=layertools extract` in favor of `-Djarmode=tools extract --layers`
 * `-Djarmode=layertools list` in favor of `-Djarmode=tools list-layers`
+* `layers.includeLayerTools` on the `BootJar` and `BootWar` task in favor of `includeTools`.
+* `<layers><enabled>...</enabled></layers>` in favor of `<includeTools>...</includeTools>`
