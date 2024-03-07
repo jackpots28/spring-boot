@@ -20,6 +20,17 @@ None.
 TIP: Check link:Spring-Boot-3.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== CDS support
+
+https://docs.spring.io/spring-framework/reference/integration/cds.html[CDS] is a JVM feature that can help reduce the startup time and memory footprint of Java applications. Spring Boot now has support for easy creation of a CDS friendly layout. This layout can be created by running extracting the uber JAR with the help of the `tools` jarmode:
+
+```
+java -Djarmode=tools -jar your-application.jar extract
+```
+
+This creates a `runner.jar` and the needed libraries in a `lib` folder. The runner can then be executed with `java -jar runner.jar`.
+
+
 
 === Virtual threads
 
