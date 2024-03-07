@@ -35,7 +35,13 @@ The `tools` jarmode supports two commands at the moment:
 * `extract`, as shown above. This supersedes `-Djarmode=layertools extract`.
 * `list-layers`, which supersedes `-Djarmode=layertools list-layers`.
 
+Run
 
+```
+java -Djarmode=tools -jar your-application.jar help <command>
+```
+
+to get more details.
 
 === Virtual threads
 
