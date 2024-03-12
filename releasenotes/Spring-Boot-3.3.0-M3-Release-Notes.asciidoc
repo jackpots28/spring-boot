@@ -16,6 +16,14 @@ None.
 
 
 
+=== Prometheus Metrics
+To use Spring Boot's auto-configuration of Micrometer's Prometheus support, replace your dependency on `micrometer-registry-prometheus` with a dependency on `micrometer-registry-prometheus-simpleclient`.
+
+`micrometer-registry-prometheus-simpleclient` is a new module in Micrometer 1.13. It contains Micrometer's existing support for Prometheus and uses the 0.16.x generation of the https://github.com/prometheus/client_java[Prometheus Java Client].
+The existing `micrometer-registry-prometheus` module now provides support for the 1.x generation of the Prometheus Java Client and is not yet supported by Spring Boot.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
