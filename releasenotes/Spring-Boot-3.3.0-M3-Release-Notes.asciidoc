@@ -36,7 +36,7 @@ https://docs.spring.io/spring-framework/reference/integration/cds.html[CDS] is a
 java -Djarmode=tools -jar your-application.jar extract
 ```
 
-This creates a `runner.jar` and the needed libraries in a `lib` folder. The runner can then be executed with `java -jar runner.jar`.
+This creates a `your-application/your-application.jar` and the needed libraries in a `your-application/lib` folder. The application can then be executed with `java -jar your-application/your-application.jar`.
 
 The `tools` jarmode supports two commands at the moment:
 
