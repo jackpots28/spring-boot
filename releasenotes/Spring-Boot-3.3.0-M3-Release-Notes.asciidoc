@@ -23,11 +23,15 @@ To use Spring Boot's auto-configuration of Micrometer's Prometheus support, repl
 The existing `micrometer-registry-prometheus` module now provides support for the 1.x generation of the Prometheus Java Client and is not yet supported by Spring Boot.
 
 
-
 === Infinispan 15
 This release upgrades to Infinispan 15.
 Infinispan 15 has raised its Jakarta EE baseline and, as such, a number of its `-jakarta` modules, such as `infinispan-core-jakarta`, no longer exist. Use their standard alternatives, such as `infinispan-core`, instead.
 
+
+=== Git Commit ID Maven Plugin
+The plugin has been upgraded to 8.0.x.
+As part of this upgrade, the default date format is now `yyyy-MM-dd'T'HH:mm:ssXXX`.
+This provides compatibility with Maven's reproducible builds feature.
 
 
 == New and Noteworthy
