@@ -23,6 +23,24 @@ To use Spring Boot's auto-configuration of Micrometer's Prometheus support, repl
 The existing `micrometer-registry-prometheus` module now provides support for the 1.x generation of the Prometheus Java Client and is not yet supported by Spring Boot.
 
 
+
+=== Flyway 10
+This release upgrades to Flyway 10.10.
+Flyway 10 is more modular than previous versions and support for several databases has been moved into a number of new, database-specific modules.
+If you are using any of the following databases, update your dependencies accordingly:
+
+- DB2 (`flyway-database-db2`)
+- Derby (`flyway-database-derby`)
+- HSQLDB (`flyway-database-hsqldb`)
+- Informix (`flyway-database-informix`)
+- PostgreSQL (`flyway-database-postgresql`)
+- Redshift (`flyway-database-redshift`)
+- SAP HANA (`flyway-database-saphana`)
+- Snowflake (`flyway-database-snowflake`)
+- Sybase ASE (`flyway-database-sybasease`)
+
+
+
 === Infinispan 15
 This release upgrades to Infinispan 15.
 Infinispan 15 has raised its Jakarta EE baseline and, as such, a number of its `-jakarta` modules, such as `infinispan-core-jakarta`, no longer exist. Use their standard alternatives, such as `infinispan-core`, instead.
