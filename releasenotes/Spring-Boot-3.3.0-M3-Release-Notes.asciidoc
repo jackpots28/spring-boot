@@ -24,6 +24,12 @@ The existing `micrometer-registry-prometheus` module now provides support for th
 
 
 
+=== Infinispan 15
+This release upgrades to Infinispan 15.
+Infinispan 15 has raised its Jakarta EE baseline and, as such, a number of its `-jakarta` modules, such as `infinispan-core-jakarta`, no longer exist. Use their standard alternatives, such as `infinispan-core`, instead.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
