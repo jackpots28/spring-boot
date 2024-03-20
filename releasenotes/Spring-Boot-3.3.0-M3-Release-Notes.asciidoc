@@ -56,7 +56,7 @@ This provides compatibility with Maven's reproducible builds feature.
 TIP: Check link:Spring-Boot-3.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
-=== CDS support
+=== CDS Support
 
 https://docs.spring.io/spring-framework/reference/integration/cds.html[CDS] is a JVM feature that can help reduce the startup time and memory footprint of Java applications. Spring Boot now has support for easy creation of a CDS friendly layout. This layout can be created by  extracting the uber JAR with the help of the `tools` jarmode:
 
@@ -83,10 +83,25 @@ If you have used `layers.enabled = false` in your Gradle build file or `<layers>
 
 
 
-=== Virtual threads
+=== Virtual Threads
 
-We had to revert the virtual threads support for Undertow as it leaks memory. See https://github.com/spring-projects/spring-boot/issues/39812[#39812] for details.
+The virtual threads support for Undertow has been reverted, as it leaks memory. See https://github.com/spring-projects/spring-boot/issues/39812[#39812] for details.
 
+
+=== Base64 Resources
+Resources can now be loaded as Base64 encoded text values using a `base64:` prefix. 
+This can be useful with resources such as SSL certificates, as in this example: 
+
+```
+spring:
+  ssl:
+    bundle:
+      pem:
+        mybundle:
+          keystore:
+            certificate: "base64:LS0tLS1CRUdJTi..."
+            private-key: "base64:QmFnIEF0dHJpYn..."
+```
 
 
 === Dependency Upgrades
