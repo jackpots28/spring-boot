@@ -54,6 +54,6 @@ _None_.
 | Removed in Flyway 10
 
 | `spring.pulsar.client.failover.fail-over-delay`
-|
 | `spring.pulsar.client.failover.failover-delay`
+|
 |======================
