@@ -140,11 +140,28 @@ We hope to do so soon, but in the meantime please use the 3.3.0-SNAPSHOT documen
 === Dependency Upgrades
 Spring Boot 3.3.0-M3 moves to new versions of several Spring projects:
 
-* …
+* https://github.com/spring-projects/spring-authorization-server/releases/tag/1.3.0-M3[Spring Authorization Server 1.3.0-M3]
+* https://github.com/spring-projects/spring-data-bom/releases/tag/2024.0.0-M2[Spring Data Bom 2024.0.0-M2]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/2.3.0-M1[Spring HATEOAS 2.3.0-M1]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.3.0-M2[Spring Integration 6.3.0-M2]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v3.2.0-M2[Spring Kafka 3.2.0-M2]
+* https://github.com/spring-projects/spring-pulsar/releases/tag/v1.1.0-M2[Spring Pulsar 1.1.0-M2]
+* https://github.com/spring-projects/spring-security/releases/tag/6.3.0-M3[Spring Security 6.3.0-M3]
+* https://github.com/spring-projects/spring-session/releases/tag/3.3.0-M3[Spring Session 3.3.0-M3]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* https://commons.apache.org/proper/commons-dbcp/changes-report.html#a2.12.0[Commons DBCP2 2.12]
+* https://www.elastic.co/guide/en/elasticsearch/reference/8.12/es-release-notes.html[Elasticsearch Client 8.12]
+* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 10.10]
+* https://infinispan.org/blog/2024/03/13/infinispan-15[Infinispan 15.0]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.17[Jackson 2.17]
+* https://downloads.apache.org/kafka/3.7.0/RELEASE_NOTES.html[Kafka 3.7]
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.13.0-M2[Micrometer 1.13.0-M2]
+* https://github.com/micrometer-metrics/micrometer-tracing/releases/tag/v1.3.0-M2[Micrometer Tracing 1.3.0-M2]
+* https://github.com/mockito/mockito/releases/tag/v5.11.0[Mockito 5.11]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.36.0[OpenTelemetry 1.36]
+
 
 
 
