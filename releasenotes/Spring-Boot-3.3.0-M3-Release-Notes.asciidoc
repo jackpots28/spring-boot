@@ -12,11 +12,13 @@ For changes in earlier milestones, please refer to:
 
 
 === Minimum Requirements Changes
+
 None.
 
 
 
 === Prometheus Metrics
+
 To use Spring Boot's auto-configuration of Micrometer's Prometheus support, replace your dependency on `micrometer-registry-prometheus` with a dependency on `micrometer-registry-prometheus-simpleclient`.
 
 `micrometer-registry-prometheus-simpleclient` is a new module in Micrometer 1.13. It contains Micrometer's existing support for Prometheus and uses the 0.16.x generation of the https://github.com/prometheus/client_java[Prometheus Java Client].
@@ -25,6 +27,7 @@ The existing `micrometer-registry-prometheus` module now provides support for th
 
 
 === Flyway 10
+
 This release upgrades to Flyway 10.10.
 Flyway 10 is more modular than previous versions and support for several databases has been moved into a number of new, database-specific modules.
 If you are using any of the following databases, update your dependencies accordingly:
@@ -42,18 +45,24 @@ If you are using any of the following databases, update your dependencies accord
 
 
 === Infinispan 15
+
 This release upgrades to Infinispan 15.
 Infinispan 15 has raised its Jakarta EE baseline and, as such, a number of its `-jakarta` modules, such as `infinispan-core-jakarta`, no longer exist. Use their standard alternatives, such as `infinispan-core`, instead.
 
 
+
 === Git Commit ID Maven Plugin
+
 The plugin has been upgraded to 8.0.x.
 As part of this upgrade, the default date format is now `yyyy-MM-dd'T'HH:mm:ssXXX`.
 This provides compatibility with Maven's reproducible builds feature.
 
 
+
 == New and Noteworthy
+
 TIP: Check link:Spring-Boot-3.3.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
 
 
 === CDS Support
@@ -88,7 +97,9 @@ If you have used `layers.enabled = false` in your Gradle build file or `<layers>
 The virtual threads support for Undertow has been reverted, as it leaks memory. See https://github.com/spring-projects/spring-boot/issues/39812[#39812] for details.
 
 
+
 === Base64 Resources
+
 Resources can now be loaded as Base64 encoded text values using a `base64:` prefix. 
 This can be useful with resources such as SSL certificates, as in this example: 
 
@@ -102,6 +113,28 @@ spring:
             certificate: "base64:LS0tLS1CRUdJTi..."
             private-key: "base64:QmFnIEF0dHJpYn..."
 ```
+
+
+
+=== SBOM Actuator Endpoint
+
+The `spring-boot-actuator` module now includes a new SBOM endpoint.
+By default the endpoint will server `META-INF/sbom/bom.json` or `META-INF/sbom/application.cdx.json` files located in your jar.
+
+Additional configuration has also been provided in the `spring-boot-parent-starter` POM to make SBOM plugins easier to configure.
+
+More documentation on the feature will be added in our RC1 release.
+
+
+
+=== Documentation Updates
+
+The Spring Boot documentation in the process of being migrated to Antora.
+When complete, this will provide more structure as well as better search capabilities.
+
+Currently documentation for Spring Boot 3.3.0-M3 has not been published.
+We hope to do so soon, but in the meantime please use the 3.3.0-SNAPSHOT documentation links.
+
 
 
 === Dependency Upgrades
