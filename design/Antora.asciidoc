@@ -11,9 +11,9 @@ It provides us the ability to create a single documentation site for multiple di
 To build the documentation locally so you can preview it, run the either the full `./gradlew build`` or the following command:
 
 [source,shell]
----
+----
 $ ./gradlew spring-boot-project:spring-boot-docs:antora
----
+----
 
 Once complete, the documentation will be available under `build/site`.
 
@@ -21,9 +21,9 @@ You can also run the same `antora` task to generate partial documentation on any
 For example, to build just the REST API documentation you can run:
 
 [source,shell]
----
+----
 $ ./gradlew spring-boot-project:spring-boot-actuator-autoconfigure:antora
----
+----
 
 
 
@@ -137,7 +137,7 @@ The classifier is either:
 Here's a typical configuration:
 
 [source,yaml]
----
+----
 ext:
   zip_contents_collector:
     include:
@@ -147,7 +147,7 @@ ext:
       classifier: catalog-content
       module: api
       destination: content-catalog
----
+----
 
 During a local build, zip contents are picked up directly from the `/build` directory.
 
@@ -170,12 +170,12 @@ To deal with this, special configuration is applied to the `generateAntoraPlaybo
 Here's a typical example:
 
 [source,gradle]
----
+----
 tasks.named("generateAntoraPlaybook") {
 	alwaysInclude = [name: "actuator-rest-api", classifier: "local-aggregate-content"]
 	dependsOn antoraActuatorRestApiLocalAggregateContent
 }
----
+----
 
 In the example above, the `local-aggregate-content` will be included for the local build but never actually published.
 The `antoraActuatorRestApiLocalAggregateContent` task is responsible for creating the zip file.
@@ -213,12 +213,12 @@ Stubbing is configure on the generated local playbook file.
 Here's a typical Gradle configuration:
 
 [source,gradle]
----
+----
 tasks.named("generateAntoraPlaybook") {
 	xrefStubs = ["appendix:.*", "api:.*", "reference:.*"]
     ...
 }
----
+----
 
 
 
