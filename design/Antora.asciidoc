@@ -15,7 +15,7 @@ To build the documentation locally so you can preview it, run the either the ful
 $ ./gradlew spring-boot-project:spring-boot-docs:antora
 ----
 
-Once complete, the documentation will be available under `build/site`.
+Once complete, the documentation will be available under `spring-boot-project/spring-boot-docs/build/site`.
 
 You can also run the same `antora` task to generate partial documentation on any module that has an `src/docs/antora/antora.yml` file.
 For example, to build just the REST API documentation you can run:
@@ -39,7 +39,7 @@ Antora has three main concepts that can be used to structure documentation.
 
 === Components
 
-Components collections of documentation create from one or more content sources.
+Components are collections of documentation created from one or more content sources.
 Typically a versioned instance of a component created from a branch or tag in a git repository.
 
 Spring Boot has a single component named `spring-boot`.
@@ -55,12 +55,12 @@ Spring Boot has the following modules:
 
 - `ROOT - The root module and navigation
 - `tutorial` - Tutorials for how to use Spring Boot
-- `reference` - The main Reference documentation
+- `reference` - The main reference documentation
 - `how-to` - How-to style question and answer documentation
 - `build-tool-plugins` - General information about the build tool plugins
 - `gradle-plugin` - Gradle plugin documentation
 - `maven-plugin` - Maven plugin documentation
-- `cli` - CLI documentations
+- `cli` - CLI documentation
 - `specification` - Specification docs (e.g. the uber jar format)
 - `appendix` - Appendix information (with a lot of auto-generated content)
 - `api` - REST API and Javadoc
@@ -91,7 +91,7 @@ The Antora playbook controls what content is included in the documentation site.
 There is a playbook file used to generate the real site which lists the branches and tags to include.
 There is also a local playbook file that is generated on-the-fly by Gradle whenever a documentation module is built.
 
-The file can be inspected by looking at `build/generated/docs/antora-playbook/antora-playbook.yml`.
+Once generated, the file can be inspected by looking at `build/generated/docs/antora-playbook/antora-playbook.yml`.
 
 If you need to change the generated content you'll need to update the `GenerateAntoraPlaybook` class under `buildSrc`.
 
@@ -251,10 +251,8 @@ This means that attributes will be different and may need to change during a for
 
 ==== Section Headings
 
-Antora `.adoc` files continue to use our standard formatting rule of three spaces before a section header.
-However, we now also include a line after the header.
-
-This is done to ensure that attribute are always read correctly.
+Antora `.adoc` files continue to use our standard formatting rule of three spaces before a section header, however, we now also include a line after the header.
+This is done to ensure that attributes are always read correctly.
 
 
 
