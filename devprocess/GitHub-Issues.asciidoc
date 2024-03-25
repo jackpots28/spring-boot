@@ -4,7 +4,7 @@ We receive lots of bug reports, enhancement requests and pull requests from the 
 
 
 == Issue Titles
-Issue titles are very important since they are used when https://github.com/mbhave/release-notes-generator/[release notes are generated].
+Issue titles are very important since they are used when https://github.com/spring-io/github-changelog-generator/[release notes are generated].
 We try to use a consistent style for issue titles.
 The form that an issue title should take depends on the type of issue.
 The following guidelines apply to both issues and pull requests.
