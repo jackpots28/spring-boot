@@ -419,6 +419,8 @@ Note that `maxWireVersion` is an integer.
 === Data Access Changes
 The following changes should be reviewed if your application is working with data.
 
+Please review the https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-%28Turing%29-Release-Notes#spring-data-commons---30[Spring Data release notes] for important changes in Spring Data repository interfaces.
+
 
 
 ==== Changes to Data properties
