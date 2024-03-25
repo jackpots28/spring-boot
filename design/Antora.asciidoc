@@ -194,6 +194,9 @@ This branch contains a GitHub workflow that builds the real site.
 The workflow is run whenever a commit is made to the `docs-build` branch.
 It's also run after after a successful CI build to publish snapshot docs.
 
+Docs are actually published to a `spring-boot/antora` folder and we have a rewrite rule on the server to make this look like the root folder.
+Legacy docs are still available at `spring-boot/docs`.
+
 
 
 == Xref Extension
