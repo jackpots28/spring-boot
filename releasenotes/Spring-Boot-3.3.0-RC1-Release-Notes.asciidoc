@@ -41,6 +41,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The new property `spring.data.jdbc.dialect` can be used to set the dialect for Spring Data JDBC. If not set, the dialect will be auto-detected.
 * Add more gap between the orders of `CloudFoundryVcapEnvironmentPostProcessor` and `ConfigDataEnvironmentPostProcessor`.
 * The Cassandra driver changed coordinates from `com.datastax.oss` to `org.apache.cassandra`.
+* Setting the new property `management.observations.long-task-timer.enabled` to `false` now prevents the creation of a `LongTaskTimer` for every observation.
+
+
 
 == Deprecations in Spring Boot 3.3.0-RC1
 
