@@ -39,7 +39,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * The new property `spring.data.jdbc.dialect` can be used to set the dialect for Spring Data JDBC. If not set, the dialect will be auto-detected.
-* Add more gap between the orders of `CloudFoundryVcapEnvironmentPostProcessor` and `ConfigDataEnvironmentPostProcessor`
+* Add more gap between the orders of `CloudFoundryVcapEnvironmentPostProcessor` and `ConfigDataEnvironmentPostProcessor`.
 
 
 == Deprecations in Spring Boot 3.3.0-RC1
