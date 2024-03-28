@@ -40,6 +40,8 @@ link:Building-On-Spring-Boot[**Building on Spring Boot**]
 
 link:Spring-Boot-with-GraalVM[**Spring Boot with GraalVM**]
 
+link:Building-OCI-Images-with-Spring-Boot[Building OCI Images With Spring Boot]
+
 ## Development Process
 
 link:Working-with-the-Code[**Working with the Code**]
