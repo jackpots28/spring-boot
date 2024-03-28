@@ -22,7 +22,10 @@ None.
 
 TIP: Check link:Spring-Boot-3.3.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+=== Auto-configure Embedded Web Server SSL with SNI
 
+When configuring a Tomcat, Netty, or Undertow embedded web server with SSL/TLS, it is now possible to configure multiple hostnames with unique trust material for each to support Server Name Indication (SNI). 
+See the https://docs.spring.io/spring-boot/how-to/webserver.html#howto.webserver.configure-ssl[updated documentation] for more information on the configuration options. 
 
 === Dependency Upgrades
 Spring Boot 3.3.0-RC1 moves to new versions of several Spring projects:
