@@ -336,3 +336,39 @@ spring:
     password: dbpass
 ----
 ....
+
+
+
+== Upgrading
+
+
+
+=== Upgrading Dependencies
+
+All version information for Antora and the extensions it uses are declared in `antora/package.json`.
+To upgrade to to the latest versions you can do the following:
+
+[source,shell]
+----
+$ cd antora
+$ npx npm-check-updates -u
+$ npm install
+----
+
+You should then commit the updated `package.json` and `package-lock.json` files.
+
+Upgrades should be applied on the oldest supported branch and merged forwards.
+
+NOTE: The `package.json` file in the `main` branch is also used by the `docs-build` branch.
+
+
+
+=== Upgrading the UI Bundle URL
+
+The `package.json` file also stores the UI bundle URL.
+As with the dependencies, it will also be used by the `docs-build` branch.
+
+To upgrade, edit the `package.json` file and change the `ui-bundle-url` key under `config`.
+
+IMPORTANT: The `ui-bundle-url` should always reference a stable version.
+Never use `latest` as it is a moving target development build.
