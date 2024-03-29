@@ -42,7 +42,7 @@ Antora has three main concepts that can be used to structure documentation.
 Components are collections of documentation created from one or more content sources.
 Typically a versioned instance of a component created from a branch or tag in a git repository.
 
-Spring Boot has a single component named `spring-boot`.
+Spring Boot has a single component named `boot`.
 
 
 
