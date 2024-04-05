@@ -27,6 +27,19 @@ TIP: Check link:Spring-Boot-3.3.0-RC1-Configuration-Changelog[the configuration 
 When configuring a Tomcat, Netty, or Undertow embedded web server with SSL/TLS, it is now possible to configure multiple hostnames with unique trust material for each to support Server Name Indication (SNI). 
 See the https://docs.spring.io/spring-boot/how-to/webserver.html#howto.webserver.configure-ssl[updated documentation] for more information on the configuration options. 
 
+
+
+=== Prometheus Client 1.x
+
+Spring Boot 3.3.0-RC1 includes https://github.com/spring-projects/spring-boot/pull/40023[support for the Prometheus Client 1.x].
+This release of the client contains some breaking changes, e.g. changes to the exported metric names.
+Use of the Prometheus Push Gateway is not supported with the 1.x client, until this support has been added from the Prometheus maintainers.
+
+If you want to instead use the 0.x version of Prometheus client, remove `io.micrometer:micrometer-registry-prometheus` from your dependencies and add `io.micrometer:micrometer-registry-prometheus-simpleclient` instead.
+Spring Boot contains auto-configuration for simpleclient in a deprecated form which will be removed in Spring Boot 3.5.0.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.3.0-RC1 moves to new versions of several Spring projects:
 
