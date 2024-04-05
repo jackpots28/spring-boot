@@ -47,6 +47,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Setting the new property `management.observations.long-task-timer.enabled` to `false` now prevents the creation of a `LongTaskTimer` for every observation.
 * Beans in the infrastructure role are now automatically excluded from lazy initialization.
 * Spring Config now uses the conversion service from the environment when resolving properties.
+* Set the new property `spring.docker.compose.start.skip` to `never` to always execute the Docker Compose startup command.
 
 
 
