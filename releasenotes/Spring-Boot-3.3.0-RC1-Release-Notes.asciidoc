@@ -31,7 +31,7 @@ See the https://docs.spring.io/spring-boot/how-to/webserver.html#howto.webserver
 
 === Prometheus Client 1.x
 
-Spring Boot 3.3.0-RC1 includes https://github.com/spring-projects/spring-boot/pull/40023[support for the Prometheus Client 1.x].
+Spring Boot 3.3.0-RC1 includes https://github.com/prometheus/client_java/releases/tag/v1.0.0[support for the Prometheus Client 1.x], contributed through https://github.com/spring-projects/spring-boot/pull/40023[#40023].
 This release of the client contains some breaking changes, e.g. changes to the exported metric names.
 Use of the Prometheus Push Gateway is not supported with the 1.x client, until this support has been added from the Prometheus maintainers.
 
