@@ -66,4 +66,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.3.0-RC1
 
-* …
+* The `@ServletEndpoint`, `@ControllerEndpoint` and `@RestControllerEndpoint` annotations for declaring Actuator endpoints have been deprecated. Instead, applications should https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.implementing-custom[use the `@Endpoint` / `@ReadOperation` / `@WriteOperation` model for contributing endpoints]. See https://github.com/spring-projects/spring-boot/issues/31768#issuecomment-2057414222[#31768]
