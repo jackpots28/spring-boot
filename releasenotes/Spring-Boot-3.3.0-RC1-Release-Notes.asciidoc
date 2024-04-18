@@ -39,6 +39,12 @@ If you want to instead use the 0.x version of Prometheus client, remove `io.micr
 Spring Boot contains auto-configuration for simpleclient in a deprecated form which will be removed in Spring Boot 3.5.0.
 
 
+=== Documentation Updates
+
+The documentation migration we started in M3 has now been completed.
+RC1 documentation is available at https://docs.spring.io/spring-boot/3.3.0-RC1.
+
+
 
 === Dependency Upgrades
 
