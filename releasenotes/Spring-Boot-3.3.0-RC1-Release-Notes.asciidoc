@@ -74,6 +74,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Set the new property `spring.docker.compose.start.skip` to `never` to always execute the Docker Compose startup command.
 * A new `spring.graphql.websocket.keep-alive` property has been added.
 * JPA auto-configuration now uses a `ManagedClassNameFilter` bean if one is defined.
+* A new `spring.rabbitmq.template.allow-list-patterns` property has been added.
 
 == Deprecations in Spring Boot 3.3.0-RC1
 
