@@ -41,17 +41,28 @@ Spring Boot contains auto-configuration for simpleclient in a deprecated form wh
 
 
 === Dependency Upgrades
+
 Spring Boot 3.3.0-RC1 moves to new versions of several Spring projects:
 
-* …
+* Spring Data 2024.0.0-RC1
+* Spring GraphQL 1.3.0-RC1
+* Spring HATEOAS 2.3.0-RC1
+* Spring Integration 6.3.0-RC1
+* Spring Security 6.3.0-RC1
+* Spring Session 3.3.0-RC1
+* Spring for Apache Kafka 3.2.0-RC1
+* Spring for Apache Pulsar 1.1.0-RC1
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* Hazelcast 5.4.0
+* Hibernate 6.5.0.CR2
+* Micrometer 1.13.0-RC1
 
 
 
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * The new property `spring.data.jdbc.dialect` can be used to set the dialect for Spring Data JDBC. If not set, the dialect will be auto-detected.
@@ -61,7 +72,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Beans in the infrastructure role are now automatically excluded from lazy initialization.
 * Spring Config now uses the conversion service from the environment when resolving properties.
 * Set the new property `spring.docker.compose.start.skip` to `never` to always execute the Docker Compose startup command.
-
+* A new `spring.graphql.websocket.keep-alive` property has been added
 
 
 == Deprecations in Spring Boot 3.3.0-RC1
