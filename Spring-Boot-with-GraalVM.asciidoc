@@ -57,7 +57,20 @@ If you require an in-memory database, please use H2 instead.
 
 
 === Flyway
-Automatic detection of Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]
+Automatic detection of Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]. You can work around this limitation in Flyway by using a `FlywayConfigurationCustomizer` to register your Java migrations:
+
+[source,java]
+----
+@Component
+class JavaMigrationsFlywayCustomizer implements FlywayConfigurationCustomizer {
+
+	@Override
+	public void customize(FluentConfiguration configuration) {
+		configuration.javaMigrations(new V1__create_table(), new ...);
+	}
+
+}
+----
 
 
 
