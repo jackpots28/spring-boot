@@ -1,14 +1,18 @@
 |===
-| | Build and Deploy Snapshot | CI
+| | Build and Deploy Snapshot | CI | Run System Tests
 
 h| 3.1.x
 a| image::https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml/badge.svg?branch=3.1.x[link=https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml?query=branch%3A3.1.x]
 a| image::https://github.com/spring-projects/spring-boot/actions/workflows/ci.yml/badge.svg?branch=3.1.x[link=https://github.com/spring-projects/spring-boot/actions/workflows/ci.yml?query=branch%3A3.1.x]
+a| image::https://github.com/spring-projects/spring-boot/actions/workflows/run-system-tests.yml/badge.svg?branch=3.1.x[link=https://github.com/spring-projects/spring-boot/actions/workflows/run-system-tests.yml?query=branch%3A3.1.x]
 
 h| 3.2.x
 a| image::https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml/badge.svg?branch=3.2.x[link=https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml?query=branch%3A3.2.x]
 a| image::https://github.com/spring-projects/spring-boot/actions/workflows/ci.yml/badge.svg?branch=3.2.x[link=https://github.com/spring-projects/spring-boot/actions/workflows/ci.yml?query=branch%3A3.2.x]
+a| image::https://github.com/spring-projects/spring-boot/actions/workflows/run-system-tests.yml/badge.svg?branch=3.2.x[link=https://github.com/spring-projects/spring-boot/actions/workflows/run-system-tests.yml?query=branch%3A3.2.x]
 
 h| main
 a| image::https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml/badge.svg?branch=main[link=https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml?query=branch%3Amain]
 a| image::https://github.com/spring-projects/spring-boot/actions/workflows/ci.yml/badge.svg?branch=main[link=https://github.com/spring-projects/spring-boot/actions/workflows/ci.yml?query=branch%3Amain]
+a| image::https://github.com/spring-projects/spring-boot/actions/workflows/run-system-tests.yml/badge.svg?branch=main[link=https://github.com/spring-projects/spring-boot/actions/workflows/run-system-tests.yml?query=branch%3Amain]
+
