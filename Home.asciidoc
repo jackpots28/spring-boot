@@ -25,5 +25,4 @@ See the following release notes for upgrade instructions and _new and noteworthy
 == Useful Links
 
 - link:Spring-Boot-with-GraalVM[Spring Boot with GraalVM]
-- link:Spring-Boot-with-Java-9-and-above[Running Spring Boot on Java 9 and above]
 - link:Building-OCI-Images-with-Spring-Boot[Building OCI Images With Spring Boot]
