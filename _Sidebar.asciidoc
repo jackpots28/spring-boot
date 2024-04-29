@@ -30,8 +30,6 @@ link:Spring-Boot-2.0-Migration-Guide[**v1.5 -> v2.0**]
 
 ## Help
 
-link:Antora[**Antora**]
-
 link:Spring-Boot-Configuration-Binding[**Configuration Binding**]
 
 link:IDE-binding-features[**IDE Binding Features**]
@@ -43,6 +41,8 @@ link:Spring-Boot-with-GraalVM[**Spring Boot with GraalVM**]
 link:Building-OCI-Images-with-Spring-Boot[**Building OCI Images With Spring Boot**]
 
 ## Development Process
+
+link:Antora[**Antora Documentation**]
 
 link:Working-with-the-Code[**Working with the Code**]
 
