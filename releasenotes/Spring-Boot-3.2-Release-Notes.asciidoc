@@ -165,7 +165,7 @@ If you configured the logging of trace id and span id yourself, e.g. something l
 logging.pattern.level=%5p [${spring.application.name:},%X{traceId:-},%X{spanId:-}]
 ----
 
-you can now remove it. The application name, trace id and span id is now included by default.
+you can now remove it. The application name, trace id and span id are now included by default.
 
 === RestClient Support
 Spring Boot 3.2 includes support for the new `RestClient` interface which has been introduced in Spring Framework 6.1.
