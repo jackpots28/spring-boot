@@ -158,7 +158,14 @@ See the {reference-docs}messaging.html#messaging.pulsar[updated reference docume
 Spring Boot will now automatically log correlation ID whenever you are using Micrometer tracing.
 See the {reference-docs}/actuator.html#actuator.micrometer-tracing.logging[updated documentation] for details.
 
+If you configured the logging of trace id and span id yourself, e.g. something like this:
 
+[source,properties]
+----
+logging.pattern.level=%5p [${spring.application.name:},%X{traceId:-},%X{spanId:-}]
+----
+
+you can now remove it. The application name, trace id and span id is now included by default.
 
 === RestClient Support
 Spring Boot 3.2 includes support for the new `RestClient` interface which has been introduced in Spring Framework 6.1.
