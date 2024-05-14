@@ -38,6 +38,7 @@ Use of the Prometheus Push Gateway is not supported with the 1.x client, until t
 If you want to instead use the 0.x version of Prometheus client, remove `io.micrometer:micrometer-registry-prometheus` from your dependencies and add `io.micrometer:micrometer-registry-prometheus-simpleclient` instead.
 Spring Boot contains auto-configuration for simpleclient in a deprecated form which will be removed in Spring Boot 3.5.0.
 
+For a more detailed migration guide, please see https://github.com/micrometer-metrics/micrometer/wiki/1.13-Migration-Guide[this section] of the Micrometer wiki.
 
 === Documentation Updates
 
