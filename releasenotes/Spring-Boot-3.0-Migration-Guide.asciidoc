@@ -141,6 +141,8 @@ In the unlikely event that you were using `YamlJsonParser` directly, please migr
 Spring Boot 2.7 https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.7-Release-Notes#changes-to-auto-configuration[introduced] a new `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` file for registering auto-configurations, while maintaining backwards compatibility with registration in `spring.factories`.
 With this release, support for registering auto-configurations in `spring.factories` using the `org.springframework.boot.autoconfigure.EnableAutoConfiguration` key has been removed in favor of the imports file. Other entries in `spring.factories` under other keys are unaffected.
 
+Libraries targeting both Spring Boot 3.x and 2.x can safely list their auto-configuration classes in both `spring.factories` and `AutoConfiguration.imports`. Spring Boot 2.7, which supports both locations, will de-duplicate any entries that are listed twice.
+
 
 
 === Web Application Changes
