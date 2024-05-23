@@ -206,9 +206,10 @@ spring:
 
 === SBOM Actuator Endpoint
 The `spring-boot-actuator` module now includes a new SBOM endpoint.
-By default the endpoint will server `META-INF/sbom/bom.json` or `META-INF/sbom/application.cdx.json` files located in your jar.
+By default the endpoint will serve `META-INF/sbom/bom.json` or `META-INF/sbom/application.cdx.json` files located in your jar.
 
 Additional configuration has also been provided in the `spring-boot-parent-starter` POM to make SBOM plugins easier to configure.
+See the https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.sbom[documentation for more details].
 
 
 
