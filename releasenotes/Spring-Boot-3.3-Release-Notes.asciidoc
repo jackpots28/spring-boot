@@ -183,7 +183,7 @@ If using virtual threads, this will usually be a virtual threads enabled `Simple
 
 === Batch Transaction Manager
 A `@BatchTransactionManager` annotation has been introduced to make it easier to configure Spring Batch to use a custom transaction manager. 
-See the {reference-docs}#howto.batch.specifying-a-transaction-manager[updated documentation] for more information.
+See the https://docs.spring.io/spring-boot/3.3/how-to/batch.html#howto.batch.specifying-a-transaction-manager[updated documentation] for more information.
 
 
 
