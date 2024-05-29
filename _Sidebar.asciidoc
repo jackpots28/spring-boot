@@ -44,6 +44,8 @@ link:Building-OCI-Images-with-Spring-Boot[**Building OCI Images With Spring Boot
 
 link:Antora[**Antora Documentation**]
 
+link:Build-Status[**Build Status**]
+
 link:Working-with-the-Code[**Working with the Code**]
 
 link:Team-Practices[**Team Practices**]
