@@ -195,7 +195,7 @@ RestTemplateBuilder restTemplateBuilder(RestTemplateBuilderConfigurer configurer
 
 
 
-=== Support for `JdbcClient`
+=== Support for JdbcClient
 Auto-configuration for {reference-docs}/data.html#data.sql.jdbc-client[`JdbcClient`] has been added, based on the presence of a `NamedParameterJdbcTemplate`.
 If the latter is auto-configured, properties of `spring.jdbc.template.*` are taken into account.
 
