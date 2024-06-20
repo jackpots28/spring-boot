@@ -16,9 +16,6 @@ See the following release notes for upgrade instructions and _new and noteworthy
 - link:Spring-Boot-3.4-Release-Notes[v3.4 (preview)]
 - link:Spring-Boot-3.3-Release-Notes[v3.3]
 - link:Spring-Boot-3.2-Release-Notes[v3.2]
-- link:Spring-Boot-3.1-Release-Notes[v3.1]
-- link:Spring-Boot-3.0-Release-Notes[v3.0]
-- link:Spring-Boot-2.7-Release-Notes[v2.7]
 - link:Spring-Boot-Older-Release-Notes[Older Versions]
 
 
