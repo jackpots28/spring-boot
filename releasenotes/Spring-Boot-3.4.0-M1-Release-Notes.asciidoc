@@ -12,6 +12,13 @@ Previously, when a `@ConfigurationProperties` class annotated with `@Validated` 
 When upgrading, inspect your `@ConfigurationProperties` classes with Bean Validation constraints. Add `@Valid` as necessary where you want the validation to cascade down to nested properties.
 
 
+
+=== HtmlUnit 4.2
+HtmlUnit has been upgraded to 4.2.
+With is upgrades comes a change in dependency coordinates from `net.sourceforge.htmlunit:htmlunit` to `org.htmlunit:htmlunit` and a change in package names from `com.gargoylesoftware.htmlunit.*` to `org.htmlunit.*`. When upgrading, update your build configuration and imports accordingly.
+
+
+
 === Minimum Requirements Changes
 None.
 
