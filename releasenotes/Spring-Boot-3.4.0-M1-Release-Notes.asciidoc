@@ -33,7 +33,7 @@ With this upgrade comes a change in dependency coordinates from `org.seleniumhq.
 
 
 ==== Gradle
-Gradle 7.5, 8.0, 8.1, and 8.2 are no longer supported. Gradle 7.x (7.6.4 or later) or Gradle 8.x (8.3 or later) or later is now required.
+Gradle 7.5, 8.0, 8.1, and 8.2 are no longer supported. Gradle 7.x (7.6.4 or later) or Gradle 8.x (8.3 or later) is now required.
 
 
 
