@@ -7,9 +7,12 @@
 
 
 === Bean Validation of Configuration Properties
-Previously, when a `@ConfigurationProperties` class annotated with `@Validated` was being validated using a Bean Validation implementation such as Hibernate Validator, validation of nested properties would be performed as they were bound, irrespective of the use of `@Valid`. In Spring Boot 3.4, validation now follows the behavior of the Bean Validation specification. Validation is performed from the `@ConfigurationProperties`-annoated class and only cascades down to nested properties where the corresponding field is annotated with `@Valid`.
+Previously, when a `@ConfigurationProperties` class annotated with `@Validated` was being validated using a Bean Validation implementation such as Hibernate Validator, validation of nested properties would be performed as they were bound, irrespective of the use of `@Valid`.
+In Spring Boot 3.4, validation now follows the behavior of the Bean Validation specification.
+Validation is performed from the `@ConfigurationProperties`-annoated class and only cascades down to nested properties where the corresponding field is annotated with `@Valid`.
 
-When upgrading, inspect your `@ConfigurationProperties` classes with Bean Validation constraints. Add `@Valid` as necessary where you want the validation to cascade down to nested properties.
+When upgrading, inspect your `@ConfigurationProperties` classes with Bean Validation constraints.
+Add `@Valid` as necessary where you want the validation to cascade down to nested properties.
 
 
 
