@@ -32,7 +32,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The new properties `spring.docker.compose.start.arguments` and `spring.docker.compose.stop.arguments` can be used to specify additional command line arguments passed to Docker Compose
 * The new properties `management.otlp.tracing.export.enabled`, `management.wavefront.tracing.export.enabled` and `management.zipkin.tracing.export.enabled` can be used to enable or disable trace exporting more finely grained
-
+* You can now use a `Customizer<Liquibase>` bean to customize Liquibase before it is being used
 
 
 == Deprecations in Spring Boot 3.4.0-M1
