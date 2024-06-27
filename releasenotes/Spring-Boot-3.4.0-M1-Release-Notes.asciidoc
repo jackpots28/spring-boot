@@ -62,6 +62,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The properties used to create a JCache `CacheManager` can now be customized by defining a `JCachePropertiesCustomizer` bean.
 * Spring Boot's Testcontainers integration now supports `org.testcontainers.kafka.KafkaContainer`.
 * The `RequestToViewNameTranslator` used by Spring MVC can now be customized by defining a bean named `viewNameTranslator`.
+* Lettuce's `ClientOptions` can now be customized using a `LettuceClientOptionsBuilderCustomizer` bean.
+  For broader configuration of the whole `LettuceClientConfiguration`, continue to use `LettuceClientConfigurationBuilderCustomizer`.
 
 
 
