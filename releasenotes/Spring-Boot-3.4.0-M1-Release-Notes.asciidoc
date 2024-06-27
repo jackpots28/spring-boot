@@ -60,6 +60,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The new properties `management.otlp.tracing.export.enabled`, `management.wavefront.tracing.export.enabled` and `management.zipkin.tracing.export.enabled` can be used to enable or disable trace exporting more finely grained
 * You can now use a `Customizer<Liquibase>` bean to customize Liquibase before it is being used
 * The properties used to create a JCache `CacheManager` can now be customized by defining a `JCachePropertiesCustomizer` bean.
+* Spring Boot's Testcontainers integration now supports `org.testcontainers.kafka.KafkaContainer`.
 
 
 
