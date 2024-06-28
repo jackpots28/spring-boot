@@ -64,7 +64,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `RequestToViewNameTranslator` used by Spring MVC can now be customized by defining a bean named `viewNameTranslator`.
 * Lettuce's `ClientOptions` can now be customized using a `LettuceClientOptionsBuilderCustomizer` bean.
   For broader configuration of the whole `LettuceClientConfiguration`, continue to use `LettuceClientConfigurationBuilderCustomizer`.
-
+* Auto-configuration for OpenTelemetry's `OtlpHttpLogRecordExporter` and `SdkLoggerProvider` using new properties under `management.otlp.logs`.
 
 
 == Deprecations in Spring Boot 3.4.0-M1
