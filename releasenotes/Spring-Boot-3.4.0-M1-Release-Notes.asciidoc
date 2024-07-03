@@ -45,6 +45,11 @@ TIP: Check link:Spring-Boot-3.4.0-M1-Configuration-Changelog[the configuration c
 === Observability improvements
 The new property `spring.application.group` can be used to group applications together, e.g. if they all belong to some business unit or one bigger application arrangement. When this property is set, it's also included in the log messages. This behavior can be controlled with the property `logging.include-application.group`. The application group is also automatically added to the OpenTelemetry `Resource`.
 
+The new properties `management.otlp.tracing.export.enabled`, `management.wavefront.tracing.export.enabled` and `management.zipkin.tracing.export.enabled` can be used to enable or disable trace exporting more finely grained.
+
+The new properties under `management.otlp.logs` can be used to auto-configure OpenTelemetry's `OtlpHttpLogRecordExporter` and `SdkLoggerProvider`.
+
+The `ProcessInfoContributor` now also shows memory info about heap and non-heap usage.
 
 
 === Dependency Upgrades
@@ -62,16 +67,13 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * The new properties `spring.docker.compose.start.arguments` and `spring.docker.compose.stop.arguments` can be used to specify additional command line arguments passed to Docker Compose
-* The new properties `management.otlp.tracing.export.enabled`, `management.wavefront.tracing.export.enabled` and `management.zipkin.tracing.export.enabled` can be used to enable or disable trace exporting more finely grained
 * You can now use a `Customizer<Liquibase>` bean to customize Liquibase before it is being used
 * The properties used to create a JCache `CacheManager` can now be customized by defining a `JCachePropertiesCustomizer` bean.
 * Spring Boot's Testcontainers integration now supports `org.testcontainers.kafka.KafkaContainer`.
 * The `RequestToViewNameTranslator` used by Spring MVC can now be customized by defining a bean named `viewNameTranslator`.
 * Lettuce's `ClientOptions` can now be customized using a `LettuceClientOptionsBuilderCustomizer` bean.
   For broader configuration of the whole `LettuceClientConfiguration`, continue to use `LettuceClientConfigurationBuilderCustomizer`.
-* The new properties under `management.otlp.logs` can be used to auto-configure OpenTelemetry's `OtlpHttpLogRecordExporter` and `SdkLoggerProvider`.
 * The new customizer `ProxyConnectionFactoryCustomizer` can be used to customize a R2DBC `ProxyConnectionFactory`.
-* The `ProcessInfoContributor` now also shows memory info about heap and non-heap usage.
 * An audit event is now published if a Spring Security logout happens.
 
 == Deprecations in Spring Boot 3.4.0-M1
