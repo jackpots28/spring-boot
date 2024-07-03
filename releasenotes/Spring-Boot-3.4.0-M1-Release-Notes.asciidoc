@@ -52,6 +52,14 @@ The new properties under `management.otlp.logs` can be used to auto-configure Op
 The `ProcessInfoContributor` now also shows memory info about heap and non-heap usage.
 
 
+=== AssertJ support for MockMvc
+Auto-configuration for `MockMvcTester` is provided when AssertJ is on the classpath.
+`MockMvcTester` lets you define the requests and the assertions using a fluent API.
+It can be injected anywhere `MockMvc` is.
+
+For more details, check https://docs.spring.io/spring-framework/reference/6.2-SNAPSHOT/testing/mockmvc/assertj.html[the dedicated section] of the Spring Framework reference documentation.
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M1 moves to new versions of several Spring projects:
 
