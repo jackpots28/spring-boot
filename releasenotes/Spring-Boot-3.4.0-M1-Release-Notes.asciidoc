@@ -42,7 +42,7 @@ TIP: Check link:Spring-Boot-3.4.0-M1-Configuration-Changelog[the configuration c
 
 
 
-=== Observability improvement
+=== Observability improvements
 The new property `spring.application.group` can be used to group applications together, e.g. if they all belong to some business unit or one bigger application arrangement. When this property is set, it's also included in the log messages. This behavior can be controlled with the property `logging.include-application.group`. The application group is also automatically added to the OpenTelemetry `Resource`.
 
 
