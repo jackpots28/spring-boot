@@ -67,6 +67,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The new properties under `management.otlp.logs` can be used to auto-configure OpenTelemetry's `OtlpHttpLogRecordExporter` and `SdkLoggerProvider`.
 * The new customizer `ProxyConnectionFactoryCustomizer` can be used to customize a R2DBC `ProxyConnectionFactory`.
 * The `ProcessInfoContributor` now also shows memory info about heap and non-heap usage.
+* An audit event is now published if a Spring Security logout happened.
 
 == Deprecations in Spring Boot 3.4.0-M1
 
