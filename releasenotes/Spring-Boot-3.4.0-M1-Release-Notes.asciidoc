@@ -51,6 +51,8 @@ The new properties under `management.otlp.logs` can be used to auto-configure Op
 
 The `ProcessInfoContributor` now also shows memory info about heap and non-heap usage.
 
+It's now possible to use gRPC when exporting traces with OTLP by setting the new property `management.otlp.tracing.transport` to `grpc`.
+
 
 === AssertJ support for MockMvc
 Auto-configuration for `MockMvcTester` is provided when AssertJ is on the classpath.
