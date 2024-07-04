@@ -85,6 +85,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
   For broader configuration of the whole `LettuceClientConfiguration`, continue to use `LettuceClientConfigurationBuilderCustomizer`.
 * The new customizer `ProxyConnectionFactoryCustomizer` can be used to customize a R2DBC `ProxyConnectionFactory`.
 * An audit event is now published if a Spring Security logout happens.
+* TLS on `JavaMailSender` can now be configured with SSL bundles using the new properties `spring.mail.ssl.*`
 
 == Deprecations in Spring Boot 3.4.0-M1
 
