@@ -28,6 +28,11 @@ With this upgrade comes a change in dependency coordinates from `org.seleniumhq.
 
 
 
+=== Deprecations from Spring Boot 3.2
+Classes, methods, and properties that were deprecated in Spring Boot 3.2 and marked for removal in 3.4 have been removed in this release. Please ensure that you aren’t calling deprecated methods before upgrading.
+
+
+
 === Minimum Requirements Changes
 
 
