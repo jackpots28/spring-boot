@@ -16,14 +16,14 @@ Add `@Valid` as necessary where you want the validation to cascade down to neste
 
 
 
-=== HtmlUnit 4.2
-HtmlUnit has been upgraded to 4.2.
+=== HtmlUnit 4.3
+HtmlUnit has been upgraded to 4.3.
 With this upgrade comes a change in dependency coordinates from `net.sourceforge.htmlunit:htmlunit` to `org.htmlunit:htmlunit` and a change in package names from `com.gargoylesoftware.htmlunit.*` to `org.htmlunit.*`. When upgrading, update your build configuration and imports accordingly.
 
 
 
-=== Selenium HtmlUnit 4.20
-Selenium HtmlUnit has been updated to 4.20.
+=== Selenium HtmlUnit 4.22
+Selenium HtmlUnit has been updated to 4.22.
 With this upgrade comes a change in dependency coordinates from `org.seleniumhq.selenium:htmlunit-driver` to `org.seleniumhq.selenium:htmlunit3-driver`. When upgrading, update your build configuration accordingly.
 
 
