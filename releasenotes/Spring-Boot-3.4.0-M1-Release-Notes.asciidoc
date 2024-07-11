@@ -1,3 +1,7 @@
+:reference-docs: https://docs.spring.io/spring-boot/reference
+:maven-docs: https://docs.spring.io/spring-boot/maven-plugin
+:gradle-docs: https://docs.spring.io/spring-boot/gradle-plugin
+
 = Spring Boot 3.4.0-M1 Release Notes
 
 
@@ -28,6 +32,14 @@ With this upgrade comes a change in dependency coordinates from `org.seleniumhq.
 
 
 
+=== Paketo tiny Builder for Building OCI Images
+The default Cloud Native Buildpacks builder used when building OCI images for JVM applications using the Maven `spring-boot:build-image` goal or Gradle `bootBuildImage` task has changed from `paketobuildpacks/builder-jammy-base` to `paketobuildpacks/builder-jammy-tiny`. 
+This should result in smaller images. 
+The `tiny` builder does not include a shell, so it might not work for applications that require a start script to run the application. 
+See the {maven-docs}/build-image.html#build-image.examples.builder-configuration[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.examples.builder-configuration[Gradle] documentation for information on customizing the builder. 
+
+
+
 === Deprecations from Spring Boot 3.2
 Classes, methods, and properties that were deprecated in Spring Boot 3.2 and marked for removal in 3.4 have been removed in this release. Please ensure that you aren’t calling deprecated methods before upgrading.
 
@@ -47,8 +59,11 @@ TIP: Check link:Spring-Boot-3.4.0-M1-Configuration-Changelog[the configuration c
 
 
 
-=== Observability improvements
-The new property `spring.application.group` can be used to group applications together, e.g. if they all belong to some business unit or one bigger application arrangement. When this property is set, it's also included in the log messages. This behavior can be controlled with the property `logging.include-application.group`. The application group is also automatically added to the OpenTelemetry `Resource`.
+=== Observability Improvements
+The new property `spring.application.group` can be used to group applications together, for example if they all belong to some business unit or one bigger application arrangement. 
+When this property is set, it's also included in the log messages. 
+This behavior can be controlled with the property `logging.include-application.group`. 
+The application group is also automatically added to the OpenTelemetry `Resource`.
 
 The new properties `management.otlp.tracing.export.enabled`, `management.wavefront.tracing.export.enabled` and `management.zipkin.tracing.export.enabled` can be used to enable or disable trace exporting more finely grained.
 
@@ -58,7 +73,7 @@ The `ProcessInfoContributor` now also shows memory info about heap and non-heap 
 
 
 
-=== AssertJ support for MockMvc
+=== AssertJ Support for MockMvc
 Auto-configuration for `MockMvcTester` is provided when AssertJ is on the classpath.
 `MockMvcTester` lets you define the requests and the assertions using a fluent API.
 It can be injected anywhere `MockMvc` is.
