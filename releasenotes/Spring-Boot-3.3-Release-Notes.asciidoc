@@ -173,7 +173,7 @@ The ActiveMQ service connection now supports the `apache/activemq-classic` docke
 Service connection support for LDAP with the `osixia/openldap` container has been added
 
 ==== Bitnami Container Images
-The Spring Boot support for Docker Compose will detect and configure containers from https://bitnami.com/[Bitnami] in addition to official images for several of the supported technologies, including Cassandra, Elasticsearch, MariaDB, MySQL, MongoDB, Neo4j, PostgreSQL, RabbitMQ, and Redis. See the {reference-docs}#features.docker-compose[updated reference documentation] for more information.
+The Spring Boot support for Docker Compose will detect and configure containers from https://bitnami.com/[Bitnami] in addition to official images for several of the supported technologies, including Cassandra, Elasticsearch, MariaDB, MySQL, MongoDB, Neo4j, PostgreSQL, RabbitMQ, and Redis. See the {reference-docs}/features/dev-services.html#features.dev-services.docker-compose[updated reference documentation] for more information.
 
 
 
