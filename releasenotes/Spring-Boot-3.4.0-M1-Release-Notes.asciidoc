@@ -110,3 +110,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 == Deprecations in Spring Boot 3.4.0-M1
 
 * `spring.gson.lenient` in favor of `spring.gson.strictness`.
+* `@MockBean` and `@SpyBean` in favor of Spring Framework's `@MockitoBean` and `MockitoSpyBean` respectively.
