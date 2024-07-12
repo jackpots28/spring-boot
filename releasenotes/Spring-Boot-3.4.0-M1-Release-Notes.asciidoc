@@ -105,7 +105,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The new customizer `ProxyConnectionFactoryCustomizer` can be used to customize a R2DBC `ProxyConnectionFactory`.
 * An audit event is now published if a Spring Security logout happens.
 * TLS on `JavaMailSender` can now be configured with SSL bundles using the new properties `spring.mail.ssl.*`
+* GSON's strictness can be configured using the new `spring.gson.strictness` property.
 
 == Deprecations in Spring Boot 3.4.0-M1
 
-* …
+* `spring.gson.lenient` in favor of `spring.gson.strictness`.
