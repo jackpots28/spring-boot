@@ -59,6 +59,14 @@ TIP: Check link:Spring-Boot-3.4.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Structured Logging
+Support for structured logging has been introduced with built-in support for Elastic Common Schema (`ecs`) and Logstash (`logstash`) formats.
+To enable structured file logging set `logging.structured.format.file` to `ecs` or `logstash`.
+Similarly, to enable structured console logging set `logging.structured.format.console`.
+To learn more about Spring Boot's support for structured logging, see the {reference-docs}/features/logging.html#features.logging.structured[reference documentation].
+
+
+
 === Observability Improvements
 The new property `spring.application.group` can be used to group applications together, for example if they all belong to some business unit or one bigger application arrangement. 
 When this property is set, it's also included in the log messages. 
