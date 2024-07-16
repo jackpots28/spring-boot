@@ -115,6 +115,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * An audit event is now published if a Spring Security logout happens.
 * TLS on `JavaMailSender` can now be configured with SSL bundles using the new properties `spring.mail.ssl.*`
 * GSON's strictness can be configured using the new `spring.gson.strictness` property.
+* Docker Compose support for PostgreSQL now supports the https://github.com/docker-library/docs/tree/657557822ecebebf0fa6bea96536125881c5bfb2/postgres#postgres_host_auth_method[`POSTGRES_HOST_AUTH_METHOD=trust` environment variable].
+
+
 
 == Deprecations in Spring Boot 3.4.0-M1
 
