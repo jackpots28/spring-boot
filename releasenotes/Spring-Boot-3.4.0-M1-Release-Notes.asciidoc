@@ -90,6 +90,40 @@ It can be injected anywhere `MockMvc` is.
 For more details, check https://docs.spring.io/spring-framework/reference/6.2-SNAPSHOT/testing/mockmvc/assertj.html[the dedicated section] of the Spring Framework reference documentation.
 
 
+
+=== Docker Compose Improvements
+
+
+
+==== Command Line Arguments
+The new properties `spring.docker.compose.start.arguments` and `spring.docker.compose.stop.arguments` can be used to specify additional command line arguments that are passed to Docker Compose when starting and stopping services.
+
+
+
+==== PostgreSQL
+The https://github.com/docker-library/docs/tree/657557822ecebebf0fa6bea96536125881c5bfb2/postgres#postgres_host_auth_method[`POSTGRES_HOST_AUTH_METHOD=trust` environment variable] is now supported.
+
+
+
+==== Redis
+Support for Redis Stack and Redis Stack Server has been added using the `redis/redis-stack` and `redis/redis-stack-server` container images respectively.
+
+
+
+=== Testcontainers Improvements
+
+
+
+==== Kafka
+`org.testcontainers.kafka.KafkaContainer` is now supported.
+
+
+
+==== Redis
+Support for Redis Stack and Redis Stack Server has been added using the `redis/redis-stack` and `redis/redis-stack-server` container images respectively.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M1 moves to new versions of several Spring projects:
 
@@ -104,10 +138,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* The new properties `spring.docker.compose.start.arguments` and `spring.docker.compose.stop.arguments` can be used to specify additional command line arguments passed to Docker Compose
 * You can now use a `Customizer<Liquibase>` bean to customize Liquibase before it is being used
 * The properties used to create a JCache `CacheManager` can now be customized by defining a `JCachePropertiesCustomizer` bean.
-* Spring Boot's Testcontainers integration now supports `org.testcontainers.kafka.KafkaContainer`.
 * The `RequestToViewNameTranslator` used by Spring MVC can now be customized by defining a bean named `viewNameTranslator`.
 * Lettuce's `ClientOptions` can now be customized using a `LettuceClientOptionsBuilderCustomizer` bean.
   For broader configuration of the whole `LettuceClientConfiguration`, continue to use `LettuceClientConfigurationBuilderCustomizer`.
@@ -115,7 +147,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * An audit event is now published if a Spring Security logout happens.
 * TLS on `JavaMailSender` can now be configured with SSL bundles using the new properties `spring.mail.ssl.*`
 * GSON's strictness can be configured using the new `spring.gson.strictness` property.
-* Docker Compose support for PostgreSQL now supports the https://github.com/docker-library/docs/tree/657557822ecebebf0fa6bea96536125881c5bfb2/postgres#postgres_host_auth_method[`POSTGRES_HOST_AUTH_METHOD=trust` environment variable].
 
 
 
