@@ -76,7 +76,7 @@ Or if you use Gradle:
 
 [source]
 ----
-runtime("org.springframework.boot:spring-boot-properties-migrator")
+runtimeOnly("org.springframework.boot:spring-boot-properties-migrator")
 ----
 
 NOTE: Once you're done with the migration, please make sure to remove this module from your project's dependencies.
