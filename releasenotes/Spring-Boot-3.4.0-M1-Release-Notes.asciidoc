@@ -134,11 +134,34 @@ See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradl
 === Dependency Upgrades
 Spring Boot 3.4.0-M1 moves to new versions of several Spring projects:
 
-* …
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.14.0-M1[Micrometer 1.14.0-M1]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.4.0-M1[Micrometer Tracing 1.4.0-M1]
+* https://github.com/spring-projects/spring-amqp/releases/tag/v3.2.0-M1[Spring AMQP 3.2.0-M1]
+* https://github.com/spring-projects/spring-framework/releases/tag/v6.2.0-M6[Spring Framework 6.2.0-M6]
+* https://github.com/spring-projects/spring-integration/releases/tag/v6.4.0-M1[Spring Integration 6.4.0-M1]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v3.3.0-M1[Spring Kafka 3.3.0-M1]
+* https://github.com/spring-projects/spring-security/releases/tag/6.4.0-M1[Spring Security 6.4.0-M1]
+* https://github.com/spring-projects/spring-session/releases/tag/3.4.0-M1[Spring Session 3.4.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* Artemis 2.35
+* AssertJ 3.26
+* Commons Codec 1.17
+* Flyway 10.15
+* Gson 2.11
+* H2 2.3
+* HtmlUnit 4.3
+* Liquibase 4.28
+* MariaDB 3.4
+* Mockito 5.12
+* MySQL 9.0
+* OpenTelemetry 1.39
+* Oracle Database 23.4
+* REST Assured 5.5
+* Selenium 4.22
+* Selenium HtmlUnit 4.22
+* XMLUnit 2.10
 
 
 
