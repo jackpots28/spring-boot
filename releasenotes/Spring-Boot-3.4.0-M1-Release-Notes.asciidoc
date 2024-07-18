@@ -123,6 +123,13 @@ Support for Redis Stack and Redis Stack Server has been added using the `redis/r
 Support for Redis Stack and Redis Stack Server has been added using the `redis/redis-stack` and `redis/redis-stack-server` container images respectively.
 
 
+=== Image Building Improvements
+A `trustBuilder` option has been added to the Maven and Gradle plugins for building OCI images. 
+This option controls how the CNB lifecycle is invoked, providing improved security when using builders from untrusted sources. 
+By default, builders from the Paketo project, Heroku, and Google are trusted. 
+See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for information. 
+
+
 
 === Dependency Upgrades
 Spring Boot 3.4.0-M1 moves to new versions of several Spring projects:
