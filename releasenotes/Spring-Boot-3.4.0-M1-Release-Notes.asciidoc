@@ -146,23 +146,23 @@ Spring Boot 3.4.0-M1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* Artemis 2.35
-* AssertJ 3.26
-* Commons Codec 1.17
-* Flyway 10.15
-* Gson 2.11
-* H2 2.3
-* HtmlUnit 4.3
-* Liquibase 4.28
-* MariaDB 3.4
-* Mockito 5.12
-* MySQL 9.0
-* OpenTelemetry 1.39
-* Oracle Database 23.4
-* REST Assured 5.5
-* Selenium 4.22
-* Selenium HtmlUnit 4.22
-* XMLUnit 2.10
+* https://activemq.apache.org/components/artemis/download/release-notes-2.35.0[Artemis 2.35]
+* https://github.com/assertj/assertj/releases/tag/assertj-build-3.26.0[AssertJ 3.26]
+* https://commons.apache.org/proper/commons-codec/changes-report.html#a1.17.0[Commons Codec 1.17]
+* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 10.15]
+* https://github.com/google/gson/releases/tag/gson-parent-2.11.0[Gson 2.11]
+* https://www.h2database.com/html/changelog.html[H2 2.3]
+* https://github.com/HtmlUnit/htmlunit/releases/tag/4.3.0[HtmlUnit 4.3]
+* https://docs.liquibase.com/start/release-notes/liquibase-release-notes/liquibase-4.28.0.html[Liquibase 4.28]
+* https://mariadb.com/kb/en/mariadb-connector-j-3-4-0-release-notes/[MariaDB 3.4]
+* https://github.com/mockito/mockito/releases/tag/v5.12.0[Mockito 5.12]
+* https://dev.mysql.com/doc/relnotes/connector-j/en/news-9-0-0.html[MySQL 9.0]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.39.0[OpenTelemetry 1.39]
+* https://download.oracle.com/otn-pub/otn_software/jdbc/23c/JDBC-UCP-ReleaseNotes-23ai.txt[Oracle Database 23.4]
+* https://raw.githubusercontent.com/rest-assured/rest-assured/master/changelog.txt[REST Assured 5.5]
+* https://raw.githubusercontent.com/SeleniumHQ/selenium/selenium-4.22.0/java/CHANGELOG[Selenium 4.22]
+* https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit3-driver-4.22.0[Selenium HtmlUnit 4.22]
+* https://github.com/xmlunit/xmlunit/releases/tag/v2.10.0[XMLUnit 2.10]
 
 
 
