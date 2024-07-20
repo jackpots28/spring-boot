@@ -1,4 +1,4 @@
-:reference-docs: https://docs.spring.io/spring-boot/reference
+:reference-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference
 :maven-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/maven-plugin
 :gradle-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/gradle-plugin
 
