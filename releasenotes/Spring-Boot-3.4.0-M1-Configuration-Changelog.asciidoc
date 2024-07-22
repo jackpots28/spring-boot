@@ -1,0 +1,46 @@
+Configuration property changes between `3.3.2` and `3.4.0-M1`
+
+
+
+== Deprecated in 3.4.0-M1
+
+|======================
+| Key | Replacement | Reason
+
+| `spring.datasource.oracleucp.connection-wait-timeout`
+|
+|
+
+| `spring.gson.lenient`
+| `spring.gson.strictness`
+|
+
+| `spring.kafka.retry.topic.delay`
+| `spring.kafka.retry.topic.backoff.delay`
+|
+
+| `spring.kafka.retry.topic.max-delay`
+| `spring.kafka.retry.topic.backoff.maxDelay`
+|
+
+| `spring.kafka.retry.topic.multiplier`
+| `spring.kafka.retry.topic.backoff.multiplier`
+|
+
+| `spring.kafka.retry.topic.random-back-off`
+| `spring.kafka.retry.topic.backoff.random`
+|
+|======================
+
+
+
+== Added in 3.4.0-M1
+
+|======================
+| Key | Default value | Description
+
+| `logging.include-application-group`
+| `true`
+| Whether to include the application group in the logs.
+
+| `logging.structured.format.console`
