@@ -24,6 +24,12 @@ TIP: Check link:Spring-Boot-3.4.0-M2-Configuration-Changelog[the configuration c
 
 
 
+=== Bean-based conditions
+`@ConditionalOnSingleCandidate` now supports `@Fallback` beans.
+The condition will match if there's a single primary bean or, if there are no primary beans, if there's a single non-fallback bean.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
 
