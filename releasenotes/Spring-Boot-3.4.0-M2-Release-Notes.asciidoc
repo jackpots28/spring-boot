@@ -38,7 +38,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* …
+* `@Name` can now be used on the field of a JavaBean-style configuration property to customize its name.
 
 
 
