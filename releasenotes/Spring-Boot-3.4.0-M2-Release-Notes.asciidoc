@@ -28,6 +28,9 @@ TIP: Check link:Spring-Boot-3.4.0-M2-Configuration-Changelog[the configuration c
 `@ConditionalOnSingleCandidate` now supports `@Fallback` beans.
 The condition will match if there's a single primary bean or, if there are no primary beans, if there's a single non-fallback bean.
 
+=== Additional info in `/actuator/scheduledtasks` endpoints
+
+https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api/rest/actuator/scheduledtasks.html#scheduled-tasks.retrieving[The `/scheduledtasks` Actuator endpoint] now exposes additional metadata about scheduled tasks, such as "next scheduled execution time" and "last execution time, status and exception".
 
 
 === Dependency Upgrades
