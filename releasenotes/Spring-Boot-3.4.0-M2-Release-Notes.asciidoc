@@ -33,6 +33,26 @@ The condition will match if there's a single primary bean or, if there are no pr
 https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api/rest/actuator/scheduledtasks.html#scheduled-tasks.retrieving[The `/scheduledtasks` Actuator endpoint] now exposes additional metadata about scheduled tasks, such as "next scheduled execution time" and "last execution time, status and exception".
 
 
+
+=== Docker Compose Improvements
+
+
+
+==== Grafana LGTM
+Support for https://grafana.com/blog/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm/[Grafana LGTM] has been added using the `grafana/otel-lgtm` container image.
+
+
+
+=== Testcontainers Improvements
+
+
+
+==== Grafana LGTM
+`org.testcontainers.grafana.LgtmStackContainer` is now supported.
+
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
 
