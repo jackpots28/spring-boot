@@ -52,6 +52,13 @@ Support for https://grafana.com/blog/2024/03/13/an-opentelemetry-backend-in-a-do
 
 
 
+=== Image Building Improvements
+An `imagePlatform` option has been added to the Maven and Gradle plugins for building OCI images.
+This option can be used to specify the operating system and architecture of any CNB builder, run, and buildpack images that are pulled in order to run CNB buildpacks. 
+This can be used to build an image for an operating system and architecture that is different from the OS/architecture of the host platform, when the host platform supports emulation of the other OS/architecture (for example, when using Rosetta on a Mac with Apple silicon to emulate the AMD archicture on an ARM host). 
+See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for more information. 
+
+
 
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
