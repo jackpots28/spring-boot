@@ -60,6 +60,12 @@ See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradl
 
 
 
+=== Configuration Metadata
+The default value of an `Enum` is now detected by the annotation processor.
+If you have added manual metadata to provide the value for a custom property, make sure to remove it.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
 
