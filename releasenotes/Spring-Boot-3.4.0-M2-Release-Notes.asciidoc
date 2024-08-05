@@ -91,6 +91,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * When derived from another `DataSource`, `DataSourceBuilder` can now determine the Driver class name using the source DataSource's URL if it does not expose the Driver class name.
 * https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference/actuator/endpoints.html#actuator.endpoints.kubernetes-probes[Liveness and Readiness health probes] are now automatically enabled on Cloud Foundry Platforms.
 * The new property `spring.application.version` can be used to read and set the application version. The default value for the property is taken from the `Implementation-Version` of the manifest.
+* The Docker Compose now supports multiple Docker Compose configuration files.
 
 
 == Deprecations in Spring Boot 3.4.0-M2
