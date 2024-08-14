@@ -1,5 +1,5 @@
 :reference-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference
-:api-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api/
+:api-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api
 :maven-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/maven-plugin
 :gradle-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/gradle-plugin
 
