@@ -1,4 +1,5 @@
 :reference-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference
+:api-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api/
 :maven-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/maven-plugin
 :gradle-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/gradle-plugin
 
@@ -30,7 +31,7 @@ The condition will match if there's a single primary bean or, if there are no pr
 
 === Additional info in `/actuator/scheduledtasks` endpoints
 
-https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api/rest/actuator/scheduledtasks.html#scheduled-tasks.retrieving[The `/scheduledtasks` Actuator endpoint] now exposes additional metadata about scheduled tasks, such as "next scheduled execution time" and "last execution time, status and exception".
+{api-docs}/rest/actuator/scheduledtasks.html#scheduled-tasks.retrieving[The `/scheduledtasks` Actuator endpoint] now exposes additional metadata about scheduled tasks, such as "next scheduled execution time" and "last execution time, status and exception".
 
 
 
@@ -57,6 +58,11 @@ An `imagePlatform` option has been added to the Maven and Gradle plugins for bui
 This option can be used to specify the operating system and architecture of any CNB builder, run, and buildpack images that are pulled in order to run CNB buildpacks. 
 This can be used to build an image for an operating system and architecture that is different from the OS/architecture of the host platform, when the host platform supports emulation of the other OS/architecture (for example, when using Rosetta on a Mac with Apple silicon to emulate the AMD archicture on an ARM host). 
 See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for more information. 
+
+
+
+=== Couchbase Authentication
+Client certificates can now be used to authenticate with a Couchbase cluster, as an alternative to basic username and password authentication. See the {reference-docs}/data/nosql.html#data.nosql.couchbase[reference documentation] for more details. 
 
 
 
