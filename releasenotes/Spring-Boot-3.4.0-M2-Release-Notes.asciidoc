@@ -29,6 +29,16 @@ TIP: Check link:Spring-Boot-3.4.0-M2-Configuration-Changelog[the configuration c
 `@ConditionalOnSingleCandidate` now supports `@Fallback` beans.
 The condition will match if there's a single primary bean or, if there are no primary beans, if there's a single non-fallback bean.
 
+
+=== SSL information and health check
+
+If you're using SSL bundles, there's now a new endpoint showing SSL information (validity dates, issuer, subject, etc.) available under `/actuator/info`.
+This endpoint also shows soon to be expired certificates to alert you that they need to be rotated soon. There's a new configuration property named `management.health.ssl.certificate-validity-warning-threshold` to configure the threshold.
+
+A new health check monitoring the SSL certificates has been added, too. If a certificate is invalid, it sets the status to `OUT_OF_SERVICE`.
+
+
+
 === Additional info in `/actuator/scheduledtasks` endpoints
 
 {api-docs}/rest/actuator/scheduledtasks.html#scheduled-tasks.retrieving[The `/scheduledtasks` Actuator endpoint] now exposes additional metadata about scheduled tasks, such as "next scheduled execution time" and "last execution time, status and exception".
