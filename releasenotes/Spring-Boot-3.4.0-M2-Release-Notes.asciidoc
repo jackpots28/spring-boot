@@ -1,4 +1,5 @@
 :reference-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference
+:how-to-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/how-to
 :api-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/api
 :maven-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/maven-plugin
 :gradle-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/gradle-plugin
@@ -26,8 +27,19 @@ TIP: Check link:Spring-Boot-3.4.0-M2-Configuration-Changelog[the configuration c
 
 
 === Bean-Based conditions
+
+
+
+==== `@Fallback` Beans
 `@ConditionalOnSingleCandidate` now supports `@Fallback` beans.
 The condition will match if there's a single primary bean or, if there are no primary beans, if there's a single non-fallback bean.
+
+
+
+==== Defining Additional Beans
+When type matching, bean-based conditions will now ignore any beans that are not default candidates.
+By declaring that a bean is not a default candidate (using `@Bean(defaultCandidate=false)`), a bean of an auto-configured type can now be defined without causing the auto-configure bean of the same type to back off. This reduces the configuration required to, for example, use {how-to-docs}/data-access.html#howto.data-access.configure-two-datasources[two `DataSource` beans] or {how-to-docs}/data-access.html#howto.data-access.use-multiple-entity-managers[two `EntityManagerFactory`] beans in the same application.
+
 
 
 === SSL information and health check
