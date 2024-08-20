@@ -118,6 +118,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Docker Compose now supports multiple Docker Compose configuration files.
 * The auto-configured `EntityManagerFactoryBuilder` defines the native (e.g. Hibernate) properties as well.
 * Spring Integration's `TaskScheduler` is now virtual thread aware, even if `@EnableScheduling` hasn't been used.
+* The banner is now automatically disabled if using console structured logging.
 
 
 == Deprecations in Spring Boot 3.4.0-M2
