@@ -89,6 +89,14 @@ These are invoked according to their defined order (if any).
 
 
 
+=== Spring Pulsar
+Configuration properties are now provided for configuring a default tenant and namespace.
+The defaults apply when consuming or producing messages with a topic URL that is not fully qualified.
+Configure them using the `spring.pulsar.defaults.topic.tenant` and `spring.pulsar.defaults.topic.namespace` configuration properties or define your own `PulsarTopicBuilder` bean.
+Set `spring.pulsar.defaults.topic.enabled=false` to disable the defaults.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
 
