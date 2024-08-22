@@ -112,11 +112,27 @@ Set `spring.pulsar.defaults.topic.enabled=false` to disable the defaults.
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
 
-* …
+* Spring AMQP 3.2.0-M2
+* Spring Authorization Server 1.4.0-M1
+* Spring Framework 6.2.0-M7
+* Spring Integration 6.4.0-M2
+* Spring Kafka 3.3.0-M2
+* Spring Pulsar 1.2.0-M1
+* Spring Security 6.4.0-M3
+* Spring Session 3.4.0-M2
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* Flyway 10.17
+* Hibernate 6.6
+* JUnit Jupiter 5.11
+* Kafka 3.8
+* Liquibase 4.29
+* Micrometer 1.4.0-M2
+* Micrometer Tracing 1.4.0-M2
+* OpenTelemetry 1.41
+* Reactor 2024.0.0-M5
+* Testcontainers 1.20
 
 
 
