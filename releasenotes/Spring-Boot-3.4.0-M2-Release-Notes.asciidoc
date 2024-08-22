@@ -15,6 +15,11 @@ For changes in earlier milestones, please refer to:
 == Upgrading from Spring Boot 3.3
 
 
+=== Cloud Foundry ConditionalOnAvailableEndpoint Exposure
+The `EndpointExposure.CLOUD_FOUNDRY` enum value used with the `@ConditionalOnAvailableEndpoint` has been deprecated in favor of `EndpointExposure.WEB`.
+Typical Spring Boot application will probably not be effected by this change, however, if you have custom Cloud Foundry specific actuator endpoint beans you should update your conditions to use `EndpointExposure.WEB`.
+
+
 
 === Minimum Requirements Changes
 None.
@@ -43,7 +48,6 @@ By declaring that a bean is not a default candidate (using `@Bean(defaultCandida
 
 
 === SSL information and health check
-
 If you're using SSL bundles, there's now a new endpoint showing SSL information (validity dates, issuer, subject, etc.) available under `/actuator/info`.
 This endpoint also shows soon to be expired certificates to alert you that they need to be rotated soon. There's a new configuration property named `management.health.ssl.certificate-validity-warning-threshold` to configure the threshold.
 
@@ -52,7 +56,6 @@ A new health check monitoring the SSL certificates has been added, too. If a cer
 
 
 === Additional info in `/actuator/scheduledtasks` endpoints
-
 {api-docs}/rest/actuator/scheduledtasks.html#scheduled-tasks.retrieving[The `/scheduledtasks` Actuator endpoint] now exposes additional metadata about scheduled tasks, such as "next scheduled execution time" and "last execution time, status and exception".
 
 
@@ -109,6 +112,14 @@ Set `spring.pulsar.defaults.topic.enabled=false` to disable the defaults.
 
 
 
+=== Pluggable Actuator Exposers
+It is now possible to extend Spring Boot to expose actuator endpoints in a pluggable way.
+The new `EndpointExposureOutcomeContributor` interface can be implemented to influence `@ConditionalOnAvailableEndpoint` conditions.
+
+This extension should make it easier to offer additional platform integrations similar to our existing Cloud Foundry support.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-M2 moves to new versions of several Spring projects:
 
@@ -147,6 +158,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The auto-configured `EntityManagerFactoryBuilder` defines the native (e.g. Hibernate) properties as well.
 * Spring Integration's `TaskScheduler` is now virtual thread aware, even if `@EnableScheduling` hasn't been used.
 * The banner is now automatically disabled if using console structured logging.
+* `@ConditionalOnAvailableEndpoint` now has a `value` alais for `endpoint`.
+
 
 
 == Deprecations in Spring Boot 3.4.0-M2
