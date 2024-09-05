@@ -1,4 +1,3 @@
-@@ -0,0 +1,47 @@
 :reference-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference
 :maven-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/maven-plugin
 :gradle-docs: https://docs.spring.io/spring-boot/3.4-SNAPSHOT/gradle-plugin
@@ -29,7 +28,7 @@ TIP: Check link:Spring-Boot-3.4.0-M3-Configuration-Changelog[the configuration c
 === Spring for Apache Pulsar
 The `spring.pulsar.consumer.subscription.name` configuration property now applies to the auto-configured Pulsar listener container.
 
-Two new configuration properties for configuring the Puslar client's concurrency have been introduced.
+Two new configuration properties for configuring the Pulsar client's concurrency have been introduced.
 `spring.pulsar.client.threads.io` controls the number of threads to be used for handling connections to brokers.
 `spring.pulsar.client.threads.listener` controls the number of threads to be used for message listeners.
 
