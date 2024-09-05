@@ -32,7 +32,7 @@ Two new configuration properties for configuring the Pulsar client's concurrency
 `spring.pulsar.client.threads.io` controls the number of threads to be used for handling connections to brokers.
 `spring.pulsar.client.threads.listener` controls the number of threads to be used for message listeners.
 
-
+Lastly, the new `spring.pulsar.listener.concurrency` property can be used to control the concurrency of the auto-configured Pulsar message listener container.
 
 === Dependency Upgrades
 Spring Boot 3.4.0-M3 moves to new versions of several Spring projects:
