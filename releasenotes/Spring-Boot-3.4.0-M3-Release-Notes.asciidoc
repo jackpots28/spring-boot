@@ -44,7 +44,7 @@ Lastly, the new `spring.pulsar.listener.concurrency` property can be used to con
 
 === Observability
 
-It's now possible to send OTLP spans over the gRPC transport. For this, set the new configuration property `management.otlp.tracing.transport` to `grpc`. This property defaults to `http`.
+It's now possible to send OTLP spans over the gRPC transport. For this, set the new configuration property `management.otlp.tracing.transport` to `grpc`. This property defaults to `http`. Service connection support for this has been added, too.
 
 Docker Compose and Testcontainers support has been added for OTLP logging.
 
@@ -68,4 +68,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.4.0-M3
 
-* …
+* Deprecated `org.springframework.boot.actuate.autoconfigure.tracing.otlp.OtlpTracingConnectionDetails#getUrl()` in favor of `getUrl(Transport)`
