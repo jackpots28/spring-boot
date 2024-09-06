@@ -24,6 +24,12 @@ None.
 TIP: Check link:Spring-Boot-3.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Embedded Broker support with ActiveMQ Classic
+Now that ActiveMQ Classic supports an embedded broker again, the auto-configuration has been updated to support it.
+
+Note that contrary to Spring Boot 2.7.x, the ActiveMQ starter is client only. To use the embedded broker, `org.apache.activemq:activemq-broker` should be added to your application.
+
+
 
 === Spring for Apache Pulsar
 The `spring.pulsar.consumer.subscription.name` configuration property now applies to the auto-configured Pulsar listener container.
