@@ -47,7 +47,7 @@ It's now possible to send OTLP spans over the gRPC transport. For this, set the 
 
 Docker Compose and Testcontainers support has been added for OTLP logging.
 
-
+Structured logging now supports the Graylog Extended Log Format (GELF) format.
 
 === Deprecating and Replacing Auto-configuration Classes
 To make it easier to evolve auto-configuration, support for deprecating and replacing auto-configuration classes has been introduced.
