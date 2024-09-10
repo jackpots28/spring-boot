@@ -32,6 +32,8 @@ link:Spring-Boot-2.0-Migration-Guide[**v1.5 -> v2.0**]
 
 ## Help
 
+link:How-To-Get-Help[**How to get help**]
+
 link:Spring-Boot-Configuration-Binding[**Configuration Binding**]
 
 link:IDE-binding-features[**IDE Binding Features**]
