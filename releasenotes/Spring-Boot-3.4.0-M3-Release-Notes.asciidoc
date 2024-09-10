@@ -43,10 +43,18 @@ Lastly, the new `spring.pulsar.listener.concurrency` property can be used to con
 
 
 === Observability
-
 It's now possible to send OTLP spans over the gRPC transport. For this, set the new configuration property `management.otlp.tracing.transport` to `grpc`. This property defaults to `http`. Service connection support for this has been added, too.
 
 Docker Compose and Testcontainers support has been added for OTLP logging.
+
+
+
+=== Deprecating and Replacing Auto-configuration Classes
+To make it easier to evolve auto-configuration, support for deprecating and replacing auto-configuration classes has been introduced.
+Replacements can be declared in a new `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.replacements` file.
+To learn more, please refer to the {reference-docs}/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.4.0-M3 moves to new versions of several Spring projects:
