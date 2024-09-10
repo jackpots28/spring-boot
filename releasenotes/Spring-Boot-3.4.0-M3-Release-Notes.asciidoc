@@ -77,3 +77,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 == Deprecations in Spring Boot 3.4.0-M3
 
 * Deprecated `org.springframework.boot.actuate.autoconfigure.tracing.otlp.OtlpTracingConnectionDetails#getUrl()` in favor of `getUrl(Transport)`
+* Deprecated `org.springframework.boot.actuate.autoconfigure.tracing.OpenTelemetryAutoConfiguration` in favor of `org.springframework.boot.actuate.autoconfigure.tracing.OpenTelemetryTracingAutoConfiguration`
