@@ -52,7 +52,7 @@ Docker Compose and Testcontainers support has been added for OTLP logging.
 === Deprecating and Replacing Auto-configuration Classes
 To make it easier to evolve auto-configuration, support for deprecating and replacing auto-configuration classes has been introduced.
 Replacements can be declared in a new `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.replacements` file.
-To learn more, please refer to the {reference-docs}/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating.
+To learn more, please refer to the {reference-docs}/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating[reference documentation].
 
 
 
