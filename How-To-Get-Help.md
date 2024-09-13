@@ -55,7 +55,7 @@ Do not expand the scope of the question in comments and turn this into a “free
 
 If you are confident that what you’re seeing is a bug, because for example the behavior does not align with a specification, or this used to work in a previous version: you can skip the StackOverflow step and [create a GitHub issue](https://github.com/spring-projects/spring-boot/issues/new) directly. Please create a new GitHub issue and avoid commenting on old, closed issues.
 
-Before creating a new GitHub issue, please check that the Spring Boot version you are using [is currently supported in open source](https://spring.io/projects/spring-boot#support). If this is not the case, upgrade first to a supported version, or consider commercial support if you need help with a commercially supported generation.  
+Before creating a new GitHub issue, please check that the Spring Boot version you are using [is currently supported in open source](https://spring.io/projects/spring-boot#support). If this is not the case, upgrade first to a supported version, or consider [commercial support](https://enterprise.spring.io/) if you need help with a commercially supported generation.  
 
 You can share your “Minimal, Reproducible Example” and set of instructions in the issue as a starting point. 
 
