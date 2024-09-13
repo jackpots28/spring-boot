@@ -2,7 +2,7 @@ If you are looking for help from the Spring community and the Spring team, we’
 
 ## Quick search
 
-It might sound obvious, but starting with a quick search in your favorite search engine, in our reference documentation or in existing GitHub issues will definitely help. Sometimes the problem is not about the use case itself, but about specific terms being used or where the relevant documentation section is.
+It might sound obvious, but starting with a quick search in your favorite search engine, in [our reference documentation](https://docs.spring.io/spring-boot/) or in [existing GitHub issues](https://github.com/spring-projects/spring-boot/issues?q=) will definitely help. Sometimes the problem is not about the use case itself, but about specific terms being used or where the relevant documentation section is.
 
 
 > If you’ve found the solution at this stage, maybe the Spring documentation needs additional keywords, cross-links or notes to improve discoverability? You can help us by submitting a documentation issue.
