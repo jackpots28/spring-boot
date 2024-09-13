@@ -19,7 +19,7 @@ This means:
 * Eliminating all unnecessary features such as unrelated dependencies, use of Kotlin or Lombok, unless they are strictly necessary to reproduce the problem
 * Eliminating any other noise coming from the build or application design style
 
-We advise you to create a vanilla application from https://start.spring.io/ and incrementally add code and dependencies until you can reproduce the problem.
+We advise you to create a vanilla application from [start.spring.io](https://start.spring.io/) and incrementally add code and dependencies until you can reproduce the problem.
 
 We will not necessarily need an advanced test case, instead, a clear set of instructions is enough to describe the “Minimal, Reproducible Example” that you have just created:
 
