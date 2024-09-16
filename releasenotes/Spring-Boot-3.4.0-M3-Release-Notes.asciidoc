@@ -73,7 +73,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * A new configuration property, `spring.data.web.pageable.serialization-mode`, for configuring Spring Data Web's serialization mode has been added.
-
+* When using the `SpringApplication.from(...)` syntax, it's now possible to specify the additional profiles to activate.
 
 
 == Deprecations in Spring Boot 3.4.0-M3
