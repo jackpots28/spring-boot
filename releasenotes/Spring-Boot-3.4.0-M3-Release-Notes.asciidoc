@@ -20,6 +20,13 @@ None.
 
 
 
+=== @AutoConfigureTestDatabase with Containers
+The `@AutoConfigureTestDatabase` annotation now attempts to detect if a database has been sourced from a container.
+This should remove the need to add `replace=Replace.NONE` if you want to use the annotation with container databases.
+
+If you need to revert to the old behavor, you can set `replace=Replace.AUTO_CONFIGURED` on the annotation.
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
@@ -32,11 +39,13 @@ Note that contrary to Spring Boot 2.7.x, the ActiveMQ starter is client only. To
 
 
 === Spring for Apache Pulsar
+A new `PulsarContainerFactoryCustomizer` interface has been added to support customization of the auto-configured `PulsarContainerFactory`.
+
 The `spring.pulsar.consumer.subscription.name` configuration property now applies to the auto-configured Pulsar listener container.
 
-Two new configuration properties for configuring the Pulsar client's concurrency have been introduced.
-`spring.pulsar.client.threads.io` controls the number of threads to be used for handling connections to brokers.
-`spring.pulsar.client.threads.listener` controls the number of threads to be used for message listeners.
+Two new configuration properties for configuring the Pulsar client's concurrency have been introduced:
+- `spring.pulsar.client.threads.io` controls the number of threads to be used for handling connections to brokers.
+- `spring.pulsar.client.threads.listener` controls the number of threads to be used for message listeners.
 
 Lastly, the new `spring.pulsar.listener.concurrency` property can be used to control the concurrency of the auto-configured Pulsar message listener container.
 
@@ -75,6 +84,11 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new configuration property, `spring.data.web.pageable.serialization-mode`, for configuring Spring Data Web's serialization mode has been added.
 * When using the `SpringApplication.from(...)` syntax, it's now possible to specify the additional profiles to activate.
 * The Spring Boot plugin no longer sets `BP_NATIVE_IMAGE: true` in the buildpack environment.
+* Registered `@ConfigurationProperties` beans now respect `@DependsOn`, `@Description`, `@Fallback`, `@Lazy`, `@Primary`, `@Scope` and `@Role` annotations.
+* Grafana LGTM support has been added to `OtlpLoggingConnectionDetails` for Testcontainer and Docker Compose
+* Log4j2's `MultiFormatStringBuilderFormattable` is now supported in structured logging
+* Support for Testcontainer's `RedisContainer` has been added
+* Auto-configuration classes can now be deprecated with replacements provided (see https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating[the updated documentation] for details).
 
 
 == Deprecations in Spring Boot 3.4.0-M3
