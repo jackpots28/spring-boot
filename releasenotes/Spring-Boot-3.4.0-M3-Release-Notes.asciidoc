@@ -119,7 +119,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Grafana LGTM support has been added to `OtlpLoggingConnectionDetails` for Testcontainer and Docker Compose
 * Log4j2's `MultiFormatStringBuilderFormattable` is now supported in structured logging
 * Support for Testcontainer's `RedisContainer` has been added
-* Auto-configuration classes can now be deprecated with replacements provided (see {reference-docs}/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating[the updated documentation] for details).
 * A new configuration property, `spring.jms.listener.max-messages-per-task`, for configuring the maximum number of messages a listener processes in one task has been added.
 
 
