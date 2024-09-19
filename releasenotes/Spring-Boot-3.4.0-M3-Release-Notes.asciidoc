@@ -120,6 +120,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Log4j2's `MultiFormatStringBuilderFormattable` is now supported in structured logging
 * Support for Testcontainer's `RedisContainer` has been added
 * A new configuration property, `spring.jms.listener.max-messages-per-task`, for configuring the maximum number of messages a listener processes in one task has been added.
+* The default security configuration now exposes health groups mapped to additional paths. In addition, both `EndpointRequest` classes now offer `toAdditionalPaths(...)` methods.
 
 
 == Deprecations in Spring Boot 3.4.0-M3
