@@ -94,7 +94,7 @@ https://calendar.spring.io is used to determine which snapshots will be released
 
 
 
-=== Generate a Configuration Properties Changelog
+== Generate a Configuration Properties Changelog
 The tool for generating the changelog is part of Spring Boot's build and can be run using Gradle:
 
 ```
