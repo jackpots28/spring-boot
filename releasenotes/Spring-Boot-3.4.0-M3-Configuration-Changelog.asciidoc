@@ -1,4 +1,4 @@
-Configuration property changes between `3.4.0-M2` and `3.4.0-M3`.
+Configuration property changes between `3.4.0-M2` and `3.4.0-M3`
 
 
 
@@ -9,7 +9,7 @@ Configuration property changes between `3.4.0-M2` and `3.4.0-M3`.
 
 | `spring.flyway.clean-on-validation-error`
 |
-| Deprecated in Flyway 10.18.
+| Deprecated in Flyway 10.18
 |======================
 
 
@@ -50,6 +50,10 @@ Configuration property changes between `3.4.0-M2` and `3.4.0-M3`.
 | `spring.data.web.pageable.serialization-mode`
 | `direct`
 | Configures how to render spring data Pageable instances.
+
+| `spring.jms.listener.max-messages-per-task`
+|
+| Specify the maximum number of messages to process in one task.
 
 | `spring.pulsar.client.threads.io`
 |
