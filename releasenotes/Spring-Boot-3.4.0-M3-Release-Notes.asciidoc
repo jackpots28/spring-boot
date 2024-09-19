@@ -24,7 +24,7 @@ None.
 The `@AutoConfigureTestDatabase` annotation now attempts to detect if a database has been sourced from a container.
 This should remove the need to add `replace=Replace.NONE` if you want to use the annotation with container databases.
 
-If you need to revert to the old behavor, you can set `replace=Replace.AUTO_CONFIGURED` on the annotation.
+If you need to revert to the old behavior, set `replace=Replace.AUTO_CONFIGURED` on the annotation.
 
 
 
@@ -95,7 +95,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Grafana LGTM support has been added to `OtlpLoggingConnectionDetails` for Testcontainer and Docker Compose
 * Log4j2's `MultiFormatStringBuilderFormattable` is now supported in structured logging
 * Support for Testcontainer's `RedisContainer` has been added
-* Auto-configuration classes can now be deprecated with replacements provided (see https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating[the updated documentation] for details).
+* Auto-configuration classes can now be deprecated with replacements provided (see {reference-docs}/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating[the updated documentation] for details).
 
 
 == Deprecations in Spring Boot 3.4.0-M3
