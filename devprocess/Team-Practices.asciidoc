@@ -458,21 +458,9 @@ A writers guide for release notes and other release documentation is available h
 
 
 ==== Configuration Properties Changelog
-One aspect that is unique to Spring Boot is that we also generate a changelog for our configuration properties. This changelog is added to the wiki and the release notes link to it.
-
-The tool for generating the changelog is part of Spring Boot's build and can be run using Gradle:
-
-```
-$ ./gradlew spring-boot-project:spring-boot-tools:spring-boot-configuration-metadata-changelog-generator:generate -PoldVersion=<<oldVersion>> -PnewVersion=<<newVersion>>
-```
-
-For example, to generate a changelog for 3.1.0 using a diff with 3.0.7, run the following command:
-
-```
-./gradlew spring-boot-project:spring-boot-tools:spring-boot-configuration-metadata-changelog-generator:generate -PoldVersion=3.0.7 -PnewVersion=3.1.0
-```
-
-The changelog is written to `spring-boot-project/spring-boot-tools/spring-boot-configuration-metadata-changelog-generator/build/configuration-metadata-changelog.adoc`.
+One aspect that is unique to Spring Boot is that we also generate a changelog for our configuration properties.
+This changelog is link:Useful-build-commands#generate-a-configuration-properties-changelog[generated] and added to the wiki.
+The release notes then link to it.
 
 
 

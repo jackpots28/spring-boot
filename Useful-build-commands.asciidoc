@@ -91,3 +91,20 @@ $ ./gradlew spring-boot-project:spring-boot-dependencies:moveToSnapshots --no-sc
 
 New snapshots in line with the configured upgrade policy will be suggested.
 https://calendar.spring.io is used to determine which snapshots will be released before the next Spring Boot release, filtering from the suggestions those that will not be released in time.
+
+
+
+=== Generate a Configuration Properties Changelog
+The tool for generating the changelog is part of Spring Boot's build and can be run using Gradle:
+
+```
+$ ./gradlew spring-boot-project:spring-boot-tools:spring-boot-configuration-metadata-changelog-generator:generate -PoldVersion=<<oldVersion>> -PnewVersion=<<newVersion>>
+```
+
+For example, to generate a changelog for 3.1.0 using a diff with 3.0.7, run the following command:
+
+```
+./gradlew spring-boot-project:spring-boot-tools:spring-boot-configuration-metadata-changelog-generator:generate -PoldVersion=3.0.7 -PnewVersion=3.1.0
+```
+
+The changelog is written to `spring-boot-project/spring-boot-tools/spring-boot-configuration-metadata-changelog-generator/build/configuration-metadata-changelog.adoc`.
