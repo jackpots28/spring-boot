@@ -77,11 +77,35 @@ To learn more, please refer to the {reference-docs}/features/developing-auto-con
 === Dependency Upgrades
 Spring Boot 3.4.0-M3 moves to new versions of several Spring projects:
 
-* …
+* Spring AMQP 3.2.0-M3
+* Spring Authorization Server 1.4.0-M2
+* Spring Batch 5.2.0-M1
+* Spring Data 2024.1.0-M1
+* Spring Framework 6.2.0-RC1
+* Spring HATEOAS 2.4.0-RC1
+* Spring Kafka 3.3.0-M3
+* Spring Integration 6.4.0-M3
+* Spring Pulsar 1.2.0-M2
+* Spring Security 6.4.0-M4
+
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* …
+* Artemis 2.37
+* Elasticsearch Client 8.15
+* Jedis 5.1
+* Flyway 10.18
+* Lettuce 6.4
+* Log4j 2.24
+* Micrometer 1.14.0-M3
+* Micrometer Tracing 1.4.0-M3
+* Mockito 5.13
+* OpenTelemetry 1.42
+* R2DBC MySQL 1.3
+* Rabbit AMQP Client 5.22
+* Reactor 2024.0.0-M6
+* Selenium 4.24
+
 
 
 
