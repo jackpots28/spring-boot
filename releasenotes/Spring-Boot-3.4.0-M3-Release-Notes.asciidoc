@@ -27,6 +27,13 @@ This should remove the need to add `replace=Replace.NONE` if you want to use the
 If you need to revert to the old behavor, you can set `replace=Replace.AUTO_CONFIGURED` on the annotation.
 
 
+
+=== Graceful Shutdown
+Graceful shutdown of the embedded web server (Jetty, Rector Netty, Tomcat, or Undertow) is now enabled by default.
+If you need to restore the previous behavior, set `server.shutdown` to `immediate`.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.4.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
