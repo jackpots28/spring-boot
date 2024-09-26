@@ -25,6 +25,12 @@ None.
 TIP: Check link:Spring-Boot-3.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Connection details
+
+`HazelcastConnectionDetails` has been added, with implementations for Docker Compose and Testcontainers.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.4.0-RC1 moves to new versions of several Spring projects:
 
