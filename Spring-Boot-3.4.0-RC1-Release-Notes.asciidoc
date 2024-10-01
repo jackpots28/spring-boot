@@ -21,7 +21,7 @@ For changes in earlier milestones, please refer to:
 
 
 ==== Gradle
-The minimum supported version of Gradle 8.x is now 8.3. Support Gradle 7 (7.6.4 and later) remains.
+The minimum supported version of Gradle 8.x is now 8.3. Support for Gradle 7 (7.6.4 and later) remains.
 
 
 
