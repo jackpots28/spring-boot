@@ -59,7 +59,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * The https://developer.mozilla.org/en-US/docs/Web/Privacy/Privacy_sandbox/Partitioned_cookies[partitioned] attribute of session cookies can now be set through properties.
-
+* A new `server.jetty.max-form-keys` property has been added to customize Jetty's max form keys.
 
 
 == Deprecations in Spring Boot 3.4.0-RC1
