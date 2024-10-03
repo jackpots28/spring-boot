@@ -16,6 +16,15 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== Bean-based conditions
+The behavior of `@ConditionalOnBean` and `@ConditionalOnMissingBean` has changed when used on a `@Bean` method and the `annotation` attribute is set.
+As before, both conditions will use the return type of the `@Bean` method as a default for the type to match.
+Previously, this default was not used if `name`, `type`, or `value` had been set.
+As of Spring Boot 3.4, this default will also not be used if `annotation` has been set.
+To restore the previous behavior, specify both a `value` that is the return type of the `@Bean` method and `annotation`.
+
+
+
 === Minimum Requirements Changes
 
 
