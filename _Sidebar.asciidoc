@@ -60,6 +60,8 @@ link:Merging-Pull-Requests[**Merging Pull Requests**]
 
 link:Useful-git-aliases[**Useful Git Aliases**]
 
+link:GitHub-Actions[**GitHub Actions**]
+
 link:GitHub-Issues[**GitHub Issues**]
 
 link:Maven-POM-Files[**Maven POM Files**]
