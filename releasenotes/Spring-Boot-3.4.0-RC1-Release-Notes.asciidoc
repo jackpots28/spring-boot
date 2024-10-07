@@ -38,6 +38,14 @@ The minimum supported version of Gradle 8.x is now 8.4. Support for Gradle 7 (7.
 TIP: Check link:Spring-Boot-3.4.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+
+=== Buildpacks
+
+Spring Boot now uses the [`paketobuildpacks/builder-jammy-java-tiny`](https://github.com/paketo-buildpacks/builder-jammy-java-tiny) by default.
+This builder supports ARM and x64 platforms out of the box.
+
+
+
 === Connection details
 
 `HazelcastConnectionDetails` has been added, with implementations for Docker Compose and Testcontainers.
