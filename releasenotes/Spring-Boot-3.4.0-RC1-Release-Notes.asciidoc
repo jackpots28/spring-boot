@@ -41,7 +41,7 @@ TIP: Check link:Spring-Boot-3.4.0-RC1-Configuration-Changelog[the configuration 
 
 === Buildpacks
 
-Spring Boot now uses the [`paketobuildpacks/builder-jammy-java-tiny`](https://github.com/paketo-buildpacks/builder-jammy-java-tiny) by default.
+Spring Boot now uses the https://github.com/paketo-buildpacks/builder-jammy-java-tiny[`paketobuildpacks/builder-jammy-java-tiny`] by default.
 This builder supports ARM and x64 platforms out of the box.
 
 
