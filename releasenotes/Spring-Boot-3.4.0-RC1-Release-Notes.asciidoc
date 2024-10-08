@@ -77,6 +77,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The https://developer.mozilla.org/en-US/docs/Web/Privacy/Privacy_sandbox/Partitioned_cookies[partitioned] attribute of session cookies can now be set through properties.
 * A new `server.jetty.max-form-keys` property has been added to customize Jetty's max form keys.
+* New properties `management.otlp.logging.connect-timeout` and `management.otlp.tracing.connect-timeout` have been added to configure the connect timeout to the OTLP collector.
+
 
 
 == Deprecations in Spring Boot 3.4.0-RC1
