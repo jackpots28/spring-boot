@@ -81,4 +81,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.4.0-RC1
 
-* None
+* `OtlpAutoConfiguration` has been deprecated in favor of `OtlpTracingAutoConfiguration`
