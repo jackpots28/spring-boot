@@ -79,7 +79,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new `server.jetty.max-form-keys` property has been added to customize Jetty's max form keys.
 * New properties `management.otlp.logging.connect-timeout` and `management.otlp.tracing.connect-timeout` have been added to configure the connect timeout to the OTLP collector.
 * Support for gRPC transport when shipping logs over OTLP has been added.
-
+* A new `spring.docker.compose.arguments` property has been added to pass arguments to Docker Compose.
 
 == Deprecations in Spring Boot 3.4.0-RC1
 
