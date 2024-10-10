@@ -16,7 +16,7 @@ For changes in earlier milestones, please refer to:
 
 
 
-=== Bean-based conditions
+=== Bean-based Conditions
 The behavior of `@ConditionalOnBean` and `@ConditionalOnMissingBean` has changed when used on a `@Bean` method and the `annotation` attribute is set.
 As before, both conditions will use the return type of the `@Bean` method as a default for the type to match.
 Previously, this default was not used if `name`, `type`, or `value` had been set.
@@ -46,13 +46,13 @@ This builder supports ARM and x64 platforms out of the box.
 
 
 
-=== Connection details
+=== Connection Details
 
 `HazelcastConnectionDetails` has been added, with implementations for Docker Compose and Testcontainers.
 
 
 
-=== Virtual threads
+=== Virtual Threads
 
 `OtlpMeterRegistry` is now using virtual threads, if enabled.
 
