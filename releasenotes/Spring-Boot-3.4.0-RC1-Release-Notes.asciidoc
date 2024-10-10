@@ -25,6 +25,18 @@ To restore the previous behavior, specify both a `value` that is the return type
 
 
 
+=== Dynamic Properties with Testcontainers
+Support for defining dynamic properties by injecting a `DynamicPropertyRegistry` into a `@Bean` method has been deprecated and attempting to do so will now fail by default.
+Instead of injecting `DynamicPropertyRegistry`, implement a separate `@Bean` method that returns a `DynamicPropertyRegistrar`.
+This separate bean method should inject the container from which the properties' values will be sourced.
+This addresses some container lifecycle issues and ensures that the container from which a property's value has been sourced will have been started before the property is used.
+
+If you wish to continue injecting `DynamicPropertyRegistry` (at the risk of encountering the lifecycle issue described above), set `spring.testcontainers.dynamic-property-registry-injection` to either `warn` or `allow`.
+The former will log a warning while allowing the use of an injected `DynamicPropertyRegistry`.
+The latter will silently allow the use of an injected `DynamicPropertyRegistry`, fully restoring Spring Boot 3.3's behavior.
+
+
+
 === Minimum Requirements Changes
 
 
