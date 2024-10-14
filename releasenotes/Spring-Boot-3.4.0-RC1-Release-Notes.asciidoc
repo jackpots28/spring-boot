@@ -92,6 +92,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * New properties `management.otlp.logging.connect-timeout` and `management.otlp.tracing.connect-timeout` have been added to configure the connect timeout to the OTLP collector.
 * Support for gRPC transport when shipping logs over OTLP has been added.
 * A new `spring.docker.compose.arguments` property has been added to pass arguments to Docker Compose.
+* When binding a directory in the container which is used by buildpacks in the build process, a warning is now shown.
+
+
 
 == Deprecations in Spring Boot 3.4.0-RC1
 
