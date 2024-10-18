@@ -120,6 +120,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new `spring.docker.compose.arguments` property has been added to pass arguments to Docker Compose.
 * When binding a directory in the container which is used by buildpacks in the build process, a warning is now shown.
 * When building a native image with `--enable-sbom=sbom`, this SBOM is now auto-detected.
+* `ClientHttpRequestFactories` now supports `ReactorClientHttpRequestFactory`, easing its use with `RestClient` and `RestTemplate`.
 
 
 == Deprecations in Spring Boot 3.4.0-RC1
