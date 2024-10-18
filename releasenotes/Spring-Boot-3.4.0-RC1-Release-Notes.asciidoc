@@ -37,6 +37,32 @@ The latter will silently allow the use of an injected `DynamicPropertyRegistry`,
 
 
 
+=== Controlling Access to Actuator Endpoints
+Support for enabling and disabling endpoints and be reworked, replacing the on/off support that it provided with a finer-grained
+access model that supports only allowing read-only access to endpoint operations in addition to disabling an endpoint (access of none) and fully enabling it (access of unrestricted).
+
+The following properties have been deprecated:
+
+- `management.endpoints.enabled-by-default`
+- `management.endpoint.<id>.enabled`
+
+Their replacements are:
+
+- `management.endpoints.access.default`
+- `management.endpoint.<id>.access`
+
+Similarly, the `enableByDefault` attribute on `@Endpoint` has been deprecated with a new `defaultAccess` attribute replacing it.
+
+Additionally, a new property has been introduced that allows an operator to control the permitted level of access to Actuator endpoints:
+
+- `management.endpoints.access.max-permitted`
+
+This property caps any access that may have been configured for an endpoint. For example, if
+`management.endpoints.access.max-permitted` is set to `read-only` and
+`management.endpoint.loggers.access` is set to unrestricted, only read-only access to the loggers endpoint will be allowed.
+
+
+
 === Minimum Requirements Changes
 
 
@@ -99,3 +125,5 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 == Deprecations in Spring Boot 3.4.0-RC1
 
 * `OtlpAutoConfiguration` has been deprecated in favor of `OtlpTracingAutoConfiguration`
+* `management.endpoints.enabled-by-default` and `management.endpoint.<id>.enabled` in favor of `management.endpoints.access.default` and `management.endpoint.<id>.access` respectively
+* `enableByDefault` on `@Endpoint` in favor of `defaultAccess`
