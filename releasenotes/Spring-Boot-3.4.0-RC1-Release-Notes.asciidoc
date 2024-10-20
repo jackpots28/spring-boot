@@ -63,6 +63,12 @@ This property caps any access that may have been configured for an endpoint. For
 
 
 
+=== OkHttp Dependency Management Removed
+Spring Boot no longer depends on OkHttp so it no longer manages its version.
+If your application has OkHttp dependencies, update its build to use an OkHttp version that meets its needs.
+
+
+
 === Minimum Requirements Changes
 
 
