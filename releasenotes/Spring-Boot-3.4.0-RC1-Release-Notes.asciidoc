@@ -129,6 +129,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `ClientHttpRequestFactories` now supports `ReactorClientHttpRequestFactory`, easing its use with `RestClient` and `RestTemplate`.
 * The `DatabaseDriver` enum now support the ClickHouse JDBC driver.
 * The new properties `management.logging.export.enabled` and `management.otlp.logging.export.enabled` can be used to disable log exporting.
+* The `TaskExecutor` used by Spring Batch can be customized by defining a `TaskExecutor` bean annotated with `@BatchTaskExectuor`.
 
 == Deprecations in Spring Boot 3.4.0-RC1
 
