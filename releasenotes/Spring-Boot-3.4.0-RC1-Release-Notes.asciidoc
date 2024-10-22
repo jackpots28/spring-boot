@@ -130,6 +130,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `DatabaseDriver` enum now support the ClickHouse JDBC driver.
 * The new properties `management.logging.export.enabled` and `management.otlp.logging.export.enabled` can be used to disable log exporting.
 * The `TaskExecutor` used by Spring Batch can be customized by defining a `TaskExecutor` bean annotated with `@BatchTaskExectuor`.
+* Spring Session auto-configuration now supports the `indexed` repository type in reactive web applications.
+
+
 
 == Deprecations in Spring Boot 3.4.0-RC1
 
