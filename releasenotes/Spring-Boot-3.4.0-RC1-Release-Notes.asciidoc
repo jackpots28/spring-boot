@@ -127,7 +127,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * When binding a directory in the container which is used by buildpacks in the build process, a warning is now shown.
 * When building a native image with `--enable-sbom=sbom`, this SBOM is now auto-detected.
 * `ClientHttpRequestFactories` now supports `ReactorClientHttpRequestFactory`, easing its use with `RestClient` and `RestTemplate`.
-
+* The `DatabaseDriver` enum now support the ClickHouse JDBC driver.
 
 == Deprecations in Spring Boot 3.4.0-RC1
 
