@@ -39,7 +39,7 @@ The `tiny` builder does not include a shell, so it might not work for applicatio
 See the {maven-docs}/build-image.html#build-image.examples.builder-configuration[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.examples.builder-configuration[Gradle] documentation for information on customizing the builder. 
 
 
-=== WebJars Locator integration
+=== WebJars Locator Integration
 
 https://github.com/spring-projects/spring-framework/issues/27619[For faster startup times and efficient WebJars asset resolution], you will need to update your pom.xml/build.gradle to depend on `org.webjars:webjars-locator-lite` instead of `org.webjars:webjars-locator-core` (both dependencies are managed by Spring Boot). Note that `org.webjars:webjars-locator-core` support in Spring is now deprecated and will be removed in a future version. https://docs.spring.io/spring-boot/3.4/reference/web/servlet.html#web.servlet.spring-mvc.static-content[See the reference documentation section on this feature.]
 
