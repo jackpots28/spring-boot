@@ -6,7 +6,7 @@
 
 For changes in earlier milestones, please refer to:
 
-- link:Spring-Boot-3.4.0-M2-Release-Notes[v3.4.0-M3]
+- link:Spring-Boot-3.4.0-M3-Release-Notes[v3.4.0-M3]
 - link:Spring-Boot-3.4.0-M2-Release-Notes[v3.4.0-M2]
 - link:Spring-Boot-3.4.0-M1-Release-Notes[v3.4.0-M1]
 
