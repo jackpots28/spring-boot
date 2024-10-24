@@ -107,12 +107,36 @@ The Undertow web server now uses virtual threads, if enabled.
 === Dependency Upgrades
 Spring Boot 3.4.0-RC1 moves to new versions of several Spring projects:
 
-* TBD
+* Spring AMQP 3.2.0-RC1
+* Spring Authorization Server 1.4.0-RC1
+* Spring Batch 5.2.0-RC1
+* Spring Data 2024.1.0-RC1
+* Spring Framework 6.2.0-RC3
+* Spring HATEOAS 2.4.0-RC2
+* Spring Integration 6.4.0-RC1
+* Spring Kafka 3.3.0-RC1
+* Spring Pulsar 1.2.0-RC1
+* Spring Security 6.4.0-RC1
+* Spring Session 3.4.0-RC1
+
 
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* TBD
+* Apache Http Client 5.4
+* Flyway 10.20
+* HtmlUnit 4.5.0
+* Jackson 2.18.0
+* Jedis 5.2
+* Micrometer 1.14.0-RC1
+* Micrometer Tracing 1.4.0-RC1
+* MongoDB 5.2.0
+* MySQL 9.1.0
+* OpenTelemetry 1.43.0
+* Rabbit Stream Client 0.18.0
+* Reactor 2024.0.0-RC1
+* Selenium 4.25.0
+* Selenium HtmlUnit 4.25.0
 
 
 
