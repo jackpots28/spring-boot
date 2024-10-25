@@ -51,7 +51,7 @@ The latter will silently allow the use of an injected `DynamicPropertyRegistry`,
 
 
 === Controlling Access to Actuator Endpoints
-Support for enabling and disabling endpoints and be reworked, replacing the on/off support that it provided with a finer-grained
+Support for enabling and disabling endpoints has been reworked, replacing the on/off support that it provided with a finer-grained
 access model that supports only allowing read-only access to endpoint operations in addition to disabling an endpoint (access of none) and fully enabling it (access of unrestricted).
 
 The following properties have been deprecated:
