@@ -24,6 +24,19 @@ As of Spring Boot 3.4, this default will also not be used if `annotation` has be
 To restore the previous behavior, specify both a `value` that is the return type of the `@Bean` method and `annotation`.
 
 
+=== RestClient and RestTemplate
+Support for auto-configuring `RestClient` and `RestTemplate` to use Reactor Netty's `HttpClient` or the JDK's `HttpClient` has been added. In order of precedence, the supported clients are now:
+
+- Apache HTTP Components (`HttpComponentsClientHttpRequestFactory`)
+- Jetty Client (`JettyClientHttpRequestFactory`)
+- Reactor Netty `HttpClient` (`ReactorClientHttpRequestFactory`)
+- JDK `HttpClient` (`JdkClientHttpRequestFactory`)
+- Simple JDK `HttpURLConnection` (`SimpleClientHttpRequestFactory`)
+
+Notably, if you don't have an HTTP client library on the classpath, this will likely result in the use of `JdkClientHttpRequestFactory` where `SimpleClientHttpRequestFactory` would have been used previously. A particular client can be selected by setting `spring.http.client.factory`. Supported values are `http-components`, `jetty`, `reactor`, `jdk`, and `simple`.
+
+All five clients will follow redirects by default. To disable this behavior, set `spring.http.client.redirects` to `dont-follow`.
+
 
 === Dynamic Properties with Testcontainers
 Support for defining dynamic properties by injecting a `DynamicPropertyRegistry` has been deprecated and attempting to do so will now fail by default.
