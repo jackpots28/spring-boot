@@ -66,6 +66,8 @@ Their replacements are:
 
 Similarly, the `enableByDefault` attribute on `@Endpoint` has been deprecated with a new `defaultAccess` attribute replacing it.
 
+As part of these changes, `enabled-by-default` is now applied consistently and irrespective of the use of `@ConditionalOnEnabledEndpoint`. If you lose access to an endpoint when upgrading, set `management.endpoint.<id>.access` to `read-only` or `unrestricted` or set `management.endpoint.<id>.enabled` to `true` to make the endpoint accessible again.
+
 Additionally, a new property has been introduced that allows an operator to control the permitted level of access to Actuator endpoints:
 
 - `management.endpoints.access.max-permitted`
