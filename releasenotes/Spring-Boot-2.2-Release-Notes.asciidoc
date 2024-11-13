@@ -258,7 +258,7 @@ If your application has multiple ``RecordListenerProvider``s, each should now be
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-2.2.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-2.2.Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 

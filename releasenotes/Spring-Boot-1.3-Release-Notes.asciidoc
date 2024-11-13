@@ -145,7 +145,7 @@ Spring Boot 1.3 uses Spring Security 4.0. See the https://docs.spring.io/autorep
 
 == New and Noteworthy
 
-TIP: Check link:Spring-Boot-1.3.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-1.3.Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 === Version Updates

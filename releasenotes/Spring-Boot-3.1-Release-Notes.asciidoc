@@ -85,7 +85,7 @@ None.
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-3.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-3.1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 

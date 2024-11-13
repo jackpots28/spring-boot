@@ -230,7 +230,7 @@ Reflecting the Spring Boot https://github.com/spring-projects/spring-boot/wiki/S
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-2.4.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-2.4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 

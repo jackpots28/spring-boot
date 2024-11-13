@@ -197,7 +197,7 @@ The default max HTTP header size is now consistent across the four supported emb
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-2.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-2.1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 

@@ -144,7 +144,7 @@ Code deprecated in Spring Boot 2.4 remains in place, and is scheduled for remova
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-2.5.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-2.5-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
