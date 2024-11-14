@@ -4,10 +4,6 @@
 :maven-docs: https://docs.spring.io/spring-boot/docs/current/maven-plugin/
 :framework-docs: https://docs.spring.io/spring-framework/docs/5.1.2.RELEASE/spring-framework-reference
 
-= Spring Boot 2.1 Release Notes
-
-
-
 == Upgrading from Spring Boot 2.0
 
 

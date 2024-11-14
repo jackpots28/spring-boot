@@ -3,10 +3,6 @@
 :gradle-docs: {root-docs}/gradle-plugin/reference/html
 :maven-docs: {root-docs}/maven-plugin/reference/html
 
-= Spring Boot 2.3 Release Notes
-
-
-
 == Upgrading from Spring Boot 2.2
 
 

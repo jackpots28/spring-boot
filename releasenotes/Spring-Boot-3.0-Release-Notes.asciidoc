@@ -3,8 +3,6 @@
 :actuator-api-docs: https://docs.spring.io/spring-boot/docs/{version}/actuator-api/htmlsingle
 :gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/htmlsingle
 
-
-
 == Upgrading from Spring Boot 2.7
 Since this is a major release of Spring Boot, upgrading existing applications can be a little more involved that usual.
 We've put together a link:Spring-Boot-3.0-Migration-Guide[dedicated migration guide] to help you upgrade your existing Spring Boot 2.7 applications.

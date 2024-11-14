@@ -1,10 +1,6 @@
 :docs: https://docs.spring.io/spring-boot/docs/2.2.0.RELEASE/reference/html/
 :maven-docs: https://docs.spring.io/spring-boot/docs/current/maven-plugin/
 
-= Spring Boot 2.2 Release Notes
-
-
-
 == Upgrading from Spring Boot 2.1
 
 

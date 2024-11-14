@@ -5,11 +5,6 @@
 :how-to-docs: {docs}/how-to
 :api-docs: {docs}/api
 
-
-= Spring Boot 3.4.0 Release Notes
-
-
-
 == Upgrading from Spring Boot 3.3
 
 

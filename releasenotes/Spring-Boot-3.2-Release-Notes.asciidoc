@@ -3,8 +3,6 @@
 :gradle-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/gradle-plugin/reference/htmlsingle
 :maven-plugin-docs: https://docs.spring.io/spring-boot/docs/{version}/maven-plugin/reference/htmlsingle
 
-
-
 == Upgrading from Spring Boot 3.1
 
 

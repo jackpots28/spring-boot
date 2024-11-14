@@ -2,8 +2,6 @@
 :maven-docs: https://docs.spring.io/spring-boot/docs/1.5.x-SNAPSHOT/maven-plugin/
 :framework-docs: https://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/htmlsingle/
 
-= Spring Boot 1.5 Release Notes
-
 == Upgrading from Spring Boot 1.4
 
 === Deprecations from Spring Boot 1.4

@@ -1,9 +1,6 @@
 :actuator-docs: https://docs.spring.io/spring-boot/docs/2.6.0/actuator-api/html/
 :docs: https://docs.spring.io/spring-boot/docs/2.6.0/reference/html/
 
-= Spring Boot 2.6 Release Notes
-
-
 == Upgrading from Spring Boot 2.5
 
 

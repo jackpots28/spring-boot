@@ -1,9 +1,5 @@
 :reference-docs: https://docs.spring.io/spring-boot/reference
 
-= Spring Boot 3.3.0 Release Notes
-
-
-
 == Upgrading From Spring Boot 3.2
 
 

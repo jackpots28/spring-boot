@@ -5,10 +5,6 @@
 :gradle-docs: {root-docs}/gradle-plugin/reference/htmlsingle
 :maven-docs: {root-docs}/maven-plugin/reference/htmlsingle
 
-= Spring Boot 2.5 Release Notes
-
-
-
 == Upgrading from Spring Boot 2.4
 
 
