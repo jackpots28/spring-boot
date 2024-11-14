@@ -77,7 +77,7 @@ If you need to restore the previous behavior, set `server.shutdown` to `immediat
 
 === Paketo tiny Builder for Building OCI Images
 
-The default Cloud Native Buildpacks builder used when building OCI images for JVM applications using the Maven `spring-boot:build-image` goal or Gradle `bootBuildImage` task has changed from `paketobuildpacks/builder-jammy-base` to `paketobuildpacks/builder-jammy-tiny`. 
+The default Cloud Native Buildpacks builder used when building OCI images for JVM applications using the Maven `spring-boot:build-image` goal or Gradle `bootBuildImage` task has changed from `paketobuildpacks/builder-jammy-base` to `paketobuildpacks/builder-jammy-java-tiny`. 
 This should result in smaller images. 
 The `tiny` builder does not include a shell, so it might not work for applications that require a start script to run the application. 
 See the {maven-docs}/build-image.html#build-image.examples.builder-configuration[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.examples.builder-configuration[Gradle] documentation for information on customizing the builder. 
