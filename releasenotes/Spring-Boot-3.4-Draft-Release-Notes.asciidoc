@@ -292,6 +292,7 @@ A new `PulsarContainerFactoryCustomizer` interface has been added to support cus
 The `spring.pulsar.consumer.subscription.name` configuration property now applies to the auto-configured Pulsar listener container.
 
 Two new configuration properties for configuring the Pulsar client's concurrency have been introduced:
+
 - `spring.pulsar.client.threads.io` controls the number of threads to be used for handling connections to brokers.
 - `spring.pulsar.client.threads.listener` controls the number of threads to be used for message listeners.
 
