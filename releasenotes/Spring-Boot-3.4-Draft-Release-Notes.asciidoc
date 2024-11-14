@@ -32,7 +32,7 @@ To disable this behavior, set `spring.http.client.redirects` to `dont-follow`.
 === Apache HTTP Components and Envoy
 
 Apache HTTP Components have changed defaults in the `HttpClient` relating to HTTP/1.1 TLS upgrades.
-Most proxy servers handle upgrades without issue, however, you may encounter issues with Envoy or ISTIO.
+Most proxy servers handle upgrades without issue, however, you may encounter issues with Envoy or Istio.
 
 If you need to restore previous behaviour, you can use the new `ClientHttpRequestFactoryBuilder`.
 Define a `HttpComponentsClientHttpRequestFactoryBuilder` and apply the following customization:
