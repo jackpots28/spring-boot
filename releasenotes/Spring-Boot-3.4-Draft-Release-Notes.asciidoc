@@ -338,8 +338,10 @@ To learn more, please refer to the {reference-docs}/features/developing-auto-con
 
 === Virtual Threads
 
-- `OtlpMeterRegistry` is now using virtual threads, if enabled.
-- The Undertow web server now uses virtual threads, if enabled.
+If virtual threads are enabled, the following components will now use them:
+
+- `OtlpMeterRegistry`
+- Undertow web server
 
 
 
