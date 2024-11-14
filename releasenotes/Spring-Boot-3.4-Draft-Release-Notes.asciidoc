@@ -364,6 +364,8 @@ See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradl
 
 === Docker Compose Improvements
 
+Docker Compose now supports multiple Docker Compose configuration files.
+
 
 
 ==== Command Line Arguments
@@ -389,6 +391,7 @@ The new properties `spring.docker.compose.start.arguments` and `spring.docker.co
 - Support has been added for `org.testcontainers.grafana.LgtmStackContainer`.
 - Support has been added for Hazelcast (using `HazelcastConnectionDetails`).
 - Support has been added for OTLP logging.
+- Support for `RedisContainer` has been added
 
 
 
@@ -489,7 +492,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * When derived from another `DataSource`, `DataSourceBuilder` can now determine the Driver class name using the source DataSource's URL if it does not expose the Driver class name.
 * https://docs.spring.io/spring-boot/3.4-SNAPSHOT/reference/actuator/endpoints.html#actuator.endpoints.kubernetes-probes[Liveness and Readiness health probes] are now automatically enabled on Cloud Foundry Platforms.
 * The new property `spring.application.version` can be used to read and set the application version. The default value for the property is taken from the `Implementation-Version` of the manifest.
-* Docker Compose now supports multiple Docker Compose configuration files.
 * The auto-configured `EntityManagerFactoryBuilder` defines the native (e.g. Hibernate) properties as well.
 * Spring Integration's `TaskScheduler` is now virtual thread aware, even if `@EnableScheduling` hasn't been used.
 * `@ConditionalOnAvailableEndpoint` now has a `value` alais for `endpoint`.
@@ -498,7 +500,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The Spring Boot plugin no longer sets `BP_NATIVE_IMAGE: true` in the buildpack environment.
 * Registered `@ConfigurationProperties` beans now respect `@DependsOn`, `@Description`, `@Fallback`, `@Lazy`, `@Primary`, `@Scope` and `@Role` annotations.
 * Log4j2's `MultiFormatStringBuilderFormattable` is now supported in structured logging
-* Support for Testcontainer's `RedisContainer` has been added
 * A new configuration property, `spring.jms.listener.max-messages-per-task`, for configuring the maximum number of messages a listener processes in one task has been added.
 * The default security configuration now exposes health groups mapped to additional paths. In addition, both `EndpointRequest` classes now offer `toAdditionalPaths(...)` methods.
 * The https://developer.mozilla.org/en-US/docs/Web/Privacy/Privacy_sandbox/Partitioned_cookies[partitioned] attribute of session cookies can now be set through properties.
