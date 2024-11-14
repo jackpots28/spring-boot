@@ -368,7 +368,7 @@ See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradl
 
 ==== Command Line Arguments
 
-The new properties `spring.docker.compose.start.arguments` and `spring.docker.compose.stop.arguments` can be used to specify additional command line arguments that are passed to Docker Compose when starting and stopping services.
+The new properties `spring.docker.compose.start.arguments` and `spring.docker.compose.stop.arguments` can be used to specify additional command line arguments that are passed to the Docker Compose subcommands when starting and stopping services. A new `spring.docker.compose.arguments` property has been added to pass arguments to Docker Compose.
 
 
 
@@ -498,7 +498,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * When using the `SpringApplication.from(...)` syntax, it's now possible to specify the additional profiles to activate.
 * The Spring Boot plugin no longer sets `BP_NATIVE_IMAGE: true` in the buildpack environment.
 * Registered `@ConfigurationProperties` beans now respect `@DependsOn`, `@Description`, `@Fallback`, `@Lazy`, `@Primary`, `@Scope` and `@Role` annotations.
-* Grafana LGTM support has been added to `OtlpLoggingConnectionDetails` for Testcontainer and Docker Compose
 * Log4j2's `MultiFormatStringBuilderFormattable` is now supported in structured logging
 * Support for Testcontainer's `RedisContainer` has been added
 * A new configuration property, `spring.jms.listener.max-messages-per-task`, for configuring the maximum number of messages a listener processes in one task has been added.
@@ -507,7 +506,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new `server.jetty.max-form-keys` property has been added to customize Jetty's max form keys.
 * New properties `management.otlp.logging.connect-timeout` and `management.otlp.tracing.connect-timeout` have been added to configure the connect timeout to the OTLP collector.
 * Support for gRPC transport when shipping logs over OTLP has been added.
-* A new `spring.docker.compose.arguments` property has been added to pass arguments to Docker Compose.
 * When binding a directory in the container which is used by buildpacks in the build process, a warning is now shown.
 * When building a native image with `--enable-sbom=sbom`, this SBOM is now auto-detected.
 * `ClientHttpRequestFactories` now supports `ReactorClientHttpRequestFactory`, easing its use with `RestClient` and `RestTemplate`.
