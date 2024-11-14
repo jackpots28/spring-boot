@@ -186,7 +186,7 @@ Please ensure that you aren’t calling deprecated methods before upgrading.
 
 ==== Gradle
 
-Gradle 7.5, 8.0, 8.1, and 8.3 are no longer supported. 
+Gradle 7.5, 8.0, 8.1, 8.2 and 8.3 are no longer supported. 
 Gradle 7.x (7.6.4 or later) or Gradle 8.x (8.4 or later) is now required.
 
 
