@@ -138,7 +138,7 @@ For example, if `management.endpoints.access.max-permitted` is set to `read-only
 === Cloud Foundry ConditionalOnAvailableEndpoint Exposure
 
 The `EndpointExposure.CLOUD_FOUNDRY` enum value used with the `@ConditionalOnAvailableEndpoint` has been deprecated in favor of `EndpointExposure.WEB`.
-Typical Spring Boot application will probably not be effected by this change, however, if you have custom Cloud Foundry specific actuator endpoint beans you should update your conditions to use `EndpointExposure.WEB`.
+Typical Spring Boot application will probably not be affected by this change, however, if you have custom Cloud Foundry specific actuator endpoint beans you should update your conditions to use `EndpointExposure.WEB`.
 
 
 
