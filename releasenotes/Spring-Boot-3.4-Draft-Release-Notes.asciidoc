@@ -131,7 +131,7 @@ Additionally, a new property has been introduced that allows an operator to cont
 - `management.endpoints.access.max-permitted`
 
 This property caps any access that may have been configured for an endpoint.
-For example, if `management.endpoints.access.max-permitted` is set to `read-only` and `management.endpoint.loggers.access` is set to unrestricted, only read-only access to the loggers endpoint will be allowed.
+For example, if `management.endpoints.access.max-permitted` is set to `read-only` and `management.endpoint.loggers.access` is set to `unrestricted`, only read-only access to the loggers endpoint will be allowed.
 
 
 
