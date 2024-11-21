@@ -21,10 +21,10 @@ In order of precedence, the supported clients are now:
 - Simple JDK `HttpURLConnection` (`SimpleClientHttpRequestFactory`)
 
 Notably, if you don't have an HTTP client library on the classpath, this will likely result in the use of `JdkClientHttpRequestFactory` where `SimpleClientHttpRequestFactory` would have been used previously.
-A particular client can be selected by setting `spring.http.client.factory`. 
+A particular client can be selected by setting `spring.http.client.factory`.
 Supported values are `http-components`, `jetty`, `reactor`, `jdk`, and `simple`.
 
-All five clients will follow redirects by default. 
+All five clients will follow redirects by default.
 To disable this behavior, set `spring.http.client.redirects` to `dont-follow`.
 
 
@@ -77,10 +77,10 @@ If you need to restore the previous behavior, set `server.shutdown` to `immediat
 
 === Paketo tiny Builder for Building OCI Images
 
-The default Cloud Native Buildpacks builder used when building OCI images for JVM applications using the Maven `spring-boot:build-image` goal or Gradle `bootBuildImage` task has changed from `paketobuildpacks/builder-jammy-base` to `paketobuildpacks/builder-jammy-java-tiny`. 
-This should result in smaller images. 
-The `tiny` builder does not include a shell, so it might not work for applications that require a start script to run the application. 
-See the {maven-docs}/build-image.html#build-image.examples.builder-configuration[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.examples.builder-configuration[Gradle] documentation for information on customizing the builder. 
+The default Cloud Native Buildpacks builder used when building OCI images for JVM applications using the Maven `spring-boot:build-image` goal or Gradle `bootBuildImage` task has changed from `paketobuildpacks/builder-jammy-base` to `paketobuildpacks/builder-jammy-java-tiny`.
+This should result in smaller images.
+The `tiny` builder does not include a shell, so it might not work for applications that require a start script to run the application.
+See the {maven-docs}/build-image.html#build-image.examples.builder-configuration[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.examples.builder-configuration[Gradle] documentation for information on customizing the builder.
 
 
 
@@ -186,7 +186,7 @@ Please ensure that you aren’t calling deprecated methods before upgrading.
 
 ==== Gradle
 
-Gradle 7.5, 8.0, 8.1, 8.2 and 8.3 are no longer supported. 
+Gradle 7.5, 8.0, 8.1, 8.2 and 8.3 are no longer supported.
 Gradle 7.x (7.6.4 or later) or Gradle 8.x (8.4 or later) is now required.
 
 
@@ -194,7 +194,7 @@ Gradle 7.x (7.6.4 or later) or Gradle 8.x (8.4 or later) is now required.
 
 == New and Noteworthy
 
-TIP: Check link:Spring-Boot-3.4.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-3.4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
@@ -208,17 +208,17 @@ To learn more about Spring Boot's support for structured logging, including how 
 
 
 
-==== `@Fallback` Beans
+=== `@Fallback` Beans
 
 `@ConditionalOnSingleCandidate` now supports `@Fallback` beans.
 The condition will match if there's a single primary bean or, if there are no primary beans, if there's a single non-fallback bean.
 
 
 
-==== Defining Additional Beans
+=== Defining Additional Beans
 
 When type matching, bean-based conditions will now ignore any beans that are not default candidates.
-By declaring that a bean is not a default candidate (using `@Bean(defaultCandidate=false)`), a bean of an auto-configured type can now be defined without causing the auto-configure bean of the same type to back off. 
+By declaring that a bean is not a default candidate (using `@Bean(defaultCandidate=false)`), a bean of an auto-configured type can now be defined without causing the auto-configure bean of the same type to back off.
 This reduces the configuration required to, for example, use {how-to-docs}/data-access.html#howto.data-access.configure-two-datasources[two `DataSource` beans] or {how-to-docs}/data-access.html#howto.data-access.use-multiple-entity-managers[two `EntityManagerFactory`] beans in the same application.
 
 
@@ -245,17 +245,17 @@ See the {reference-docs}/io/rest-client.html#io.rest-client.clienthttprequestfac
 
 ==== Application Groups
 
-The new `spring.application.group`  property can be used to group applications together, for example if they all belong to some business unit or one bigger application arrangement. 
-When this property is set, it's also included in the log messages. 
-This behavior can be controlled with the property `logging.include-application.group`. 
+The new `spring.application.group`  property can be used to group applications together, for example if they all belong to some business unit or one bigger application arrangement.
+When this property is set, it's also included in the log messages.
+This behavior can be controlled with the property `logging.include-application.group`.
 The application group is also automatically added to the OpenTelemetry `Resource`.
 
 
 
 ==== OTLP
-It's now possible to send OTLP spans over the gRPC transport. 
-For this, set the new configuration property `management.otlp.tracing.transport` to `grpc`. 
-This property defaults to `http`. 
+It's now possible to send OTLP spans over the gRPC transport.
+For this, set the new configuration property `management.otlp.tracing.transport` to `grpc`.
+This property defaults to `http`.
 Service connection support for this has been added, too.
 
 The new properties under `management.otlp.logs` can be used to auto-configure OpenTelemetry's `OtlpHttpLogRecordExporter` and `SdkLoggerProvider`.
@@ -302,8 +302,8 @@ Lastly, the new `spring.pulsar.listener.concurrency` property can be used to con
 
 === Couchbase Authentication
 
-Client certificates can now be used to authenticate with a Couchbase cluster, as an alternative to basic username and password authentication. 
-See the {reference-docs}/data/nosql.html#data.nosql.couchbase[reference documentation] for more details. 
+Client certificates can now be used to authenticate with a Couchbase cluster, as an alternative to basic username and password authentication.
+See the {reference-docs}/data/nosql.html#data.nosql.couchbase[reference documentation] for more details.
 
 
 === FreeMarker
@@ -350,15 +350,15 @@ If virtual threads are enabled, the following components will now use them:
 Spring Boot now uses the https://github.com/paketo-buildpacks/builder-jammy-java-tiny[`paketobuildpacks/builder-jammy-java-tiny`] by default.
 This builder supports ARM and x64 platforms out of the box.
 
-A `trustBuilder` option has been added to the Maven and Gradle plugins for building OCI images. 
-This option controls how the CNB lifecycle is invoked, providing improved security when using builders from untrusted sources. 
-By default, builders from the Paketo project, Heroku, and Google are trusted. 
-See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for information. 
+A `trustBuilder` option has been added to the Maven and Gradle plugins for building OCI images.
+This option controls how the CNB lifecycle is invoked, providing improved security when using builders from untrusted sources.
+By default, builders from the Paketo project, Heroku, and Google are trusted.
+See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for information.
 
 An `imagePlatform` option has been added to the Maven and Gradle plugins for building OCI images.
-This option can be used to specify the operating system and architecture of any CNB builder, run, and buildpack images that are pulled in order to run CNB buildpacks. 
-This can be used to build an image for an operating system and architecture that is different from the OS/architecture of the host platform, when the host platform supports emulation of the other OS/architecture (for example, when using Rosetta on a Mac with Apple silicon to emulate the AMD archicture on an ARM host). 
-See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for more information. 
+This option can be used to specify the operating system and architecture of any CNB builder, run, and buildpack images that are pulled in order to run CNB buildpacks.
+This can be used to build an image for an operating system and architecture that is different from the OS/architecture of the host platform, when the host platform supports emulation of the other OS/architecture (for example, when using Rosetta on a Mac with Apple silicon to emulate the AMD archicture on an ARM host).
+See the {maven-docs}/build-image.html#build-image.customization[Maven] or {gradle-docs}/packaging-oci-image.html#build-image.customization[Gradle] documentation for more information.
 
 
 
@@ -411,7 +411,7 @@ This extension should make it easier to offer additional platform integrations s
 ==== SSL information and health check
 
 If you're using SSL bundles, there's now a new endpoint showing SSL information (validity dates, issuer, subject, etc.) available under `/actuator/info`.
-This endpoint also shows soon to be expired certificates to alert you that they need to be rotated soon. 
+This endpoint also shows soon to be expired certificates to alert you that they need to be rotated soon.
 There's a new configuration property named `management.health.ssl.certificate-validity-warning-threshold` to configure the threshold.
 
 A new health check monitoring the SSL certificates has been added, too. If a certificate is invalid, it sets the status to `OUT_OF_SERVICE`.
