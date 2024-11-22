@@ -86,8 +86,8 @@ See the {maven-docs}/build-image.html#build-image.examples.builder-configuration
 
 === Dynamic Properties with Testcontainers
 
-Support for defining dynamic properties by injecting a `DynamicPropertyRegistry` has been deprecated and attempting to do so will now fail by default.
-Instead of injecting `DynamicPropertyRegistry`, implement a separate `@Bean` method that returns a `DynamicPropertyRegistrar`.
+Support for defining dynamic properties by injecting a `DynamicPropertyRegistry` into a `@Bean` method has been deprecated and attempting to do so will now fail by default.
+Instead of injecting `DynamicPropertyRegistry` in a `@Bean` method, implement a separate `@Bean` method that returns a `DynamicPropertyRegistrar`.
 This separate bean method should inject the container from which the properties' values will be sourced.
 This addresses some container lifecycle issues and ensures that the container from which a property's value has been sourced will have been started before the property is used.
 
