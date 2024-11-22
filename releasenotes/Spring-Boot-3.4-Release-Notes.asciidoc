@@ -42,7 +42,7 @@ Define a `HttpComponentsClientHttpRequestFactoryBuilder` and apply the following
 @Bean
 public HttpComponentsClientHttpRequestFactoryBuilder httpComponentsClientHttpRequestFactoryBuilder() {
 	return ClientHttpRequestFactoryBuilder.httpComponents()
-			.withDefaultRequestConfigManagerCustomizer((builder) -> builder.setProtocolUpgradeEnabled(false));
+			.withDefaultRequestConfigCustomizer((builder) -> builder.setProtocolUpgradeEnabled(false));
 ----
 
 
