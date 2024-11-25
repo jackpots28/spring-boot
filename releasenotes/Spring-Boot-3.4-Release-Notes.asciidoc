@@ -203,6 +203,11 @@ graalvmNative {
 }
 ----
 
+=== Deprecation of @MockBean and @SpyBean
+`@MockBean` and `@SpyBean` have been deprecating in favor of `@MockitoBean` and `@MockitoSpyBean` in Spring Framework.
+The functionality provided by the Spring Framework annotations is not exactly the same as that offered by Spring Boot.
+For example, `@MockitoBean` is https://github.com/spring-projects/spring-framework/issues/33934[not yet supported on `@Configuration` classes] and you may need to migrate to annotating fields on a test class instead.
+
 
 
 === Deprecations from Spring Boot 3.2
