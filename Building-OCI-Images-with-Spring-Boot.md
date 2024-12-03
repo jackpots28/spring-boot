@@ -4,6 +4,7 @@ See the [Maven](https://docs.spring.io/spring-boot/docs/current/maven-plugin/ref
 
 Building images requires access to a Docker-compatible daemon over a socket or an HTTP(S) connection.
 The daemon must be accessible by the build plugins running locally and by processes that run inside a CNB container.
+
 This page provides tips and additional information for setting up and troubleshooting the infrastructure required for building images. 
 
 
