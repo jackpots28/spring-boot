@@ -204,6 +204,7 @@ graalvmNative {
 ----
 
 === Deprecation of @MockBean and @SpyBean
+
 `@MockBean` and `@SpyBean` have been deprecated in favor of `@MockitoBean` and `@MockitoSpyBean` in Spring Framework.
 The functionality provided by the Spring Framework annotations is not exactly the same as that offered by Spring Boot.
 For example, `@MockitoBean` is https://github.com/spring-projects/spring-framework/issues/33934[not supported on `@Configuration` classes] and you may need to migrate to annotating fields on a test class instead.
@@ -370,6 +371,29 @@ If you have added manual metadata to provide the value for a custom property, ma
 To make it easier to evolve auto-configuration, support for deprecating and replacing auto-configuration classes has been introduced.
 Replacements can be declared in a new `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.replacements` file.
 To learn more, please refer to the {reference-docs}/features/developing-auto-configuration.html#features.developing-auto-configuration.locating-auto-configuration-candidates.deprecating[reference documentation].
+
+
+=== Base64 Resource Support and Automatic ProtocolResolver registration
+
+Any property resolved to a `Resource` can now make use of the `Base64ProtocolResolver` without needing to explicitly register it.
+For example, you can now use it to specify the certificate location of a SAML2 relying party signing credential:
+
+[source, yaml]
+----
+spring:
+  security:
+    saml2:
+      relyingparty:
+        registration:
+          keycloak:
+            entity-id: "saml-test"
+            signing:
+              credentials:
+                - private-key-location: classpath:local.key
+                  certificate-location: base64:LS...
+----
+
+You can also easily add your own protocol resolvers by adding them to a `META-INF/spring.factories` file under the `org.springframework.core.io.ProtocolResolver` key.
 
 
 
