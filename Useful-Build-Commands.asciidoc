@@ -1,10 +1,10 @@
 This page gathers some commands that are useful when working on the project.
 
-= Detect build wrapper
+= Detect Build Wrapper
 When working in a sub-module, the wrapper script defined at the root of the repository is not available.
 The following explains how to workaround that issue.
 
-== Gradle wrapper
+== Gradle Wrapper
 Copy https://github.com/snicoll/dotfiles/blob/master/bin/run-gradle.sh[the following script] in your environment, i.e. `~/bin/run-gradle.sh`.
 
 Then alias the script to make it easier to use. For instance to `g`:
@@ -26,11 +26,11 @@ alias m=~/bin/run-mvn.sh
 
 You can now invoke Maven anywhere using `m`, e.g. `m package`.
 
-= Useful commands
+= Useful Commands
 This is a list of commands that we use often when working on the project.
 For convenience, both the Maven and Gradle commands are provided, when possible.
 
-== Run a specific test
+== Run a Specific Test
 The following command runs all the tests in the current module that start with `Cassandra`:
 
 |===
@@ -40,7 +40,7 @@ The following command runs all the tests in the current module that start with `
 | `m test -Dtest='Cassandra*'`
 |===
 
-== Run bomr
+== Run Bomr
 
 To run Bomr, you need to have a `~/.bomr.properties` file containing GitHub details:
 
