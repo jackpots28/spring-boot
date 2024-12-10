@@ -58,6 +58,8 @@ link:Working-with-Git-branches[**Working with Git Branches**]
 
 link:Merging-Pull-Requests[**Merging Pull Requests**]
 
+link:Useful-Build-Commands[**Useful Build Commands**]
+
 link:Useful-git-aliases[**Useful Git Aliases**]
 
 link:GitHub-Actions[**GitHub Actions**]
