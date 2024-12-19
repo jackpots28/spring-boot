@@ -174,7 +174,9 @@ If your application has OkHttp dependencies, update its build to use an OkHttp v
 
 === Netty in Native Image
 
-Spring Boot 3.4 uses a version of Netty which isn't supported yet by the GraalVM reachability metadata included in the Native Build Tools.
+NOTE: This is not needed when upgrading directly to Spring Boot 3.4.1 or later.
+
+Spring Boot 3.4.0 uses a version of Netty which isn't supported yet by the GraalVM reachability metadata included in the Native Build Tools.
 To get Netty working in a native image, you'll need to upgrade the GraalVM reachability metadata version manually.
 
 For Maven:
