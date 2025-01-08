@@ -23,13 +23,13 @@ If a `TaskDecorator` bean is present, it is associated to scheduled tasks.
 
 
 === Vibur Connection Pool
-Support for configuring a [Vibur DBCP connection pool](https://github.com/vibur/vibur-dbcp) using `DataSourceBuilder` has been added.
+Support for configuring a https://github.com/vibur/vibur-dbcp[Vibur DBCP connection pool] using `DataSourceBuilder` has been added.
 Dependency management has also been updated to cover `org.vibur:vibur-dbcp`.
 
 
 
 === Redis Improvements
-Add support for configuring [`RedisFrom`](https://github.com/redis/lettuce/wiki/ReadFrom-Settings) using the `spring.data.redis.from` property.
+Add support for configuring https://github.com/redis/lettuce/wiki/ReadFrom-Settings[`RedisFrom`] using the `spring.data.redis.from` property.
 
 
 
