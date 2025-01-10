@@ -29,7 +29,7 @@ Dependency management has also been updated to cover `org.vibur:vibur-dbcp`.
 
 
 === Redis Improvements
-Add support for configuring https://github.com/redis/lettuce/wiki/ReadFrom-Settings[`RedisFrom`] using the `spring.data.redis.from` property.
+Add support for configuring https://github.com/redis/lettuce/wiki/ReadFrom-Settings[`ReadFrom`] using the `spring.data.redis.from` property.
 
 
 
