@@ -50,7 +50,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `application_name` property of the Postgres docker container is now configured by default using `spring.application.name`.
 * The auto-configuration for Jackson retains modules that have been added prior to its execution, rather than overwriting them.
 * Tomcat connector's max parameter count can be configured using the `server.tomcat.max-parameter-count` property.
-* Added virtual thread information to actuator's process info contributor.
+* Actuator's process info contributor now contains virtual thread information when running on JDK 24 or later.
 * The ECS structured logging format now adds Logback and Log4j's markers in the `tags` field.
 
 
