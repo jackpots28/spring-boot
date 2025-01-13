@@ -59,6 +59,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Tomcat connector's max parameter count can be configured using the `server.tomcat.max-parameter-count` property.
 * Actuator's process info contributor now contains virtual thread information when running on JDK 24 or later.
 * The ECS structured logging format now adds Logback and Log4j's markers in the `tags` field.
+* Spring Boot now installs a Logback `OnErrorConsoleStatusListener` to print error messages during Logback initialization to the console.
 
 
 
