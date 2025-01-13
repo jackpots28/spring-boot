@@ -6,6 +6,13 @@
 
 
 
+=== spring-boot-parent
+The `spring-boot-parent` module is no longer published.
+It provides dependency management for internal dependencies used, for example, in Spring Boot's own tests.
+If you were using `spring-boot-parent`, replace it with dependency management of your own that meets your application's needs.
+
+
+
 === Minimum Requirements Changes
 None.
 
