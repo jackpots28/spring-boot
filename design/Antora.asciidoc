@@ -372,3 +372,19 @@ To upgrade, edit the `package.json` file and change the `ui-bundle-url` key unde
 
 IMPORTANT: The `ui-bundle-url` should always reference a stable version.
 Never use `latest` as it is a moving target development build.
+
+
+
+== Development
+
+
+=== Extensions
+
+As described above, extensions are written in JavaScript.
+To try a new extension or a modified version of an existing extension, the Antora playbook must point to a local copy of the extension.
+To do so:
+
+- Modify `buildSrc/src/main/java/org/springframework/boot/build/antora/Extensions.java` to point to the extension's `.js` file
+- Modify `buildSrc/src/test/resources/org/springframework/boot/build/antora/expected-playbook.yml` to expect the change to the extensions
+
+Any Antora-based docs will now be built with the local copy of the extension.
