@@ -23,7 +23,7 @@ Previous versions of Spring Boot would sometimes use conditions that considered 
 === Validation of profile naming
 
 Rules for profile naming have been tightened with this release and are now more consistent.
-Profiles can now only contain `-`, `\_`, letters and digits.
+Profiles can now only contain `-` (dash), `\_` (underscore), letters and digits.
 Additionally, Profiles are not allowed to start or end with `-` or `_`.
 
 
