@@ -79,6 +79,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Zipkin auto-configuration  now uses `ZipkinHttpClientSender` by default, if the `HttpClient` class is unavailable `URLConnectionSender` is used.
 * A new `@ConditionalOnBooleanProperty` annotation has been introduced.
 * Empty passwords are now supported when using Bitnami's PostgreSQL image with Docker Compose. Set `ALLOW_EMPTY_PASSWORD` in the container's environment to enable the support.
+* The new property `management.server.accesslog.prefix` can now be used to customize the access log prefix for the management server.
+
 
 
 == Deprecations in Spring Boot 3.5.0-M1
