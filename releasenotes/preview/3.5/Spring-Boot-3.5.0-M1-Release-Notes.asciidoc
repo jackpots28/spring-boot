@@ -78,7 +78,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The 'error' entry returned from `ErrorAttributes` now wraps all `MessageSourceResolvable` instances to ensure safe JSON serialization.
 * Zipkin auto-configuration  now uses `ZipkinHttpClientSender` by default, if the `HttpClient` class is unavailable `URLConnectionSender` is used.
 * A new `@ConditionalOnBooleanProperty` annotation has been introduced.
-
+* Empty passwords are now supported when using Bitnami's PostgreSQL image with Docker Compose. Set `ALLOW_EMPTY_PASSWORD` in the container's environment to enable the support.
 
 
 == Deprecations in Spring Boot 3.5.0-M1
