@@ -55,6 +55,13 @@ Add support for configuring https://github.com/redis/lettuce/wiki/ReadFrom-Setti
 
 
 
+=== SSL bundle metrics
+Spring Boot Actuator now publishes metrics for SSL bundles.
+The metric `ssl.chains` counts the number of chains and their status (valid, expired, soon-to-be-expired, not-yet-valid).
+The metric `ssl.chain.expiry` tracks the number of seconds until expiry for each certificate chain.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.5.0-M1 moves to new versions of several Spring projects:
 
