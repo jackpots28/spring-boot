@@ -100,7 +100,7 @@ Once you've update your dependencies you may find that `import` statements in yo
 
 There are a number of tools that can help with migration, including:
 
-* https://docs.openrewrite.org/reference/recipes/java/migrate/jakarta/javaxmigrationtojakarta[OpenRewrite recipes].
+* https://docs.openrewrite.org/recipes/java/migrate/jakarta/javaxmigrationtojakarta[OpenRewrite recipes].
 * https://github.com/spring-projects-experimental/spring-boot-migrator[The Spring Boot Migrator project].
 * https://blog.jetbrains.com/idea/2021/06/intellij-idea-eap-6/[Migration support in IntelliJ IDEA].
 
