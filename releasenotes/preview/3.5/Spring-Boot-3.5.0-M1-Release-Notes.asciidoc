@@ -50,7 +50,7 @@ Dependency management has also been updated to cover `org.vibur:vibur-dbcp`.
 
 
 
-=== Redis Improvements
+=== Redis
 Add support for configuring https://github.com/redis/lettuce/wiki/ReadFrom-Settings[`ReadFrom`] using the `spring.data.redis.from` property.
 
 
@@ -60,6 +60,16 @@ Spring Boot Actuator now publishes metrics for SSL bundles.
 The metric `ssl.chains` counts the number of chains and their status (valid, expired, soon-to-be-expired, not-yet-valid).
 The metric `ssl.chain.expiry` tracks the number of seconds until expiry for each certificate chain.
 
+
+
+=== Liquibase
+The managed version of Liquibase is now 4.31.0.
+Two new Liquibase properties have been added:
+
+- `spring.liquibase.anayltics-enabled` – Whether to send product usage data and analytics to Liquibase
+- `spring.liquibase.license-key` – Liquibase Pro license key
+
+Use of the properties requires Liquibase 4.31.0 or later.
 
 
 === Dependency Upgrades
