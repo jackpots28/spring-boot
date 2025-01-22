@@ -121,6 +121,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Empty passwords are now supported when using Bitnami's PostgreSQL image with Docker Compose. Set `ALLOW_EMPTY_PASSWORD` in the container's environment to enable the support.
 * The new property `management.server.accesslog.prefix` can now be used to customize the access log prefix for the management server.
 * The AWS Advanced JDBC Wrapper is now auto-detected from `jdbc:aws-wrapper:…` URLs, removing the need to configure `spring.datasource.driver-class-name`.
+* ``ConstraintViolation``s can be adapted to a `MethodValidationResult` by setting the new `spring.validation.method.adapt-constraint-violations` property to `true`
 
 
 
