@@ -28,6 +28,14 @@ Additionally, Profiles are not allowed to start or end with `-` or `_`.
 
 
 
+=== Redis
+
+When `spring.data.redis.url` is configured, the Redis database that is used is determined by the URL.
+If the URL does not specify a database, the default of `0` is used.
+The `spring.data.redis.database` property is now ignored when `spring.data.redis.url` is configured, aligning its behavior with the host, port, username, and password properties.
+
+
+
 === Minimum Requirements Changes
 None.
 
