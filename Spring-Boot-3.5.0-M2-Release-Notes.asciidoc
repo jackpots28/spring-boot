@@ -33,7 +33,7 @@ TBD
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-TBD
+* If `io.micrometer:micrometer-java21` is on the classpath, a https://docs.micrometer.io/micrometer/reference/reference/jvm.html#_java_21_metrics[`VirtualThreadsMetrics`] bean is now auto-configured.
 
 == Deprecations in Spring Boot 3.5.0-M2
 
