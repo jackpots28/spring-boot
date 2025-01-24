@@ -74,7 +74,7 @@ The metric `ssl.chain.expiry` tracks the number of seconds until expiry for each
 The managed version of Liquibase is now 4.31.0.
 Two new Liquibase properties have been added:
 
-- `spring.liquibase.anayltics-enabled` – Whether to send product usage data and analytics to Liquibase
+- `spring.liquibase.analytics-enabled` – Whether to send product usage data and analytics to Liquibase
 - `spring.liquibase.license-key` – Liquibase Pro license key
 
 Use of the properties requires Liquibase 4.31.0 or later.
