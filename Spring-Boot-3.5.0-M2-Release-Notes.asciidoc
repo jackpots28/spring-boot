@@ -35,7 +35,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * If `io.micrometer:micrometer-java21` is on the classpath, a https://docs.micrometer.io/micrometer/reference/reference/jvm.html#_java_21_metrics[`VirtualThreadsMetrics`] bean is now auto-configured.
 * The `java.home` system property is no longer used when running in native image.
-* The new property `spring.jooq.config` can be used to specify an external jOOQ settings.xml file/resource.
+* The new property `spring.jooq.config` can be used to specify an external jOOQ settings.xml file or resource.
 
 == Deprecations in Spring Boot 3.5.0-M2
 
