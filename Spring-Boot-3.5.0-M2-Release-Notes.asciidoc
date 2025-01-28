@@ -15,7 +15,26 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.5.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-TBD
+=== Ignore properties when using `spring-boot-configuration-processor`
+
+When using the `spring-boot-configuration-processor`, the `META-INF/additional-spring-configuration-metadata.json` file can now be used to ignore properties:
+
+[source,json]
+----
+{
+  "ignored": {
+    "properties": [
+      {
+        "name": "my.age"
+      }
+    ]
+  }
+}
+----
+
+This removes `my.age` from the generated `spring-configuration-metadata.json` file.
+Additionally, the information that `my.age` has been ignored is also recorded in the generated `spring-configuration-metadata.json` file.
+
 
 
 === Dependency Upgrades
