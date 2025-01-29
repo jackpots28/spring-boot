@@ -60,6 +60,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * New factory methods have been added to `SslManagerBundle` to create a `SslManagerBundle` from a `TrustManagerFactory` or from a `TrustManager`.
 * The `logging.structured.json.customizer` properties now accepts more than one customizer.
 * A new `spring.r2dbc.pool.acquire-retry`` property has been added.
+* `@ConditionalOnBean` now supports generic `@Bean` return types
+* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable`
 
 
 
