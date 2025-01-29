@@ -59,4 +59,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.5.0-M2
 
-TBD
+* Support for SignalFX has been deprecated, following https://github.com/micrometer-metrics/micrometer/issues/5807[the deprecation in Micrometer].
