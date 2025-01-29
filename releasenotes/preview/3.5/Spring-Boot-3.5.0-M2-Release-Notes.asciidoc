@@ -15,6 +15,8 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.5.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
+
+
 === Ignore properties when using `spring-boot-configuration-processor`
 
 When using the `spring-boot-configuration-processor`, the `META-INF/additional-spring-configuration-metadata.json` file can now be used to ignore properties:
@@ -56,6 +58,10 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `java.home` system property is no longer used when running in native image.
 * The new property `spring.jooq.config` can be used to specify an external jOOQ settings.xml file or resource.
 * New factory methods have been added to `SslManagerBundle` to create a `SslManagerBundle` from a `TrustManagerFactory` or from a `TrustManager`.
+* The `logging.structured.json.customizer` properties now accepts more than one customizer.
+* A new `spring.r2dbc.pool.acquire-retry`` property has been added.
+
+
 
 == Deprecations in Spring Boot 3.5.0-M2
 
