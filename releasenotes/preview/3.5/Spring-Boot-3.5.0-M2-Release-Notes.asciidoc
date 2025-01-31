@@ -40,7 +40,7 @@ Additionally, the information that `my.age` has been ignored is also recorded in
 
 === Load properties from environment variables
 
-While it was already possible to load single properties from environment variables, it's now possible to load multiple properties from a single environment variable.
+While it was already possible to load a single property from an environment variable, it's now possible to load multiple properties from a single environment variable.
 
 For example, the multi-line environment variable `MY_CONFIGURATION` with this content:
 
