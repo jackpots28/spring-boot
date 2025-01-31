@@ -86,6 +86,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new `spring.r2dbc.pool.acquire-retry`` property has been added.
 * `@ConditionalOnBean` now supports generic `@Bean` return types
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable`
+* Some unbindable properties with the prefixes `spring.datasource.dbcp2`, `spring.datasource.hikari`, `spring.datasource.oracleucp` and `spring.datasource.tomcat` have been removed from `spring-configuration-metadata.json`.
 
 
 
