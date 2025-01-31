@@ -38,6 +38,30 @@ This removes `my.age` from the generated `spring-configuration-metadata.json` fi
 Additionally, the information that `my.age` has been ignored is also recorded in the generated `spring-configuration-metadata.json` file.
 
 
+=== Load properties from environment variables
+
+While it was already possible to load single properties from environment variables, it's now possible to load multiple properties from a single environment variable.
+
+For example, the multi-line environment variable `MY_CONFIGURATION` with this content:
+
+[source]
+----
+my.var1=value1
+my.var2=value2
+----
+
+can now be imported using the `env:` prefix:
+
+[source,properties]
+----
+spring.config.import=env:MY_CONFIGURATION
+----
+
+After this, `my.var1` and `my.var2` are available in the `Environment`.
+
+This feature supports properties and yaml format. For more details, please see https://docs.spring.io/spring-boot/reference/features/external-config.html#features.external-config.files.env-variables[the documentation].
+
+
 
 === Dependency Upgrades
 Spring Boot 3.5.0-M2 moves to new versions of several Spring projects:
