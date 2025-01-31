@@ -59,7 +59,7 @@ spring.config.import=env:MY_CONFIGURATION
 
 After this, `my.var1` and `my.var2` are available in the `Environment`.
 
-This feature supports properties and yaml format. For more details, please see https://docs.spring.io/spring-boot/reference/features/external-config.html#features.external-config.files.env-variables[the documentation].
+This feature supports properties and yaml format. For more details, please see https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/external-config.html#features.external-config.files.env-variables[the documentation].
 
 
 
