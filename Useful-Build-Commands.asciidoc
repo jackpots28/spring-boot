@@ -78,9 +78,6 @@ Then you can run the command directly again on the later branch.
 
 
 === Moving to Snapshots
-NOTE: Moving to snapshots is only intended for use on maintenance branches at this time.
-There is no support for mapping a snapshot (such as 6.1.0-SNAPSHOT) to a forthcoming release (such as 6.1.0-M2). Issue titles and commit messages will incorrectly state that the move to snapshots is for an upgrade to the final release version (such as 6.1.0).
-
 To move to snapshots, use the `moveToSnapshots` task.
 A milestone must be provided using the `--milestone` option, for example:
 
