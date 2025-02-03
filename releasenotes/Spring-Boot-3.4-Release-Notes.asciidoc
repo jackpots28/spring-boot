@@ -142,18 +142,18 @@ Typical Spring Boot application will probably not be affected by this change, ho
 
 
 
-=== HtmlUnit 4.3
+=== HtmlUnit 4.5
 
-HtmlUnit has been upgraded to 4.3.
+HtmlUnit has been upgraded to 4.5.
 With this upgrade comes a change in dependency coordinates from `net.sourceforge.htmlunit:htmlunit` to `org.htmlunit:htmlunit` and a change in package names from `com.gargoylesoftware.htmlunit.*` to `org.htmlunit.*`.
 When upgrading, update your build configuration and imports accordingly.
 
 
 
 
-=== Selenium HtmlUnit 4.22
+=== Selenium HtmlUnit 4.25
 
-Selenium HtmlUnit has been updated to 4.22.
+Selenium HtmlUnit has been updated to 4.25.
 With this upgrade comes a change in dependency coordinates from `org.seleniumhq.selenium:htmlunit-driver` to `org.seleniumhq.selenium:htmlunit3-driver`.
 When upgrading, update your build configuration accordingly.
 
@@ -511,7 +511,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 10.20]
 * https://github.com/google/gson/releases/tag/gson-parent-2.11.0[Gson 2.11]
 * Hibernate 6.6
-* HtmlUnit 4.5.0
+* https://github.com/HtmlUnit/htmlunit/releases/tag/4.5.0[HtmlUnit 4.5]
 * JUnit Jupiter 5.11
 * Jackson 2.18.0
 * Jedis 5.2
@@ -519,7 +519,6 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Lettuce 6.4
 * https://docs.liquibase.com/start/release-notes/liquibase-release-notes/liquibase-4.29.0.html[Liquibase 4.29]
 * Log4j 2.24
-* https://github.com/HtmlUnit/htmlunit/releases/tag/4.3.0[HtmlUnit 4.3]
 * https://mariadb.com/kb/en/mariadb-connector-j-3-4-0-release-notes/[MariaDB 3.4]
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.14.0[Micrometer 1.14]
 * https://github.com/micrometer-metrics/tracing/releases/tag/v1.4.0[Micrometer Tracing 1.4]
