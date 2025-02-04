@@ -3,7 +3,23 @@
 
 
 == Upgrading from Spring Boot 3.4
-TBD
+
+
+=== Prometheus Pushgateway
+Pushing metrics to a https://github.com/prometheus/pushgateway[Prometheus Pushgateway] now requires `io.prometheus:prometheus-metrics-exporter-pushgateway` instead of `io.prometheus:simpleclient_pushgateway`.
+
+The new client's Pushgateway support may also require a configuration change.
+If you were using `management.prometheus.metrics.export.pushgateway.base-url`, replace it with `management.prometheus.metrics.export.pushgateway.address` and adjust the value to be in the form `host:port`.
+
+Three new properties have been added in support of the new Pushgateway client:
+
+- `management.prometheus.metrics.export.pushgateway.format` 
+- `management.prometheus.metrics.export.pushgateway.scheme`
+- `management.prometheus.metrics.export.pushgateway.token`
+
+Set the `scheme` property to `https` to use SSL when pushing metrics.
+Set the `token` property (instead of the existing `username` and `password` properties) to use token-based authentication.
+Set the `format` property to `text` to push metrics as text rather than using protobuf.
 
 
 
