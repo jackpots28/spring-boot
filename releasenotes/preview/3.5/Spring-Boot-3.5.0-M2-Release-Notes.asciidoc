@@ -126,7 +126,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Some unbindable properties with the prefixes `spring.datasource.dbcp2`, `spring.datasource.hikari`, `spring.datasource.oracleucp` and `spring.datasource.tomcat` have been removed from `spring-configuration-metadata.json`.
 * The new property `spring.mvc.contentnegotiation.default-content-types` can be used to configure default content types with Spring MVC.
 * `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
-
+* `SanitizingFunction` now has convenience builder methods. See `SanitizingFunction.sanitizeValue()` for an example.
 
 == Deprecations in Spring Boot 3.5.0-M2
 
