@@ -133,6 +133,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The new property `spring.mvc.contentnegotiation.default-content-types` can be used to configure default content types with Spring MVC.
 * `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
 * `SanitizingFunction` now has convenience builder methods. See `SanitizingFunction.sanitizeValue()` for an example.
+* `@ConfigurationPropertiesBinding` annotated `@Bean` methods can now be implemented as lambdas.
+* `ApplicationConversionService` now detected generic types from converter `@Bean` methods.
+
 
 == Deprecations in Spring Boot 3.5.0-M2
 
