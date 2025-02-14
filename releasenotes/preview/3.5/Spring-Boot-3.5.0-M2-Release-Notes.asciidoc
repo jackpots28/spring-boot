@@ -141,4 +141,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 == Deprecations in Spring Boot 3.5.0-M2
 
 * Support for SignalFX has been deprecated, following https://github.com/micrometer-metrics/micrometer/issues/5807[the deprecation in Micrometer].
-* `org.springframework.boot.autoconfigure.security.servlet.RequestMatcherProvider` has been deprecated to move it to `org.springframework.boot.autoconfigure.security.servlet.RequestMatcherProvider`
+* `org.springframework.boot.autoconfigure.security.servlet.RequestMatcherProvider` has been deprecated to move it to `org.springframework.boot.actuate.autoconfigure.security.servlet.RequestMatcherProvider`
