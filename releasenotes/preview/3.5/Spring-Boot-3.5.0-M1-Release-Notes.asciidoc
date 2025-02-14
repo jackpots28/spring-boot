@@ -47,8 +47,9 @@ TIP: Check link:Spring-Boot-3.5.0-M1-Configuration-Changelog[the configuration c
 
 
 === Task decoration for scheduled tasks
-If a `TaskDecorator` bean is present, it is associated to scheduled tasks.
-`ThreadPoolTaskSchedulerBuilder` has been updated so that it is applied for programmatic schedulers created by the auto-configured builder.
+If a `TaskDecorator` bean is present, it is applied to the auto-configured `taskScheduler` bean.
+It is also applied to the auto-configured `ThreadPoolTaskSchedulerBuilder` and `SimpleAsyncTaskSchedulerBuilder` beans.
+It will be used by any schedulers created using those builders.
 
 
 
