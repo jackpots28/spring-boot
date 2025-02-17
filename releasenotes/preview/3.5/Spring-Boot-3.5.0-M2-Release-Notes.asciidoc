@@ -136,7 +136,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `SanitizingFunction` now has convenience builder methods. See `SanitizingFunction.sanitizeValue()` for an example.
 * `@ConfigurationPropertiesBinding` annotated `@Bean` methods can now be implemented as lambdas.
 * `ApplicationConversionService` now detected generic types from converter `@Bean` methods.
-* A `CqlOperations` is now auto-configured and used internally by the `CassandraTemplate`.
+* A `CqlOperations` bean is now auto-configured and used internally by `CassandraTemplate`.
+* A `ReactiveCqlOperations` bean is now auto-configured and used internally by `ReactiveCassandraTemplate`.
 
 
 == Deprecations in Spring Boot 3.5.0-M2
