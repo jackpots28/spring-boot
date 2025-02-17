@@ -106,6 +106,23 @@ The mappings endpoint now includes information about https://docs.spring.io/spri
 Consult the https://docs.spring.io/spring-boot/3.5/api/rest/actuator/mappings.html#mappings.retrieving.response-structure-dispatcher-servlets[Actuator REST API documentation] for details of the updated response structure.
 
 
+=== SSL support for Service Connections
+
+Client side SSL support has been added for selected service connections.
+This is supported for the following service connections:
+
+* Cassandra
+* Couchbase
+* Elasticsearch
+* Kafka
+* MongoDB
+* RabbitMQ
+* Redis
+
+The Testcontainers and Docker Compose integrations have been updated to allow SSL configuration, too.
+For Testcontainers, you can use https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/testing/testcontainers.html#testing.testcontainers.service-connections.ssl[new annotations], for Docker Compose you'd use https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/dev-services.html#features.dev-services.docker-compose.ssl[labels].
+
+
 
 === Dependency Upgrades
 Spring Boot 3.5.0-M2 moves to new versions of several Spring projects:
