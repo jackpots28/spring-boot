@@ -96,7 +96,7 @@ to write the current Trace Id (if present) as a `X-Trace-Id` HTTP response heade
 Stack Trace written to structured logs can now be customized to limit their size or print them in a different format.
 You can use the `logging.structured.json.stacktrace.*` properties to configure stack trace output.
 
-For details, see the https://docs.spring.io/spring-boot/3.5/index.html/reference/features/logging.html#features.logging.structured.customizing-stack-traces[updated reference documentation]
+For details, see the https://docs.spring.io/spring-boot/3.5/index.html/reference/features/logging.html#features.logging.structured.customizing-stack-traces[updated reference documentation].
 
 
 
