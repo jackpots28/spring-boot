@@ -128,14 +128,15 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * New factory methods have been added to `SslManagerBundle` to create a `SslManagerBundle` from a `TrustManagerFactory` or from a `TrustManager`.
 * The `logging.structured.json.customizer` properties now accepts more than one customizer.
 * A new `spring.r2dbc.pool.acquire-retry` property has been added.
-* `@ConditionalOnBean` now supports generic `@Bean` return types
-* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable`
+* `@ConditionalOnBean` now supports generic `@Bean` return types.
+* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable`.
 * Some unbindable properties with the prefixes `spring.datasource.dbcp2`, `spring.datasource.hikari`, `spring.datasource.oracleucp` and `spring.datasource.tomcat` have been removed from `spring-configuration-metadata.json`.
 * The new property `spring.mvc.contentnegotiation.default-content-types` can be used to configure default content types with Spring MVC.
 * `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
 * `SanitizingFunction` now has convenience builder methods. See `SanitizingFunction.sanitizeValue()` for an example.
 * `@ConfigurationPropertiesBinding` annotated `@Bean` methods can now be implemented as lambdas.
 * `ApplicationConversionService` now detected generic types from converter `@Bean` methods.
+* A `CqlOperations` is now auto-configured and used internally by the `CassandraTemplate`.
 
 
 == Deprecations in Spring Boot 3.5.0-M2
