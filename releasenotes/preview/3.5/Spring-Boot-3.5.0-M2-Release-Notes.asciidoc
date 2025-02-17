@@ -138,6 +138,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `ApplicationConversionService` now detected generic types from converter `@Bean` methods.
 * A `CqlOperations` bean is now auto-configured and used internally by `CassandraTemplate`.
 * A `ReactiveCqlOperations` bean is now auto-configured and used internally by `ReactiveCassandraTemplate`.
+* An `ObjectDirectoryMapper` bean is not auto-configured and used internally by `LdapTemplate`.
 
 
 == Deprecations in Spring Boot 3.5.0-M2
