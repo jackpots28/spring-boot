@@ -127,12 +127,37 @@ For Testcontainers, you can use https://docs.spring.io/spring-boot/3.5-SNAPSHOT/
 === Dependency Upgrades
 Spring Boot 3.5.0-M2 moves to new versions of several Spring projects:
 
-TBD
+- https://github.com/micrometer-metrics/micrometer/releases/tag/v1.15.0-M2[Micrometer 1.15.0-M2]
+- https://github.com/micrometer-metrics/tracing/releases/tag/v1.5.0-M2[Micrometer Tracing 1.5.0-M2]
+- https://github.com/spring-projects/spring-authorization-server/releases/tag/1.5.0-M1[Spring Authorisation Server 1.5.0-M1]
+- https://github.com/spring-projects/spring-data-bom/releases/tag/2025.0.0-M1[Spring Data 2025.0.0-M1]
+- https://github.com/spring-projects/spring-hateoas/releases/tag/2.5.0-M1[Spring HATEOAS 2.5.0-M1]
+- https://github.com/spring-projects/spring-integration/releases/tag/v6.5.0-M2[Spring Integration 6.5.0-M2]
+- https://github.com/spring-projects/spring-ldap/releases/tag/3.3.0-M2[Spring LDAP 3.3.0-M2]
+- https://github.com/spring-projects/spring-security/releases/tag/6.5.0-M2[Spring Security 6.5.0-M2]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-TBD
-
+- https://github.com/openzipkin/brave/releases/tag/6.1.0[Brave 6.1.0]
+- https://github.com/raphw/byte-buddy/releases/tag/byte-buddy-1.17.0[Byte Buddy 1.17]
+- Cassandra Driver 4.19
+- https://commons.apache.org/proper/commons-codec/changes-report.html#a1.18.0[Commons Codec 1.18]
+- https://www.elastic.co/guide/en/elasticsearch/reference/current/release-notes-8.17.0.html[Elasticsearch Client 8.17]
+- https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.3]
+- https://github.com/google/gson/releases/tag/gson-parent-2.12.1[Gson 2.12]
+- https://github.com/hamcrest/JavaHamcrest/releases/tag/v3.0[Hamcrest 3.0]
+- https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.47.0[OpenTelemetry 1.47]
+- https://github.com/mongodb/mongo-java-driver/releases/tag/r5.3.1[MongoDB 5.3]
+- Oracle Database 23.7.0.25.01
+- https://pulsar.apache.org/release-notes/versioned/pulsar-4.0.2[Pulsar 4.0]
+- https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.25.0[Rabbit AMQP Client 5.25]
+- https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v0.22.0[Rabbit Stream Client 0.22]
+- https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit-driver-4.28.0[Selenium HtmlUnit 4.28]
+- SnakeYAML 2.4
+- https://github.com/xerial/sqlite-jdbc/releases/tag/3.49.0.0[SQLite JDBC 3.49]
+- https://github.com/ultraq/thymeleaf-layout-dialect/releases/tag/3.4.0[Thymeleaf Layout Dialect 3.4.0]
+- https://github.com/pingidentity/ldapsdk/releases/tag/7.0.2[UnboundID LDAPSDK 7.0]
+- https://github.com/openzipkin/zipkin-reporter-java/releases/tag/3.5.0[Zipkin Reporter 3.5.0]
 
 
 
