@@ -78,7 +78,7 @@ After this, `my.var1` and `my.var2` are available in the `Environment`.
 This feature supports properties and yaml format. For more details, please see https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/external-config.html#features.external-config.files.env-variables[the documentation].
 
 
-=== Triggering Quartz Jobs from the Actuator
+=== Triggering Quartz Jobs From the Actuator
 
 The Quartz Actuator endpoint can now be used to trigger Quartz jobs by sending an HTTP POST to the `/actuator/quartz/jobs/\{groupName}/\{jobName}` URL.
 
