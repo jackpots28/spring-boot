@@ -33,7 +33,7 @@ TIP: Check link:Spring-Boot-3.5.0-M2-Configuration-Changelog[the configuration c
 
 
 
-=== Ignore properties when using `spring-boot-configuration-processor`
+=== Ignore Properties When Using `spring-boot-configuration-processor`
 
 When using the `spring-boot-configuration-processor`, the `META-INF/additional-spring-configuration-metadata.json` file can now be used to ignore properties:
 
@@ -54,7 +54,7 @@ This removes `my.age` from the generated `spring-configuration-metadata.json` fi
 Additionally, the information that `my.age` has been ignored is also recorded in the generated `spring-configuration-metadata.json` file.
 
 
-=== Load properties from environment variables
+=== Load Properties From Environment Variables
 
 While it was already possible to load a single property from an environment variable, it's now possible to load multiple properties from a single environment variable.
 
@@ -85,7 +85,7 @@ The Quartz Actuator endpoint can now be used to trigger Quartz jobs by sending a
 See https://docs.spring.io/spring-boot/3.5-SNAPSHOT/api/rest/actuator/quartz.html#quartz.trigger-job[the updated REST documentation] for an example.
 
 
-=== Write Trace Ids in HTTP response headers
+=== Write Trace Ids in HTTP Response Headers
 
 If your application is using Micrometer Observations with Tracing support, you can now configure the `http.server.requests` observations
 to write the current Trace Id (if present) as a `X-Trace-Id` HTTP response header. Your application will need to enable this feature with the new `management.observations.http.server.requests.write-trace-header=true` configuration property.
@@ -106,7 +106,7 @@ The mappings endpoint now includes information about https://docs.spring.io/spri
 Consult the https://docs.spring.io/spring-boot/3.5/api/rest/actuator/mappings.html#mappings.retrieving.response-structure-dispatcher-servlets[Actuator REST API documentation] for details of the updated response structure.
 
 
-=== SSL support for Service Connections
+=== SSL Support for Service Connections
 
 Client side SSL support has been added for selected service connections.
 This is supported for the following service connections:
