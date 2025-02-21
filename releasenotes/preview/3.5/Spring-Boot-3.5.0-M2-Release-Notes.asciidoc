@@ -1,3 +1,5 @@
+:boot-docs: https://docs.spring.io/spring-boot/3.5
+
 = Spring Boot 3.5.0-M2 Release Notes
 
 
@@ -75,14 +77,14 @@ spring.config.import=env:MY_CONFIGURATION
 
 After this, `my.var1` and `my.var2` are available in the `Environment`.
 
-This feature supports properties and yaml format. For more details, please see https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/external-config.html#features.external-config.files.env-variables[the documentation].
+This feature supports properties and yaml format. For more details, please see {boot-docs}/reference/features/external-config.html#features.external-config.files.env-variables[the documentation].
 
 
 === Triggering Quartz Jobs From the Actuator
 
 The Quartz Actuator endpoint can now be used to trigger Quartz jobs by sending an HTTP POST to the `/actuator/quartz/jobs/\{groupName}/\{jobName}` URL.
 
-See https://docs.spring.io/spring-boot/3.5-SNAPSHOT/api/rest/actuator/quartz.html#quartz.trigger-job[the updated REST documentation] for an example.
+See https://docs.spring.io/spring-boot/3.5/api/rest/actuator/quartz.html#quartz.trigger-job[the updated REST documentation] for an example.
 
 
 === Write Trace Ids in HTTP Response Headers
@@ -96,7 +98,7 @@ to write the current Trace Id (if present) as a `X-Trace-Id` HTTP response heade
 Stack Trace written to structured logs can now be customized to limit their size or print them in a different format.
 You can use the `logging.structured.json.stacktrace.*` properties to configure stack trace output.
 
-For details, see the https://docs.spring.io/spring-boot/3.5/index.html/reference/features/logging.html#features.logging.structured.customizing-stack-traces[updated reference documentation].
+For details, see the {boot-docs}/reference/features/logging.html#features.logging.structured.customizing-stack-traces[updated reference documentation].
 
 
 
@@ -120,7 +122,7 @@ This is supported for the following service connections:
 * Redis
 
 The Testcontainers and Docker Compose integrations have been updated to allow SSL configuration, too.
-For Testcontainers, you can use https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/testing/testcontainers.html#testing.testcontainers.service-connections.ssl[new annotations], for Docker Compose you'd use https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/dev-services.html#features.dev-services.docker-compose.ssl[labels].
+For Testcontainers, you can use {boot-docs}/reference/testing/testcontainers.html#testing.testcontainers.service-connections.ssl[new annotations], for Docker Compose you'd use https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/dev-services.html#features.dev-services.docker-compose.ssl[labels].
 
 
 
