@@ -33,7 +33,7 @@ TBD
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-TBD
+* Logging for Cloud Native Buildpacks integration has been improved.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
