@@ -1,1 +1,41 @@
+:boot-docs: https://docs.spring.io/spring-boot/3.5
+
 = Spring Boot 3.5.0-M3 Release Notes
+
+
+
+== Upgrading from Spring Boot 3.4
+
+TBD
+
+
+=== Minimum Requirements Changes
+None.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-3.5.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+TBD
+
+
+
+=== Dependency Upgrades
+Spring Boot 3.5.0-M3 moves to new versions of several Spring projects:
+
+TBD
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+TBD
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+TBD
+
+
+== Deprecations in Spring Boot 3.5.0-M3
+
+TBD
