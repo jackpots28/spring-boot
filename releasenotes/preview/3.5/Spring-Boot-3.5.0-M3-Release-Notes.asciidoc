@@ -34,7 +34,7 @@ TBD
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Logging for Cloud Native Buildpacks integration has been improved.
-
+* The new property `spring.data.mongodb.protocol` has been added to allow the MongoDB protocol to be customized.
 
 == Deprecations in Spring Boot 3.5.0-M3
 
