@@ -26,6 +26,13 @@ Testcontainers supports this image with `LLdapContainer`.
 
 
 
+=== Support of OpenTelemetry environment variables
+
+Spring Boot now supports the `OTEL_RESOURCE_ATTRIBUTES` and `OTEL_SERVICE_NAME` environment variables.
+Resource attributes configured through the configuration property taking precedence over those from the environment variables.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.5.0-M3 moves to new versions of several Spring projects:
 
