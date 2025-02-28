@@ -22,6 +22,7 @@ TBD
 === Testcontainers and Docker Compose support for `lldap/lldap` containers
 
 Containers using the `lldap/lldap` image can now be used with Docker Compose and Testcontainers.
+Testcontainers supports this image with `LLdapContainer`.
 
 
 
