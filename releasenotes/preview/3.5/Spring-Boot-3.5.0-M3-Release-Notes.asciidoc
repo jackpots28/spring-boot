@@ -48,7 +48,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Logging for Cloud Native Buildpacks integration has been improved.
 * The new property `spring.data.mongodb.protocol` has been added to allow the MongoDB protocol to be customized.
 * Logback and Log4j2 now respect the console charset.
-
+* The transport-specific configuration properties for GraphQL have been reorganized. `spring.graphql.path` is now `spring.graphql.http.path` and `spring.graphql.sse.timeout` is replaced by `spring.graphql.http.sse.timeout`
 
 
 == Deprecations in Spring Boot 3.5.0-M3
