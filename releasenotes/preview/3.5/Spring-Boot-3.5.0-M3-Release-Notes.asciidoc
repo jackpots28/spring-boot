@@ -36,6 +36,7 @@ The value of this attribute is read from the `spring.application.group` configur
 
 Support for the `service.group` resource attribute has been deprecated and will be removed in a future release.
 
+It's now possible to define a custom `BatchSpanProcessor` bean.
 
 
 === Dependency Upgrades
