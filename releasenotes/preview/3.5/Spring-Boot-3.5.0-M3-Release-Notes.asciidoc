@@ -50,7 +50,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Logback and Log4j2 now respect the console charset.
 * The transport-specific configuration properties for GraphQL have been reorganized. `spring.graphql.path` is now `spring.graphql.http.path` and `spring.graphql.sse.timeout` is replaced by `spring.graphql.http.sse.timeout`.
 * Support for Zipkin's `URLConnectionSender` has been removed.
-* Removed the default value of `OtlpMetricsProperties.url`.
+* Removed the default value of `OtlpMetricsProperties.url`. However, this should lead to no visible changes as Micrometer then provides the default value.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
