@@ -57,6 +57,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The transport-specific configuration properties for GraphQL have been reorganized. `spring.graphql.path` is now `spring.graphql.http.path` and `spring.graphql.sse.timeout` is replaced by `spring.graphql.http.sse.timeout`.
 * Support for Zipkin's `URLConnectionSender` has been removed.
 * Removed the default value of `OtlpMetricsProperties.url`. However, this should lead to no visible changes as Micrometer then provides the default value.
+* The auto-configured `JdbcTemplate` can be further customized using additional configuration properties for `ignoreWarnings`, `skipResultsProcess`, `skipUndeclaredResults`, and `resultsMapCaseInsensitive`.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
