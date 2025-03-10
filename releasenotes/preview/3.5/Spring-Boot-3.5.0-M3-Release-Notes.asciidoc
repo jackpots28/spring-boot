@@ -58,6 +58,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Support for Zipkin's `URLConnectionSender` has been removed.
 * Removed the default value of `OtlpMetricsProperties.url`. However, this should lead to no visible changes as Micrometer then provides the default value.
 * The auto-configured `JdbcTemplate` can be further customized using additional configuration properties for `ignoreWarnings`, `skipResultsProcess`, `skipUndeclaredResults`, and `resultsMapCaseInsensitive`.
+* In most cases, a `DataSource` can now be auto-configured without` spring-jdbc` on the classpath. `spring-jdbc` is still required to use an embedded database without a connection pool.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
