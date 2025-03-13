@@ -38,7 +38,7 @@ Support for the `service.group` resource attribute has been deprecated and will 
 
 It's now possible to define a custom `BatchSpanProcessor` bean.
 
-The span export can now be configured with newly added properties under the`management.tracing.opentelemetry.export` prefix.
+The span export can now be configured with newly added properties under the `management.tracing.opentelemetry.export` prefix.
 
 
 
