@@ -211,6 +211,10 @@ graalvmNative {
 The functionality provided by the Spring Framework annotations is not exactly the same as that offered by Spring Boot.
 For example, `@MockitoBean` is https://github.com/spring-projects/spring-framework/issues/33934[not supported on `@Configuration` classes] and you may need to migrate to annotating fields on a test class instead.
 
+=== Tomcat APR
+
+If you're using Tomcat's APR and you're running on Java >= 24, you have to set the property `server.tomcat.use-apr` to `when-available` or `always`. This property has been introduced with Spring Boot 3.4.4 and defaults on Java >= 24 to `never`. On Java < 24 this property defaults to `when-available`. See https://github.com/spring-projects/spring-boot/issues/44033[#44033] for more details.
+
 
 
 === Deprecations from Spring Boot 3.2
