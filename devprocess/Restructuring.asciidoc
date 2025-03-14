@@ -26,7 +26,7 @@ plugins {
 	id "org.springframework.boot.optional-dependencies"
 }
 
-description = "Spring Boot Reactor Netty"
+description = "Spring Boot New Project"
 
 dependencies {
 	api(project(":spring-boot-project:spring-boot"))
@@ -69,7 +69,7 @@ There will now be many compile errors.
 If the new project has compile errors in main code, fix them by adding dependencies to it.
 Consider carefully the use of `api`, `implementation`, and `optional` as you do so.
 If the new project has compile errors in test code, fix them by adding dependencies to `testImplementation`.
-If a failure is due to a test using some common code or base class, add a testFixtures(project("spring-boot-project-with-required-test-fixtures")) dependency.
+If a failure is due to a test using some common code or base class, add a `testFixtures(project("spring-boot-project-with-required-test-fixtures"))` dependency.
 
 Existing projects will have compile errors.
 If `spring-boot-all` has compile errors, fix them by moving more code into the new project or by reworking the code to break the link.
