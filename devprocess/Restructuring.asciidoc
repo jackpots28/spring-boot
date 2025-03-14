@@ -95,7 +95,7 @@ The renamed packages may have affected import ordering.
 In Eclipse, `Source -> Organize Imports` and `Source -> Clean up…` can help with this.
 Changes in package names may also have affected formatting. `./gradlew format` can help with this.
 
-Build the new project (`./gradlew spring-boot-project:spring-boot-new-project`).
+Build the new project (`./gradlew spring-boot-project:spring-boot-new-project:build`).
 Fix any errors.
 
 Run a full build (`./gradlew build`).
