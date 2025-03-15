@@ -13,6 +13,12 @@ Create the `build.gradle` file:
 touch spring-boot-project/spring-boot-new-project/build.gradle
 ----
 
+Or if you're feeling brave a one-liner:
+
+---
+module="spring-boot-quartz" && (for f in "main/java" "main/resources" "test/java" "test/resources"; do mkdir -p "spring-boot-project/$module/src/$f"; done && touch spring-boot-project/$module/build.gradle)
+---
+
 The following is a reasonable starting point for its content.
 You may also want to look at the relevant starter to identify additional dependencies.
 Consider carefully the use of `api`, `implementation`, and `optional`.
