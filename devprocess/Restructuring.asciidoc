@@ -16,7 +16,8 @@ touch spring-boot-project/spring-boot-new-project/build.gradle
 Or if you're feeling brave a one-liner:
 
 ----
-module="spring-boot-quartz" && (for f in "main/java" "main/resources" "test/java" "test/resources"; do mkdir -p "spring-boot-project/$module/src/$f"; done && touch spring-boot-project/$module/build.gradle)
+module="spring-boot-quartz" && (for f in "main/java" "main/resources" "test/java" "test/resources";\
+do mkdir -p "spring-boot-project/$module/src/$f"; done && touch spring-boot-project/$module/build.gradle)
 ----
 
 The following is a reasonable starting point for its content.
