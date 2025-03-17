@@ -90,6 +90,10 @@ Auto-configuration should be placed in an `autoconfigure` sub-package.
 There should continue to be no compile errors at this point.
 If you're using an IDE that does not understand Kotlin, check if any Kotlin snippets in `spring-boot-docs` need to be updated.
 
+Review any code affected by any auto-configurations moving to the new module and changing package.
+If the new module will not always be present, change the `@AutoConfiguration` `before` or `after` attributes that reference one of its auto-configuration to use `beforeName` and or `afterName` instead.
+This is necessary to prevent a failure at runtime when processing an annotation that references by type a class that cannot be loaded.
+
 Run `./gradlew checkSpringFactories checkAotFactories checkArchitectureMain autoConfigurationMetadata --continue`.
 Correct any problems that it reports.
 This may require changes to auto-configuration imports, AOT factories and Spring factories metadata in both the new project and the existing projects from which it was extracted.
