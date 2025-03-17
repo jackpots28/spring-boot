@@ -80,7 +80,7 @@ If a failure is due to a test using some common code or base class, add a `testF
 
 Existing projects will have compile errors.
 If `spring-boot-all` has compile errors, fix them by moving more code into the new project or by reworking the code to break the link.
-Otherwise, fix them by adding project("spring-boot-new-project") dependencies as needed, most likely in the `optional` or `testImplementation` configuration.
+Otherwise, fix them by adding `project("spring-boot-new-project")` dependencies as needed, most likely in the `optional` or `testImplementation` configuration.
 Dependencies in `spring-boot-docs` should be added to `implementation`.
 
 Once there are no compile errors, rename the packages in the new project.
