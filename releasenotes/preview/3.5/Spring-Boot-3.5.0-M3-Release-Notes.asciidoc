@@ -6,7 +6,16 @@
 
 == Upgrading from Spring Boot 3.4
 
-TBD
+
+
+=== Native test with Maven
+
+The `nativeTest` profile has been harmonized with `native` to make it friendly for multi-modules project.
+Native test execution will not occur unless the Spring Boot and Native Build tools plugin are defined in the project.
+This is already the case for the `native` profile.
+
+See {boot-docs}/maven-plugin/aot.html#aot.processing-tests[the documentation] for more details.
+
 
 
 === Minimum Requirements Changes
