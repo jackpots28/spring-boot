@@ -64,6 +64,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * In most cases, a `DataSource` can now be auto-configured without `spring-jdbc` on the classpath. `spring-jdbc` is still required to use an embedded database without a connection pool.
 * The property `server.tomcat.use-apr` now defaults to `never`. If you want to use Tomcat's APR, set the property to `when-available` or `always`.
 * A `PollerMetadataCustomizer` has been added to customize Spring Integration's `PollerMetadata`.
+* Garbage collector information has been added to the actuator process info.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
