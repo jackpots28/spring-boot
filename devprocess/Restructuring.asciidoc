@@ -42,11 +42,6 @@ dependencies {
 
 	testImplementation(project(":spring-boot-project:spring-boot-test"))
 	testImplementation(project(":spring-boot-project:spring-boot-tools:spring-boot-test-support"))
-	testImplementation("org.assertj:assertj-core")
-	testImplementation("org.awaitility:awaitility")
-	testImplementation("org.junit.jupiter:junit-jupiter")
-	testImplementation("org.mockito:mockito-core")
-	testImplementation("org.mockito:mockito-junit-jupiter")
 
 	testRuntimeOnly("ch.qos.logback:logback-classic")
 }
