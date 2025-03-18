@@ -79,6 +79,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The property `server.tomcat.use-apr` now defaults to `never`. If you want to use Tomcat's APR, set the property to `when-available` or `always`.
 * A `PollerMetadataCustomizer` has been added to customize Spring Integration's `PollerMetadata`.
 * Garbage collector information has been added to the actuator process info.
+* Removed the readonly flag from the `BuildImage` Maven mojo to remove Maven warnings.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
