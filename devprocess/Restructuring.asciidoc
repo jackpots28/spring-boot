@@ -81,6 +81,9 @@ Dependencies in `spring-boot-docs` should be added to `implementation`.
 Once there are no compile errors, rename the packages in the new project.
 The root package should align with the project's name.
 Auto-configuration should be placed in an `autoconfigure` sub-package.
+Update the `@since` javadoc for any code that has changed package.
+The top-level class should be `@since 4.0.0`.
+Remove `@since` from any methods or inner-classes.
 
 There should continue to be no compile errors at this point.
 If you're using an IDE that does not understand Kotlin, check if any Kotlin snippets in `spring-boot-docs` need to be updated.
