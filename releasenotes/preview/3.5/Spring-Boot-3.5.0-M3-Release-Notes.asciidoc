@@ -56,6 +56,15 @@ The span export can now be configured with newly added properties under the `man
 
 
 
+=== Spring Batch
+The `JobParametersConverter` used by Spring Batch can now be customised by defining a bean of that type.
+When no such bean is defined the `DefaultJobParametersConverter` will be used as before.
+
+The new `spring.batch.jdbc.validate-transaction-state` property can be used to control whether transaction state is validated.
+The default behavior is unchanged and transaction state will be validated.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.5.0-M3 moves to new versions of several Spring projects:
 
