@@ -114,4 +114,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 3.5.0-M3
 
-TBD
+* `org.springframework.boot.autoconfigure.security.oauth2.client.ClientsConfiguredCondition` in favor of `@org.springframework.boot.autoconfigure.security.oauth2.client.ConditionalOnOAuth2ClientRegistrationProperties`
+* `org.springframework.boot.autoconfigure.security.oauth2.resource.IssuerUriCondition` in favor of `@org.springframework.boot.autoconfigure.security.oauth2.resource.ConditionalOnIssuerLocationJwtDecoder`
+* `org.springframework.boot.autoconfigure.security.oauth2.resource.KeyValueCondition` in favor of `@org.springframework.boot.autoconfigure.security.oauth2.resource.ConditionalOnPublicKeyJwtDecoder`
+* `org.springframework.boot.devtools.autoconfigure.OnEnabledDevToolsCondition` in favor of `@org.springframework.boot.devtools.autoconfigure.ConditionalOnEnabledDevTools`
+
