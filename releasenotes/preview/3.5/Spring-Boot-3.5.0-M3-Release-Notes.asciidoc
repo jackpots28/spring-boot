@@ -59,11 +59,31 @@ The span export can now be configured with newly added properties under the `man
 === Dependency Upgrades
 Spring Boot 3.5.0-M3 moves to new versions of several Spring projects:
 
-TBD
+- https://github.com/micrometer-metrics/micrometer/releases/tag/v1.15.0-M3[Micrometer 1.15.0-M3]
+- https://github.com/micrometer-metrics/tracing/releases/tag/v1.5.0-M3[Micrometer Tracing 1.5.0-M3]
+- https://github.com/spring-projects/spring-authorization-server/releases/tag/1.5.0-M2[Spring Authorization Server 1.5.0-M2]
+- https://github.com/spring-projects/spring-data-bom/releases/tag/2025.0.0-M2[Spring Data 2025.0.0-M2]
+- https://github.com/spring-projects/spring-graphql/releases/tag/v1.4.0-M1[Spring GraphQL 1.4.0-M1]
+- https://github.com/spring-projects/spring-integration/releases/tag/v6.5.0-M3[Spring Integration 6.5.0-M3]
+- https://github.com/spring-projects/spring-ldap/releases/tag/3.3.0-M3[Spring LDAP 3.3.0-M3]
+- https://github.com/spring-projects/spring-security/releases/tag/6.5.0-M3[Spring Security 6.5.0-M3]
+- https://github.com/spring-projects/spring-ws/releases/tag/v4.1.0-M1[Spring WS 4.1.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-TBD
+- https://activemq.apache.org/components/artemis/download/release-notes-2.40.0[Artemis 2.40]
+- https://github.com/awaitility/awaitility/wiki/ReleaseNotes4.3[Awaitility 4.3]
+- https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.4]
+- https://github.com/HtmlUnit/htmlunit/releases/tag/4.10.0[HtmlUnit 4.10]
+- https://junit.org/junit5/docs/5.12.1/release-notes/#release-notes-5.12.0[JUnit Jupiter 5.12]
+- https://github.com/apache/maven-compiler-plugin/releases/tag/maven-compiler-plugin-3.14.0[Maven Compiler Plugin 3.14]
+- https://github.com/mockito/mockito/releases/tag/v5.16.0[Mockito 5.16]
+- https://github.com/microsoft/mssql-jdbc/releases/tag/v12.10.0[MSSQL JDBC 12.10]
+- https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.48.0[OpenTelemetry 1.48]
+- https://github.com/asyncer-io/r2dbc-mysql/releases/tag/r2dbc-mysql-1.4.0[R2DBC MySQL 1.4]
+- https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.29.0[Selenium 4.29]
+- https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit-driver-4.29.0[Selenium HtmlUnit 4.29]
+- WebJars Locator Lite 1.1
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
