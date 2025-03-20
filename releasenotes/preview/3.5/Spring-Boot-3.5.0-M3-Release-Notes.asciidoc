@@ -100,6 +100,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A `PollerMetadataCustomizer` has been added to customize Spring Integration's `PollerMetadata`.
 * Garbage collector information has been added to the actuator process info.
 * Removed the readonly flag from the `BuildImage` Maven mojo to remove Maven warnings.
+* The `SameSite` attribute can be omitted from the session cookie by setting `server.servlet.session.cookie.same-site` or `server.reactive.session.cookie.same-site` to `omitted`.
 
 
 == Deprecations in Spring Boot 3.5.0-M3
