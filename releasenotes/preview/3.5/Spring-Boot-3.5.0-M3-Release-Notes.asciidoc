@@ -31,7 +31,6 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.5.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-TBD
 
 === Testcontainers and Docker Compose support for `lldap/lldap` containers
 
