@@ -32,6 +32,7 @@ TBD
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * `MeterProvider` beans are now automatically configured on `OtlpHttpLogRecordExporter`, `OtlpHttpSpanExporter`, `OtlpGrpcLogRecordExporter` and `OtlpGrpcSpanExporter`.
+* The `referral` mode for Spring LDAP can be configured with the new `spring.ldap.referral` property.
 
 
 == Deprecations in Spring Boot 3.5.0-RC1
