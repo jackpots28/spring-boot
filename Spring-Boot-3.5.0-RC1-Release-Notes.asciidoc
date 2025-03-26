@@ -34,6 +34,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `MeterProvider` beans are now automatically configured on `OtlpHttpLogRecordExporter`, `OtlpHttpSpanExporter`, `OtlpGrpcLogRecordExporter` and `OtlpGrpcSpanExporter`.
 * The `referral` mode for Spring LDAP can be configured with the new `spring.ldap.referral` property.
 * Customizers for `OtlpHttpSpanExporterBuilder` and `OtlpGrpcSpanExporterBuilder` have been added.
+* The new property `spring.kafka.consumer.max-poll-interval` can be used to configure Kafka's maximum delay between poll invocations.
 
 
 
