@@ -17,7 +17,16 @@ None.
 == New and Noteworthy
 TIP: Check link:Spring-Boot-3.5.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
-TBD
+
+
+=== AsyncTaskExecutor with custom Executor
+If an `Executor` bean is present, Spring Boot can now be configured to auto-configure an `AsyncTaskExecutor` anyway.
+To do so, set the `spring.task.execution.mode` property to `force`.
+
+When running in this mode, it makes sure that all integrations, including regular `@Async` processing uses the auto-configured executor,
+unless an `AsyncConfigurer` bean is defined.
+
+
 
 === Dependency Upgrades
 Spring Boot 3.5.0-RC1 moves to new versions of several Spring projects:
