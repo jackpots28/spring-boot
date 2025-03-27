@@ -6,7 +6,28 @@
 
 == Upgrading from Spring Boot 3.4
 
-TBD
+
+=== Auto-configured TaskExecutor Names
+
+Thus far, Spring Boot auto-configures a `TaskExecutor` with the `taskExecutor` and `applicationTaskExecutor` bean names.
+As of this release, only the `applicationTaskExecutor` bean name is provided.
+Code that is requesting the auto-configured  `Executor` by name should be adapted to use `applicationTaskExecutor`.
+
+If you relied on this behaviour and cannot change it immediately, the alias can be added using a `BeanFactoryPostProcessor`, as shown in the following example:
+
+[source,java]
+----
+@Configuration
+public class MyConfiguration {
+
+	@Bean
+    static BeanFactoryPostProcessor taskExecutorAliasBeanFactoryPostProcessor() {
+        return (beanFactory) -> beanFactory.registerAlias("applicationTaskExecutor", "taskExecutor");
+    }
+
+}
+----
+
 
 
 === Minimum Requirements Changes
