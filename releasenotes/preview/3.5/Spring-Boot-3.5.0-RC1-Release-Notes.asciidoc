@@ -71,3 +71,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 == Deprecations in Spring Boot 3.5.0-RC1
 
 * The configuration property `spring.mvc.converters.preferred-json-mapper` has been deprecated. It is replaced by `spring.http.converters.preferred-json-mapper`.
+* The configuration properties `spring.codec.log-request-details` and `spring.codec.max-in-memory-size` have been deprecated. They are replaced by `spring.http.codecs.log-request-details` and `spring.http.codecs.max-in-memory-size` respectively.
