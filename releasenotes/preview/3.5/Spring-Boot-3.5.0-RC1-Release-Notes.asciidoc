@@ -56,7 +56,7 @@ TODO
 === Annotations to register `Filter` and `Servlet`
 
 As an annotation-based alternative to `ServletRegistrationBean` and `FilterRegistrationBean` two new annotations have been added.
-`@ServletRegistration` can be used to register `Servlet`s, while `@FilterRegistration` can be used to register `Filter`s, as shown in this example:
+`@ServletRegistration` can be used to register `Servlet`, while `@FilterRegistration` can be used to register `Filter`, as shown in this example:
 
 [source,java]
 ----
