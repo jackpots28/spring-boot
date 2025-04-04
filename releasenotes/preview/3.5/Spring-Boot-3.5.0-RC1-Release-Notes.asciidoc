@@ -49,6 +49,10 @@ unless an `AsyncConfigurer` bean is defined.
 
 
 
+=== ClientHttpConnector Builder and Configuration Properties
+TODO
+
+
 === Dependency Upgrades
 Spring Boot 3.5.0-RC1 moves to new versions of several Spring projects:
 
