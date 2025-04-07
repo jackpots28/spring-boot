@@ -89,7 +89,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The `referral` mode for Spring LDAP can be configured with the new `spring.ldap.referral` property.
 * Customizers for `OtlpHttpSpanExporterBuilder` and `OtlpGrpcSpanExporterBuilder` have been added.
 * The new property `spring.kafka.consumer.max-poll-interval` can be used to configure Kafka's maximum delay between poll invocations.
-
+* Remove `RECORD_COMPONENT` target from `@DefaultValue`, as it wasn't really necessary.
 
 
 == Deprecations in Spring Boot 3.5.0-RC1
