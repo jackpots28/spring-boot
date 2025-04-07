@@ -20,7 +20,7 @@ If you relied on this behaviour and cannot change it immediately, the alias can 
 @Configuration
 public class MyConfiguration {
 
-	@Bean
+    @Bean
     static BeanFactoryPostProcessor taskExecutorAliasBeanFactoryPostProcessor() {
         return (beanFactory) -> beanFactory.registerAlias("applicationTaskExecutor", "taskExecutor");
     }
