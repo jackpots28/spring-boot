@@ -8,18 +8,20 @@ $ git mergepr <branch>
 ----
 
 ----
-mergepr = "!f() { \
-        [[ -z \"$1\" ]] && { echo \"No branch specified\"; exit 1; }; \
-        declare ownerrepo=$(git remote -v | grep \"$https://github\\.com\\/spring-[projects|cloud|io].*\\(push\\)\" | cut -f 2 | cut -c 20- | sed 's/.git (push)//' | sed 's/ (push)//'); \
-        declare pullrequest=$(git log --format=%B -n 1 $1 | grep -E \"See\\ gh-([0-9]+)\" | awk '{$1=$1};1' | cut -c 8-); \
-        [[ -z \"$pullrequest\" ]] && { echo \"No see reference found\"; exit 1; }; \
-        declare pullauthor=$(curl -s \"https://api.github.com/repos/${ownerrepo}/pulls/${pullrequest}\" | jq -r .user.login); \
-        git merge -q --no-ff --log -m \"Merge pull request #${pullrequest} from ${pullauthor}\" $1; \
-        git commit -q --amend -m\"$(git log --format=%B -n1)$(echo \"\\n\\nCloses gh-${pullrequest}\")\"; \
-        echo \"Merged PR #${pullrequest} in ${ownerrepo} from ${pullauthor}\"; \
-}; f"
+[alias]
+	mergepr = "!f() { \
+		[[ -z \"$1\" ]] && { echo 'No branch specified'; exit 1; }; \
+		declare ownerrepo=$(git remote -v | grep -v \"commercial\" | grep \"$https://github\\.com/spring-[projects|cloud|io].*\\(push\\)\" | cut -f 2 | cut -c 20- | sed 's/\\..*$//'); \
+		declare pullrequest=$(git log --format=%B -n 1 $1 | grep -E \"See gh-([0-9]+)\" | awk '{$1=$1};1' | cut -c 8-); \
+		[[ -z \"$pullrequest\" ]] && { echo \"No see reference found\"; exit 1; }; \
+		declare pullauthor=$(curl -u <gh-user:gh-token> -s \"https://api.github.com/repos/${ownerrepo}/pulls/${pullrequest}\" | jq -r .user.login); \
+		git merge -q --no-ff --log -m \"Merge pull request #${pullrequest} from ${pullauthor}\" $1; \
+		git commit -q --amend -m\"$(git log --format=%B -n1)$(echo \"\\n\\nCloses gh-${pullrequest}\")\"; \
+		echo \"Merged PR #${pullrequest} in ${ownerrepo} from ${pullauthor}\"; \
+	}; f"
 ----
 
+Replace `<gh-user:gh-token>` with your GitHub username and token (or drop it if you're happy with rate limits).
 If you're on linux, replace the `\\n` with `\n`, otherwise the git commits are not formatted correctly.
 
 Note that this requires `jq` to be available on the command line. This can be installed via Homebrew.
