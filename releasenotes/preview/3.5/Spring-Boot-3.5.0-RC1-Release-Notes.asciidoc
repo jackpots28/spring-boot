@@ -48,6 +48,12 @@ When running in this mode, it makes sure that all integrations, including regula
 unless an `AsyncConfigurer` bean is defined.
 
 
+=== Auto-configuration for bean background initialization
+Spring Boot now auto-configures a bean named `bootstrapExecutor` if it's not already there.
+For that to work, there needs to be a bean named `applicationTaskExecutor` in the context, which is the default if you haven't defined a custom `Executor` bean.
+This enables https://docs.spring.io/spring-framework/reference/core/beans/java/composing-configuration-classes.html#beans-java-startup-background[bean background initialization] out of the box.
+
+
 
 === ClientHttpConnector Builder and Configuration Properties
 TODO
