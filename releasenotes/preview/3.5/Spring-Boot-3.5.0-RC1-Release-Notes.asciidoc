@@ -29,6 +29,14 @@ public class MyConfiguration {
 ----
 
 
+=== ECS Structured Logging JSON
+
+JSON output for ECS structure logging has been updated to use the nested format.
+This should improve compatibility with the backends that consume the JSON.
+
+See https://github.com/spring-projects/spring-boot/issues/45063 for background
+
+
 
 === Minimum Requirements Changes
 None.
