@@ -116,4 +116,3 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The configuration property `spring.mvc.converters.preferred-json-mapper` has been deprecated. It is replaced by `spring.http.converters.preferred-json-mapper`.
 * The configuration properties `spring.codec.log-request-details` and `spring.codec.max-in-memory-size` have been deprecated. They are replaced by `spring.http.codecs.log-request-details` and `spring.http.codecs.max-in-memory-size` respectively.
-* `OpenTelemetryLoggingAutoConfiguration` and `SdkLoggerProviderBuilderCustomizer` have been moved into the `org.springframework.boot.actuate.autoconfigure.logging.opentelemetry` package. The old classes have been deprecated.
