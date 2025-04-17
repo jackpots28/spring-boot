@@ -109,7 +109,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The auto-configured `RestClientSsl` bean now builds upon, rather than overwrite, the configuration from `HttpClientProperties`.
 * `RestClientAutoConfiguration` now applies for reactive web applications that are using virtual threads and have a `applicationTaskExecutor` bean.
 * The Auto-configured `OtlpMeterRegistry` now applies any use provided `OtlpMetricsSender` bean.
-* It is now possible to set histogram-flavor and max-buckets per meter registry
+* It is now possible to set histogram-flavor and max-buckets per meter registry.
+* Additional properties have been added under `logging.structured.json.context` to allow context data to not be logged, or to be logged in a different location.
 
 == Deprecations in Spring Boot 3.5.0-RC1
 
