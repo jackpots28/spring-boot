@@ -37,6 +37,14 @@ This should improve compatibility with the backends that consume the JSON.
 See https://github.com/spring-projects/spring-boot/issues/45063 for background
 
 
+=== Follow Redirects with TestRestTemplate
+
+The `TestRestTemplate` now uses the same follow redirects settings as the regular `RestTemplate`.
+The `HttpOption.ENABLE_REDIRECTS` option has also been deprecated.
+
+If the new default settings causes issues with your tests, you can use the `TestRestTemplate.withRedirects(...)` method to pick an alternative follow redirects strategy.
+
+
 
 === Minimum Requirements Changes
 None.
