@@ -97,6 +97,16 @@ class MyConfiguration {
 Additionally, the behavior of `FilterRegistrationBean` for empty dispatcher types has been adjusted.
 Previously, it was possible to pass an empty `DispatcherType` set into the `setDispatcherTypes` methods, and this empty set would be passed through to the server. Now it's the same behavior as calling `setDispatcherTypes(null)`, which aligns it to the `FilterRegistration` annotation.
 
+=== OAuth 2 Client Auto-configuration
+
+OAuth 2 Client auto-configuration now applies in more situations and is more granular.
+
+- `OAuth2ClientAutoConfiguration` configure OAuth 2 client related beans in anything other than a reactive web application
+- `OAuth2ClientWebSecurityAutoConfiguration` configures OAuth 2 client based web security in a servlet web application
+- `ReactiveOAuth2ClientAutoConfiguration` configures reactive OAuth 2 client related beans in anything other than a servlet web application
+- `ReactiveOAuth2ClientWebSecurityAutoConfiguration` configures OAuth 2 client based web security in a reactive web application
+
+
 === Dependency Upgrades
 Spring Boot 3.5.0-RC1 moves to new versions of several Spring projects:
 
@@ -124,3 +134,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The configuration property `spring.mvc.converters.preferred-json-mapper` has been deprecated. It is replaced by `spring.http.converters.preferred-json-mapper`.
 * The configuration properties `spring.codec.log-request-details` and `spring.codec.max-in-memory-size` have been deprecated. They are replaced by `spring.http.codecs.log-request-details` and `spring.http.codecs.max-in-memory-size` respectively.
+* `org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration` in favor of `org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientAutoConfiguration`
