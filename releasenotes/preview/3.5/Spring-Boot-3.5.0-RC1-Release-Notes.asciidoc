@@ -110,8 +110,8 @@ OAuth 2 Client auto-configuration now applies in more situations and is more gra
 === Ubuntu Noble is now used for Cloud Native Buildpacks
 
 The default builder has been switched to `paketobuildpacks/builder-noble-java-tiny`.
-The resulting image doesn't have shell or other utilities.
-If you need a shell, you can use `paketobuildpacks/ubuntu-noble-run-base:latest` as the run image.
+The resulting image doesn't have a shell or other utilities.
+If you need a shell, you can use `paketobuildpacks/ubuntu-noble-run-base` as the run image.
 
 
 
