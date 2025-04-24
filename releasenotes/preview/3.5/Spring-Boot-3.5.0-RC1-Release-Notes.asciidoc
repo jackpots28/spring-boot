@@ -110,11 +110,33 @@ OAuth 2 Client auto-configuration now applies in more situations and is more gra
 === Dependency Upgrades
 Spring Boot 3.5.0-RC1 moves to new versions of several Spring projects:
 
-TBD
+- https://github.com/micrometer-metrics/micrometer/releases/tag/v1.15.0-RC1[Micrometer 1.15.0-RC1]
+- https://github.com/micrometer-metrics/tracing/releases/tag/v1.5.0-RC1[Micrometer Tracing 1.5.0-RC1]
+- https://github.com/spring-projects/spring-authorization-server/releases/tag/1.5.0-RC1[Spring Authorization Server 1.5.0-RC1]
+- https://github.com/spring-projects/spring-data-bom/releases/tag/2025.0.0-RC1[Spring Data 2025.0.0-RC1]
+- https://github.com/spring-projects/spring-graphql/releases/tag/v1.4.0-RC1[Spring GraphQL 1.4.0-RC1]
+- https://github.com/spring-projects/spring-hateoas/releases/tag/2.5.0-RC1[Spring HATEOAS 2.5.0-RC1]
+- https://github.com/spring-projects/spring-integration/releases/tag/v6.5.0-RC1[Spring Integration 6.5.0-RC1]
+- https://github.com/spring-projects/spring-ldap/releases/tag/3.3.0-RC1[Spring LDAP 3.3.0-RC1]
+- https://github.com/spring-projects/spring-security/releases/tag/6.5.0-RC1[Spring Security 6.5.0-RC1]
+- https://github.com/spring-projects/spring-session/releases/tag/3.5.0-RC1[Spring Session 3.5.0-RC1]
+
+- https://github.com/spring-projects/spring-ws/releases/tag/v4.1.0-RC1[Spring WS 4.1.0-RC1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-TBD
+- https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.7]
+- https://github.com/graphql-java/graphql-java/releases/tag/v23.1[GraphQL Java 23.1]
+- HikariCP 6.3
+- https://github.com/influxdata/influxdb-java/releases/tag/influxdb-java-2.25[InfluxDB Java 2.25]
+- https://github.com/mockito/mockito/releases/tag/v5.17.0[Mockito 5.17]
+- https://github.com/mongodb/mongo-java-driver/releases/tag/r5.4.0[MongoDB 5.4]
+- https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.49.0[OpenTelemetry 1.49]
+- https://github.com/apache/pulsar-client-reactive/releases/tag/v0.6.0[Pulsar Reactive 0.6.0]
+- https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v0.23.0[Rabbit Stream Client 0.23]
+- https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.31.0[Selenium 4.31]
+- https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit-driver-4.30.0[Selenuium HtmlUnit 4.30]
+- https://github.com/testcontainers/testcontainers-java/releases/tag/1.21.0[Testcontainers 1.21]
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
