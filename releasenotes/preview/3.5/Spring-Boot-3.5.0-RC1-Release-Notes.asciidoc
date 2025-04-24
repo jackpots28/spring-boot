@@ -107,6 +107,14 @@ OAuth 2 Client auto-configuration now applies in more situations and is more gra
 - `ReactiveOAuth2ClientWebSecurityAutoConfiguration` configures OAuth 2 client based web security in a reactive web application
 
 
+=== Ubuntu Noble is now used for Cloud Native Buildpacks
+
+The default builder has been switched to `paketobuildpacks/builder-noble-java-tiny`.
+The resulting image doesn't have shell or other utilities.
+If you need a shell, you can use `paketobuildpacks/ubuntu-noble-run-base:latest` as the run image.
+
+
+
 === Dependency Upgrades
 Spring Boot 3.5.0-RC1 moves to new versions of several Spring projects:
 
