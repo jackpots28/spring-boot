@@ -37,6 +37,7 @@ This should improve compatibility with the backends that consume the JSON.
 See https://github.com/spring-projects/spring-boot/issues/45063 for background
 
 
+
 === Follow Redirects with TestRestTemplate
 
 The `TestRestTemplate` now uses the same follow redirects settings as the regular `RestTemplate`.
@@ -47,16 +48,19 @@ If the new default settings causes issues with your tests, you can use the `Test
 
 
 === Minimum Requirements Changes
+
 None.
 
 
 
 == New and Noteworthy
+
 TIP: Check link:Spring-Boot-3.5.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
-=== AsyncTaskExecutor with custom Executor
+=== AsyncTaskExecutor with Custom Executor
+
 If an `Executor` bean is present, Spring Boot can now be configured to auto-configure an `AsyncTaskExecutor` anyway.
 To do so, set the `spring.task.execution.mode` property to `force`.
 
@@ -64,7 +68,8 @@ When running in this mode, it makes sure that all integrations, including regula
 unless an `AsyncConfigurer` bean is defined.
 
 
-=== Auto-configuration for bean background initialization
+=== Auto-configuration for Bean Background Initialization
+
 Spring Boot now auto-configures a bean named `bootstrapExecutor` if it's not already there.
 For that to work, there needs to be a bean named `applicationTaskExecutor` in the context, which is the default if you haven't defined a custom `Executor` bean.
 This enables https://docs.spring.io/spring-framework/reference/core/beans/java/composing-configuration-classes.html#beans-java-startup-background[bean background initialization] out of the box.
@@ -72,10 +77,17 @@ This enables https://docs.spring.io/spring-framework/reference/core/beans/java/c
 
 
 === ClientHttpConnector Builder and Configuration Properties
-TODO
+
+Users of `WebClient` can now use properties for global configuration such as timeouts and redirect settings.
+This feature aligns with the support that we added for blocking clients in Spring Boot 3.4.
+
+For details, see {boot-docs}/reference/io/rest-client.html#io.rest-client.webclient.configuration[the update reference documentation].
+
+In addition to the new properties, the new `ClientHttpConnectorBuilder` interface can be used for more complex customizations.
 
 
-=== Annotations to register `Filter` and `Servlet`
+
+=== Annotations to Register `Filter` and `Servlet`
 
 As an annotation-based alternative to `ServletRegistrationBean` and `FilterRegistrationBean` two new annotations have been added.
 `@ServletRegistration` can be used to register `Servlet`, while `@FilterRegistration` can be used to register `Filter`, as shown in this example:
@@ -97,6 +109,8 @@ class MyConfiguration {
 Additionally, the behavior of `FilterRegistrationBean` for empty dispatcher types has been adjusted.
 Previously, it was possible to pass an empty `DispatcherType` set into the `setDispatcherTypes` methods, and this empty set would be passed through to the server. Now it's the same behavior as calling `setDispatcherTypes(null)`, which aligns it to the `FilterRegistration` annotation.
 
+
+
 === OAuth 2 Client Auto-configuration
 
 OAuth 2 Client auto-configuration now applies in more situations and is more granular.
@@ -107,7 +121,11 @@ OAuth 2 Client auto-configuration now applies in more situations and is more gra
 - `ReactiveOAuth2ClientWebSecurityAutoConfiguration` configures OAuth 2 client based web security in a reactive web application
 
 
-=== Ubuntu Noble is now used for Cloud Native Buildpacks
+=== Cloud Native Buildpacks
+
+
+
+==== Ubuntu Noble
 
 The default builder has been switched to `paketobuildpacks/builder-noble-java-tiny`.
 The resulting image doesn't have a shell or other utilities.
@@ -115,7 +133,15 @@ If you need a shell, you can use `paketobuildpacks/ubuntu-noble-run-base` as the
 
 
 
+==== Docker Config Authentication 
+
+Both the Maven and Gradle plugin will now attempt to use authentication settings from your docker `config.json` file.
+This includes support for executing credential helpers to support things like the MacOS keychain.
+
+
+
 === Dependency Upgrades
+
 Spring Boot 3.5.0-RC1 moves to new versions of several Spring projects:
 
 - https://github.com/micrometer-metrics/micrometer/releases/tag/v1.15.0-RC1[Micrometer 1.15.0-RC1]
@@ -146,7 +172,10 @@ Numerous third-party dependencies have also been updated, some of the more notew
 - https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit-driver-4.30.0[Selenuium HtmlUnit 4.30]
 - https://github.com/testcontainers/testcontainers-java/releases/tag/1.21.0[Testcontainers 1.21]
 
+
+
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * `MeterProvider` beans are now automatically configured on `OtlpHttpLogRecordExporter`, `OtlpHttpSpanExporter`, `OtlpGrpcLogRecordExporter` and `OtlpGrpcSpanExporter`.
@@ -159,6 +188,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The Auto-configured `OtlpMeterRegistry` now applies any use provided `OtlpMetricsSender` bean.
 * It is now possible to set histogram-flavor and max-buckets per meter registry.
 * Additional properties have been added under `logging.structured.json.context` to allow context data to not be logged, or to be logged in a different location.
+* A new `spring.test.print-condition-evaluation-report` property has been added that can be set to `false` if you don't want the details printed when tests fail.
+
+
 
 == Deprecations in Spring Boot 3.5.0-RC1
 
