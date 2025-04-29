@@ -19,7 +19,7 @@ See {boot-docs}/maven-plugin/aot.html#aot.processing-tests[the documentation] fo
 
 
 === Groovy Template Configuration Properties
-The `spring.groovy.template.configuration.*` properties have been deprecated in favor of new and existing `spring.groovy.template.*` properties. See the Spring-Boot-3.5.0-M3-Configuration-Changelog[configuration changelog] for further details.
+The `spring.groovy.template.configuration.*` properties have been deprecated in favor of new and existing `spring.groovy.template.*` properties. See link:Spring-Boot-3.5.0-M3-Configuration-Changelog[the configuration changelog] for further details.
 
 
 
