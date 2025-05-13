@@ -1,3 +1,5 @@
+:boot-docs: https://docs.spring.io/spring-boot/4.0-SNAPSHOT
+
 = Spring Boot 4.0.0-M1 Release Notes
 
 
@@ -13,6 +15,14 @@ None.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Configuration Properties Metadata for External Types
+It is now possible for `@ConfigurationProperties`-annotated types to refer to types that are located in a different module.
+To source the metadata for those module, you should add the annotation processor (if necessary) and flag the type with `@ConfigurationPRopertiesSource`.
+
+See the {boot-docs}/specification/configuration-metadata/index.html[reference documentation] for more details.
 
 
 
