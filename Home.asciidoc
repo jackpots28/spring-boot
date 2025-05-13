@@ -13,6 +13,7 @@ See the link:Supported-Versions["Supported Versions"] page for further details a
 == Release Notes
 See the following release notes for upgrade instructions and _new and noteworthy_ features:
 
+- link:Spring-Boot-4.0-Release-Notes[v4.0 (preview)]
 - link:Spring-Boot-3.5-Release-Notes[v3.5 (preview)]
 - link:Spring-Boot-3.4-Release-Notes[v3.4]
 - link:Spring-Boot-3.3-Release-Notes[v3.3]
