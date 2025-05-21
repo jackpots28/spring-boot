@@ -18,7 +18,7 @@ It provides dependency management for internal dependencies used, for example, i
 If you were using `spring-boot-parent`, replace it with dependency management of your own that meets your application's needs.
 
 
-=== Actuator heapdump endpoint
+=== Actuator 'heapdump' Endpoint
 
 The `heapdump` actuator endpoint now defaults to `access=NONE`.
 The aims to help reduce the likelihood of a misconfiguration application leaking sensitive information.
