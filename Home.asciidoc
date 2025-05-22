@@ -5,7 +5,7 @@ See https://spring.io/projects/spring-boot[spring.io/projects/spring-boot] for d
 
 
 == Supported Versions
-Spring Boot 3.4 and 3.3 are the actively maintained versions.
+Spring Boot 3.5 and 3.4 are the actively maintained versions.
 See the link:Supported-Versions["Supported Versions"] page for further details and EOL dates.
 
 
