@@ -139,7 +139,13 @@ See {maven-docs}/aot.html#aot.processing-tests[the documentation] for more detai
 JSON output for ECS structure logging has been updated to use the nested format.
 This should improve compatibility with the backends that consume the JSON.
 
-See https://github.com/spring-projects/spring-boot/issues/45063 for background
+See https://github.com/spring-projects/spring-boot/issues/45063 for background.
+
+
+
+=== Deprecations from Spring Boot 3.3
+
+Classes, methods, and properties that were deprecated in Spring Boot 3.3 and marked for removal in 3.5 have been removed in this release. Please ensure that you aren’t calling deprecated methods or otherwise using deprecated functionality before upgrading.
 
 
 
