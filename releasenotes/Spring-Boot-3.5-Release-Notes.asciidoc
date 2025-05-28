@@ -270,7 +270,7 @@ unless an `AsyncConfigurer` bean is defined.
 === OpenTelemetry
 
 Spring Boot now supports the `OTEL_RESOURCE_ATTRIBUTES` and `OTEL_SERVICE_NAME` environment variables.
-Resource attributes configured through the configuration property taking precedence over those from the environment variables.
+Resource attributes configured through the configuration property take precedence over those from the environment variables.
 
 Additionally, support for the `service.namespace` resource attribute has been added.
 The value of this attribute is read from the `spring.application.group` configuration property.
