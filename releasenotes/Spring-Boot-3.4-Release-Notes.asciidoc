@@ -217,6 +217,12 @@ If you're using Tomcat's APR and you're running on Java >= 24, you have to set t
 
 
 
+=== Empty YAML Maps
+Empty maps are now ignored when processing YAML configuration.
+This allows all values in the `Environment` to be scalar, aligning YAML configuration with other formats such as properties files and system properties. See [#35403](https://github.com/spring-projects/spring-boot/issues/35403) for further details.
+
+
+
 === Deprecations from Spring Boot 3.2
 
 Classes, methods, and properties that were deprecated in Spring Boot 3.2 and marked for removal in 3.4 have been removed in this release.
