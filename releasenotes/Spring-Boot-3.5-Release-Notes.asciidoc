@@ -143,6 +143,13 @@ See https://github.com/spring-projects/spring-boot/issues/45063 for background.
 
 
 
+=== Apache Pulsar
+The default version of the Apache Pulsar client has been upgraded from 3.3.x to 4.0.x.
+This upgrade was made to align with the Apache Pulsar [release policy](https://pulsar.apache.org/contribute/release-policy/).
+3.3.x has now reached end-of-life and 4.0.x is a new LTS release.
+
+
+
 === Deprecations from Spring Boot 3.3
 
 Classes, methods, and properties that were deprecated in Spring Boot 3.3 and marked for removal in 3.5 have been removed in this release. Please ensure that you aren’t calling deprecated methods or otherwise using deprecated functionality before upgrading.
