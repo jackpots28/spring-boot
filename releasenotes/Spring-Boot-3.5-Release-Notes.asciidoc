@@ -145,7 +145,7 @@ See https://github.com/spring-projects/spring-boot/issues/45063 for background.
 
 === Apache Pulsar
 The default version of the Apache Pulsar client has been upgraded from 3.3.x to 4.0.x.
-This upgrade was made to align with the Apache Pulsar [release policy](https://pulsar.apache.org/contribute/release-policy/).
+This upgrade was made to align with the Apache Pulsar https://pulsar.apache.org/contribute/release-policy/[release policy].
 3.3.x has now reached end-of-life and 4.0.x is a new LTS release.
 
 
