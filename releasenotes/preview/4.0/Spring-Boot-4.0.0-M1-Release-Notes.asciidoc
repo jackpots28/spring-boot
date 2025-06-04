@@ -26,6 +26,20 @@ See the {boot-docs}/specification/configuration-metadata/index.html[reference do
 
 
 
+=== SSL Info
+Support for the certificate validity threshold has been removed from the SSL info contribution.
+A certificate that had a status of `WILL_EXPIRE_SOON` will now appear as `VALID`.
+The information about the start and end of a certificate's validity remains.
+
+
+
+=== SSL Health
+Certificate chains that contain one or more certificates that will expire within the configured threshold (`management.health.ssl.certificate-validity-warning-threshold`) are
+now listed in a new `expiringChains` entry in the details of the health response.
+The status `WILL_EXPIRE_SOON` is no longer used and expiring certificates will have a status of `VALID`.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
