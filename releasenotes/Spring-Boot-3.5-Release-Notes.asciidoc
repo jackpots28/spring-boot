@@ -511,6 +511,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - A `ReactiveCqlOperations` bean is now auto-configured and used internally by `ReactiveCassandraTemplate`.
 - An `ObjectDirectoryMapper` bean is now auto-configured and used internally by `LdapTemplate`.
 - Renamed `management.server.accesslog.prefix` to `management.server.{server}.accesslog.prefix` where `{server}` can be `jetty`, `tomcat` or `undertow`.
+- The `micrometer.observations.annotations.enabled` configuration property was deprecated in 3.2.x in favor of `management.observations.annotations.enabled`. Support for the former has been removed entirely.
 - The property `spring.kafka.listener.auth-exception-retry-interval` has been added to configure the time between retries after authentication exceptions.
 - Logging for Cloud Native Buildpacks integration has been improved.
 - The new property `spring.data.mongodb.protocol` has been added to allow the MongoDB protocol to be customized.
