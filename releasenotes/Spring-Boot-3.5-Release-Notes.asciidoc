@@ -57,6 +57,9 @@ Rules for profile naming have been tightened with this release and are now more 
 Profiles can now only contain `-` (dash), `\_` (underscore), letters and digits.
 Additionally, Profiles are not allowed to start or end with `-` or `_`.
 
+NOTE: As of Spring Boot 3.5.1 these restrictions have been relaxed a little to also allow `.`, `+` and `@` characters.
+You can also set `spring.profiles.validate` to `false` to disable validation entirely.
+
 
 
 === Follow Redirects with TestRestTemplate
