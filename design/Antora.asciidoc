@@ -79,7 +79,8 @@ Spring Boot uses a `src/docs/antora` directory under our existing Gradle modules
 The following modules contain Antora sources:
 
 * spring-boot-docs
-* spring-boot-actuator-autoconfigure
+* spring-boot-actuator-autoconfigure (3.4.x and 3.5.x)
+* spring-boot-actuator-docs (4.0.x)
 * spring-boot-gradle-plugin
 * spring-boot-maven-plugin
 
