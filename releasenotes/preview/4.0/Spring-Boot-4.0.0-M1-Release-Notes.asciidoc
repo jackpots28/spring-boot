@@ -20,7 +20,7 @@ TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration c
 
 === Configuration Properties Metadata for External Types
 It is now possible for `@ConfigurationProperties`-annotated types to refer to types that are located in a different module.
-To source the metadata for those module, you should add the annotation processor (if necessary) and flag the type with `@ConfigurationPRopertiesSource`.
+To source the metadata from those modules, you should add the annotation processor (if necessary) and flag the type with `@ConfigurationPropertiesSource`.
 
 See the {boot-docs}/specification/configuration-metadata/index.html[reference documentation] for more details.
 
