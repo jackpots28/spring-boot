@@ -61,7 +61,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* ...
+* The auto-configuration for Micrometer's metrics aspects now enables support for `@MeterTag` on `@Counted` and `@Timed` methods with
+a SpEL-based `ValueExpressionResolver`.
 
 
 == Deprecations in Spring Boot 4.0.0-M1
