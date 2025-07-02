@@ -40,6 +40,13 @@ The status `WILL_EXPIRE_SOON` is no longer used and expiring certificates will h
 
 
 
+=== Task Decoration
+The auto-configurations for task scheduling and task execution now support multiple `TaskDecorator` beans.
+When the context contains multiple `TaskDecorator` beans, a `CompositeTaskDecorator` that delegates to them is created.
+The individual decorators are called in the ordered defined by `@Order` and `Ordered`.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
