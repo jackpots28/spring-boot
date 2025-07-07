@@ -489,7 +489,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Actuator's process info contributor now contains virtual thread information when running on JDK 24 or later.
 - The ECS structured logging format now adds Logback and Log4j's markers in the `tags` field.
 - Spring Boot now installs a Logback `OnErrorConsoleStatusListener` to print error messages during Logback initialization to the console.
-- The 'error' entry returned from `ErrorAttributes` now wraps all `MessageSourceResolvable` instances to ensure safe JSON serialization.
+- The 'errors' entry returned from `ErrorAttributes` now includes errors from `MethodValidationResult`.
+Errors may be wrapped to ensure that they can be safely serialised to JSON.
 - Zipkin auto-configuration  now uses `ZipkinHttpClientSender` by default, if the `HttpClient` class is unavailable `URLConnectionSender` is used.
 - A new `@ConditionalOnBooleanProperty` annotation has been introduced.
 - Empty passwords are now supported when using Bitnami's PostgreSQL image with Docker Compose. Set `ALLOW_EMPTY_PASSWORD` in the container's environment to enable the support.
