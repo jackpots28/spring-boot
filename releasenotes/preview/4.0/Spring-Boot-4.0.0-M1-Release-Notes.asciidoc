@@ -1,4 +1,5 @@
 :boot-docs: https://docs.spring.io/spring-boot/4.0-SNAPSHOT
+:framework-api-docs:https://docs.spring.io/spring-framework/docs/7.0.x-SNAPSHOT/javadoc-api/org/springframework
 
 = Spring Boot 4.0.0-M1 Release Notes
 
@@ -44,6 +45,12 @@ The status `WILL_EXPIRE_SOON` is no longer used and expiring certificates will h
 The auto-configurations for task scheduling and task execution now support multiple `TaskDecorator` beans.
 When the context contains multiple `TaskDecorator` beans, a `CompositeTaskDecorator` that delegates to them is created.
 The individual decorators are called in the ordered defined by `@Order` and `Ordered`.
+
+
+
+=== JmsClient
+The auto-configuration for JMS now includes support for the {framework-api-docs}/jms/core/JmsClient.html[new `JmsClient` API].
+The support for `JmsTemplate` and `JmsMessagingTemplate` is left unchanged.
 
 
 
