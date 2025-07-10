@@ -153,6 +153,28 @@ This upgrade was made to align with the Apache Pulsar https://pulsar.apache.org/
 
 
 
+=== Couchbase Capella
+Due to changes in Spring Boot's support for configuring Couchbase to use SSL, Couchbase Capella's embedded certificate will no longer be picked up automatically.
+If you are using Capella and want to trust its embedded certificate, create an SSL bundle with a truststore that references the certificate and configure Couchbase to use it:
+
+[source,yaml]
+----
+spring:
+  ssl:
+    bundle:
+      pem:
+        couchbase-bundle:
+          truststore:
+            # Note that this certificate is fetched from the `com.couchbase.client:code-io` dependency.
+            certificate: classpath:com/couchbase/client/core/env/capella-ca.pem
+  couchbase:
+    env:
+      ssl:
+        bundle: couchbase-bundle
+----
+
+
+
 === Deprecations from Spring Boot 3.3
 
 Classes, methods, and properties that were deprecated in Spring Boot 3.3 and marked for removal in 3.5 have been removed in this release. Please ensure that you aren’t calling deprecated methods or otherwise using deprecated functionality before upgrading.
