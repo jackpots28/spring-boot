@@ -19,6 +19,11 @@ TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Milestones Available from Maven Central
+Starting with 4.0.0-M1, Spring Boot milestones (and release candidates) are now published to Maven Central in addition to https://repo.spring.io.
+
+
+
 === Configuration Properties Metadata for External Types
 It is now possible for `@ConfigurationProperties`-annotated types to refer to types that are located in a different module.
 To source the metadata from those modules, you should add the annotation processor (if necessary) and flag the type with `@ConfigurationPropertiesSource`.
