@@ -99,7 +99,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Jakarta WS RS 4.0
 * https://github.com/eclipse-ee4j/jersey/releases/tag/4.0.0-M2[Jersey 4.0.0-M2]
 * https://downloads.apache.org/kafka/4.0.0/RELEASE_NOTES.html[Kafka 4.0]
-* https://github.com/JetBrains/kotlin/releases/tag/v2.1.0[Kotlin 2.1]
+* https://github.com/JetBrains/kotlin/releases/tag/v2.2.0[Kotlin 2.2]
 * https://github.com/Kotlin/kotlinx.serialization/releases/tag/v1.9.0[Kotlin Serialization 1.9]
 * https://github.com/liquibase/liquibase/releases/tag/v4.33.0[Liquibase 4.33]
 * https://github.com/mockito/mockito/releases/tag/v5.18.0[Mockito 5.18]
