@@ -281,305 +281,230 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 
 [cols="1,2,2"]
 |===
-| Technology |Dependency |Notes
+| Technology |Dependency
 
 | ActiveMQ 
 | `spring-boot-activemq`
-|
 
 | Spring AMQP
 | `spring-boot-amqp`
-|
 
 | Artemis
 | `spring-boot-artemis`
-|
 
 | Spring Batch
 | `spring-boot-batch`
-|
 
 | Spring's Caching Support
 | `spring-boot-cache`
-|
 
 | Cassandra
 | `spring-boot-cassandra`
-| Or consider `spring-boot-data-cassandra`
 
 | Cloud Foundry Support
 | `spring-boot-cloudfoundry`
-|
 
 | Couchbase
 | `spring-boot-couchbase`
-| Or consider `spring-boot-data-couchbase`
 
 | Spring Data Cassandra
 | `spring-boot-data-cassandra`
-| Or consider `spring-boot-data-cassandra`
 
 | Spring Data Couchbase
 | `spring-boot-data-couchbase`
-|
 
 | Spring Data Elasticsearch
 | `spring-boot-data-elasticsearch`
-|
 
 | Spring Data JDBC
 | `spring-boot-data-jdbc`
-|
 
 | Spring Data JPA
 | `spring-boot-data-jpa`
-|
 
 | Spring Data LDAP
 | `spring-boot-data-ldap`
-|
 
 | Spring Data MonoDB
 | `spring-boot-data-mongodb`
-|
 
 | Spring Data Neo4J
 | `spring-boot-data-neo4j`
-|
 
 | Spring Data R2DBC
 | `spring-boot-data-r2dbc`
-|
 
 | Spring Data Redis
 | `spring-boot-data-redis`
-|
 
 | Spring Data REST
 | `spring-boot-data-rest`
-|
 
 | Elasticsearch
 | `spring-boot-elasticsearch``
-| Or consider `spring-boot-data-elasticsearch`
 
 | Flyway
 | `spring-boot-flyway`
-|
 
 | Freemarker 
 | `spring-boot-freemarker`
-|
 
 | Spring GraphQL
 | `spring-boot-graphql`
-|
 
 | Groovy Templates
 | `spring-boot-groovy-templates`
-|
 
 | GSON
 | `spring-boot-gson`
-|
 
 | Spring HATEOAS
 | `spring-boot-hateoas`
-|
 
 | Hazelcast
 | `spring-boot-hazelcast`
-|
 
 | Hibernate
 | `spring-boot-hibernate`
-| 
 
 | Spring Integration
 | `spring-boot-integration`
-|
 
 | Jackson
 | `spring-boot-jackson`
-|
 
 | JDBC
 | `spring-boot-jdbc`
-|
 
 | Jersey
 | `spring-boot-jersey`
-|
 
 | Jetty
 | `spring-boot-jetty`
-|
 
 | JMS
 | `spring-boot-jms`
-|
 
 | jOOQ
 | `spring-boot-jooq`
-|
 
 | JPA
 | `spring-boot-jpa`
-| Or consider `spring-boot-data-jpa`
 
 | JSONB
 | `spring-boot-jsonb`
-|
 
 | Spring Kafka
 | `spring-boot-kafka`
-|
 
 | LDAP
 | `spring-boot-ldap`
-| Or consider `spring-boot-data-ldap`
 
 | Liquibase
 | `spring-boot-liquibase`
-|
 
 | Mail
 | `spring-boot-mail`
-|
 
 | MongoDB
 | `spring-boot-mongodb`
-| Or consider `spring-boot-data-mongodb`
 
 | Mustache
 | `spring-boot-mustache`
-|
 
 | Neo4J
 | `spring-boot-neo4j`
-| Or consider `spring-boot-data-neo4j`
 
 | Netty
 | `spring-boot-netty`
-|
 
 | Open Telemetry
 | `spring-boot-opentelemetry`
-|
 
 | Pulsar
 | `spring-boot-pulsar`
-|
 
 | Quartz
 | `spring-boot-quartz`
-|
 
 | R2DBC
 | `spring-boot-r2dbc`
-|
 
 | Reactor
 | `spring-boot-reactor`
-|
 
 | Reactor Netty
 | `spring-boot-reactor-netty`
-|
 
 | Spring's `RestClient` and `RestTemplate`
 | `spring-boot-restclient`
-|
 
 | RSocket
 | `spring-boot-rsocket`
-|
 
 | Spring Security
 | `spring-boot-security`
-|
 
 | Spring Security OAuth Authorization Server
 | `spring-boot-security-oauth2-authorization-server`
-|
 
 | Spring Security OAuth Client
 | `spring-boot-security-oauth2-client`
-|
 
 | Spring Security OAuth Resource Server
 | `spring-boot-security-oauth2-resource-server`
-|
 
 | Spring Security SAML
 | `spring-boot-security-saml2`
-|
 
 | Sendgrid
 | `spring-boot-sendgrid`
-|
 
 | Spring Session MongoDB
 | `spring-boot-session-data-mongodb`
-|
 
 | Spring Session Data Redis
 | `spring-boot-session-data-redis`
-|
 
 | Spring Session Hazelcast
 | `spring-boot-session-hazelcast`
-|
 
 | Spring Session JDBC
 | `spring-boot-session-jdbc`
-|
 
 | SQL Support
 | `spring-boot-sql`
-| Including support for `data.sql` and `schema.sql` files
 
 | Thymeleaf
 | `spring-boot-thymeleaf`
-|
 
 | Tomcat
 | `spring-boot-tomcat`
-|
 
 | Spring's Transaction Support
 | `spring-boot-tx`
-| Usually pulled in transitively and not required as a direct dependency
 
 | Undertow
 | `spring-boot-undertow`
-|
 
 | Jakarta Validation 
 | `spring-boot-validation`
-|
 
 | Spring's `WebClient`
 | `spring-boot-webclient`
-|
 
 | Spring WebFlux (Server side)
 | `spring-boot-webflux`
-|
 
 | Spring Web MVC
 | `spring-boot-webmvc`
-|
 
 | Spring Webservices
 | `spring-boot-webservices`
-|
 
 | Websockets
 | `spring-boot-websocket`
-|
 
 | Zipkin
 | `spring-boot-zipkin`
-|
 |===
