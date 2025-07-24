@@ -57,7 +57,7 @@ The following table shows the "`starter`" POM you should be using to support a s
 
 [cols="1,2"]
 |===
-| Technology |Dependency |Notes
+| Technology |Dependency
 
 | ActiveMQ 
 | `spring-boot-starter-activemq`
