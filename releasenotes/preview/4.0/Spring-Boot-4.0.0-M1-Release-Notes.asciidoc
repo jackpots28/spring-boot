@@ -10,7 +10,8 @@
 
 
 === Minimum Requirements Changes
-None.
+- Spring Framework 7
+- Kotlin 2.2
 
 
 
