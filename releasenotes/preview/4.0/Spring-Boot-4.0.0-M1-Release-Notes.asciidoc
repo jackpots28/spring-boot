@@ -113,6 +113,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The auto-configuration for Micrometer's metrics aspects now enables support for `@MeterTag` on `@Counted` and `@Timed` methods with
 a SpEL-based `ValueExpressionResolver`.
 * `@ServiceConnection` support for MongoDB now supports Testcontainers' `MongoDBAtlasLocalContainer`
+* Improved error message when configuration property binding fails due to a class not found error
 
 
 == Deprecations in Spring Boot 4.0.0-M1
