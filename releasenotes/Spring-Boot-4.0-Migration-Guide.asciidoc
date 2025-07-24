@@ -1,5 +1,5 @@
 :docs-version: 4.0-SNAPSHOT
-:docs: https://docs.spring.io/spring-boot/docs/{docs-version}
+:docs: https://docs.spring.io/spring-boot/{docs-version}
 :issue: https://github.com/spring-projects/spring-boot/issues
 
 This document is meant to help you migrate your application to Spring Boot 4.0.
