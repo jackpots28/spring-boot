@@ -117,4 +117,4 @@ a SpEL-based `ValueExpressionResolver`.
 
 == Deprecations in Spring Boot 4.0.0-M1
 
-* ...
+* `OperationMethod(Method method, OperationType operationType)` in favor of `OperationMethod(Method method, OperationType operationType, Predicate<Parameter> optionalParameters)`
