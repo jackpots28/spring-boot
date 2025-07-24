@@ -88,7 +88,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://commons.apache.org/proper/commons-lang/changes.html#a{3.18}[Commons Lang 3.18]
 * https://www.elastic.co/docs/release-notes/elasticsearch/clients/java/9-0-0[Elasticsearch Client 9.0]
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.10]
-* https://docs.jboss.org/hibernate/orm/7.0/whats-new/whats-new.html[Hibernate 7]
+* https://docs.jboss.org/hibernate/orm/7.0/whats-new/whats-new.html[Hibernate 7.0]
 * https://hibernate.org/validator/releases/9.0/#whats-new[Hibernate Validator 9.0]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.13.0[HtmlUnit 4.13]
 * Jakarta Annotation 3.0
@@ -108,7 +108,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.26.0[Rabbit AMQP Client 5.26]
 * https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.34.0[Selenium 4.34]
 * https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/htmlunit-driver-4.33.0[Selenium HtmlUnit 4.33]
-* https://tomcat.apache.org/tomcat-11.0-doc/changelog.html[Tomcat 11]
+* https://tomcat.apache.org/tomcat-11.0-doc/changelog.html[Tomcat 11.0]
 
 
 
