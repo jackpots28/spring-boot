@@ -114,6 +114,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 a SpEL-based `ValueExpressionResolver`.
 * `@ServiceConnection` support for MongoDB now supports Testcontainers' `MongoDBAtlasLocalContainer`
 * Improved error message when configuration property binding fails due to a class not found error
+* Names of several reactive auto-configuration classes have been updated for consistency
 
 
 == Deprecations in Spring Boot 4.0.0-M1
