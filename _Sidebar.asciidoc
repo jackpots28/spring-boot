@@ -6,6 +6,8 @@ link:Supported-Versions[**Supported Versions**]
 
 ## Release Notes
 
+link:Spring-Boot-4.0-Release-Notes[**v4.0** (preview)]
+
 link:Spring-Boot-3.5-Release-Notes[**v3.5**]
 
 link:Spring-Boot-3.4-Release-Notes[**v3.4**]
