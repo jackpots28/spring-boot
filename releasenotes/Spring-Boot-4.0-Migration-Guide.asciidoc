@@ -508,3 +508,15 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | Zipkin
 | `spring-boot-zipkin`
 |===
+
+
+
+=== Package Organization
+The modularization also has an impact on the package structure of the project.
+Each module now starts with a dedicated `org.springframework.<module>`.
+Depending on the scope of the module, it can contain APIs, auto-configurations, actuator-related support, etc.
+
+
+
+=== Considerations For Projects Building Their Own Starters
+Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 4 is strongly discouraged.
