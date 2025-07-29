@@ -520,3 +520,9 @@ Depending on the scope of the module, it can contain APIs, auto-configurations, 
 
 === Considerations For Projects Building Their Own Starters
 Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 4 is strongly discouraged.
+
+
+
+=== TestRestTemplate
+In the event of an auto-wiring failure in your tests for `TestRestTemplate`, add a test-scoped dependency on `org.springframework.boot:spring-boot-starter-restclient`.
+
