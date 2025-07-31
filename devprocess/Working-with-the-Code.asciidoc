@@ -5,7 +5,7 @@ See the https://github.com/spring-projects/spring-boot/blob/main/CONTRIBUTING.ad
 Spring Boot source can be built from the command line using https://gradle.org[Gradle].
 We include https://docs.gradle.org/current/userguide/gradle_wrapper.html[Gradle's wrapper scripts] (`./gradlew` or `gradlew.bat`) that you can run rather than needing to install Gradle locally.
 
-The source on the `main` and `3.0.x` branch should be built with JDK 17. Earlier branches should be built with JDK 1.8. A HotSpot JVM should be used as some integration tests rely on features that might not be available on OpenJ9 or other JVMs. 
+The source on the `main` branch should be built with JDK 24. All `3.*` branches need JDK 17. Earlier branches should be built with JDK 1.8. A HotSpot JVM should be used as some integration tests rely on features that might not be available on OpenJ9 or other JVMs. 
 
 The project can be built from the root directory using the standard Gradle command:
 
