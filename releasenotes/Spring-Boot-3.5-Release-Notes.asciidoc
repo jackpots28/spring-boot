@@ -255,7 +255,7 @@ For details, see the {reference-docs}/features/logging.html#features.logging.str
 === ClientHttpConnector Builder and Configuration Properties
 
 Users of `WebClient` can now use properties for global configuration such as timeouts and redirect settings.
-This feature aligns with the support that we added for blocking clients in Spring Boot 3.4.
+This feature aligns with the support that we added for blocking clients in Spring Boot 3.4. As a result, some default behavior as changed to be aligned with the blocking clients; for example, follow redirects are now enabled by default.
 
 For details, see {reference-docs}/io/rest-client.html#io.rest-client.webclient.configuration[the update reference documentation].
 
