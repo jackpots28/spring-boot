@@ -20,6 +20,12 @@ Support for the higher-level `ElasticsearchClient` and the Spring Data Elasticse
 
 
 
+=== Kafka Streams Customization
+Spring Boot's `StreamBuilderFactoryBeanCustomizer` has been removed in favor of Spring Kafka's `StreamsBuilderFactoryBeanConfigurer`.
+When migrating to the new configurer, be aware that it implements `Ordered` with a default value of `0`.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
