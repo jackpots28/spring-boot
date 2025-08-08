@@ -54,6 +54,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * HikariCP 7.0
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.14.0[HtmlUnit 4.14.0]
 * https://github.com/netplex/json-smart-v2/releases/tag/2.6.0[Json-smart 2.6.0]
+* https://github.com/lettuce-io/lettuce-core/releases/tag/6.8.0.RELEASE[Lettuce 6.8]
 * https://github.com/graalvm/native-build-tools/releases/tag/0.11.0[Native Build Tools Plugin 0.11]
 * https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.34.0[Selenium HtmlUnit 4.34]
 
