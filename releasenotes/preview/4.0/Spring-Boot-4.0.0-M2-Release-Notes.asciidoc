@@ -48,7 +48,14 @@ Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-*
+* https://www.elastic.co/docs/release-notes/elasticsearch/clients/java/9-1-0[Elasticsearch Client 9.1]
+* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.11]
+* https://github.com/hibernate/hibernate-orm/releases/tag/7.1.0[Hibernate 7.1]
+* HikariCP 7.0
+* https://github.com/HtmlUnit/htmlunit/releases/tag/4.14.0[HtmlUnit 4.14.0]
+* https://github.com/netplex/json-smart-v2/releases/tag/2.6.0[Json-smart 2.6.0]
+* https://github.com/graalvm/native-build-tools/releases/tag/0.11.0[Native Build Tools Plugin 0.11]
+* https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.34.0[Selenium HtmlUnit 4.34]
 
 
 
