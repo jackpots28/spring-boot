@@ -8,6 +8,11 @@
 == Upgrading from Spring Boot 3.5
 
 
+=== Removed Support for javax.annotations.NonNull
+Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to declare that a parameter is optional.
+If you are using this annotation, you should migrate to `OptionalParameter`, see below.
+
+
 
 === Elasticsearch Client
 In response to changes in Elasticsearch, auto-configuration for the now-deprecated low-level Elasticsearch `RestClient` has been replaced with auto-configuration for the new https://www.elastic.co/docs/reference/elasticsearch/clients/java/transport/rest5-client/[`Rest5Client`].
@@ -23,6 +28,13 @@ Support for the higher-level `ElasticsearchClient` and the Spring Data Elasticse
 === Kafka Streams Customization
 Spring Boot's `StreamBuilderFactoryBeanCustomizer` has been removed in favor of Spring Kafka's `StreamsBuilderFactoryBeanConfigurer`.
 When migrating to the new configurer, be aware that it implements `Ordered` with a default value of `0`.
+
+
+
+=== Actuator Endpoint Optional Parameters
+Actuator endpoint parameters can be flagged optional using the new, technology-independent, `OptionalParameter` annotation.
+If you are using `JSpecify`, you can also use `org.jspecify.annotation.Nullable`.
+Finally, Kotlin null safety is now supported as well.
 
 
 
