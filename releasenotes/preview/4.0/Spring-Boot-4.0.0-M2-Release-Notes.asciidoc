@@ -37,6 +37,11 @@ If you are using `JSpecify`, you can also use `org.jspecify.annotation.Nullable`
 Finally, Kotlin null safety is now supported as well.
 
 
+=== JSpecify Nullability annotations
+
+Spring Boot 4.0.0-M2 adds JSpecify nullability annotations. If you're using a null checker in your build or using Kotlin, this could lead to compilation failures because of now nullable or non-nullable types.
+
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
