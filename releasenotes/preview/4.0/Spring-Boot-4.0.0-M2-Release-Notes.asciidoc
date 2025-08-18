@@ -8,6 +8,7 @@
 == Upgrading from Spring Boot 3.5
 
 
+
 === Removed Support for javax.annotations.NonNull
 Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to declare that a parameter is optional.
 If you are using this annotation, you should migrate to `OptionalParameter`, see below.
@@ -37,9 +38,16 @@ If you are using `JSpecify`, you can also use `org.jspecify.annotation.Nullable`
 Finally, Kotlin null safety is now supported as well.
 
 
-=== JSpecify Nullability annotations
 
+=== JSpecify Nullability annotations
 Spring Boot 4.0.0-M2 adds JSpecify nullability annotations. If you're using a null checker in your build or using Kotlin, this could lead to compilation failures because of now nullable or non-nullable types.
+
+
+
+=== Logback Default Charset
+The default Charset for Logback has been harmonized with the behavior of Log4j2.
+By default, the charset of a log file is `UTF-8`.
+For console log, we use the `Console#charset()` if it is available, otherwise we use `UTF-8`.
 
 
 
