@@ -15,9 +15,10 @@
 
 
 
-=== Removed Support for javax.annotations.NonNull
+=== Removed Support for javax.annotations.NonNull and org.springframework.lang.Nullable
 Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to declare that a parameter is optional.
-If you are using this annotation, you should migrate to `OptionalParameter`, see below.
+This includes the now deprecated `org.springframework.lang.Nullable`.
+If you are using this annotation, you should migrate to either `OptionalParameter`, or `org.jspecify.annotations.Nullable`.
 
 
 
@@ -38,13 +39,6 @@ When migrating to the new configurer, be aware that it implements `Ordered` with
 
 
 
-=== Actuator Endpoint Optional Parameters
-Actuator endpoint parameters can be flagged optional using the new, technology-independent, `OptionalParameter` annotation.
-If you are using `JSpecify`, you can also use `org.jspecify.annotation.Nullable`.
-Finally, Kotlin null safety is now supported as well.
-
-
-
 === JSpecify Nullability annotations
 Spring Boot 4.0.0-M2 adds JSpecify nullability annotations. If you're using a null checker in your build or using Kotlin, this could lead to compilation failures because of now nullable or non-nullable types.
 
@@ -59,6 +53,13 @@ For console log, we use the `Console#charset()` if it is available, otherwise we
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Actuator Endpoint Optional Parameters
+Actuator endpoint parameters can be flagged optional using the new, technology-independent, `OptionalParameter` annotation.
+If you are using `JSpecify`, you can also use `org.jspecify.annotation.Nullable`.
+Finally, Kotlin null safety is now supported as well.
 
 
 
