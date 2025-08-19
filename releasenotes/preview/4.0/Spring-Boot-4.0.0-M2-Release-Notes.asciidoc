@@ -79,21 +79,29 @@ Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2025.1.0-M5[Spring Data 2025.1.0-M5]
 * https://github.com/spring-projects/spring-framework/releases/tag/v7.0.0-M8[Spring Framework 7.0.0-M8]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v2.0.0-M2[Spring GraphQL 2.0.0-M2]
+* https://github.com/spring-projects/spring-integration/releases/tag/v7.0.0-M2[Spring Integration 7.0.0-M2]
 * https://github.com/spring-projects/spring-ldap/releases/tag/4.0.0-M2[Spring LDAP 4.0.0-M2]
 * https://github.com/spring-projects/spring-pulsar/releases/tag/v2.0.0-M2[Spring Pulsar 2.0.0-M2]
+* https://github.com/spring-projects/spring-restdocs/releases/tag/v4.0.0-M2[Spring RESTDocs 4.0.0-M2]
 * https://github.com/spring-projects/spring-security/releases/tag/7.0.0-M2[Spring Security 7.0.0-M2]
+* https://github.com/spring-projects/spring-session/releases/tag/4.0.0-M2[Spring Session 4.0.0-M2]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* https://docs.couchbase.com/java-sdk/current/project-docs/sdk-release-notes.html[Couchbase Client 3.9]
 * https://www.elastic.co/docs/release-notes/elasticsearch/clients/java/9-1-0[Elasticsearch Client 9.1]
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.11]
+* https://github.com/graphql-java/graphql-java/releases/tag/v25.0.beta-5[GraphQL 25.0 (beta)]
 * https://github.com/hibernate/hibernate-orm/releases/tag/7.1.0[Hibernate 7.1]
 * HikariCP 7.0
-* https://github.com/HtmlUnit/htmlunit/releases/tag/4.14.0[HtmlUnit 4.14.0]
+* https://github.com/HtmlUnit/htmlunit/releases/tag/4.15.0[HtmlUnit 4.15.0]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.20[Jackson 2.20 (rc)]
+* https://github.com/jetty/jetty.project/releases/tag/jetty-12.1.0[Jetty 12.1]
 * https://github.com/netplex/json-smart-v2/releases/tag/2.6.0[Json-smart 2.6.0]
 * https://github.com/lettuce-io/lettuce-core/releases/tag/6.8.0.RELEASE[Lettuce 6.8]
+* https://github.com/microsoft/mssql-jdbc/releases/tag/v13.2.0[MSSQL JDBC 13.2]
 * https://github.com/graalvm/native-build-tools/releases/tag/0.11.0[Native Build Tools Plugin 0.11]
-* https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.34.0[Selenium HtmlUnit 4.34]
+* https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.35.0[Selenium HtmlUnit 4.35]
 
 
 
