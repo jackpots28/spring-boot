@@ -9,6 +9,12 @@
 
 
 
+=== Minimum Requirements Changes
+
+- Gradle 8.x (8.14 or later) or 9.x
+
+
+
 === Removed Support for javax.annotations.NonNull
 Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to declare that a parameter is optional.
 If you are using this annotation, you should migrate to `OptionalParameter`, see below.
@@ -53,6 +59,11 @@ For console log, we use the `Console#charset()` if it is available, otherwise we
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Gradle 9
+Gradle 9 is now supported for building Spring Boot applications. Support for Gradle 8.x (8.14 or later) remains.
 
 
 
