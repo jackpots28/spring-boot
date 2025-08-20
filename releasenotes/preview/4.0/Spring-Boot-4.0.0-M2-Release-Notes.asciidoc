@@ -20,6 +20,8 @@ Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to de
 This includes the now deprecated `org.springframework.lang.Nullable`.
 If you are using this annotation, you should migrate to either `OptionalParameter`, or `org.jspecify.annotations.Nullable`.
 
+=== Removed Support for Undertow
+Spring Boot 4.0 requires a Servlet 6.1 baseline, with which Undertow is not yet compatible. As a result, Undertow support is dropped, including the undertow starter and the ability to use Undertow as an embedded server. We do not recommend deploying Spring Boot 4.0 applications to a non-Servlet 6.1 compliant container.
 
 
 === Elasticsearch Client
