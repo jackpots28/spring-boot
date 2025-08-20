@@ -109,7 +109,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Public members (aside from constants) have been removed from auto-configuration classes. Auto-configurations never have been public API and now this is enforced through Java mechanisms.
-
+* Auto-configured HTTP clients backed by the JDK `HttpClient` are now configured to use virtual threading when `spring.threads.virtual.enabled` is `true`.
 
 
 == Deprecations in Spring Boot 4.0.0-M2
