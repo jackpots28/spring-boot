@@ -16,15 +16,21 @@
 
 
 === Removed Support for javax.annotations.NonNull and org.springframework.lang.Nullable
+
 Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to declare that a parameter is optional.
 This includes the now deprecated `org.springframework.lang.Nullable`.
 If you are using this annotation, you should migrate to either `OptionalParameter`, or `org.jspecify.annotations.Nullable`.
 
+
+
 === Removed Support for Undertow
+
 Spring Boot 4.0 requires a Servlet 6.1 baseline, with which Undertow is not yet compatible. As a result, Undertow support is dropped, including the Undertow starter and the ability to use Undertow as an embedded server. We do not recommend deploying Spring Boot 4.0 applications to a non-Servlet 6.1 compliant container.
 
 
+
 === Elasticsearch Client
+
 In response to changes in Elasticsearch, auto-configuration for the now-deprecated low-level Elasticsearch `RestClient` has been replaced with auto-configuration for the new https://www.elastic.co/docs/reference/elasticsearch/clients/java/transport/rest5-client/[`Rest5Client`].
 If you were using Spring Boot's `RestClientBuilderCustomizer` to customize the client, you must now use `Rest5ClientBuilderCustomizer` instead.
 
@@ -36,17 +42,20 @@ Support for the higher-level `ElasticsearchClient` and the Spring Data Elasticse
 
 
 === Kafka Streams Customization
+
 Spring Boot's `StreamBuilderFactoryBeanCustomizer` has been removed in favor of Spring Kafka's `StreamsBuilderFactoryBeanConfigurer`.
 When migrating to the new configurer, be aware that it implements `Ordered` with a default value of `0`.
 
 
 
 === JSpecify Nullability annotations
+
 Spring Boot 4.0.0-M2 adds JSpecify nullability annotations. If you're using a null checker in your build or using Kotlin, this could lead to compilation failures because of now nullable or non-nullable types.
 
 
 
 === Logback Default Charset
+
 The default Charset for Logback has been harmonized with the behavior of Log4j2.
 By default, the charset of a log file is `UTF-8`.
 For console log, we use the `Console#charset()` if it is available, otherwise we use `UTF-8`.
@@ -54,11 +63,13 @@ For console log, we use the `Console#charset()` if it is available, otherwise we
 
 
 == New and Noteworthy
+
 TIP: Check link:Spring-Boot-4.0.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
 === Actuator Endpoint Optional Parameters
+
 Actuator endpoint parameters can be flagged optional using the new, technology-independent, `OptionalParameter` annotation.
 If you are using `JSpecify`, you can also use `org.jspecify.annotation.Nullable`.
 Finally, Kotlin null safety is now supported as well.
@@ -66,6 +77,7 @@ Finally, Kotlin null safety is now supported as well.
 
 
 === Gradle 9
+
 Gradle 9 is now supported for building Spring Boot applications. Support for Gradle 8.x (8.14 or later) remains.
 
 
@@ -73,7 +85,10 @@ Gradle 9 is now supported for building Spring Boot applications. Support for Gra
 
 TODO we now scan for the annotation
 
+
+
 === API Versioning
+
 Auto-configuration has been added for API Versioning {boot-docs}/reference/web/servlet.html#web.servlet.spring-mvc.api-versioning[with Spring MVC] and {boot-docs}/reference/web/reactive.html#web.reactive.webflux.api-versioning[with Spring WebFlux].
 API Versioning can be configured using the `spring.mvc.apiversion.\*` or `spring.webflux.apiversion.*` properties.
 For more advanced control, beans of type `ApiVersionResolver`, `ApiVersionParser` and `ApiVersionDeprecationHandler` can be defined. See the reference documentation ({boot-docs}/reference/web/servlet.html#web.servlet.spring-mvc.api-versioning[MVC], {boot-docs}/reference/web/reactive.html#web.reactive.webflux.api-versioning[WebFlux]) for further details.
@@ -81,12 +96,14 @@ For more advanced control, beans of type `ApiVersionResolver`, `ApiVersionParser
 
 
 === spring-boot-autoconfigure-classic
+
 A new module, `spring-boot-autoconfigure-class` has been introduced.
 It provides a similar experience to the less-modular Spring Boot 3 by providing access to all of Spring Boot's auto-configuration classes without the transitive dependencies to which they react
 
 
 
 === OpenTelemetry starter
+
 A new starter, `spring-boot-starter-opentelemetry` has been added.
 This starter brings in all necessary dependencies to export metrics and traces over OLTP.
 It will also auto-configure the OpenTelemetry SDK.
@@ -94,6 +111,7 @@ It will also auto-configure the OpenTelemetry SDK.
 
 
 === Renamed Observability Modules
+
 The following modules have been renamed:
 
 - `spring-boot-metrics` -> `spring-boot-micrometer-metrics`
@@ -109,6 +127,7 @@ Each module's root package has also been updated:
 
 
 === Dependency Upgrades
+
 Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
 
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.16.0-M2[Micrometer 1.16.0-M2]
@@ -146,6 +165,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Public members (aside from constants) have been removed from auto-configuration classes. Auto-configurations never have been public API and now this is enforced through Java mechanisms.

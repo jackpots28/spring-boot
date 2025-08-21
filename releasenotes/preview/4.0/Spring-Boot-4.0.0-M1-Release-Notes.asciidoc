@@ -9,27 +9,32 @@
 
 
 === Migration Guide
+
 To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide[migration guide] is available.
 
 
 
 === Minimum Requirements Changes
+
 - Spring Framework 7
 - Kotlin 2.2
 
 
 
 == New and Noteworthy
+
 TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
 === Milestones Available from Maven Central
+
 Starting with 4.0.0-M1, Spring Boot milestones (and release candidates) are now published to Maven Central in addition to https://repo.spring.io.
 
 
 
 === Configuration Properties Metadata for External Types
+
 It is now possible for `@ConfigurationProperties`-annotated types to refer to types that are located in a different module.
 To source the metadata from those modules, you should add the annotation processor (if necessary) and flag the type with `@ConfigurationPropertiesSource`.
 
@@ -38,6 +43,7 @@ See the {boot-docs}/specification/configuration-metadata/index.html[reference do
 
 
 === SSL Info
+
 Support for the certificate validity threshold has been removed from the SSL info contribution.
 A certificate that had a status of `WILL_EXPIRE_SOON` will now appear as `VALID`.
 The information about the start and end of a certificate's validity remains.
@@ -45,6 +51,7 @@ The information about the start and end of a certificate's validity remains.
 
 
 === SSL Health
+
 Certificate chains that contain one or more certificates that will expire within the configured threshold (`management.health.ssl.certificate-validity-warning-threshold`) are
 now listed in a new `expiringChains` entry in the details of the health response.
 The status `WILL_EXPIRE_SOON` is no longer used and expiring certificates will have a status of `VALID`.
@@ -52,6 +59,7 @@ The status `WILL_EXPIRE_SOON` is no longer used and expiring certificates will h
 
 
 === Task Decoration
+
 The auto-configurations for task scheduling and task execution now support multiple `TaskDecorator` beans.
 When the context contains multiple `TaskDecorator` beans, a `CompositeTaskDecorator` that delegates to them is created.
 The individual decorators are called in the ordered defined by `@Order` and `Ordered`.
@@ -59,12 +67,14 @@ The individual decorators are called in the ordered defined by `@Order` and `Ord
 
 
 === JmsClient
+
 The auto-configuration for JMS now includes support for the {framework-api-docs}/jms/core/JmsClient.html[new `JmsClient` API].
 The support for `JmsTemplate` and `JmsMessagingTemplate` is left unchanged.
 
 
 
 === Dependency Upgrades
+
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.16.0-M1[Micrometer 1.16.0-M1]
@@ -118,6 +128,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * The auto-configuration for Micrometer's metrics aspects now enables support for `@MeterTag` on `@Counted` and `@Timed` methods with
