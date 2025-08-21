@@ -83,7 +83,9 @@ Gradle 9 is now supported for building Spring Boot applications. Support for Gra
 
 === @HttpServiceClient annotation support
 
-TODO we now scan for the annotation
+Any interfaces annotated with `@org.springframework.web.service.registry.HttpServiceClient` are now automatically registered if they are found in packages scanned by Spring Boot auto-configuration.
+
+We will be adding more documentation around this feature and general HTTP Service Client support in a later milestone.
 
 
 
