@@ -94,7 +94,7 @@ The following modules have been renamed:
 
 Each module's root package has also been updated:
 
-- `org.springframework.boot.metrics` - `org.springframework.boot.micrometer.metrics`
+- `org.springframework.boot.metrics` -> `org.springframework.boot.micrometer.metrics`
 - `org.springframework.boot.observation` -> `org.springframework.boot.micrometer.observation`
 - `org.springframework.boot.tracing` -> `org.springframework.boot.micrometer.tracing`
 
