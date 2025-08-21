@@ -74,8 +74,9 @@ Gradle 9 is now supported for building Spring Boot applications. Support for Gra
 TODO we now scan for the annotation
 
 === API Versioning
-
-TODO we have properties
+Auto-configuration has been added for API Versioning {boot-docs}/reference/web/servlet.html#web.servlet.spring-mvc.api-versioning[with Spring MVC] and {boot-docs}/reference/web/reactive.html#web.reactive.webflux.api-versioning[with Spring WebFlux].
+API Versioning can be configured using the `spring.mvc.apiversion.*` or `spring.webflux.apiversion.*` properties.
+For more advanced control, beans of type `ApiVersionResolver`, `ApiVersionParser` and `ApiVersionDeprecationHandler` can be defined. See the reference documentation (linked previously) for further details.
 
 
 
