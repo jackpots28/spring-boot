@@ -78,6 +78,13 @@ TODO we now scan for the annotation
 TODO we have properties
 
 
+
+=== spring-boot-autoconfigure-classic
+A new module, `spring-boot-autoconfigure-class` has been introduced.
+It provides a similar experience to the less-modular Spring Boot 3 by providing access to all of Spring Boot's auto-configuration classes without the transitive dependencies to which they react
+
+
+
 === OpenTelemetry starter
 A new starter, `spring-boot-starter-opentelemetry` has been added.
 This starter brings in all necessary dependencies to export metrics and traces over OLTP.
