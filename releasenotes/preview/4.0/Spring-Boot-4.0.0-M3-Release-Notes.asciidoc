@@ -11,6 +11,12 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== Migration Guide
+
+To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide[migration guide] is available.
+
+
+
 === Minimum Requirements Changes
 None.
 
