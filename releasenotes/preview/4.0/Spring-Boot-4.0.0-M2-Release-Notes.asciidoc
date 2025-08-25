@@ -117,7 +117,7 @@ It provides a similar experience to the less-modular Spring Boot 3 by providing 
 === OpenTelemetry starter
 
 A new starter, `spring-boot-starter-opentelemetry` has been added.
-This starter brings in all necessary dependencies to export metrics and traces over OLTP.
+This starter brings in all necessary dependencies to export metrics and traces over OTLP.
 It will also auto-configure the OpenTelemetry SDK.
 
 
