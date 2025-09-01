@@ -42,6 +42,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Log4j Core configuration file detection for Log4j 3 has been improved
+* Resource lookup in DevTools restart has been optimized
 
 
 == Deprecations in Spring Boot 4.0.0-M1
