@@ -525,7 +525,7 @@ Errors may be wrapped to ensure that they can be safely serialised to JSON.
 - New factory methods have been added to `SslManagerBundle` to create a `SslManagerBundle` from a `TrustManagerFactory` or from a `TrustManager`.
 - The `logging.structured.json.customizer` properties now accepts more than one customizer.
 - A new `spring.r2dbc.pool.acquire-retry` property has been added.
-- `@ConditionalOnBean` now supports generic `@Bean` return types.
+- `@ConditionalOnBean` and `@ConditionalOnMissingBean` now support generic `@Bean` return types.
 - `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable`.
 - Some unbindable properties with the prefixes `spring.datasource.dbcp2`, `spring.datasource.hikari`, `spring.datasource.oracleucp` and `spring.datasource.tomcat` have been removed from `spring-configuration-metadata.json`.
 - The new property `spring.mvc.contentnegotiation.default-content-types` can be used to configure default content types with Spring MVC.
