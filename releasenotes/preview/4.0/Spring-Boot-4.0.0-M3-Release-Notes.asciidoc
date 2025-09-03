@@ -19,7 +19,7 @@ To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Sp
 
 === Jackson
 Spring Boot now uses Jackson 3 as its preferred JSON library.
-Jackson 3 uses name group IDs and package names with `com.fasterxml.jackson` becoming `tools.jackson`. An exception to this is the `jackson-annotations` module which continues to use the `com.fasterxml.jackson.core` group ID and `com.fasterxml.jackson.annotation` package. To learn more about the changes in Jackson 3, refer to the https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0#major-changesfeatures-in-30[Jackson wiki].
+Jackson 3 uses new group IDs and package names with `com.fasterxml.jackson` becoming `tools.jackson`. An exception to this is the `jackson-annotations` module which continues to use the `com.fasterxml.jackson.core` group ID and `com.fasterxml.jackson.annotation` package. To learn more about the changes in Jackson 3, refer to the https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0#major-changesfeatures-in-30[Jackson wiki].
 
 For libraries that require Jackson 2, dependency management for Jackson 2 remains and a manually configured Jackson 2 `ObjectMapper` can be used alongside Boot's auto-configuration for Jackson 3 if needed.
 
