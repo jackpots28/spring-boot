@@ -52,6 +52,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Log4j Core configuration file detection for Log4j 3 has been improved
 * Resource lookup in DevTools restart has been optimized
 * `ScheduledTasksObservabilityAutoConfiguration` has been renamed to `ScheduledTasksObservationAutoConfiguration` for consistency
+* Authenticating with Elasticsearch using an API key is now supported using the new `spring.elasticsearch.apikey` property.
 
 == Deprecations in Spring Boot 4.0.0-M1
 
