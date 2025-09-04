@@ -42,7 +42,7 @@ Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* ...
+* https://github.com/redis/jedis/releases/tag/v6.2.0[Jedis 6.2.0]
 
 
 
