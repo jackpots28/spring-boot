@@ -24,6 +24,33 @@ Jackson 3 uses new group IDs and package names with `com.fasterxml.jackson` beco
 For libraries that require Jackson 2, dependency management for Jackson 2 remains and a manually configured Jackson 2 `ObjectMapper` can be used alongside Boot's auto-configuration for Jackson 3 if needed.
 
 
+=== Property Mapper API Changes
+
+The `PropertyMapper` class no longer calls adapter or predicate methods by default when the source value is `null`.
+This has removed the need for the `alwaysApplyingNotNull()` method which has been removed.
+
+If you need to perform a mapping even for `null` values you can use the new `always()` method.
+
+For example,
+
+[,java]
+----
+map.from(source::method).to(destination::method);
+----
+    
+Will not call `destination.method(...)` if `source.method()` returns `null`.
+    
+Where as:
+
+[,java]
+----
+map.from(source::method).always().to(destination::method);
+----
+    
+Will call  `destination.method(null)` if `source.method()` returns `null`.
+
+If you use the `PropertyMapper`, you might want to review https://github.com/spring-projects/spring-boot/commit/239f384ac0893d151b89f204886874c6adb00001[commit `239f384ac0`] which shows how Spring Boot itself adapted to the new API.
+
 
 === Minimum Requirements Changes
 None.
