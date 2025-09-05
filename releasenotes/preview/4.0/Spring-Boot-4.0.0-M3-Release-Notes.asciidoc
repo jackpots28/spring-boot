@@ -35,6 +35,24 @@ TIP: Check link:Spring-Boot-4.0.0-M3-Configuration-Changelog[the configuration c
 
 
 
+=== MongoDB
+
+
+==== Health Indicators
+The MongoDB health indicators have been reworked so that they no longer require Spring Data MongoDB. This allows health information to be provided when using the MongoDB Java Driver directly.
+
+As part of this change, the health indicators have moved from `spring-boot-data-mongodb` to `spring-boot-mongodb`. Their packages have also been updated accordingly.
+
+
+
+==== Properties
+A new property, `spring.data.mongodb.representation.big-decimal`, has been introduced to control how Spring Data MongoDB stores `BigDecimal` (and `BigInteger`) values in MongoDB.
+
+A number of properties have also been renamed. See the https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide#mongodb[migration guide] for details.
+
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
