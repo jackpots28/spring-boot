@@ -53,6 +53,9 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Resource lookup in DevTools restart has been optimized
 * `ScheduledTasksObservabilityAutoConfiguration` has been renamed to `ScheduledTasksObservationAutoConfiguration` for consistency
 * Authenticating with Elasticsearch using an API key is now supported using the new `spring.elasticsearch.api-key` property.
+* `ConditionalOnEnabledTracing` has been renamed to `ConditionalOnEnabledTracingExport`
+* The property `management.tracing.enabled` has been renamed to `management.tracing.export.enabled`
+
 
 == Deprecations in Spring Boot 4.0.0-M1
 
