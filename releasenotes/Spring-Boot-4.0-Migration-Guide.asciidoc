@@ -526,3 +526,36 @@ Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 
 === TestRestTemplate
 In the event of an auto-wiring failure in your tests for `TestRestTemplate`, add a test-scoped dependency on `org.springframework.boot:spring-boot-starter-restclient`.
 
+
+
+=== MongoDB
+Some properties for configuring MongoDB have been updated so that their names reflect whether or not Spring Data MongoDB is required.
+Many properties who names previously began with `spring.data.mongodb` now begin with `spring.mongodb`:
+
+* `spring.mongodb.additional-hosts`
+* `spring.mongodb.authentication-database`
+* `spring.mongodb.database`
+* `spring.mongodb.host`
+* `spring.mongodb.password`
+* `spring.mongodb.port`
+* `spring.mongodb.protocol`
+* `spring.mongodb.replica-set-name`
+* `spring.mongodb.representation.uuid`
+* `spring.mongodb.ssl.bundle`
+* `spring.mongodb.ssl.enabled`
+* `spring.mongodb.uri`
+* `spring.mongodb.username`
+
+Additionally, management-related properties have been renamed use `mongodb` rather than `mongo` in their names:
+
+* `management.health.mongodb.enabled`
+* `management.metrics.mongodb.command.enabled`
+* `management.metrics.mongodb.connectionpool.enabled`
+
+The following properties that require Spring Data MongoDB are unchanged:
+
+* `spring.data.mongodb.auto-index-creation`
+* `spring.data.mongodb.field-naming-strategy`
+* `spring.data.mongodb.gridfs.bucket`
+* `spring.data.mongodb.gridfs.database`
+* `spring.data.mongodb.repositories.type`
