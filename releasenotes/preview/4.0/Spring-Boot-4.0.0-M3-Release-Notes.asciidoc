@@ -116,6 +116,10 @@ A number of properties have also been renamed. See the https://github.com/spring
 
 
 
+=== Jackson
+`spring.jackson.datetime.<feature-name>` properties can be used to enable and disable `DataTimeFeature` settings on the auto-configured `JsonMapper`.
+
+
 
 === Dependency Upgrades
 Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
