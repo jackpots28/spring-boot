@@ -27,6 +27,14 @@ For libraries that require Jackson 2, dependency management for Jackson 2 remain
 
 
 
+=== MongoDB UUID and BigDecimal Representations
+Spring Data MongoDB no longer provide defaults for UUID and BigInteger/BigDecimal representations.
+This aligns with the driver recommendation to not favor a particular representation for UUID or BigInteger/BigDecimal to avoid representation changes caused by upgrades to a newer Spring Data version.
+
+An explicit configuration is expected and the representations can be set using the `spring.mongodb.representation.uuid` and `spring.data.mongodb.representation.big-decimal` properties, respectively.
+
+
+
 === Kafka Retry Features
 Spring Kafka has moved its retry capabilities from Spring Retry to {framework-api-docs}/core/retry/package-summary.html[Spring Framework].
 
