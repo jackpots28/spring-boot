@@ -89,6 +89,13 @@ Will call  `destination.method(null)` if `source.method()` returns `null`.
 If you use the `PropertyMapper`, you might want to review https://github.com/spring-projects/spring-boot/commit/239f384ac0893d151b89f204886874c6adb00001[commit `239f384ac0`] which shows how Spring Boot itself adapted to the new API.
 
 
+=== Optional Actuator Endpoint Parameters
+
+Optional actuator endpoint parameters must now be annotated with `@OptionalParameter`.
+Using `@Nullable` annotations are no longer enough to indicate that a parameter isn't mandatory.
+
+
+
 === Minimum Requirements Changes
 None.
 
