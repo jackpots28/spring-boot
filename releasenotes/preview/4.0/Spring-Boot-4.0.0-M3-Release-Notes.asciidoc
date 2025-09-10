@@ -91,8 +91,9 @@ If you use the `PropertyMapper`, you might want to review https://github.com/spr
 
 === Optional Actuator Endpoint Parameters
 
-Optional actuator endpoint parameters must now be annotated with `@OptionalParameter`.
-Using `@Nullable` annotations are no longer enough to indicate that a parameter isn't mandatory.
+Optional actuator endpoint parameters must now be annotated with JSpecify's `@Nullable`.
+The previously introduced `@OptionalParameter` has been removed in this milestone.
+If you were using it, please use `org.jspecify.annotations.Nullable` instead.
 
 
 
