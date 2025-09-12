@@ -128,6 +128,9 @@ A number of properties have also been renamed. See the https://github.com/spring
 `spring.jackson.datetime.<feature-name>` properties can be used to enable and disable `DataTimeFeature` settings on the auto-configured `JsonMapper`.
 
 
+=== Kotlin Serialization
+Spring Boot now ships a new "spring-boot-kotlin-serliazation" module and corresponding "spring-boot-kotlin-serliazation-starter" for Kotlin Serialization support. This will contribute a `Json` bean and configure it with the available `spring.kotlin.serialization.*` properties. Note that a `HttpMessageConverter` will be also contributed to the application and will be set ahead of other JSON converters (acting as fallbacks).
+
 
 === Dependency Upgrades
 Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
