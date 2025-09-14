@@ -97,6 +97,15 @@ If you were using it, please use `org.jspecify.annotations.Nullable` instead.
 
 
 
+=== Dependency Management for Spring Authorization Server
+Spring Authorization Server is now https://spring.io/blog/2025/09/11/spring-authorization-server-moving-to-spring-security-7-0[part of Spring Security].
+Explicit dependency management has been removed in favor of what's already provided by Spring Security.
+
+As a result, you can no longer override the version of Spring Authorization Server using the `spring-authorization-server.version` property.
+If you need to do this going forward, use `spring-security.version`.
+
+
+
 === Minimum Requirements Changes
 None.
 
