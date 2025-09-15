@@ -155,39 +155,18 @@ Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* https://docs.couchbase.com/java-sdk/current/project-docs/sdk-release-notes.html[Couchbase Client 3.9.1]
 * https://github.com/ehcache/ehcache3/releases/tag/v3.11.1[Ehcache3 3.11.1]
-* https://www.elastic.co/docs/release-notes/elasticsearch/clients/java/9-1-4[Elasticsearch Client 9.1.4]
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.12.0]
 * https://github.com/google/gson/releases/tag/gson-parent-2.13.2[Gson 2.13.2]
-* https://github.com/hibernate/hibernate-orm/releases/tag/7.1.1[Hibernate 7.1.1.Final]
-* HikariCP 7.0.2
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.16.0[HtmlUnit 4.16.0]
-* HttpCore5 5.3.5
-* https://github.com/infinispan/infinispan/releases/tag/15.2.6.Final[Infinispan 15.2.6.Final]
-* https://github.com/jakartaee/jaf-api/releases/tag/2.1.4[Jakarta Activation 2.1.4]
-* https://github.com/jakartaee/mail-api/releases/tag/2.1.4[Jakarta Mail 2.1.4]
-* https://github.com/FirebirdSQL/jaybird/releases/tag/v6.0.3[Jaybird 6.0.3]
 * https://github.com/redis/jedis/releases/tag/v6.2.0[Jedis 6.2.0]
-* https://github.com/jetty/jetty.project/releases/tag/jetty-12.1.1[Jetty 12.1.1]
-* https://github.com/jOOQ/jOOQ/releases/tag/version-3.19.26[jOOQ 3.19.26]
 * https://downloads.apache.org/kafka/4.1.0/RELEASE_NOTES.html[Kafka 4.1.0]
 * https://github.com/JetBrains/kotlin/releases/tag/v2.2.20[Kotlin 2.2.20]
 * https://github.com/lettuce-io/lettuce-core/releases/tag/6.8.1.RELEASE[Lettuce 6.8.1.RELEASE]
-* Lombok 1.18.40
-* https://mariadb.com/kb/en/mariadb-connector-j-3-5-6-release-notes[MariaDB 3.5.6]
-* https://github.com/apache/maven-surefire/releases/tag/surefire-3.5.4[Maven Failsafe Plugin 3.5.4]
-* https://github.com/apache/maven-shade-plugin/releases/tag/maven-shade-plugin-3.6.1[Maven Shade Plugin 3.6.1]
-* https://github.com/apache/maven-surefire/releases/tag/surefire-3.5.4[Maven Surefire Plugin 3.5.4]
 * https://github.com/mongodb/mongo-java-driver/releases/tag/r5.6.0[MongoDB 5.6.0]
-* Netty 4.2.6.Final
 * https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.54.0[OpenTelemetry 1.54.0]
 * https://pulsar.apache.org/release-notes/versioned/pulsar-4.1.0[Pulsar 4.1.0]
-* https://github.com/r2dbc/r2dbc-mssql/releases/tag/v1.0.3.RELEASE[R2DBC MSSQL 1.0.3.RELEASE]
 * SnakeYAML 2.5
-* https://tomcat.apache.org/tomcat-11.0-doc/changelog.html[Tomcat 11.0.11]
-* https://github.com/mojohaus/versions/releases/tag/2.19.0[Versions Maven Plugin 2.19.0]
-* https://github.com/xmlunit/xmlunit/releases/tag/v2.10.4[XmlUnit2 2.10.4]
 
 
 
