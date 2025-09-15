@@ -27,6 +27,14 @@ For libraries that require Jackson 2, dependency management for Jackson 2 remain
 
 
 
+=== AOP starter renamed to AspectJ
+To clarify the scope of `spring-boot-starter-aop`, it has been renamed to `spring-boot-starter-aspectj`.
+If you have added the starter explicitly in your application, please review if you actually need it before using the replacement.
+
+If your application does not use AspectJ, typically an annotation of the `org.aspectj.lang.annotation`, it is very much likely you do need the starter at all.
+
+
+
 === MongoDB UUID and BigDecimal Representations
 Spring Data MongoDB no longer provide defaults for UUID and BigInteger/BigDecimal representations.
 This aligns with the driver recommendation to not favor a particular representation for UUID or BigInteger/BigDecimal to avoid representation changes caused by upgrades to a newer Spring Data version.
