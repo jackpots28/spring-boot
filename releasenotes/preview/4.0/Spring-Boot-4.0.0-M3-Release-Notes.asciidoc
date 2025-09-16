@@ -196,6 +196,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `ConditionalOnEnabledTracing` has been renamed to `ConditionalOnEnabledTracingExport`
 * The property `management.tracing.enabled` has been renamed to `management.tracing.export.enabled`
 * `SanitizableData.getKey()` and `SanitizableData.getLowerCaseKey()` never return `null`. Passing a `null` value as a `key` in the `SanitizableData` will now throw an exception. 
+* Specialized interfaces have been introduced in `PropertiesConfigAdapter` for better nullability handling.
 
 
 == Deprecations in Spring Boot 4.0.0-M3
