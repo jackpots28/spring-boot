@@ -195,6 +195,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Authenticating with Elasticsearch using an API key is now supported using the new `spring.elasticsearch.api-key` property.
 * `ConditionalOnEnabledTracing` has been renamed to `ConditionalOnEnabledTracingExport`
 * The property `management.tracing.enabled` has been renamed to `management.tracing.export.enabled`
+* `SanitizableData.getKey()` and `SanitizableData.getLowerCaseKey()` never return `null`. Passing a `null` value as a `key` in the `SanitizableData` will now throw an exception. 
 
 
 == Deprecations in Spring Boot 4.0.0-M3
