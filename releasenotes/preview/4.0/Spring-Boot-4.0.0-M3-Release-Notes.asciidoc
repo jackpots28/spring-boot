@@ -176,6 +176,7 @@ Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 * https://github.com/spring-projects/spring-hateoas/releases/tag/3.0.0-M5[Spring HATEOAS 3.0.0-M5]
 * https://github.com/spring-projects/spring-ldap/releases/tag/4.0.0-M3[Spring LDAP 4.0.0-M3]
 * https://github.com/spring-projects/spring-pulsar/releases/tag/v2.0.0-M3[Spring Pulsar 2.0.0-M3]
+* https://github.com/spring-projects/spring-restdocs/releases/tag/v4.0.0-M3[Spring RESTDocs 4.0.0-M3]
 * https://github.com/spring-projects/spring-security/releases/tag/7.0.0-M3[Spring Security 7.0.0-M3]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
