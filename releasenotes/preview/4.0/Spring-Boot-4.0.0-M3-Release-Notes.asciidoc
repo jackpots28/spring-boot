@@ -206,6 +206,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * The property `management.tracing.enabled` has been renamed to `management.tracing.export.enabled`
 * `SanitizableData.getKey()` and `SanitizableData.getLowerCaseKey()` never return `null`. Passing a `null` value as a `key` in the `SanitizableData` will now throw an exception. 
 * Specialized interfaces have been introduced in `PropertiesConfigAdapter` for better nullability handling.
+* The property `spring.dao.exceptiontranslation.enabled` has been renamed to `spring.persistence.exceptiontranslation.enabled`.
+* The max size of Tomcat's static cache can now be configured using the `server.tomcat.resource.cache-max-size` property.
 
 
 == Deprecations in Spring Boot 4.0.0-M3
