@@ -153,8 +153,11 @@ A number of properties have also been renamed. See the https://github.com/spring
 `spring.jackson.datetime.<feature-name>` properties can be used to enable and disable `DataTimeFeature` settings on the auto-configured `JsonMapper`.
 
 
+
 === Kotlin Serialization
-Spring Boot now ships a new "spring-boot-kotlin-serliazation" module and corresponding "spring-boot-kotlin-serliazation-starter" for Kotlin Serialization support. This will contribute a `Json` bean and configure it with the available `spring.kotlin.serialization.*` properties. Note that a `HttpMessageConverter` will be also contributed to the application and will be set ahead of other JSON converters (acting as fallbacks).
+Spring Boot now ships a new "spring-boot-kotlin-serialization" module and corresponding "spring-boot-kotlin-serialization-starter" for Kotlin Serialization support.
+This will contribute a `Json` bean and configure it with the available `spring.kotlin.serialization.*` properties.
+Note that a `HttpMessageConverter` will be also contributed to the application and will be set ahead of other JSON converters (acting as fallbacks).
 
 
 
@@ -164,15 +167,21 @@ Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.16.0-M3[Micrometer 1.16.0-M3]
 * https://github.com/micrometer-metrics/tracing/releases/tag/v1.6.0-M3[Micrometer Tracing 1.6.0-M3]
 * https://github.com/reactor/reactor/releases/tag/2025.0.0-M7[Reactor Bom 2025.0.0-M7]
+* https://github.com/spring-projects/spring-batch/releases/tag/v6.0.0-M3[Spring Batch 6.0.0-M3]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2025.1.0-M6[Spring Data Bom 2025.1.0-M6]
 * https://github.com/spring-projects/spring-framework/releases/tag/v7.0.0-M9[Spring Framework 7.0.0-M9]
+* https://github.com/spring-projects/spring-graphql/releases/tag/v2.0.0-M3[Spring GraphQL 2.0.0-M3]
+* https://github.com/spring-projects/spring-integration/releases/tag/v7.0.0-M3[Spring Integration 7.0.0-M3]
+* https://github.com/spring-projects/spring-ldap/releases/tag/4.0.0-M3[Spring LDAP 4.0.0-M3]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/3.0.0-M5[Spring HATEOAS 3.0.0-M5]
 * https://github.com/spring-projects/spring-ldap/releases/tag/4.0.0-M3[Spring LDAP 4.0.0-M3]
+* https://github.com/spring-projects/spring-pulsar/releases/tag/v2.0.0-M3[Spring Pulsar 2.0.0-M3]
+* https://github.com/spring-projects/spring-security/releases/tag/7.0.0-M3[Spring Security 7.0.0-M3]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
 * https://github.com/ehcache/ehcache3/releases/tag/v3.11.1[Ehcache3 3.11.1]
-* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.12.0]
+* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.13.0]
 * https://github.com/google/gson/releases/tag/gson-parent-2.13.2[Gson 2.13.2]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.16.0[HtmlUnit 4.16.0]
 * https://github.com/redis/jedis/releases/tag/v6.2.0[Jedis 6.2.0]
