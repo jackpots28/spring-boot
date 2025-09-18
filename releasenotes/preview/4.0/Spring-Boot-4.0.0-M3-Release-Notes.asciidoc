@@ -106,6 +106,7 @@ If you were using it, please use `org.jspecify.annotations.Nullable` instead.
 
 
 === Dependency Management for Spring Authorization Server
+
 Spring Authorization Server is now https://spring.io/blog/2025/09/11/spring-authorization-server-moving-to-spring-security-7-0[part of Spring Security].
 Explicit dependency management has been removed in favor of what's already provided by Spring Security.
 
@@ -115,6 +116,7 @@ If you need to do this going forward, use `spring-security.version`.
 
 
 === Liveness and Readiness Probes
+
 The liveness and readiness probes are now enabled by default.
 This means the health endpoint now exposes the `liveness` and `readiness` groups by default.
 
@@ -123,6 +125,7 @@ If you do not need those probes, you can disable them by using the `management.e
 
 
 === Persistence Modules
+
 A new `spring-boot-persistence` module has been created to house general persistence-related code and properties.
 Users of `@EntityScan` should adapt their imports to `org.springframework.boot.persistence.autoconfigure.EntityScan`.
 
@@ -130,8 +133,15 @@ The `spring.dao.exceptiontranslation.enabled` property is no longer supported.
 Please use `spring.persistence.exceptiontranslation.enabled` instead.
 
 
+=== BootstrapRegistry and EnvironmentPostProcessor package changes
+
+The `BootstrapRegistry` and related classes have moved form `org.springframework.boot` to `org.springframework.boot.bootstrap`. The `EnvironmentPostProcessor` interface has also moved from `org.springframework.boot.env` to `org.springframework.boot`.
+
+If you have deep integrations with Spring Boot you may need to update both your code and your `spring.factories` files.
+
 
 === Minimum Requirements Changes
+
 None.
 
 
