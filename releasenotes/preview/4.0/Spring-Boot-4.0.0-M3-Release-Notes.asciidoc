@@ -223,4 +223,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 4.0.0-M3
 
-* ...
+* None
