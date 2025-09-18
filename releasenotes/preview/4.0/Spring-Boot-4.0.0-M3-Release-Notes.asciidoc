@@ -209,6 +209,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Specialized interfaces have been introduced in `PropertiesConfigAdapter` for better nullability handling.
 * The property `spring.dao.exceptiontranslation.enabled` has been renamed to `spring.persistence.exceptiontranslation.enabled`.
 * The max size of Tomcat's static cache can now be configured using the `server.tomcat.resource.cache-max-size` property.
+* The JSpecify nullability annotations have been refined further.
 
 
 == Deprecations in Spring Boot 4.0.0-M3
