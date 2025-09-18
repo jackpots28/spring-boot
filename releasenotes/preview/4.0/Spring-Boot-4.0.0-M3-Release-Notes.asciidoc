@@ -122,6 +122,15 @@ If you do not need those probes, you can disable them by using the `management.e
 
 
 
+=== Persistence Modules
+A new `spring-boot-persistence` module has been created to house general persistence-related code and properties.
+Users of `@EntityScan` should adapt their imports to `org.springframework.boot.persistence.autoconfigure.EntityScan`.
+
+The `spring.dao.exceptiontranslation.enabled` property is no longer supported.
+Please use `spring.persistence.exceptiontranslation.enabled` instead.
+
+
+
 === Minimum Requirements Changes
 None.
 
