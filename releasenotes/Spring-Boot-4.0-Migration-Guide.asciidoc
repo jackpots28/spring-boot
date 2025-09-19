@@ -559,3 +559,11 @@ The following properties that require Spring Data MongoDB are unchanged:
 * `spring.data.mongodb.gridfs.bucket`
 * `spring.data.mongodb.gridfs.database`
 * `spring.data.mongodb.repositories.type`
+
+
+=== Mockito Captor and Mock Annotations
+
+The `MockitoTestExecutionListener` deprecated in Spring Boot 3.4 has been removed in this release.
+This might catch a few users out since the listener was only indirectly used and so deprecation warnings were easy to miss.
+
+If you find your `@Mock` or `@Captor` annotated fields aren't working as expected, you should use `MockitoExtension` from Mockito itself.
