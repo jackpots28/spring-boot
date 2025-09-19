@@ -1,3 +1,4 @@
+:boot-docs: https://docs.spring.io/spring-boot/4.0-SNAPSHOT
 :framework-api-docs: https://docs.spring.io/spring-framework/docs/7.0.x-SNAPSHOT/javadoc-api/org/springframework
 
 = Spring Boot 4.0.0-M3 Release Notes
@@ -55,7 +56,7 @@ Please consider moving your use of Spring Retry to Spring Framework.
 Spring Kafka has moved its retry capabilities from Spring Retry to {framework-api-docs}/core/retry/package-summary.html[Spring Framework].
 
 As a result, `spring.kafka.retry.topic.backoff.random` has been removed in favor of `spring.kafka.retry.topic.backoff.jitter`.
-The latter provides more flexibility over the latter, see the documentation for more details.
+The latter provides more flexibility over the former. See {boot-docs}/appendix/application-properties/index.html#application-properties.integration.spring.kafka.retry.topic.backoff.jitter[the documentation] for more details.
 
 
 
