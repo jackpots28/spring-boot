@@ -38,6 +38,13 @@ loaderImplementation = org.springframework.boot.loader.tools.LoaderImplementatio
 ```
 
 
+=== Optional Dependencies in Maven
+
+Optional dependencies are no longer included in uber jars.
+If you need them, you can use the configuration setting `<includeOptional>true</includeOptional>`
+
+
+
 === Minimum Requirements Changes
 
 None.
