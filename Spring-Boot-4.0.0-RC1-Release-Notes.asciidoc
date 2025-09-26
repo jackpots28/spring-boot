@@ -45,6 +45,12 @@ If you need them, you can use the configuration setting `<includeOptional>true</
 
 
 
+=== Jackson
+
+The JSON-specific `spring.jackson.read.\*` and `spring.jackson.write.*` properties have moved beneath `spring.jackson.json.read` and `spring.jackson.json.write` respectively.
+
+
+
 === Minimum Requirements Changes
 
 None.
