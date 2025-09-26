@@ -109,7 +109,7 @@ For more advanced control, beans of type `ApiVersionResolver`, `ApiVersionParser
 
 === spring-boot-autoconfigure-classic
 
-A new module, `spring-boot-autoconfigure-class` has been introduced.
+A new module, `spring-boot-autoconfigure-classic` has been introduced.
 It provides a similar experience to the less-modular Spring Boot 3 by providing access to all of Spring Boot's auto-configuration classes without the transitive dependencies to which they react
 
 
