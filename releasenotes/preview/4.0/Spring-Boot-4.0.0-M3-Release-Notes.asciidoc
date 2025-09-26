@@ -28,7 +28,7 @@ To learn more about the changes in Jackson 3, refer to the https://github.com/Fa
 
 For libraries that require Jackson 2, dependency management for Jackson 2 remains and a manually configured Jackson 2 `ObjectMapper` can be used alongside Boot's auto-configuration for Jackson 3 if needed.
 
-A number of classes have been removed for consistency with Jackson 3:
+A number of classes have been renamed for consistency with Jackson 3:
 
 * `JsonObjectSerializer` to `ObjectValueSerializer`.
 * `JsonValueDeserializer` to `ObjectValueDeserializer`.
