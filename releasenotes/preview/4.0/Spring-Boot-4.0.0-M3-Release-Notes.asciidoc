@@ -40,7 +40,7 @@ A number of classes have been renamed for consistency with Jackson 3:
 To clarify the scope of `spring-boot-starter-aop`, it has been renamed to `spring-boot-starter-aspectj`.
 If you have added the starter explicitly in your application, please review if you actually need it before using the replacement.
 
-If your application does not use AspectJ, typically an annotation of the `org.aspectj.lang.annotation`, it is very much likely you do need the starter at all.
+If your application does not use AspectJ, typically an annotation in the `org.aspectj.lang.annotation` package, you probably do not need the starter at all.
 
 
 
