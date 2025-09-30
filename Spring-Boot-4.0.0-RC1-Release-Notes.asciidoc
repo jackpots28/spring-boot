@@ -51,6 +51,13 @@ The JSON-specific `spring.jackson.read.\*` and `spring.jackson.write.*` properti
 
 
 
+=== Spring Session
+
+The properties for Spring Session Data Redis and Spring Session Data MongoDB have been renamed to reflect the dependencies on Spring Data Redis and Spring Data MongoDB respectively.
+Properties that previously began with `spring.session.redis` now begin with `spring.session.data.redis`. Similarly, properties that previously began with `spring.session.mongodb` now begin with `spring.session.data.mongodb`.
+
+
+
 === Minimum Requirements Changes
 
 None.
