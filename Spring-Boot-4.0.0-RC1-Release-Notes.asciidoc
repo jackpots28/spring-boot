@@ -56,6 +56,11 @@ The JSON-specific `spring.jackson.read.\*` and `spring.jackson.write.*` properti
 The properties for Spring Session Data Redis and Spring Session Data MongoDB have been renamed to reflect the dependencies on Spring Data Redis and Spring Data MongoDB respectively.
 Properties that previously began with `spring.session.redis` now begin with `spring.session.data.redis`. Similarly, properties that previously began with `spring.session.mongodb` now begin with `spring.session.data.mongodb`.
 
+=== `HttpMessageConverters` deprecation
+
+This release deprecates Spring Boot's `HttpMessageConverters` because https://github.com/spring-projects/spring-framework/issues/33894[Spring Framework improved the converter configuration in the traditional stack]. `HttpMessageConverters` had several issues, including the fact that it conflates client and server converters.
+
+If your application declares a custom `org.springframework.boot.http.converter.autoconfigure.HttpMessageConverters` bean, this is still supported but the type itself is deprecated. Instead, your application can declare one or more `ClientHttpMessageConvertersCustomizer` and `ServerHttpMessageConvertersCustomizer` that will let you customize converters in a flexible way.
 
 
 === Minimum Requirements Changes
