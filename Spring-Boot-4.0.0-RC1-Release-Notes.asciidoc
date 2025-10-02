@@ -76,6 +76,7 @@ Spring Boot 4.0.0-RC1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* Upgrade to [JUnit Jupiter 6.0.0](https://junit.org/junit5/docs/6.0.0/release-notes)
 * TODO
 
 
