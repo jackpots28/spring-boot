@@ -32,11 +32,6 @@ To work around the problem, apply Kotlin's Gradle plugin first.
 
 * Mockito is not supported yet, see https://github.com/spring-projects/spring-boot/issues/32195[#32195]. You can disable tests which rely on Mockito (this includes tests that use `@MockBean` and `@SpyBean`) with `@DisabledInNativeImage`. 
 
-== Building Container Images
-
-* Paketo Buildpacks do not yet have https://github.com/buildpacks/lifecycle/issues/435[official support for building images for ARM].
-  But there are https://github.com/dashaun/paketo-arm64[alternative builders available] which support building on ARM.
-
 == Web
 
 === Web MVC and WebFlux
