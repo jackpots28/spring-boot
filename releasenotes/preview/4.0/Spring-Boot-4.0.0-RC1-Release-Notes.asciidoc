@@ -41,6 +41,20 @@ For integration tests, i.e. `@SpringBootTest` with either a defined or random po
 
 
 
+=== Redis Static Master/Replica
+Auto-configuration for Static Master/Replica has been added.
+This feature is only supported by Lettuce.
+
+To use it, provide the list of static nodes using the new `spring.data.redis.masterreplica.nodes` property.
+
+
+
+=== Redis Observability
+The Redis auto-configuration has been improved to auto-configure `MicrometerTracing`, rather than `MicrometerCommandLatencyRecorder`.
+The former operates on the Observation API and provides both metrics and spans.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-RC1 moves to new versions of several Spring projects:
 
