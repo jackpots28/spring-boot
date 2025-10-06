@@ -21,6 +21,20 @@ For changes in earlier milestones, please refer to:
 To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide[migration guide] is available.
 
 
+
+=== Fonts Added to Common Static Locations
+If you use `PathRequest#toStaticResources`, please be advised that this release adds a location to `/fonts/+++**+++`.
+With no change on your end, this path will have the same security settings as what you had previously configured.
+
+If you don't want that location to be included, you can exclude it like any other location:
+
+[,java]
+----
+pathRequest.toStaticResources().atCommonLocations().excluding(StaticResourceLocation.FONTS);
+----
+
+
+
 === Classic Uber-Jar Loader Support
 
 The classic uber-jar loader has been removed from this release.
