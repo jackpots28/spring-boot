@@ -120,7 +120,14 @@ Spring Boot 4.0.0-RC1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* https://commons.apache.org/proper/commons-lang/changes.html#a3.19.0[Commons Lang3 3.19.0]
+* https://github.com/HtmlUnit/htmlunit/releases/tag/4.17.0[HtmlUnit 4.17.0]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.0[Jackson Bom 3.0.0]
 * https://github.com/liquibase/liquibase/releases/tag/v5.0.0[Liquibase 5.0]
+* https://github.com/apache/maven-javadoc-plugin/releases/tag/maven-javadoc-plugin-3.12.0[Maven Javadoc Plugin 3.12.0]
+* https://github.com/mockito/mockito/releases/tag/v5.20.0[Mockito 5.20.0]
+* https://github.com/pgjdbc/r2dbc-postgresql/releases/tag/v1.1.0.RELEASE[R2DBC Postgresql 1.1.0.RELEASE]
+* https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.36.0[Selenium 4.36.0]
 
 
 
