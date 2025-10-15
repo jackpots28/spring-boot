@@ -82,7 +82,8 @@ If your application declares a custom `org.springframework.boot.http.converter.a
 
 === Minimum Requirements Changes
 
-None.
+Spring Framework 7 raised the GraalVM native image baseline to 25.
+Spring Boot now checks on startup if native image is supporting at least Java 25, and if not, refuses to start.
 
 
 
