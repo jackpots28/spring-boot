@@ -80,6 +80,12 @@ This release deprecates Spring Boot's `HttpMessageConverters` because https://gi
 If your application declares a custom `org.springframework.boot.http.converter.autoconfigure.HttpMessageConverters` bean, this is still supported but the type itself is deprecated. Instead, your application can declare one or more `ClientHttpMessageConvertersCustomizer` and `ServerHttpMessageConvertersCustomizer` that will let you customize converters in a flexible way.
 
 
+
+=== Transaction Support
+The `spring-boot-tx` module has been renamed to `spring-boot-transaction`.
+
+
+
 === Minimum Requirements Changes
 
 Spring Framework 7 raised the GraalVM native image baseline to 25.

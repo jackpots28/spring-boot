@@ -482,7 +482,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | `spring-boot-tomcat`
 
 | Spring's Transaction Support
-| `spring-boot-tx`
+| `spring-boot-transaction`
 
 | Undertow
 | `spring-boot-undertow`
