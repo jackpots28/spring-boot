@@ -147,6 +147,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * You can now set `Spring-Boot-Jar-Type` to `development-tool` in your `MANIFEST.MF` to exclude dependencies from uber jars.
 * Amazon Web Services (AWS) Elastic Container Service (ECS) platform is now a recognized `CloudPlatform`.
 * Support for Micrometer's `@ObservationKeyValue` has been added.
+* JSpecify nullability annotations have been refined further.
 
 
 == Deprecations in Spring Boot 4.0.0-RC1
