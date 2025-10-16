@@ -88,6 +88,11 @@ The `spring-boot-tx` module has been renamed to `spring-boot-transaction`.
 
 
 
+=== Spock Integration
+Spring Boot's Spock integration has been removed as Spock does not yet support Groovy 5.
+
+
+
 === Minimum Requirements Changes
 
 Spring Framework 7 raised the GraalVM native image baseline to 25.
