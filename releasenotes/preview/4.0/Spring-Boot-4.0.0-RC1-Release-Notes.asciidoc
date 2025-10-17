@@ -138,16 +138,19 @@ Spring Boot 4.0.0-RC1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* https://activemq.apache.org/components/artemis/download/release-notes-2.43.0[Artemis 2.43.0]
 * https://commons.apache.org/proper/commons-lang/changes.html#a3.19.0[Commons Lang3 3.19.0]
-* https://github.com/HtmlUnit/htmlunit/releases/tag/4.17.0[HtmlUnit 4.17.0]
-* https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.0[Jackson Bom 3.0.0]
+* https://github.com/HtmlUnit/htmlunit/releases/tag/4.17.0[HtmlUnit 4.17]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.0[Jackson Bom 3.0]
 * https://github.com/liquibase/liquibase/releases/tag/v5.0.0[Liquibase 5.0]
-* https://github.com/apache/maven-javadoc-plugin/releases/tag/maven-javadoc-plugin-3.12.0[Maven Javadoc Plugin 3.12.0]
-* https://github.com/mockito/mockito/releases/tag/v5.20.0[Mockito 5.20.0]
-* https://github.com/neo4j/neo4j-java-driver/releases/tag/6.0.1[Neo4j Java Driver 6.0.1]
-* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.55.0[OpenTelemetry 1.55.0]
+* https://github.com/apache/maven-javadoc-plugin/releases/tag/maven-javadoc-plugin-3.12.0[Maven Javadoc Plugin 3.12]
+* https://github.com/mockito/mockito/releases/tag/v5.20.0[Mockito 5.20]
+* https://github.com/neo4j/neo4j-java-driver/releases/tag/6.0.1[Neo4j Java Driver 6.0]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.55.0[OpenTelemetry 1.55]
 * https://github.com/pgjdbc/r2dbc-postgresql/releases/tag/v1.1.0.RELEASE[R2DBC Postgresql 1.1.0.RELEASE]
-* https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.36.0[Selenium 4.36.0]
+* https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.27.0[Rabbit AMQP Client 5.27]
+* https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.36.0[Selenium 4.36]
+* https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0[TestContainers 2.0]
 
 
 
