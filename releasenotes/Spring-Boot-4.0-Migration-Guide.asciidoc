@@ -524,7 +524,7 @@ Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 
 
 
 === TestRestTemplate
-In the event of an auto-wiring failure in your tests for `TestRestTemplate`, add a test-scoped dependency on `org.springframework.boot:spring-boot-starter-restclient`.
+In the event of a compilation failure in your tests for `TestRestTemplate`, add a test-scoped dependency on `org.springframework.boot:spring-boot-resttestclient` and import `org.springframework.boot.resttestclient.TestRestTemplate`.
 
 
 
