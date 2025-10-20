@@ -101,6 +101,12 @@ The dependency management for Hibernate has been harmonized to take relocations 
 
 
 
+=== Spring Pulsar Reactive
+Following the decision of removing reactor support in Spring Pulsar, Spring Boot no longer manages the reactive Pulsar client.
+Auto-configurations for Spring Pulsar Reactive has been removed as well.
+
+
+
 === Minimum Requirements Changes
 
 Spring Framework 7 raised the GraalVM native image baseline to 25.
