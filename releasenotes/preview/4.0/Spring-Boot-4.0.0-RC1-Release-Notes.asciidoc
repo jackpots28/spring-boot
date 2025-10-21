@@ -121,6 +121,13 @@ If you want to use live reload please set `spring.devtools.livereload.enabled` t
 
 
 
+
+=== Cyclone DX Gradle Plugin
+
+The minimum supported version of the CycloneDX Gradle plugin is now 3.0.0.
+
+
+
 === Minimum Requirements Changes
 
 Spring Framework 7 raised the GraalVM native image baseline to 25.
