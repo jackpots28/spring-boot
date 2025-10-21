@@ -175,6 +175,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://activemq.apache.org/components/artemis/download/release-notes-2.43.0[Artemis 2.43.0]
 * https://commons.apache.org/proper/commons-lang/changes.html#a3.19.0[Commons Lang3 3.19.0]
 * Groovy 5.0
+* https://github.com/h2database/h2database/releases/tag/version-2.4.240[H2 2.4]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.17.0[HtmlUnit 4.17]
 * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.0[Jackson Bom 3.0]
 * https://github.com/liquibase/liquibase/releases/tag/v5.0.0[Liquibase 5.0]
