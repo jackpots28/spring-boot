@@ -1,0 +1,16 @@
+:docs-version: 4.0-SNAPSHOT
+:docs: https://docs.spring.io/spring-boot/{docs-version}/index.html
+
+== Upgrading from Spring Boot 3.5
+
+Since this is a major release of Spring Boot, upgrading existing applications can be a little more involved that usual.
+We've put together a link:Spring-Boot-4.0-Migration-Guide[dedicated migration guide] to help you upgrade your existing Spring Boot 3.5 applications.
+
+If you're currently running with an earlier version of Spring Boot, we strongly recommend that you link:Spring-Boot-3.5-Release-Notes[upgrade to Spring Boot 3.5] before migrating to Spring Boot 4.0.
+
+
+
+== New and Noteworthy
+
+TIP: Check link:Spring-Boot-4.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
