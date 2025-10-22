@@ -23,6 +23,7 @@ To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Sp
 
 
 === Fonts Added to Common Static Locations
+
 If you use `PathRequest#toStaticResources`, please be advised that this release adds a location to `/fonts/+++**+++`.
 With no change on your end, this path will have the same security settings as what you had previously configured.
 
@@ -84,16 +85,19 @@ If your application declares a custom `org.springframework.boot.http.converter.a
 
 
 === Transaction Support
+
 The `spring-boot-tx` module has been renamed to `spring-boot-transaction`.
 
 
 
 === Spock Integration
+
 Spring Boot's Spock integration has been removed as Spock does not yet support Groovy 5.
 
 
 
 === Hibernate Dependency Management
+
 The dependency management for Hibernate has been harmonized to take relocations into account:
 
 * `hibernate-jpamodelgen` is replaced by `hibernate-processor`.
@@ -102,6 +106,7 @@ The dependency management for Hibernate has been harmonized to take relocations 
 
 
 === Spring Pulsar Reactive
+
 Following the decision of removing reactor support in Spring Pulsar, Spring Boot no longer manages the reactive Pulsar client.
 Auto-configurations for Spring Pulsar Reactive has been removed as well.
 
@@ -140,6 +145,7 @@ TIP: Check link:Spring-Boot-4.0.0-RC1-Configuration-Changelog[the configuration 
 
 
 === RestTestClient
+
 Support for the newly introduced {framework-docs}/testing/resttestclient.html[RestTestClient] has been added.
 
 With a regular `@SpringBootTest` or when `@AutoConfigureMockMvc` is used, you can autowire a `RestTestClient` that operates on the underlying `MockMvc` instance.
@@ -149,6 +155,7 @@ For integration tests, i.e. `@SpringBootTest` with either a defined or random po
 
 
 === Redis Static Master/Replica
+
 Auto-configuration for Static Master/Replica has been added.
 This feature is only supported by Lettuce.
 
@@ -157,12 +164,14 @@ To use it, provide the list of static nodes using the new `spring.data.redis.mas
 
 
 === Redis Observability
+
 The Redis auto-configuration has been improved to auto-configure `MicrometerTracing`, rather than `MicrometerCommandLatencyRecorder`.
 The former operates on the Observation API and provides both metrics and spans.
 
 
 
 === Dependency Upgrades
+
 Spring Boot 4.0.0-RC1 moves to new versions of several Spring projects:
 
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.16.0-RC1[Micrometer 1.16.0-RC1]
@@ -204,6 +213,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * You can now set `Spring-Boot-Jar-Type` to `development-tool` in your `MANIFEST.MF` to exclude dependencies from uber jars.

@@ -21,6 +21,7 @@ To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Sp
 
 
 === Jackson
+
 Spring Boot now uses Jackson 3 as its preferred JSON library.
 Jackson 3 uses new group IDs and package names with `com.fasterxml.jackson` becoming `tools.jackson`.
 An exception to this is the `jackson-annotations` module which continues to use the `com.fasterxml.jackson.core` group ID and `com.fasterxml.jackson.annotation` package.
@@ -37,6 +38,7 @@ A number of classes have been renamed for consistency with Jackson 3:
 
 
 === AOP starter renamed to AspectJ
+
 To clarify the scope of `spring-boot-starter-aop`, it has been renamed to `spring-boot-starter-aspectj`.
 If you have added the starter explicitly in your application, please review if you actually need it before using the replacement.
 
@@ -45,6 +47,7 @@ If your application does not use AspectJ, typically an annotation in the `org.as
 
 
 === MongoDB UUID and BigDecimal Representations
+
 Spring Data MongoDB no longer provide defaults for UUID and BigInteger/BigDecimal representations.
 This aligns with the driver recommendation to not favor a particular representation for UUID or BigInteger/BigDecimal to avoid representation changes caused by upgrades to a newer Spring Data version.
 
@@ -53,6 +56,7 @@ An explicit configuration is expected and the representations can be set using t
 
 
 === Dependency Management for Spring Retry
+
 With the portfolio moving from Spring Retry to new core features of {framework-api-docs}/core/retry/package-summary.html[Spring Framework], dependency management for Spring Retry has been removed.
 
 If your application still relies on Spring Retry, an explicit version is now required.
@@ -61,6 +65,7 @@ Please consider moving your use of Spring Retry to Spring Framework.
 
 
 === Spring Kafka Retry Features
+
 Spring Kafka has moved its retry capabilities from Spring Retry to {framework-api-docs}/core/retry/package-summary.html[Spring Framework].
 
 As a result, `spring.kafka.retry.topic.backoff.random` has been removed in favor of `spring.kafka.retry.topic.backoff.jitter`.
@@ -69,6 +74,7 @@ The latter provides more flexibility over the former. See {boot-docs}/appendix/a
 
 
 === Spring AMQP Retry Features
+
 Spring AMQP has moved its retry capabilities from Spring Retry to {framework-api-docs}/core/retry/package-summary.html[Spring Framework].
 
 Spring Boot offers a customization hook-point for retry features used by the `RetryTemplate` and message listeners.
@@ -156,6 +162,7 @@ None.
 
 
 == New and Noteworthy
+
 TIP: Check link:Spring-Boot-4.0.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
@@ -164,6 +171,7 @@ TIP: Check link:Spring-Boot-4.0.0-M3-Configuration-Changelog[the configuration c
 
 
 ==== Health Indicators
+
 The MongoDB health indicators have been reworked so that they no longer require Spring Data MongoDB. This allows health information to be provided when using the MongoDB Java Driver directly.
 
 As part of this change, the health indicators have moved from `spring-boot-data-mongodb` to `spring-boot-mongodb`. Their packages have also been updated accordingly.
@@ -171,6 +179,7 @@ As part of this change, the health indicators have moved from `spring-boot-data-
 
 
 ==== Properties
+
 A new property, `spring.data.mongodb.representation.big-decimal`, has been introduced to control how Spring Data MongoDB stores `BigDecimal` (and `BigInteger`) values in MongoDB.
 
 A number of properties have also been renamed. See the https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide#mongodb[migration guide] for details.
@@ -178,11 +187,13 @@ A number of properties have also been renamed. See the https://github.com/spring
 
 
 === Jackson
+
 `spring.jackson.datetime.<feature-name>` properties can be used to enable and disable `DataTimeFeature` settings on the auto-configured `JsonMapper`.
 
 
 
 === Kotlin Serialization
+
 Spring Boot now ships a new "spring-boot-kotlin-serialization" module and corresponding "spring-boot-kotlin-serialization-starter" for Kotlin Serialization support.
 This will contribute a `Json` bean and configure it with the available `spring.kotlin.serialization.*` properties.
 Note that a `HttpMessageConverter` will be also contributed to the application and will be set ahead of other JSON converters (acting as fallbacks).
@@ -190,6 +201,7 @@ Note that a `HttpMessageConverter` will be also contributed to the application a
 
 
 === Dependency Upgrades
+
 Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.16.0-M3[Micrometer 1.16.0-M3]
@@ -225,6 +237,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Log4j Core configuration file detection for Log4j 3 has been improved
