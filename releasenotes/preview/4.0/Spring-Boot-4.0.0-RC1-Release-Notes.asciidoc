@@ -212,6 +212,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * JSpecify nullability annotations have been refined further.
 * Public members from configurations imported by auto-configuration classes have been made package-private.
 * HTML Unit `LocalHostWebClient` and `LocalHostWebConnectionHtmlUnitDriver` have been superseded by `UriBuilderFactoryWebClient` and `UriBuilderFactoryWebConnectionHtmlUnitDriver`
+* A new configuration property can be used to control whether the Elasticsearch Client's sniffer is enabled.
 
 
 == Deprecations in Spring Boot 4.0.0-RC1
