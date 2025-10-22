@@ -1,0 +1,525 @@
+Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
+
+
+
+== Deprecated in 4.0.0-SNAPSHOT
+
+|======================
+| Key | Replacement | Reason
+
+| `spring.http.client.connect-timeout`
+| `spring.http.clients.connect-timeout`
+|
+
+| `spring.http.client.factory`
+| `spring.http.clients.imperative.factory`
+|
+
+| `spring.http.client.read-timeout`
+| `spring.http.clients.read-timeout`
+|
+
+| `spring.http.client.redirects`
+| `spring.http.clients.redirects`
+|
+
+| `spring.http.client.ssl.bundle`
+| `spring.http.clients.ssl.bundle`
+|
+
+| `spring.http.reactiveclient.connect-timeout`
+| `spring.http.clients.connect-timeout`
+|
+
+| `spring.http.reactiveclient.connector`
+| `spring.http.clients.reactive.connector`
+|
+
+| `spring.http.reactiveclient.read-timeout`
+| `spring.http.clients.read-timeout`
+|
+
+| `spring.http.reactiveclient.redirects`
+| `spring.http.clients.redirects`
+|
+
+| `spring.http.reactiveclient.ssl.bundle`
+| `spring.http.clients.ssl.bundle`
+|
+|======================
+
+
+
+== Added in 4.0.0-SNAPSHOT
+
+|======================
+| Key | Default value | Description
+
+| `spring.data.redis.masterreplica.nodes`
+|
+| Static list of "host:port" pairs to use, at least one entry is required.
+
+| `spring.elasticsearch.restclient.sniffer.enabled`
+| `true`
+| Whether the sniffer is enabled.
+
+| `spring.graphql.rsocket.preferred-json-mapper`
+| `jackson`
+| Preferred JSON mapper to use.
+
+| `spring.http.clients.connect-timeout`
+|
+| Default connect timeout for a client HTTP request.
+
+| `spring.http.clients.imperative.factory`
+|
+| Default factory used for a client HTTP request.
+
+| `spring.http.clients.reactive.connector`
+|
+| Default connector used for a client HTTP request.
+
+| `spring.http.clients.read-timeout`
+|
+| Default read timeout for a client HTTP request.
+
+| `spring.http.clients.redirects`
+|
+| Handling for HTTP redirects.
+
+| `spring.http.clients.ssl.bundle`
+|
+| SSL bundle to use.
+
+| `spring.http.codecs.preferred-json-mapper`
+| `jackson`
+| Preferred JSON mapper to use for HTTP encoding and decoding.
+
+| `spring.http.serviceclient`
+|
+| HTTP Service Client definitions
+
+| `spring.jackson.cbor.read`
+|
+| Jackson on/off token reader features that are specific to CBOR.
+
+| `spring.jackson.cbor.write`
+|
+| Jackson on/off token writer features that are specific to CBOR.
+
+| `spring.jackson.datatype.datetime`
+|
+| Jackson on/off features for DateTimes.
+
+| `spring.jackson.find-and-add-modules`
+| `true`
+| Whether to find and add modules to the auto-configured JsonMapper.Builder using MapperBuilder.findAndAddModules(ClassLoader).
+
+| `spring.jackson.json.read`
+|
+| Jackson on/off token reader features that are specific to JSON.
+
+| `spring.jackson.json.write`
+|
+| Jackson on/off token writer features that are specific to JSON.
+
+| `spring.jackson.use-jackson2-defaults`
+| `false`
+| Whether to configure Jackson 3 with the same defaults as Spring Boot previously used for Jackson 2.
+
+| `spring.mongodb.representation.uuid`
+| `unspecified`
+| Representation to use when converting a UUID to a BSON binary value.
+
+| `spring.rsocket.preferred-mapper`
+| `jackson`
+| Preferred JSON and CBOR mapper to use.
+
+| `spring.session.data.mongodb.collection-name`
+| `sessions`
+| Collection name used to store sessions.
+
+| `spring.session.data.redis.cleanup-cron`
+| `0 * * * * *`
+| Cron expression for expired session cleanup job.
+
+| `spring.session.data.redis.configure-action`
+| `notify-keyspace-events`
+| The configure action to apply when no user-defined ConfigureRedisAction or ConfigureReactiveRedisAction bean is present.
+
+| `spring.session.data.redis.flush-mode`
+| `on-save`
+| Sessions flush mode.
+
+| `spring.session.data.redis.namespace`
+| `spring:session`
+| Namespace for keys used to store sessions.
+
+| `spring.session.data.redis.repository-type`
+| `default`
+| Type of Redis session repository to configure.
+
+| `spring.session.data.redis.save-mode`
+| `on-set-attribute`
+| Sessions save mode.
+
+| `spring.test.jsontesters.enabled`
+| `true`
+| Whether auto-configuration of JSON testers is enabled.
+|======================
+
+
+
+== Removed in 4.0.0-SNAPSHOT
+
+|======================
+| Key | Replacement | Reason
+
+| `management.endpoint.health.access`
+|
+|
+
+| `management.endpoint.health.cache.time-to-live`
+|
+|
+
+| `management.endpoint.health.group`
+|
+|
+
+| `management.endpoint.health.logging.slow-indicator-threshold`
+|
+|
+
+| `management.endpoint.health.probes.add-additional-paths`
+|
+|
+
+| `management.endpoint.health.probes.enabled`
+|
+|
+
+| `management.endpoint.health.roles`
+|
+|
+
+| `management.endpoint.health.show-components`
+|
+|
+
+| `management.endpoint.health.show-details`
+|
+|
+
+| `management.endpoint.health.status.http-mapping`
+|
+|
+
+| `management.endpoint.health.status.order`
+|
+|
+
+| `management.endpoint.health.validate-group-membership`
+|
+|
+
+| `management.health.defaults.enabled`
+|
+|
+
+| `management.health.diskspace.enabled`
+|
+|
+
+| `management.health.diskspace.path`
+|
+|
+
+| `management.health.diskspace.threshold`
+|
+|
+
+| `management.health.livenessstate.enabled`
+|
+|
+
+| `management.health.ping.enabled`
+|
+|
+
+| `management.health.readinessstate.enabled`
+|
+|
+
+| `management.health.ssl.certificate-validity-warning-threshold`
+|
+|
+
+| `management.health.ssl.enabled`
+|
+|
+
+| `spring.batch.jdbc.initialize-schema`
+|
+|
+
+| `spring.batch.jdbc.isolation-level-for-create`
+|
+|
+
+| `spring.batch.jdbc.platform`
+|
+|
+
+| `spring.batch.jdbc.schema`
+|
+|
+
+| `spring.batch.jdbc.table-prefix`
+|
+|
+
+| `spring.batch.jdbc.validate-transaction-state`
+|
+|
+
+| `spring.http.client.restclient.apiversion.default`
+|
+|
+
+| `spring.http.client.restclient.apiversion.insert.header`
+|
+|
+
+| `spring.http.client.restclient.apiversion.insert.media-type-parameter`
+|
+|
+
+| `spring.http.client.restclient.apiversion.insert.path-segment`
+|
+|
+
+| `spring.http.client.restclient.apiversion.insert.query-parameter`
+|
+|
+
+| `spring.http.client.restclient.base-url`
+|
+|
+
+| `spring.http.client.restclient.connect-timeout`
+|
+|
+
+| `spring.http.client.restclient.default-header`
+|
+|
+
+| `spring.http.client.restclient.factory`
+|
+|
+
+| `spring.http.client.restclient.read-timeout`
+|
+|
+
+| `spring.http.client.restclient.redirects`
+|
+|
+
+| `spring.http.client.restclient.ssl.bundle`
+|
+|
+
+| `spring.http.client.service.apiversion.default`
+|
+|
+
+| `spring.http.client.service.apiversion.insert.header`
+|
+|
+
+| `spring.http.client.service.apiversion.insert.media-type-parameter`
+|
+|
+
+| `spring.http.client.service.apiversion.insert.path-segment`
+|
+|
+
+| `spring.http.client.service.apiversion.insert.query-parameter`
+|
+|
+
+| `spring.http.client.service.base-url`
+|
+|
+
+| `spring.http.client.service.connect-timeout`
+|
+|
+
+| `spring.http.client.service.default-header`
+|
+|
+
+| `spring.http.client.service.factory`
+|
+|
+
+| `spring.http.client.service.group`
+|
+|
+
+| `spring.http.client.service.read-timeout`
+|
+|
+
+| `spring.http.client.service.redirects`
+|
+|
+
+| `spring.http.client.service.ssl.bundle`
+|
+|
+
+| `spring.http.reactiveclient.service.apiversion.default`
+|
+|
+
+| `spring.http.reactiveclient.service.apiversion.insert.header`
+|
+|
+
+| `spring.http.reactiveclient.service.apiversion.insert.media-type-parameter`
+|
+|
+
+| `spring.http.reactiveclient.service.apiversion.insert.path-segment`
+|
+|
+
+| `spring.http.reactiveclient.service.apiversion.insert.query-parameter`
+|
+|
+
+| `spring.http.reactiveclient.service.base-url`
+|
+|
+
+| `spring.http.reactiveclient.service.connect-timeout`
+|
+|
+
+| `spring.http.reactiveclient.service.connector`
+|
+|
+
+| `spring.http.reactiveclient.service.default-header`
+|
+|
+
+| `spring.http.reactiveclient.service.group`
+|
+|
+
+| `spring.http.reactiveclient.service.read-timeout`
+|
+|
+
+| `spring.http.reactiveclient.service.redirects`
+|
+|
+
+| `spring.http.reactiveclient.service.ssl.bundle`
+|
+|
+
+| `spring.http.reactiveclient.webclient.apiversion.default`
+|
+|
+
+| `spring.http.reactiveclient.webclient.apiversion.insert.header`
+|
+|
+
+| `spring.http.reactiveclient.webclient.apiversion.insert.media-type-parameter`
+|
+|
+
+| `spring.http.reactiveclient.webclient.apiversion.insert.path-segment`
+|
+|
+
+| `spring.http.reactiveclient.webclient.apiversion.insert.query-parameter`
+|
+|
+
+| `spring.http.reactiveclient.webclient.base-url`
+|
+|
+
+| `spring.http.reactiveclient.webclient.connect-timeout`
+|
+|
+
+| `spring.http.reactiveclient.webclient.connector`
+|
+|
+
+| `spring.http.reactiveclient.webclient.default-header`
+|
+|
+
+| `spring.http.reactiveclient.webclient.read-timeout`
+|
+|
+
+| `spring.http.reactiveclient.webclient.redirects`
+|
+|
+
+| `spring.http.reactiveclient.webclient.ssl.bundle`
+|
+|
+
+| `spring.jackson.datetime`
+|
+|
+
+| `spring.test.database.replace`
+|
+|
+
+| `spring.test.mockmvc.add-filters`
+|
+|
+
+| `spring.test.mockmvc.print`
+|
+|
+
+| `spring.test.mockmvc.print-only-on-failure`
+|
+|
+
+| `spring.test.observability.auto-configure`
+|
+|
+
+| `spring.test.restdocs.uri-host`
+|
+|
+
+| `spring.test.restdocs.uri-port`
+|
+|
+
+| `spring.test.restdocs.uri-scheme`
+|
+|
+
+| `spring.test.webtestclient.timeout`
+|
+|
+|======================
