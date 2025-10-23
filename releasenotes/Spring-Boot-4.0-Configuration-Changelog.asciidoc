@@ -1,4 +1,4 @@
-Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
+Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 
 
 
@@ -115,6 +115,10 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 | `10MB`
 | Maximum size of the static resource cache.
 
+| `spring.batch.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
+
 | `spring.data.mongodb.representation.big-decimal`
 | `unspecified`
 | Representation to use when converting a BigDecimal.
@@ -130,78 +134,6 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 | `spring.datasource.oracleucp.connection-wait-timeout-while-service-down`
 |
 |
-
-| `spring.docker.compose.arguments`
-|
-| Arguments to pass to the Docker Compose command.
-
-| `spring.docker.compose.enabled`
-| `true`
-| Whether Docker Compose support is enabled.
-
-| `spring.docker.compose.file`
-|
-| Paths to the Docker Compose configuration files.
-
-| `spring.docker.compose.host`
-|
-| Hostname or IP of the machine where the docker containers are started.
-
-| `spring.docker.compose.lifecycle-management`
-| `start-and-stop`
-| Docker compose lifecycle management.
-
-| `spring.docker.compose.profiles.active`
-|
-| Docker compose profiles that should be active.
-
-| `spring.docker.compose.readiness.tcp.connect-timeout`
-| `200ms`
-| Timeout for connections.
-
-| `spring.docker.compose.readiness.tcp.read-timeout`
-| `200ms`
-| Timeout for reads.
-
-| `spring.docker.compose.readiness.timeout`
-| `2m`
-| Timeout of the readiness checks.
-
-| `spring.docker.compose.readiness.wait`
-| `always`
-| Wait strategy to use.
-
-| `spring.docker.compose.skip.in-tests`
-| `true`
-| Whether to skip in tests.
-
-| `spring.docker.compose.start.arguments`
-|
-| Arguments to pass to the start command.
-
-| `spring.docker.compose.start.command`
-| `up`
-| Command used to start Docker Compose.
-
-| `spring.docker.compose.start.log-level`
-| `info`
-| Log level for output.
-
-| `spring.docker.compose.start.skip`
-| `if-running`
-| Whether to skip executing the start command.
-
-| `spring.docker.compose.stop.arguments`
-|
-| Arguments to pass to the stop command.
-
-| `spring.docker.compose.stop.command`
-| `stop`
-| Command used to stop Docker Compose.
-
-| `spring.docker.compose.stop.timeout`
-| `10s`
-| Timeout for stopping Docker Compose.
 
 | `spring.elasticsearch.api-key`
 |
@@ -259,6 +191,10 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 |
 | HTTP Service Client definitions
 
+| `spring.integration.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
+
 | `spring.jackson.cbor.read`
 |
 | Jackson on/off token reader features that are specific to CBOR.
@@ -286,6 +222,66 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 | `spring.jackson.use-jackson2-defaults`
 | `false`
 | Whether to configure Jackson 3 with the same defaults as Spring Boot previously used for Jackson 2.
+
+| `spring.jackson2.constructor-detector` (deprecated)
+| `default`
+| Strategy to use to auto-detect constructor, and in particular behavior with single-argument constructors.
+
+| `spring.jackson2.datatype.enum` (deprecated)
+|
+| Jackson on/off features for enums.
+
+| `spring.jackson2.datatype.json-node` (deprecated)
+|
+| Jackson on/off features for JsonNodes.
+
+| `spring.jackson2.date-format` (deprecated)
+|
+| Date format string or a fully-qualified date format class name.
+
+| `spring.jackson2.default-leniency` (deprecated)
+|
+| Global default setting (if any) for leniency.
+
+| `spring.jackson2.default-property-inclusion` (deprecated)
+|
+| Controls the inclusion of properties during serialization.
+
+| `spring.jackson2.deserialization` (deprecated)
+|
+| Jackson on/off features that affect the way Java objects are deserialized.
+
+| `spring.jackson2.generator` (deprecated)
+|
+| Jackson on/off features for generators.
+
+| `spring.jackson2.locale` (deprecated)
+|
+| Locale used for formatting.
+
+| `spring.jackson2.mapper` (deprecated)
+|
+| Jackson general purpose on/off features.
+
+| `spring.jackson2.parser` (deprecated)
+|
+| Jackson on/off features for parsers.
+
+| `spring.jackson2.property-naming-strategy` (deprecated)
+|
+| One of the constants on Jackson's PropertyNamingStrategies.
+
+| `spring.jackson2.serialization` (deprecated)
+|
+| Jackson on/off features that affect the way Java objects are serialized.
+
+| `spring.jackson2.time-zone` (deprecated)
+|
+| Time zone used when formatting dates.
+
+| `spring.jackson2.visibility` (deprecated)
+|
+| Jackson visibility thresholds that can be used to limit which methods (and fields) are auto-detected.
 
 | `spring.kafka.retry.topic.backoff.jitter`
 | `0`
@@ -375,17 +371,13 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 |
 | Use the query parameter with the given name to obtain the version.
 
-| `spring.restdocs.uri.host`
-|
-| The URI host to use.
+| `spring.persistence.exceptiontranslation.enabled`
+| `true`
+| Whether to enable the PersistenceExceptionTranslationPostProcessor.
 
-| `spring.restdocs.uri.port`
-|
-| The URI port to use.
-
-| `spring.restdocs.uri.scheme`
-|
-| The URI scheme to use (for example http).
+| `spring.quartz.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
 
 | `spring.rsocket.preferred-mapper`
 | `jackson`
@@ -435,37 +427,21 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 | `on-set-attribute`
 | Sessions save mode.
 
+| `spring.session.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
+
 | `spring.task.execution.simple.cancel-remaining-tasks-on-close`
 | `false`
 | Whether to cancel remaining tasks on close.
 
-| `spring.test.jsontesters.enabled`
-| `true`
-| Whether auto-configuration of JSON testers is enabled.
-
-| `spring.test.mockmvc.webclient.enabled`
-| `true`
-| Whether HTMLUnit's WebClient should be auto-configured when it's on the classpath.
-
-| `spring.test.mockmvc.webdriver.enabled`
-| `true`
-| Whether Selenium's WebDriver should be auto-configured when it's on the classpath.
-
-| `spring.test.webservice.client.mockserver.enabled`
-| `true`
-| Whether a MockWebServiceServer should be auto-configured.
-
-| `spring.test.webservice.client.register-web-service-template`
+| `spring.test.metrics.export`
 | `false`
-| Whether a WebServiceTemplate bean should be registered.
+| Whether metrics export should be auto-configured in tests.
 
-| `spring.testcontainers.beans.startup`
-| `sequential`
-| Testcontainers startup modes.
-
-| `spring.testcontainers.dynamic-property-registry-injection`
-| `fail`
-| How to treat injection of DynamicPropertyRegistry into a @Bean method.
+| `spring.test.tracing.export`
+| `false`
+| Whether tracing export should be auto-configured in tests.
 
 | `spring.webflux.apiversion.default`
 |
@@ -535,56 +511,8 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 | `management.endpoint.flyway.access`
 |
 
-| `management.endpoint.health.access`
-|
-|
-
-| `management.endpoint.health.cache.time-to-live`
-|
-|
-
 | `management.endpoint.health.enabled`
 | `management.endpoint.health.access`
-|
-
-| `management.endpoint.health.group`
-|
-|
-
-| `management.endpoint.health.logging.slow-indicator-threshold`
-|
-|
-
-| `management.endpoint.health.probes.add-additional-paths`
-|
-|
-
-| `management.endpoint.health.probes.enabled`
-|
-|
-
-| `management.endpoint.health.roles`
-|
-|
-
-| `management.endpoint.health.show-components`
-|
-|
-
-| `management.endpoint.health.show-details`
-|
-|
-
-| `management.endpoint.health.status.http-mapping`
-|
-|
-
-| `management.endpoint.health.status.order`
-|
-|
-
-| `management.endpoint.health.validate-group-membership`
-|
 |
 
 | `management.endpoint.heapdump.enabled`
@@ -655,48 +583,60 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 | `management.endpoint.threaddump.access`
 |
 
-| `management.health.defaults.enabled`
-|
-|
-
-| `management.health.diskspace.enabled`
-|
-|
-
-| `management.health.diskspace.path`
-|
-|
-
-| `management.health.diskspace.threshold`
-|
-|
-
-| `management.health.livenessstate.enabled`
-|
-|
-
-| `management.health.ping.enabled`
-|
+| `management.health.mongo.enabled`
+| `management.health.mongodb.enabled`
 |
 
 | `management.health.probes.enabled`
 | `management.endpoint.health.probes.enabled`
 |
 
-| `management.health.readinessstate.enabled`
-|
-|
-
-| `management.health.ssl.certificate-validity-warning-threshold`
-|
+| `management.logging.export.enabled`
+| `management.opentelemetry.logging.export.enabled`
 |
 
-| `management.health.ssl.enabled`
+| `management.metrics.mongo.command.enabled`
+| `management.metrics.mongodb.command.enabled`
 |
+
+| `management.metrics.mongo.connectionpool.enabled`
+| `management.metrics.mongodb.connectionpool.enabled`
+|
+
+| `management.observations.long-task-timer.enabled`
+| `management.metrics.observations.ignored-meters`
 |
 
 | `management.otlp.logging`
 | `management.opentelemetry.logging.export`
+|
+
+| `management.otlp.logging.compression`
+| `management.opentelemetry.logging.export.compression`
+|
+
+| `management.otlp.logging.connect-timeout`
+| `management.opentelemetry.logging.export.connect-timeout`
+|
+
+| `management.otlp.logging.endpoint`
+| `management.opentelemetry.logging.export.endpoint`
+|
+
+| `management.otlp.logging.export.enabled`
+| `management.opentelemetry.logging.export.enabled`
+|
+
+| `management.otlp.logging.headers`
+| `management.opentelemetry.logging.export.headers`
+|
+
+| `management.otlp.logging.timeout`
+| `management.opentelemetry.logging.export.timeout`
+|
+
+| `management.otlp.logging.transport`
+| `management.opentelemetry.logging.export.transport`
 |
 
 | `management.server.undertow.accesslog.prefix`
@@ -741,6 +681,122 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 
 | `management.tracing.enabled`
 |
+|
+
+| `management.wavefront.api-token`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.api-token-type`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.application.cluster-name`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.application.custom-tags`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.application.name`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.application.service-name`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.application.shard-name`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.batch-size`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.connect-timeout`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.enabled`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.global-prefix`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.read-timeout`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.report-day-distribution`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.report-hour-distribution`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.report-minute-distribution`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.metrics.export.step`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.sender.batch-size`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.sender.flush-interval`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.sender.max-queue-size`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.sender.message-size`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.source`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.trace-derived-custom-tag-keys`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.tracing.export.enabled`
+|
+| Wavefront is end-of-life.
+
+| `management.wavefront.uri`
+|
+| Wavefront is end-of-life.
+
+| `server.servlet.encoding.charset`
+| `spring.servlet.encoding.charset`
+|
+
+| `server.servlet.encoding.enabled`
+| `spring.servlet.encoding.enabled`
+|
+
+| `server.servlet.encoding.force`
+| `spring.servlet.encoding.force`
+|
+
+| `server.servlet.encoding.force-request`
+| `spring.servlet.encoding.force-request`
+|
+
+| `server.servlet.encoding.force-response`
+| `spring.servlet.encoding.force-response`
 |
 
 | `server.undertow.accesslog.dir`
@@ -848,7 +904,59 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 |
 
 | `spring.dao.exceptiontranslation.enabled`
+| `spring.persistence.exceptiontranslation.enabled`
 |
+
+| `spring.data.mongodb.additional-hosts`
+| `spring.mongodb.additional-hosts`
+|
+
+| `spring.data.mongodb.authentication-database`
+| `spring.mongodb.authentication-database`
+|
+
+| `spring.data.mongodb.database`
+| `spring.mongodb.database`
+|
+
+| `spring.data.mongodb.host`
+| `spring.mongodb.host`
+|
+
+| `spring.data.mongodb.password`
+| `spring.mongodb.password`
+|
+
+| `spring.data.mongodb.port`
+| `spring.mongodb.port`
+|
+
+| `spring.data.mongodb.protocol`
+| `spring.mongodb.protocol`
+|
+
+| `spring.data.mongodb.replica-set-name`
+| `spring.mongodb.replica-set-name`
+|
+
+| `spring.data.mongodb.ssl.bundle`
+| `spring.mongodb.ssl.bundle`
+|
+
+| `spring.data.mongodb.ssl.enabled`
+| `spring.mongodb.ssl.enabled`
+|
+
+| `spring.data.mongodb.uri`
+| `spring.mongodb.uri`
+|
+
+| `spring.data.mongodb.username`
+| `spring.mongodb.username`
+|
+
+| `spring.data.mongodb.uuid-representation`
+| `spring.mongodb.representation.uuid`
 |
 
 | `spring.flyway.clean-on-validation-error`
@@ -885,11 +993,11 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 
 | `spring.jackson.generator`
 |
-|
+| Partially replaced by 'spring.jackson.json.read'.
 
 | `spring.jackson.parser`
 |
-|
+| Partially replaced by 'spring.jackson.json.write'.
 
 | `spring.jackson.read`
 | `spring.jackson.json.read`
@@ -919,6 +1027,14 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 |
 |
 
+| `spring.kafka.retry.topic.backoff.random`
+| `spring.kafka.retry.topic.backoff.jitter`
+|
+
+| `spring.neo4j.pool.metrics-enabled`
+|
+| Use 'management.metrics.enable' to restrict certain metrics.
+
 | `spring.session.hazelcast.flush-mode`
 |
 |
@@ -935,15 +1051,31 @@ Configuration property changes between `3.5.6` and `4.0.0-SNAPSHOT`
 |
 |
 
-| `spring.test.database.replace`
+| `spring.session.redis.cleanup-cron`
+| `spring.session.data.redis.cleanup-cron`
 |
+
+| `spring.session.redis.configure-action`
+| `spring.session.data.redis.configure-action`
+|
+
+| `spring.session.redis.flush-mode`
+| `spring.session.data.redis.flush-mode`
+|
+
+| `spring.session.redis.namespace`
+| `spring.session.data.redis.namespace`
+|
+
+| `spring.session.redis.repository-type`
+| `spring.session.data.redis.repository-type`
+|
+
+| `spring.session.redis.save-mode`
+| `spring.session.data.redis.save-mode`
 |
 
 | `spring.test.observability.auto-configure`
 |
-|
-
-| `spring.test.webtestclient.timeout`
-|
-|
+| Superseded by 'spring.test.metrics.export' and 'spring.test.tracing.export'.
 |======================
