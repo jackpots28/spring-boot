@@ -448,10 +448,6 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 
 3+| *_Core Modules_*
 
-| AspectJ
-| `spring-boot-starter-aspectj`
-| _none_
-
 | Cloud Foundry Support
 | `spring-boot-cloudfoundry`
 | _none_
