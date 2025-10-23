@@ -208,7 +208,7 @@ The following table shows the "`starter`" POM you should be using to support a s
 | `spring-boot-starter-webservices`
 | `spring-boot-starter-webservices-test`
 
-3+| *_Data Starters_*
+3+| *_Database Starters_*
 
 | Cassandra
 | `spring-boot-starter-cassandra`
