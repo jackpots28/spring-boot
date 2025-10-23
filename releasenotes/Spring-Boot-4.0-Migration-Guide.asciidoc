@@ -37,6 +37,8 @@ Using the latest LTS release of Java is encouraged.
 
 Spring Boot application can also be developed using Kotlin where v2.2 or later must be used.
 
+If you're using GraalVM's native-image, v25 or later must be used.
+
 If you manage dependencies directly, you also need to ensure that you use Spring Framework 7.x.
 
 
