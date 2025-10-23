@@ -82,7 +82,7 @@ We do not recommend deploying Spring Boot 4.0 applications to a non-Servlet 6.1 
 ==== Pulsar Reactive
 
 Following the decision of removing reactor support in Spring Pulsar, Spring Boot no longer manages the reactive Pulsar client.
-Auto-configurations for Spring Pulsar Reactive has been removed as well.
+Auto-configuration for Spring Pulsar Reactive has been removed as well.
 
 
 
