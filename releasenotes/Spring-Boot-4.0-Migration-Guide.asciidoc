@@ -951,7 +951,7 @@ A number of classes have been renamed for consistency with Jackson 3:
 * `JsonValueDeserializer` to `ObjectValueDeserializer`.
 * `Jackson2ObjectMapperBuilderCustomizer` to `JsonMapperBuilderCustomizer`.
 
-`@JsonComponent`, `@JsonMixin, and related supporting classes have been renamed to clarify that they are specific to Jackson and are not, necessarily, limited to JSON. 
+`@JsonComponent`, `@JsonMixin`, and related supporting classes have been renamed to clarify that they are specific to Jackson and are not, necessarily, limited to JSON. 
 `@JsonComponent` is now `@JacksonComponent` and `@JsonMixin` is now `@JacksonMixin`. 
 Supporting classes have been renamed in the same manner replacing `Json` with `Jackson`.
 
