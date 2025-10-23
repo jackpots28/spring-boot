@@ -119,7 +119,7 @@ Spring Boot's Spock integration has been removed as Spock does not yet support G
 Spring Boot 4.0 has a new modular design and now ships smaller focused modules rather than several large jars.
 If your application uses Spring Boot "`starter`" POMs, most of your dependencies should be correct and your application will work as before.
 
-You may, however, face issues if you use a technology that previous had no "`starter`" POMs.
+You may, however, face issues if you use a technology that previously had no "`starter`" POM.
 You will also need to make dependency modifications if your current application doesn't use Spring Boot "`starter`" POMs.
 
 
