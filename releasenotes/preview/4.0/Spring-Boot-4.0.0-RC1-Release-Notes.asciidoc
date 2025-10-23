@@ -133,6 +133,12 @@ The minimum supported version of the CycloneDX Gradle plugin is now 3.0.0.
 
 
 
+=== Observability Test Auto-Configuration
+The `@AutoConfigureObservability` annotation has been removed in favor of `@AutoConfigureMetrics` and `@AutoConfigureTracing` that provide a more fine-grained signal.
+The infrastructure is provided by  `spring-boot-micrometer-metrics-test` and  `spring-boot-micrometer-tracing-test` respectively.
+
+
+
 === Minimum Requirements Changes
 
 Spring Framework 7 raised the GraalVM native image baseline to 25.
