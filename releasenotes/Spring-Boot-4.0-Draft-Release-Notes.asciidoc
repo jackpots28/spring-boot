@@ -20,7 +20,7 @@ TIP: Check link:Spring-Boot-4.0-Configuration-Changelog[the configuration change
 
 === Milestones Available from Maven Central
 
-Starting with 4.0.0-M1, All Spring Boot milestones (and release candidates) are now published to Maven Central in addition to https://repo.spring.io.
+Starting with 4.0.0-M1, all Spring Boot milestones (and release candidates) are now published to Maven Central in addition to https://repo.spring.io.
 This should make it easier to try new milestones in the 4.x line as they become available.
 
 
