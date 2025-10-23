@@ -622,7 +622,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 
 | Quartz
 | `spring-boot-quartz`
-| `_none_
+| _none_
 
 | SendGrid
 | `spring-boot-sendgrid`
