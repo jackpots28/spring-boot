@@ -92,7 +92,7 @@ Support for embedded launch scripts, used to create "fully executable" jar files
 The support was specific to Unix-like operating systems and had a number of limitations, most notably conflicting with the {docs}/reference/packaging/efficient.html[recommendations for efficient deployments].
 If you still require similar functionality, we recommend looking at alternatives such as https://docs.gradle.org/current/userguide/application_plugin.html[Gradle's application plugin].
 
-You can still create uber jars from Spring Boot's build plugings and run them using `java -jar`.
+You can still create uber jars with Spring Boot's build plugins and run them using `java -jar`.
 
 
 ==== Spring Session Hazelcast 
