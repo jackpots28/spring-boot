@@ -806,7 +806,7 @@ Depending on the scope of the module, it can contain APIs, auto-configurations, 
 
 ==== Considerations For Projects Building Their Own Starters
 
-Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 4 is strongly discouraged.
+Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 4 within the same artifact is strongly discouraged.
 
 
 === Upgrading Core Features
