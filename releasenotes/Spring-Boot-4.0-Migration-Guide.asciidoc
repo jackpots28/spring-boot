@@ -518,7 +518,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | `spring-boot-webservices`
 | `spring-boot-webservices-test`
 
-3+| *_Data Modules_*
+3+| *_Database Modules_*
 
 | Cassandra
 | `spring-boot-cassandra`
@@ -590,7 +590,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | `spring-boot-data-ldap`
 | `spring-boot-data-ldap-test`
 
-| Spring Data MonoDB
+| Spring Data MongoDB
 | `spring-boot-data-mongodb` or `spring-boot-starter-data-mongodb-reactive`
 | `spring-boot-data-mongodb-test`
 
