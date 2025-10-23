@@ -1089,7 +1089,7 @@ Many properties whose names previously began with `spring.data.mongodb` now begi
 * `spring.mongodb.uri`
 * `spring.mongodb.username`
 
-Additionally, management-related properties have been renamed use `mongodb` rather than `mongo` in their names:
+Additionally, management-related properties have been renamed to use `mongodb` rather than `mongo` in their names:
 
 * `management.health.mongodb.enabled`
 * `management.metrics.mongodb.command.enabled`
