@@ -996,7 +996,7 @@ These are equivelent to the `spring.jackson` properties provided by Spring Boot 
 
 ==== Removed Support for javax.annotations.NonNull and org.springframework.lang.Nullable
 
-Actuator endpoint parameters no longer can use `javax.annotations.NonNull` to declare that a parameter is optional.
+Actuator endpoint parameters no longer can use `org.springframework.lang.Nullable` to declare that a parameter is optional.
 If you are using this annotation, you should migrate to `org.jspecify.annotations.Nullable`.
 
 
