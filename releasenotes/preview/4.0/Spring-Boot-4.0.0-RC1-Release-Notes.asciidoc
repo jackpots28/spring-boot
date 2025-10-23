@@ -67,7 +67,7 @@ The JSON-specific `spring.jackson.read.\*` and `spring.jackson.write.*` properti
 
 To help with migrating from Jackson 2 to Jackson 3, the `spring.jackson.use-jackson2-defaults` property has been introduced. When set to `true`, the auto-configured `JsonMapper` will have defaults that align as closely as possible with those of Jackson 2 in Spring Boot 3.x.
 
-`@JsonComponent`, `@JsonMixin, and related supporting classes have been renamed to clarify that they are specific to Jackson and are not, necessarily, limited to JSON. `@JsonComponent` is now `@JacksonComponent` and `@JsonMixin` is now `@JacksonMixin`. Supporting classes have been renamed in the same manner replacing `Json` with `Jackson`.
+`@JsonComponent`, `@JsonMixin`, and related supporting classes have been renamed to clarify that they are specific to Jackson and are not, necessarily, limited to JSON. `@JsonComponent` is now `@JacksonComponent` and `@JsonMixin` is now `@JacksonMixin`. Supporting classes have been renamed in the same manner replacing `Json` with `Jackson`.
 
 
 
