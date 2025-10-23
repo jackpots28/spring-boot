@@ -1172,7 +1172,7 @@ If you want to use MockMVC in your tests you should now add an `@AutoConfigureMo
 
 Using the `@SpringBootTest` annotation will no longer provide any `WebClient` or `TestRestTemplate` beans.
 If you want to use a `WebTestClient` you should now add an `@AutoConfigureWebTestClient` annotation to the test class.
-If you want to use a `TestRestTemplate` you should add an `@AutoConfigureRestTestClient` annotation to the test class.
+If you want to use a `TestRestTemplate` you should add an `@AutoConfigureTestRestTemplate` annotation to the test class.
 
 In addition, you might want to consider replacing any use of `TestRestTemplate` with the new `RestTestClient` class.
 To configure this, add an `@AutoConfigureRestTestClient` annotation to the test class.
