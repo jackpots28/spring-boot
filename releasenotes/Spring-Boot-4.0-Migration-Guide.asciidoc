@@ -1073,7 +1073,7 @@ Please use `spring.persistence.exceptiontranslation.enabled` instead.
 ==== MongoDB
 
 Some properties for configuring MongoDB have been updated so that their names reflect whether or not Spring Data MongoDB is required.
-Many properties who names previously began with `spring.data.mongodb` now begin with `spring.mongodb`:
+Many properties whose names previously began with `spring.data.mongodb` now begin with `spring.mongodb`:
 
 * `spring.mongodb.additional-hosts`
 * `spring.mongodb.authentication-database`
