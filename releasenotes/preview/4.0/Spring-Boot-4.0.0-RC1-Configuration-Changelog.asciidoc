@@ -1,8 +1,8 @@
-Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
+Configuration property changes between `4.0.0-M3` and `4.0.0-RC1`
 
 
 
-== Deprecated in 4.0.0-SNAPSHOT
+== Deprecated in 4.0.0-RC1
 
 |======================
 | Key | Replacement | Reason
@@ -50,10 +50,14 @@ Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
 
 
 
-== Added in 4.0.0-SNAPSHOT
+== Added in 4.0.0-RC1
 
 |======================
 | Key | Default value | Description
+
+| `spring.batch.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
 
 | `spring.data.redis.masterreplica.nodes`
 |
@@ -99,6 +103,10 @@ Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
 |
 | HTTP Service Client definitions
 
+| `spring.integration.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
+
 | `spring.jackson.cbor.read`
 |
 | Jackson on/off token reader features that are specific to CBOR.
@@ -127,17 +135,77 @@ Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
 | `false`
 | Whether to configure Jackson 3 with the same defaults as Spring Boot previously used for Jackson 2.
 
+| `spring.jackson2.constructor-detector` (deprecated)
+| `default`
+| Strategy to use to auto-detect constructor, and in particular behavior with single-argument constructors.
+
+| `spring.jackson2.datatype.enum` (deprecated)
+|
+| Jackson on/off features for enums.
+
+| `spring.jackson2.datatype.json-node` (deprecated)
+|
+| Jackson on/off features for JsonNodes.
+
+| `spring.jackson2.date-format` (deprecated)
+|
+| Date format string or a fully-qualified date format class name.
+
+| `spring.jackson2.default-leniency` (deprecated)
+|
+| Global default setting (if any) for leniency.
+
+| `spring.jackson2.default-property-inclusion` (deprecated)
+|
+| Controls the inclusion of properties during serialization.
+
+| `spring.jackson2.deserialization` (deprecated)
+|
+| Jackson on/off features that affect the way Java objects are deserialized.
+
+| `spring.jackson2.generator` (deprecated)
+|
+| Jackson on/off features for generators.
+
+| `spring.jackson2.locale` (deprecated)
+|
+| Locale used for formatting.
+
+| `spring.jackson2.mapper` (deprecated)
+|
+| Jackson general purpose on/off features.
+
+| `spring.jackson2.parser` (deprecated)
+|
+| Jackson on/off features for parsers.
+
+| `spring.jackson2.property-naming-strategy` (deprecated)
+|
+| One of the constants on Jackson's PropertyNamingStrategies.
+
+| `spring.jackson2.serialization` (deprecated)
+|
+| Jackson on/off features that affect the way Java objects are serialized.
+
+| `spring.jackson2.time-zone` (deprecated)
+|
+| Time zone used when formatting dates.
+
+| `spring.jackson2.visibility` (deprecated)
+|
+| Jackson visibility thresholds that can be used to limit which methods (and fields) are auto-detected.
+
 | `spring.mongodb.representation.uuid`
 | `unspecified`
 | Representation to use when converting a UUID to a BSON binary value.
 
+| `spring.quartz.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
+
 | `spring.rsocket.preferred-mapper`
 | `jackson`
 | Preferred JSON and CBOR mapper to use.
-
-| `spring.session.data.mongodb.collection-name`
-| `sessions`
-| Collection name used to store sessions.
 
 | `spring.session.data.redis.cleanup-cron`
 | `0 * * * * *`
@@ -163,124 +231,56 @@ Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
 | `on-set-attribute`
 | Sessions save mode.
 
+| `spring.session.jdbc.continue-on-error`
+| `true`
+| Whether initialization should continue when an error occurs when applying a schema script.
+
 | `spring.test.jsontesters.enabled`
 | `true`
 | Whether auto-configuration of JSON testers is enabled.
+
+| `spring.test.metrics.export`
+| `false`
+| Whether metrics export should be auto-configured in tests.
+
+| `spring.test.mockmvc.webclient.enabled`
+| `true`
+| Whether HTMLUnit's WebClient should be auto-configured when it's on the classpath.
+
+| `spring.test.mockmvc.webdriver.enabled`
+| `true`
+| Whether Selenium's WebDriver should be auto-configured when it's on the classpath.
+
+| `spring.test.tracing.export`
+| `false`
+| Whether tracing export should be auto-configured in tests.
+
+| `spring.test.webclient.mockrestserviceserver.enabled`
+| `true`
+| Whether a MockRestServiceServer should be auto-configured.
+
+| `spring.test.webclient.register-rest-template`
+| `false`
+| Whether a RestTemplate bean should be registered.
+
+| `spring.test.webservice.client.mockserver.enabled`
+| `true`
+| Whether a MockWebServiceServer should be auto-configured.
+
+| `spring.test.webservice.client.register-web-service-template`
+| `false`
+| Whether a WebServiceTemplate bean should be registered.
 |======================
 
 
 
-== Removed in 4.0.0-SNAPSHOT
+== Removed in 4.0.0-RC1
 
 |======================
 | Key | Replacement | Reason
 
-| `management.endpoint.health.access`
-|
-|
-
-| `management.endpoint.health.cache.time-to-live`
-|
-|
-
-| `management.endpoint.health.group`
-|
-|
-
-| `management.endpoint.health.logging.slow-indicator-threshold`
-|
-|
-
-| `management.endpoint.health.probes.add-additional-paths`
-|
-|
-
-| `management.endpoint.health.probes.enabled`
-|
-|
-
-| `management.endpoint.health.roles`
-|
-|
-
-| `management.endpoint.health.show-components`
-|
-|
-
-| `management.endpoint.health.show-details`
-|
-|
-
-| `management.endpoint.health.status.http-mapping`
-|
-|
-
-| `management.endpoint.health.status.order`
-|
-|
-
-| `management.endpoint.health.validate-group-membership`
-|
-|
-
-| `management.health.defaults.enabled`
-|
-|
-
-| `management.health.diskspace.enabled`
-|
-|
-
-| `management.health.diskspace.path`
-|
-|
-
-| `management.health.diskspace.threshold`
-|
-|
-
-| `management.health.livenessstate.enabled`
-|
-|
-
-| `management.health.ping.enabled`
-|
-|
-
-| `management.health.readinessstate.enabled`
-|
-|
-
-| `management.health.ssl.certificate-validity-warning-threshold`
-|
-|
-
-| `management.health.ssl.enabled`
-|
-|
-
-| `spring.batch.jdbc.initialize-schema`
-|
-|
-
-| `spring.batch.jdbc.isolation-level-for-create`
-|
-|
-
-| `spring.batch.jdbc.platform`
-|
-|
-
-| `spring.batch.jdbc.schema`
-|
-|
-
-| `spring.batch.jdbc.table-prefix`
-|
-|
-
-| `spring.batch.jdbc.validate-transaction-state`
-|
+| `management.observations.long-task-timer.enabled`
+| `management.metrics.observations.ignored-meters`
 |
 
 | `spring.http.client.restclient.apiversion.default`
@@ -487,39 +487,67 @@ Configuration property changes between `4.0.0-M3` and `4.0.0-SNAPSHOT`
 |
 |
 
-| `spring.test.database.replace`
+| `spring.jackson.generator`
+|
+| Partially replaced by 'spring.jackson.json.read'.
+
+| `spring.jackson.parser`
+|
+| Partially replaced by 'spring.jackson.json.write'.
+
+| `spring.jackson.read`
+| `spring.jackson.json.read`
+|
+
+| `spring.jackson.write`
+| `spring.jackson.json.write`
+|
+
+| `spring.neo4j.pool.metrics-enabled`
+|
+| Use 'management.metrics.enable' to restrict certain metrics.
+
+| `spring.session.hazelcast.flush-mode`
 |
 |
 
-| `spring.test.mockmvc.add-filters`
+| `spring.session.hazelcast.map-name`
 |
 |
 
-| `spring.test.mockmvc.print`
+| `spring.session.hazelcast.save-mode`
 |
 |
 
-| `spring.test.mockmvc.print-only-on-failure`
+| `spring.session.mongodb.collection-name`
 |
+|
+
+| `spring.session.redis.cleanup-cron`
+| `spring.session.data.redis.cleanup-cron`
+|
+
+| `spring.session.redis.configure-action`
+| `spring.session.data.redis.configure-action`
+|
+
+| `spring.session.redis.flush-mode`
+| `spring.session.data.redis.flush-mode`
+|
+
+| `spring.session.redis.namespace`
+| `spring.session.data.redis.namespace`
+|
+
+| `spring.session.redis.repository-type`
+| `spring.session.data.redis.repository-type`
+|
+
+| `spring.session.redis.save-mode`
+| `spring.session.data.redis.save-mode`
 |
 
 | `spring.test.observability.auto-configure`
 |
-|
-
-| `spring.test.restdocs.uri-host`
-|
-|
-
-| `spring.test.restdocs.uri-port`
-|
-|
-
-| `spring.test.restdocs.uri-scheme`
-|
-|
-
-| `spring.test.webtestclient.timeout`
-|
-|
+| Superseded by 'spring.test.metrics.export' and 'spring.test.tracing.export'.
 |======================
