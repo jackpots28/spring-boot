@@ -567,11 +567,11 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 3+| *_Spring Data Modules_*
 
 | Spring Data Cassandra
-| `spring-boot-data-cassandra` or `spring-boot-starter-data-cassandra-reactive`
+| `spring-boot-data-cassandra`
 | `spring-boot-data-cassandra-test`
 
 | Spring Data Couchbase
-| `spring-boot-data-couchbase` or `spring-boot-starter-data-couchbase-reactive`
+| `spring-boot-data-couchbase`
 | `spring-boot-data-couchbase-test`
 
 | Spring Data Elasticsearch
@@ -591,7 +591,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | `spring-boot-data-ldap-test`
 
 | Spring Data MongoDB
-| `spring-boot-data-mongodb` or `spring-boot-starter-data-mongodb-reactive`
+| `spring-boot-data-mongodb`
 | `spring-boot-data-mongodb-test`
 
 | Spring Data Neo4J
@@ -603,7 +603,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | `spring-boot-data-r2dbc-test`
 
 | Spring Data Redis
-| `spring-boot-data-redis` or `spring-boot-starter-data-redis-reactive`
+| `spring-boot-data-redis`
 | `spring-boot-data-redis-test`
 
 | Spring Data REST
