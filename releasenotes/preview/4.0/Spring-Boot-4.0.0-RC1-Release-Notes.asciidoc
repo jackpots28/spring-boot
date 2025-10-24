@@ -146,6 +146,14 @@ Spring Boot now checks on startup if native image is supporting at least Java 25
 
 
 
+=== Testcontainers 2.0
+This release upgrades to Testcontainers 2.0.
+All modules are prefixed with `testcontainers-` and containers classes are relocated to a package matching the name of the module.
+
+See https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0[the release notes] for more details.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
