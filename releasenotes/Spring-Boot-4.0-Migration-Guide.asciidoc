@@ -35,7 +35,7 @@ You can review {previous-docs}/appendix/dependency-versions/coordinates.html[dep
 Spring Boot 4.0 requires Java 17 or later.
 Using the latest LTS release of Java is encouraged.
 
-Spring Boot application can also be developed using Kotlin where v2.2 or later must be used.
+Spring Boot applications can also be developed using Kotlin where v2.2 or later must be used.
 
 If you're using GraalVM's native-image, v25 or later must be used.
 
@@ -764,7 +764,7 @@ To use the classic starters, update your build as follows:
 | `spring-boot-starter-test-classic`
 |===
 
-NOTE: We recommend that you eventually migrating your application away from using the classic starters.
+NOTE: We recommend that you eventually migrate your application away from using the classic starters.
 
 
 
@@ -799,7 +799,7 @@ You should update your POM as follows:
 ==== Package Organization
 
 The modularization also has an impact on the package structure of the project.
-Each module now starts with a dedicated `org.springframework.<module>`.
+Each module now starts with a dedicated `org.springframework.boot.<module>`.
 Depending on the scope of the module, it can contain APIs, auto-configurations, actuator-related support, etc.
 
 
@@ -829,7 +829,7 @@ For console log, we use the `Console#charset()` if it is available, otherwise we
 
 ==== BootstrapRegistry and EnvironmentPostProcessor package changes
 
-The `BootstrapRegistry` and related classes have moved form `org.springframework.boot` to `org.springframework.boot.bootstrap`.
+The `BootstrapRegistry` and related classes have moved from `org.springframework.boot` to `org.springframework.boot.bootstrap`.
 The `EnvironmentPostProcessor` interface has also moved from `org.springframework.boot.env` to `org.springframework.boot`.
 
 If you have deep integrations with Spring Boot you may need to update both your code and your `spring.factories` files.
@@ -881,7 +881,7 @@ If you want to use live reload please set `spring.devtools.livereload.enabled` t
 ==== Optional Dependencies in Maven
 
 Optional dependencies are no longer included in uber jars.
-If you need them, you can use the configuration setting `<includeOptional>true</includeOptional>`
+If you need them, you can use the configuration setting `<includeOptional>true</includeOptional>`.
 
 
 ==== AOP Starter POM
