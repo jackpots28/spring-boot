@@ -1,0 +1,50 @@
+:boot-docs: https://docs.spring.io/spring-boot/4.0-SNAPSHOT
+:framework-docs: https://docs.spring.io/spring-framework/reference/7.0
+:framework-api-docs: https://docs.spring.io/spring-framework/docs/7.0.x-SNAPSHOT/javadoc-api/org/springframework
+
+= Spring Boot 4.0.0-RC2 Release Notes
+
+For changes in earlier milestones, please refer to:
+
+- link:Spring-Boot-4.0.0-RC1-Release-Notes[v4.0.0-RC1]
+- link:Spring-Boot-4.0.0-M3-Release-Notes[v4.0.0-M3]
+- link:Spring-Boot-4.0.0-M2-Release-Notes[v4.0.0-M2]
+- link:Spring-Boot-4.0.0-M1-Release-Notes[v4.0.0-M1]
+
+
+
+== Upgrading from Spring Boot 3.5
+
+
+
+=== Migration Guide
+
+To help with upgrading, a https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide[migration guide] is available.
+
+
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-4.0.0-RC2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Dependency Upgrades
+
+Spring Boot 4.0.0-RC2 moves to new versions of several Spring projects:
+
+*
+
+A few third-party dependencies have also been updated:
+
+* https://www.elastic.co/docs/release-notes/elasticsearch/clients/java/9-2-0[Elasticsearch Client 9.2]
+
+
+=== Miscellaneous
+
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+*
+
+== Deprecations in Spring Boot 4.0.0-RC2
+
+* None
