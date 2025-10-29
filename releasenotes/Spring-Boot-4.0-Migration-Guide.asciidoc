@@ -39,7 +39,10 @@ Spring Boot applications can also be developed using Kotlin where v2.2 or later 
 
 If you're using GraalVM's native-image, v25 or later must be used.
 
-If you manage dependencies directly, you also need to ensure that you use Spring Framework 7.x.
+Spring Boot 4 is based on Jakarta EE 11 and requires a Servlet 6.1 baseline.
+
+If you manage dependencies directly, make sure you update them accordingly.
+In particular, you must use Spring Framework 7.x.
 
 
 
@@ -61,7 +64,7 @@ The features have been removed from this release and are no longer available
 
 ==== Jersey
 
-Spring Boot 4 is based on Jakarta EE 11 and we don't yet have a suitable Jersey release to consume.
+There isn't a suitable Jersey release to consume at this time.
 Jersey 4 will support EE 11, but its release schedule is uncertain. 
 Jersey also has not yet published a timeline for when Jackson 3 will be supported.
 
@@ -116,16 +119,23 @@ Spring Boot's Spock integration has been removed as Spock does not yet support G
 
 === Module Dependencies
 
-Spring Boot 4.0 has a new modular design and now ships smaller focused modules rather than several large jars.
+Spring Boot 4.0 has https://spring.io/blog/2025/10/28/modularizing-spring-boot/[a new modular design] and now ships smaller focused modules rather than several large jars.
 If your application uses Spring Boot "`starter`" POMs, most of your dependencies should be correct and your application will work as before.
 
-You may, however, face issues if you use a technology that previously had no "`starter`" POM.
+Extra care is required for the test infrastructure as it has been modularized as well.
+You may face issue if you use a technology that previously had no "`starter`" POM.
 You will also need to make dependency modifications if your current application doesn't use Spring Boot "`starter`" POMs.
 
 
 
 ==== Starters
 
+This release harmonizes the use of starters in two ways:
+
+* Most technologies covered by Spring Boot have a dedicated starter.
+* Each starter has a test starter companion.
+
+Reviewing your test dependencies is import.
 The following table shows the "`starter`" POM you should be using to support a specific technology:
 
 
@@ -755,7 +765,7 @@ This provides a setup very similar to the previous generation of Spring Boot whe
 To use the classic starters, update your build as follows:
 
 |===
-| Previous Starter | Classic Equivelent
+| Previous Starter | Classic Equivalent
 
 | `spring-boot-starter`
 | `spring-boot-starter-classic`
@@ -959,7 +969,7 @@ The JSON-specific `spring.jackson.read.\*` and `spring.jackson.write.*` properti
 
 
 
-==== Jackson 2 Compatibily
+==== Jackson 2 Compatibility
 
 To help with migrating from Jackson 2 to Jackson 3, the `spring.jackson.use-jackson2-defaults` property has been introduced. 
 When set to `true`, the auto-configured `JsonMapper` will have defaults that align as closely as possible with those of Jackson 2 in Spring Boot 3.x.
@@ -986,7 +996,7 @@ implementation("org.springframework.boot:spring-boot-jackson2")
 ----
 
 Jackson 2 properties are available under `spring.jackson2`.
-These are equivelent to the `spring.jackson` properties provided by Spring Boot 3.5.
+These are equivalent to the `spring.jackson` properties provided by Spring Boot 3.5.
 
 
 
@@ -1070,6 +1080,7 @@ The `spring.dao.exceptiontranslation.enabled` property is no longer supported.
 Please use `spring.persistence.exceptiontranslation.enabled` instead.
 
 
+
 ==== MongoDB
 
 Some properties for configuring MongoDB have been updated so that their names reflect whether or not Spring Data MongoDB is required.
@@ -1103,12 +1114,15 @@ The following properties that require Spring Data MongoDB are unchanged:
 * `spring.data.mongodb.gridfs.database`
 * `spring.data.mongodb.repositories.type`
 
+
+
 ===== MongoDB UUID and BigDecimal Representations
 
 Spring Data MongoDB no longer provide defaults for `UUID` and `BigInteger`/`BigDecimal` representations.
 This aligns with the driver recommendation to not favor a particular representation for `UUID` or `BigInteger`/`BigDecimal` to avoid representation changes caused by upgrades to a newer Spring Data version.
 
 An explicit configuration is expected and the representations can be set using the `spring.mongodb.representation.uuid` and `spring.data.mongodb.representation.big-decimal` properties, respectively.
+
 
 
 ==== Hibernate Dependency Management
@@ -1128,6 +1142,7 @@ The dependency management for Hibernate has been harmonized to take relocations 
 
 Spring Boot's `StreamBuilderFactoryBeanCustomizer` has been removed in favor of Spring Kafka's `StreamsBuilderFactoryBeanConfigurer`.
 When migrating to the new configurer, be aware that it implements `Ordered` with a default value of `0`.
+
 
 
 ==== Spring Kafka Retry Features
@@ -1153,12 +1168,14 @@ If you were using `RabbitRetryTemplateCustomizer` to customize the retry setting
 === Upgrading Testing Features
 
 
+
 ==== Mockito Captor and Mock Annotations
 
 The `MockitoTestExecutionListener` deprecated in Spring Boot 3.4 has been removed in this release.
 This might catch a few users out since the listener was only indirectly used and so deprecation warnings were easy to miss.
 
 If you find your `@Mock` or `@Captor` annotated fields aren't working as expected, you should use `MockitoExtension` from Mockito itself.
+
 
 
 ==== Using MockMVC and @SpringBootTest
