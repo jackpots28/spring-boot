@@ -1183,6 +1183,10 @@ If you find your `@Mock` or `@Captor` annotated fields aren't working as expecte
 Using the `@SpringBootTest` annotation will no longer provide any MockMVC support.
 If you want to use MockMVC in your tests you should now add an `@AutoConfigureMockMvc` annotation to the test class.
 
+In addition, HtmlUnit specific settings have now moved under an `htmlUnit` attribute.
+For example, in Spring Boot 3.5 you may have used `@AutoConfigureMockMvc(webClientEnabled=false, webDriverEnabled=false)` to disable HtmlUnit features.
+In Spring Boot 4.0 you'd use `@AutoConfigureMockMvc(htmlUnit = @HtmlUnit(webClient = false, webDriver = false))`.
+
 
 
 ==== Using WebClient or TestRestTemplate and @SpringBootTest
