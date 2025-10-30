@@ -10,10 +10,34 @@ _None_.
 
 == Added in 4.0.0-SNAPSHOT
 
-_None_.
+|======================
+| Key | Default value | Description
+
+| `spring.test.mockmvc.htmlunit.url`
+| `http://localhost`
+| URL to use when HtmlUnit expands relative paths.
+
+| `spring.test.mockmvc.htmlunit.webclient.enabled`
+| `true`
+| Whether HTMLUnit's WebClient should be auto-configured when it's on the classpath.
+
+| `spring.test.mockmvc.htmlunit.webdriver.enabled`
+| `true`
+| Whether Selenium's WebDriver should be auto-configured when it's on the classpath.
+|======================
 
 
 
 == Removed in 4.0.0-SNAPSHOT
 
-_None_.
+|======================
+| Key | Replacement | Reason
+
+| `spring.test.mockmvc.webclient.enabled`
+| `spring.test.mockmvc.htmlunit.webclient.enabled`
+|
+
+| `spring.test.mockmvc.webdriver.enabled`
+| `spring.test.mockmvc.htmlunit.webdriver.enabled`
+|
+|======================
