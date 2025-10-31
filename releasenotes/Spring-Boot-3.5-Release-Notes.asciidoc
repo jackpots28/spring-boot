@@ -92,6 +92,32 @@ public class MyConfiguration {
 }
 ----
 
+If you are providing an `AsyncConfigurer` bean to configure the `AsyncUncaughtExceptionHandler` you can use the above or configure the executor explicitly:
+
+[source,java]
+----
+@Configuration
+public class MyConfiguration {
+
+	@Bean
+	AsyncConfigurer yourAsyncConfigurer(BeanFactory beanFactory) {
+		return new AsyncConfigurer() {
+			@Override
+			public Executor getAsyncExecutor() {
+				return beanFactory.getBean(TaskExecutionAutoConfiguration.APPLICATION_TASK_EXECUTOR_BEAN_NAME,
+						Executor.class);
+			}
+
+			@Override
+			public AsyncUncaughtExceptionHandler getAsyncUncaughtExceptionHandler() {
+				// your customization
+			}
+		};
+	}
+
+}
+----
+
 
 
 === Groovy Template Configuration Properties
