@@ -36,8 +36,8 @@ While working on this, we've also fixed some naming inconsistencies regarding pr
 
 * The property enabling tracing export has been changed from `management.{name}.tracing.export.enabled` to `management.tracing.export.{name}.enabled`.
 * The property enabling logging export has been changed from `management.{name}.logging.export.enabled` to `management.logging.export.{name}.enabled`.
-* The properties controlling logging export over OTLP have been renamed from `management.opentelemetry.logging.export.**` to `management.opentelemetry.logging.export.otlp.**`
-* Zipkin properties have been renamed from `management.zipkin.tracing.**` to `management.tracing.export.zipkin.**`
+* The properties controlling logging export over OTLP have been renamed from `+management.opentelemetry.logging.export.*+` to `+management.opentelemetry.logging.export.otlp.*+`
+* Zipkin properties have been renamed from `+management.zipkin.tracing.*+` to `+management.tracing.export.zipkin.*+`
 
 
 
