@@ -62,15 +62,6 @@ Once you have reviewed the state of your project and its dependencies, upgrade t
 
 The features have been removed from this release and are no longer available
 
-==== Jersey
-
-There isn't a suitable Jersey release to consume at this time.
-Jersey 4 will support EE 11, but its release schedule is uncertain. 
-Jersey also has not yet published a timeline for when Jackson 3 will be supported.
-
-Given the above, we've decided to remove support for Jersey, for the time being at least.
-Reinstating support can be considered once there's a Jersey GA that supports Jakarta EE 11.
-
 
 
 ==== Undertow
@@ -189,6 +180,10 @@ The following table shows the "`starter`" POM you should be using to support a s
 | `spring-boot-starter-webclient-test`
 
 3+| *_Web Starters_*
+
+| Jersey
+| `spring-boot-starter-jersey`
+| `spring-boot-starter-jersey-test`
 
 | Spring GraphQL
 | `spring-boot-starter-graphql`
@@ -499,6 +494,10 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | `spring-boot-webclient-test`
 
 3+| *_Web Modules_*
+
+| Jersey
+| `spring-boot-jersey`
+| _none_
 
 | Spring GraphQL
 | `spring-boot-graphql`
@@ -1051,6 +1050,12 @@ This release deprecates Spring Boot's `HttpMessageConverters` because https://gi
 `HttpMessageConverters` had several issues, including the fact that it conflates client and server converters.
 
 If your application declares a custom `org.springframework.boot.http.converter.autoconfigure.HttpMessageConverters` bean, this is still supported but the type itself is deprecated. Instead, your application can declare one or more `ClientHttpMessageConvertersCustomizer` and `ServerHttpMessageConvertersCustomizer` that will let you customize converters in a flexible way.
+
+
+
+=== Jersey
+Spring Boot 4.0 supports Jersey 4.0 which does not yet support Jackson 3.
+To process JSON with Jersey, use `spring-boot-jackson2` either in place of or alongside `spring-boot-jackson`.
 
 
 
