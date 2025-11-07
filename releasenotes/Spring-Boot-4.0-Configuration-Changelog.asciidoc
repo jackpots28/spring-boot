@@ -1,4 +1,4 @@
-Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
+Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 
 
 
@@ -59,9 +59,17 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 |
 | Whether to enable console-based logging.
 
+| `management.brave.tracing.span-joining-supported`
+| `false`
+| Whether the propagation type and tracing backend support sharing the span ID between client and server spans.
+
 | `management.health.mongodb.enabled`
 | `true`
 | Whether to enable MongoDB health check.
+
+| `management.logging.export.otlp.enabled`
+| `true`
+| Whether auto-configuration of logging is enabled to export logs over OTLP.
 
 | `management.metrics.mongodb.command.enabled`
 | `true`
@@ -75,33 +83,73 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 |
 | Meters that should be ignored when recoding observations.
 
-| `management.opentelemetry.logging.export.compression`
+| `management.opentelemetry.logging.export.otlp.compression`
 | `none`
 | Method used to compress the payload.
 
-| `management.opentelemetry.logging.export.connect-timeout`
+| `management.opentelemetry.logging.export.otlp.connect-timeout`
 | `10s`
 | Connect timeout for the OTel collector connection.
 
-| `management.opentelemetry.logging.export.enabled`
-|
-| Whether auto-configuration of logging is enabled to export logs over OTLP.
-
-| `management.opentelemetry.logging.export.endpoint`
+| `management.opentelemetry.logging.export.otlp.endpoint`
 |
 | URL to the OTel collector's HTTP API.
 
-| `management.opentelemetry.logging.export.headers`
+| `management.opentelemetry.logging.export.otlp.headers`
 |
 | Custom HTTP headers you want to pass to the collector, for example auth headers.
 
-| `management.opentelemetry.logging.export.timeout`
+| `management.opentelemetry.logging.export.otlp.timeout`
 | `10s`
 | Call timeout for the OTel Collector to process an exported batch of data.
 
-| `management.opentelemetry.logging.export.transport`
+| `management.opentelemetry.logging.export.otlp.transport`
 | `http`
 | Transport used to send the logs.
+
+| `management.opentelemetry.tracing.export.include-unsampled`
+| `false`
+| Whether unsampled spans should be exported.
+
+| `management.opentelemetry.tracing.export.max-batch-size`
+| `512`
+| Maximum batch size for each export.
+
+| `management.opentelemetry.tracing.export.max-queue-size`
+| `2048`
+| Maximum number of spans that are kept in the queue before they will be dropped.
+
+| `management.opentelemetry.tracing.export.otlp.compression`
+| `none`
+| Method used to compress the payload.
+
+| `management.opentelemetry.tracing.export.otlp.connect-timeout`
+| `10s`
+| Connect timeout for the OTel collector connection.
+
+| `management.opentelemetry.tracing.export.otlp.endpoint`
+|
+| URL to the OTel collector's HTTP API.
+
+| `management.opentelemetry.tracing.export.otlp.headers`
+|
+| Custom HTTP headers you want to pass to the collector, for example auth headers.
+
+| `management.opentelemetry.tracing.export.otlp.timeout`
+| `10s`
+| Call timeout for the OTel Collector to process an exported batch of data.
+
+| `management.opentelemetry.tracing.export.otlp.transport`
+| `http`
+| Transport used to send the spans.
+
+| `management.opentelemetry.tracing.export.schedule-delay`
+| `5s`
+| The delay interval between two consecutive exports.
+
+| `management.opentelemetry.tracing.export.timeout`
+| `30s`
+| Maximum time an export will be allowed to run before being cancelled.
 
 | `management.stackdriver.metrics.export.auto-create-metric-descriptors`
 | `true`
@@ -110,6 +158,30 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `management.tracing.export.enabled`
 | `true`
 | Whether auto-configuration of tracing is enabled to export and propagate traces.
+
+| `management.tracing.export.otlp.enabled`
+| `true`
+| Whether auto-configuration of tracing is enabled to export OTLP traces.
+
+| `management.tracing.export.zipkin.connect-timeout`
+| `1s`
+| Connection timeout for requests to Zipkin.
+
+| `management.tracing.export.zipkin.enabled`
+| `true`
+| Whether auto-configuration of tracing is enabled to export Zipkin traces.
+
+| `management.tracing.export.zipkin.encoding`
+| `json`
+| How to encode the POST body to the Zipkin API.
+
+| `management.tracing.export.zipkin.endpoint`
+| `http://localhost:9411/api/v2/spans`
+| URL to the Zipkin API.
+
+| `management.tracing.export.zipkin.read-timeout`
+| `10s`
+| Read timeout for requests to Zipkin.
 
 | `server.tomcat.resource.cache-max-size`
 | `10MB`
@@ -222,6 +294,14 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `spring.jackson.use-jackson2-defaults`
 | `false`
 | Whether to configure Jackson 3 with the same defaults as Spring Boot previously used for Jackson 2.
+
+| `spring.jackson.xml.read`
+|
+| Jackson on/off token reader features that are specific to XML.
+
+| `spring.jackson.xml.write`
+|
+| Jackson on/off token writer features that are specific to XML.
 
 | `spring.jackson2.constructor-detector` (deprecated)
 | `default`
@@ -439,6 +519,18 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `false`
 | Whether metrics export should be auto-configured in tests.
 
+| `spring.test.mockmvc.htmlunit.url`
+| `http://localhost`
+| URL to use when HtmlUnit expands relative paths.
+
+| `spring.test.mockmvc.htmlunit.webclient.enabled`
+| `true`
+| Whether HTMLUnit's WebClient should be auto-configured when it's on the classpath.
+
+| `spring.test.mockmvc.htmlunit.webdriver.enabled`
+| `true`
+| Whether Selenium's WebDriver should be auto-configured when it's on the classpath.
+
 | `spring.test.tracing.export`
 | `false`
 | Whether tracing export should be auto-configured in tests.
@@ -591,10 +683,6 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `management.endpoint.health.probes.enabled`
 |
 
-| `management.logging.export.enabled`
-| `management.opentelemetry.logging.export.enabled`
-|
-
 | `management.metrics.mongo.command.enabled`
 | `management.metrics.mongodb.command.enabled`
 |
@@ -608,35 +696,63 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 |
 
 | `management.otlp.logging`
-| `management.opentelemetry.logging.export`
+| `management.opentelemetry.logging.export.otlp`
 |
 
 | `management.otlp.logging.compression`
-| `management.opentelemetry.logging.export.compression`
+| `management.opentelemetry.logging.export.otlp.compression`
 |
 
 | `management.otlp.logging.connect-timeout`
-| `management.opentelemetry.logging.export.connect-timeout`
+| `management.opentelemetry.logging.export.otlp.connect-timeout`
 |
 
 | `management.otlp.logging.endpoint`
-| `management.opentelemetry.logging.export.endpoint`
+| `management.opentelemetry.logging.export.otlp.endpoint`
 |
 
 | `management.otlp.logging.export.enabled`
-| `management.opentelemetry.logging.export.enabled`
+| `management.logging.export.otlp.enabled`
 |
 
 | `management.otlp.logging.headers`
-| `management.opentelemetry.logging.export.headers`
+| `management.opentelemetry.logging.export.otlp.headers`
 |
 
 | `management.otlp.logging.timeout`
-| `management.opentelemetry.logging.export.timeout`
+| `management.opentelemetry.logging.export.otlp.timeout`
 |
 
 | `management.otlp.logging.transport`
-| `management.opentelemetry.logging.export.transport`
+| `management.opentelemetry.logging.export.otlp.transport`
+|
+
+| `management.otlp.tracing.compression`
+| `management.opentelemetry.tracing.export.otlp.compression`
+|
+
+| `management.otlp.tracing.connect-timeout`
+| `management.opentelemetry.tracing.export.otlp.connect-timeout`
+|
+
+| `management.otlp.tracing.endpoint`
+| `management.opentelemetry.tracing.export.otlp.endpoint`
+|
+
+| `management.otlp.tracing.export.enabled`
+| `management.tracing.export.otlp.enabled`
+|
+
+| `management.otlp.tracing.headers`
+| `management.opentelemetry.tracing.export.otlp.headers`
+|
+
+| `management.otlp.tracing.timeout`
+| `management.opentelemetry.tracing.export.otlp.timeout`
+|
+
+| `management.otlp.tracing.transport`
+| `management.opentelemetry.tracing.export.otlp.transport`
 |
 
 | `management.server.undertow.accesslog.prefix`
@@ -679,8 +795,32 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 |
 | Deprecated in Micrometer 1.15.0
 
-| `management.tracing.enabled`
+| `management.tracing.brave.span-joining-supported`
+| `management.brave.tracing.span-joining-supported`
 |
+
+| `management.tracing.enabled`
+| `management.tracing.export.enabled`
+|
+
+| `management.tracing.opentelemetry.export.include-unsampled`
+| `management.opentelemetry.tracing.export.include-unsampled`
+|
+
+| `management.tracing.opentelemetry.export.max-batch-size`
+| `management.opentelemetry.tracing.export.max-batch-size`
+|
+
+| `management.tracing.opentelemetry.export.max-queue-size`
+| `management.opentelemetry.tracing.export.max-queue-size`
+|
+
+| `management.tracing.opentelemetry.export.schedule-delay`
+| `management.opentelemetry.tracing.export.schedule-delay`
+|
+
+| `management.tracing.opentelemetry.export.timeout`
+| `management.opentelemetry.tracing.export.timeout`
 |
 
 | `management.wavefront.api-token`
@@ -778,6 +918,26 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `management.wavefront.uri`
 |
 | Wavefront is end-of-life.
+
+| `management.zipkin.tracing.connect-timeout`
+| `management.tracing.export.zipkin.connect-timeout`
+|
+
+| `management.zipkin.tracing.encoding`
+| `management.tracing.export.zipkin.encoding`
+|
+
+| `management.zipkin.tracing.endpoint`
+| `management.tracing.export.zipkin.endpoint`
+|
+
+| `management.zipkin.tracing.export.enabled`
+| `management.tracing.export.zipkin.enabled`
+|
+
+| `management.zipkin.tracing.read-timeout`
+| `management.tracing.export.zipkin.read-timeout`
+|
 
 | `server.servlet.encoding.charset`
 | `spring.servlet.encoding.charset`
@@ -983,6 +1143,10 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `spring.flyway.sqlserver.kerberos-login-file`
 |
 
+| `spring.freemarker.enabled`
+|
+| No longer required.
+
 | `spring.graphql.path`
 | `spring.graphql.http.path`
 |
@@ -990,6 +1154,10 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `spring.graphql.sse.timeout`
 | `spring.graphql.http.sse.timeout`
 |
+
+| `spring.groovy.template.enabled`
+|
+| No longer required.
 
 | `spring.jackson.generator`
 |
@@ -1007,29 +1175,13 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `spring.jackson.json.write`
 |
 
-| `spring.jersey.application-path`
-|
-|
-
-| `spring.jersey.filter.order`
-|
-|
-
-| `spring.jersey.init`
-|
-|
-
-| `spring.jersey.servlet.load-on-startup`
-|
-|
-
-| `spring.jersey.type`
-|
-|
-
 | `spring.kafka.retry.topic.backoff.random`
 | `spring.kafka.retry.topic.backoff.jitter`
 |
+
+| `spring.mustache.enabled`
+|
+| No longer required.
 
 | `spring.neo4j.pool.metrics-enabled`
 |
@@ -1075,7 +1227,19 @@ Configuration property changes between `3.5.7-SNAPSHOT` and `4.0.0-SNAPSHOT`
 | `spring.session.data.redis.save-mode`
 |
 
+| `spring.test.mockmvc.webclient.enabled`
+| `spring.test.mockmvc.htmlunit.webclient.enabled`
+|
+
+| `spring.test.mockmvc.webdriver.enabled`
+| `spring.test.mockmvc.htmlunit.webdriver.enabled`
+|
+
 | `spring.test.observability.auto-configure`
 |
 | Superseded by 'spring.test.metrics.export' and 'spring.test.tracing.export'.
+
+| `spring.thymeleaf.enabled`
+|
+| No longer required.
 |======================
