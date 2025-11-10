@@ -996,6 +996,7 @@ implementation("org.springframework.boot:spring-boot-jackson2")
 
 Jackson 2 properties are available under `spring.jackson2`.
 These are equivalent to the `spring.jackson` properties provided by Spring Boot 3.5.
+Refer to the {docs}/reference/features/json.html#features.json.jackson2[reference documentation] for more information on using and configuring Jackson 2 with Spring Boot 4.
 
 
 
