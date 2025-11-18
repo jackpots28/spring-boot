@@ -433,6 +433,10 @@ The following table shows the "`starter`" POM you should be using to support a s
 | `spring-boot-starter-actuator`
 | `spring-boot-starter-actuator-test`
 
+| Micrometer Metrics
+| `spring-boot-starter-micrometer-metrics`
+| `spring-boot-starter-micrometer-metrics-test`
+
 | OpenTelemetry
 | `spring-boot-starter-opentelemetry`
 | `spring-boot-starter-opentelemetry-test`
