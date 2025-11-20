@@ -6,9 +6,6 @@
 
 This document is meant to help you migrate your application to Spring Boot 4.0.
 
-NOTE: This is a preview draft of the migration guide.
-It will be completed when Spring Boot 4.0.0 is released.
-
 
 
 == Before You Start

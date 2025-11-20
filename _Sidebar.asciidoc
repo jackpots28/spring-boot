@@ -19,7 +19,7 @@ link:Spring-Boot-Older-Release-Notes[**Older Versions**]
 
 ## Migration Guides
 
-link:Spring-Boot-4.0-Migration-Guide[**v3.5 -> v4.0** (preview)]
+link:Spring-Boot-4.0-Migration-Guide[**v3.5 -> v4.0**]
 
 link:Spring-Boot-3.0-Migration-Guide[**v2.7 -> v3.0**]
 
