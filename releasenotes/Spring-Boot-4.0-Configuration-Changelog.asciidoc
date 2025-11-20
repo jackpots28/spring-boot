@@ -63,6 +63,14 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 | `false`
 | Whether the propagation type and tracing backend support sharing the span ID between client and server spans.
 
+| `management.endpoints.jackson.isolated-json-mapper`
+| `true`
+| Whether to use an isolated JsonMapper to serialize endpoint JSON.
+
+| `management.endpoints.jackson2.isolated-object-mapper` (deprecated)
+| `true`
+| Whether to use an isolated object mapper to serialize endpoint JSON.
+
 | `management.health.mongodb.enabled`
 | `true`
 | Whether to enable MongoDB health check.
@@ -212,7 +220,7 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 | API key for authentication with Elasticsearch.
 
 | `spring.elasticsearch.restclient.sniffer.enabled`
-| `true`
+| `false`
 | Whether the sniffer is enabled.
 
 | `spring.flyway.callback-locations`
@@ -459,6 +467,18 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 | `true`
 | Whether initialization should continue when an error occurs when applying a schema script.
 
+| `spring.rabbitmq.listener.direct.retry.max-retries`
+| `3`
+| Maximum number of retry attempts to deliver a message.
+
+| `spring.rabbitmq.listener.simple.retry.max-retries`
+| `3`
+| Maximum number of retry attempts to deliver a message.
+
+| `spring.rabbitmq.template.retry.max-retries`
+| `3`
+| Maximum number of retry attempts to deliver a message.
+
 | `spring.rsocket.preferred-mapper`
 | `jackson`
 | Preferred JSON and CBOR mapper to use.
@@ -531,9 +551,41 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 | `true`
 | Whether Selenium's WebDriver should be auto-configured when it's on the classpath.
 
+| `spring.test.restclient.mockrestserviceserver.enabled`
+| `true`
+| Whether a MockRestServiceServer should be auto-configured.
+
 | `spring.test.tracing.export`
 | `false`
 | Whether tracing export should be auto-configured in tests.
+
+| `spring.web.error.include-binding-errors`
+| `never`
+| When to include "errors" attribute.
+
+| `spring.web.error.include-exception`
+| `false`
+| Include the "exception" attribute.
+
+| `spring.web.error.include-message`
+| `never`
+| When to include "message" attribute.
+
+| `spring.web.error.include-path`
+| `always`
+| When to include "path" attribute.
+
+| `spring.web.error.include-stacktrace`
+| `never`
+| When to include the "trace" attribute.
+
+| `spring.web.error.path`
+| `/error`
+| Path of the error controller.
+
+| `spring.web.error.whitelabel.enabled`
+| `true`
+| Whether to enable the default error page displayed in browsers in case of a server error.
 
 | `spring.webflux.apiversion.default`
 |
@@ -675,6 +727,10 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 | `management.endpoint.threaddump.access`
 |
 
+| `management.endpoints.jackson.isolated-object-mapper`
+|
+|
+
 | `management.health.mongo.enabled`
 | `management.health.mongodb.enabled`
 |
@@ -692,11 +748,7 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 |
 
 | `management.observations.long-task-timer.enabled`
-| `management.metrics.observations.ignored-meters`
 |
-
-| `management.otlp.logging`
-| `management.opentelemetry.logging.export.otlp`
 |
 
 | `management.otlp.logging.compression`
@@ -937,6 +989,34 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 
 | `management.zipkin.tracing.read-timeout`
 | `management.tracing.export.zipkin.read-timeout`
+|
+
+| `server.error.include-binding-errors`
+| `spring.web.error.include-binding-errors`
+|
+
+| `server.error.include-exception`
+| `spring.web.error.include-exception`
+|
+
+| `server.error.include-message`
+| `spring.web.error.include-message`
+|
+
+| `server.error.include-path`
+| `spring.web.error.include-path`
+|
+
+| `server.error.include-stacktrace`
+| `spring.web.error.include-stacktrace`
+|
+
+| `server.error.path`
+| `spring.web.error.path`
+|
+
+| `server.error.whitelabel.enabled`
+| `spring.web.error.whitelabel.enabled`
 |
 
 | `server.servlet.encoding.charset`
@@ -1187,6 +1267,18 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 |
 | Use 'management.metrics.enable' to restrict certain metrics.
 
+| `spring.rabbitmq.listener.direct.retry.max-attempts`
+|
+|
+
+| `spring.rabbitmq.listener.simple.retry.max-attempts`
+|
+|
+
+| `spring.rabbitmq.template.retry.max-attempts`
+|
+|
+
 | `spring.session.hazelcast.flush-mode`
 |
 |
@@ -1238,6 +1330,14 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 | `spring.test.observability.auto-configure`
 |
 | Superseded by 'spring.test.metrics.export' and 'spring.test.tracing.export'.
+
+| `spring.test.webclient.mockrestserviceserver.enabled`
+| `spring.test.restclient.mockrestserviceserver.enabled`
+|
+
+| `spring.test.webclient.register-rest-template`
+|
+|
 
 | `spring.thymeleaf.enabled`
 |
