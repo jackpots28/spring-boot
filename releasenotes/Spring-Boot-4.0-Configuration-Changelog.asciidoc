@@ -1,8 +1,8 @@
-Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
+Configuration property changes between `3.5.8` and `4.0.0`
 
 
 
-== Deprecated in 4.0.0-SNAPSHOT
+== Deprecated in 4.0.0
 
 |======================
 | Key | Replacement | Reason
@@ -50,7 +50,7 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 
 
 
-== Added in 4.0.0-SNAPSHOT
+== Added in 4.0.0
 
 |======================
 | Key | Default value | Description
@@ -622,7 +622,7 @@ Configuration property changes between `3.5.7` and `4.0.0-SNAPSHOT`
 
 
 
-== Removed in 4.0.0-SNAPSHOT
+== Removed in 4.0.0
 
 |======================
 | Key | Replacement | Reason
