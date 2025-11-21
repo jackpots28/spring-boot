@@ -132,8 +132,8 @@ A number of properties have also been renamed. See the link:Spring-Boot-4.0-Migr
 
 === Kotlin Serialization
 
-Spring Boot now ships a new "spring-boot-kotlin-serialization" module and corresponding "spring-boot-kotlin-serialization-starter" for Kotlin Serialization support.
-This will contribute a `Json` bean and configure it with the available `spring.kotlin.serialization.*` properties.
+Spring Boot now ships a new "spring-boot-kotlinx-serialization-json" module and corresponding "spring-boot-kotlinx-serialization-json-starter" for Kotlin Serialization support.
+This will contribute a `Json` bean and configure it with the available `spring.kotlinx.serialization.json.*` properties.
 Note that a `HttpMessageConverter` will be also contributed to the application and will be set ahead of other JSON converters (acting as fallbacks).
 
 
