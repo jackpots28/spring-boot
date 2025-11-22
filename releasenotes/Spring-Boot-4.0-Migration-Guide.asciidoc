@@ -96,7 +96,7 @@ As such, direct support for Spring Session Hazelcast has been removed from Sprin
 ==== Spring Session MongoDB
 
 Spring Session MongoDB is now under the https://spring.io/blog/2025/10/14/spring-session-mongodb-new-leadership[leadership of the MongoDB team].
-As such, direct support for Spring Session Hazelcast has been removed from Spring Boot itself.
+As such, direct support for Spring Session MongoDB has been removed from Spring Boot itself.
 
 
 === Spock Integration
