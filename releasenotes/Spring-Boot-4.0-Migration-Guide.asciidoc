@@ -25,6 +25,8 @@ Please take time to review any calls you might be making to deprecated methods a
 The move to Spring Boot 4 will upgrade a number of dependencies and might require work on your end.
 You can review {previous-docs}/appendix/dependency-versions/coordinates.html[dependency management for `3.5.x`] with {docs}/appendix/dependency-versions/coordinates.html[dependency management for `4.0.x`] to asses how your project is affected.
 
+You may also use dependencies that are not managed by Spring Boot (e.g. Spring Cloud). As your project defines an explicit version for those, identify the compatible version before upgrading.
+
 
 
 === Review System Requirements
