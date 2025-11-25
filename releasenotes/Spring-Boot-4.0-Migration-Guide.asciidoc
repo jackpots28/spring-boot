@@ -746,6 +746,31 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 
 3+| *_Production-Ready Modules_*
 
+| Health
+| `spring-boot-health`
+| _none_
+
+| Micrometer Metrics
+| `spring-boot-micrometer-metrics`
+| `spring-boot-starter-micrometer-metrics`
+
+| Micrometer Observation
+| `spring-boot-micrometer-observation`
+| _none_
+
+| Micrometer Tracing
+| `spring-boot-micrometer-tracing`
+| _none_
+
+| Micrometer Tracing Brave
+| `spring-boot-micrometer-tracing-brave`
+| _none_
+
+| Micrometer Tracing OpenTelemetry
+| `spring-boot-micrometer-tracing-opentelemetry`
+| _none_
+
+
 | OpenTelemetry
 | `spring-boot-opentelemetry`
 | _none_
