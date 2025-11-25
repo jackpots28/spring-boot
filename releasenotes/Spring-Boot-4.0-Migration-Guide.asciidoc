@@ -752,7 +752,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 
 | Micrometer Metrics
 | `spring-boot-micrometer-metrics`
-| `spring-boot-starter-micrometer-metrics`
+| `spring-boot-micrometer-metrics-test`
 
 | Micrometer Observation
 | `spring-boot-micrometer-observation`
@@ -760,7 +760,7 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 
 | Micrometer Tracing
 | `spring-boot-micrometer-tracing`
-| _none_
+| `spring-boot-micrometer-tracing-test`
 
 | Micrometer Tracing Brave
 | `spring-boot-micrometer-tracing-brave`
