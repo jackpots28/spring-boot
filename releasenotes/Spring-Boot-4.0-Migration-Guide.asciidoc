@@ -926,7 +926,11 @@ If you need them, you can use the configuration setting `<includeOptional>true</
 To clarify the scope of `spring-boot-starter-aop`, it has been renamed to `spring-boot-starter-aspectj`.
 If you have added the starter explicitly in your application, please review if you actually need it before using the replacement.
 
-If your application does not use AspectJ, typically an annotation in the `org.aspectj.lang.annotation` package, you probably do not need the starter at all.
+To figure this out, review the following:
+
+* Your application does not use AspectJ, typically an annotation in the `org.aspectj.lang.annotation` package.
+* Search for usage of `org.aspectj.lang.annotation.Aspect` on the classpath of your application.
+They usually document the annotation that triggers the feature, such as Micrometer's `@Timed` or `@Counted`.
 
 
 
