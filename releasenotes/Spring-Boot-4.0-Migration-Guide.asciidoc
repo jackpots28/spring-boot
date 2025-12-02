@@ -854,6 +854,7 @@ Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 
 Spring Boot 4.0 adds JSpecify nullability annotations.
 If you are using a null checker in your build or using Kotlin, this could lead to compilation failures because of now nullable or non-nullable types.
 
+In addition, if you previously used Spring Framework's nullable annotations from the `org.springframework.lang` package you should review ["Migrating from Spring null-safety annotations".]https://docs.spring.io/spring-framework/reference/core/null-safety.html#null-safety-migrating
 
 
 ==== Logback Default Charset
