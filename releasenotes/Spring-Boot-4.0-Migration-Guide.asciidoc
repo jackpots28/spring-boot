@@ -1204,6 +1204,20 @@ If you were using `RabbitRetryTemplateCustomizer` to customize the retry setting
 
 
 
+=== Upgrading IO Features
+
+
+
+==== Spring Batch
+
+Spring Batch can now operate without a database (i.e. in memory), and the regular `spring-boot-starter-batch` uses this simplified mode.
+
+On upgrade, Spring Batch will no longer store metadata in your existing database.
+You can either simplify your configuration and use this new mode, or restore the previous arrangement.
+To go back to using a database, you need to change to `spring-boot-starter-batch-jdbc`.
+
+
+
 === Upgrading Testing Features
 
 
