@@ -118,7 +118,7 @@ Extra care is required for the test infrastructure as it has been modularized as
 You may face issue if you use a technology that previously had no "`starter`" POM.
 You will also need to make dependency modifications if your current application doesn't use Spring Boot "`starter`" POMs.
 
-For example, `@WithMockUser` and `@WithUserDetails` from `spring-security` may not work as expected without `spring-boot-starter-test` or `spring-boot-starter-security-test` dependencies.
+For example, `@WithMockUser` and `@WithUserDetails` from `spring-security` may not work as expected without `spring-boot-security-test` or `spring-boot-starter-security-test` dependencies.
 ====
 
 
