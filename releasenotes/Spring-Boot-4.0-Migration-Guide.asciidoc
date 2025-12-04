@@ -112,10 +112,14 @@ Spring Boot's Spock integration has been removed as Spock does not yet support G
 Spring Boot 4.0 has https://spring.io/blog/2025/10/28/modularizing-spring-boot/[a new modular design] and now ships smaller focused modules rather than several large jars.
 If your application uses Spring Boot "`starter`" POMs, most of your dependencies should be correct and your application will work as before.
 
+[NOTE]
+====
 Extra care is required for the test infrastructure as it has been modularized as well.
 You may face issue if you use a technology that previously had no "`starter`" POM.
 You will also need to make dependency modifications if your current application doesn't use Spring Boot "`starter`" POMs.
 
+For example, `@WithMockUser` and `@WithUserDetails` from `spring-security` may not work as expected without `spring-boot-starter-test` or `spring-boot-starter-security-test` dependencies.
+====
 
 
 ==== Starters
