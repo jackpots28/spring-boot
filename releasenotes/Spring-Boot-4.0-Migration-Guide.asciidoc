@@ -117,7 +117,7 @@ If your application uses Spring Boot "`starter`" POMs, most of your dependencies
 Extra care is required for the test infrastructure as it has been modularized as well.
 
 For example, `@WithMockUser` and `@WithUserDetails` from `spring-security-test` now requires `spring-boot-starter-security-test` to operate properly.
-Test Spring Boot "`starter`" POMs brings the test infrastructure so we recommend replacing the test-specific module for the test starter equivalent.
+Test Spring Boot "`starter`" POMs bring the test infrastructure so we recommend replacing the test-specific module to the test starter equivalent.
 ====
 
 You may face issue if you use a technology that previously had no "`starter`" POM.
