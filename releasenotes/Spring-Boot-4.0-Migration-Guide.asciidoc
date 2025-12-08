@@ -110,18 +110,58 @@ Spring Boot's Spock integration has been removed as Spock does not yet support G
 === Module Dependencies
 
 Spring Boot 4.0 has https://spring.io/blog/2025/10/28/modularizing-spring-boot/[a new modular design] and now ships smaller focused modules rather than several large jars.
-If your application uses Spring Boot "`starter`" POMs, most of your dependencies should be correct and your application will work as before.
+As a result, this release has a more consistent set of "`starter`" POMs, and features that only relied on a third-party dependency to work can require an additional starter.
+
+You will need to make dependency modifications if your current application doesn't use Spring Boot "`starter`" POMs.
+
+
+
+==== Main Code
+The new modules and "`starter`" POMs follow a convention that lets you identify where the support for a given technology comes from:
+
+* All Spring Boot modules are named `spring-boot-<technology>`.
+* The root package of each module is `org.springframework.boot.<technology>`.
+* All "`starter`" POMs are named `spring-boot-starter-<technology>`.
+
+To illustrate the above, support for GraphQL is in `spring-boot-graphql` with a root package of `org.springframework.boot.graphql`.
+The "`starter`" POM is `spring-boot-starter-graphql`.
 
 [NOTE]
 ====
-Extra care is required for the test infrastructure as it has been modularized as well.
+Review the list of "`starter`" POMs below based on the technologies that you are using and review your dependencies.
+You may face issue if you use a technology that previously had no "`starter`" POM.
 
-For example, `@WithMockUser` and `@WithUserDetails` from `spring-security-test` now requires `spring-boot-starter-security-test` to operate properly.
-Test Spring Boot "`starter`" POMs bring the test infrastructure so we recommend replacing the test-specific module to the test starter equivalent.
+For instance, if you are using  Flyway or Liquibase you used to only have the relevant third-party dependency.
+You now need to replace that with  `spring-boot-starter-flyway` or `spring-boot-starter-liquibase`, respectively.
 ====
 
-You may face issue if you use a technology that previously had no "`starter`" POM.
-You will also need to make dependency modifications if your current application doesn't use Spring Boot "`starter`" POMs.
+
+
+==== Test Code
+The modularity also applies to the test infrastructure.
+A similar convention is applied:
+
+* All Spring Boot test modules are named `spring-boot-<technology>-test`.
+* The root package of each such module is `org.springframework.boot.<technology>.test`.
+* All test "`starter`" POMs are named `spring-boot-starter-<technology>-test`.
+
+To illustrate the above, test infrastructure for GraphQL is in `spring-boot-graphql-test` with a root package of `org.springframework.boot.graphql.test`.
+The "`starter`" POM is `spring-boot-starter-graphql-test`.
+
+[NOTE]
+====
+If you are using a technology that defines its own test infrastructure, you should swap it to the `spring-boot-starter-<technology>-test` equivalent.
+In the example above, `spring-boot-graphql-starter-test` has a dependency on `org.springframework.graphql:spring-graphql-test`.
+
+Not doing so could lead to issues that are hard to track.
+For example, `@WithMockUser` and `@WithUserDetails` from `spring-security-test` now requires `spring-boot-starter-security-test` to operate properly.
+====
+
+[TIP]
+====
+Given that all test "`starter`" POMs bring `spring-boot-starter-test` transitively, you don't need to define this starter anymore.
+Rather, you should list the starters of the technologies that are under test for the module.
+====
 
 
 
@@ -132,7 +172,7 @@ This release harmonizes the use of starters in two ways:
 * Most technologies covered by Spring Boot have a dedicated starter.
 * Each starter has a test starter companion.
 
-Reviewing your test dependencies is import.
+Reviewing your test dependencies is important.
 The following table shows the "`starter`" POM you should be using to support a specific technology:
 
 
@@ -851,6 +891,18 @@ Depending on the scope of the module, it can contain APIs, auto-configurations, 
 ==== Considerations For Projects Building Their Own Starters
 
 Due to the modularization effort, supporting both Spring Boot 3 and Spring Boot 4 within the same artifact is strongly discouraged.
+
+
+
+=== Migration Strategy
+
+Depending on the size of your application, you may want to adapt directly to the new modularization or perform the upgrade in two steps.
+
+Adding `spring-boot-starter-classic` (and `spring-boot-starter-test-classic` for tests) gets you back to a classpath where all the infrastructure is available.
+You can use this intermediary state to fix broken imports and validate your application works.
+
+Once the migration is complete, you can remove the classic starters and use the updated imports to identify the missing "`starter`" POMs.
+
 
 
 === Upgrading Core Features
