@@ -1142,7 +1142,9 @@ Properties that previously began with `spring.session.redis` now begin with `spr
 This release deprecates Spring Boot's `HttpMessageConverters` because https://github.com/spring-projects/spring-framework/issues/33894[Spring Framework improved the converter configuration in the traditional stack]. 
 `HttpMessageConverters` had several issues, including the fact that it conflates client and server converters.
 
-If your application declares a custom `org.springframework.boot.http.converter.autoconfigure.HttpMessageConverters` bean, this is still supported but the type itself is deprecated. Instead, your application can declare one or more `ClientHttpMessageConvertersCustomizer` and `ServerHttpMessageConvertersCustomizer` that will let you customize converters in a flexible way.
+If your application declares a custom `org.springframework.boot.http.converter.autoconfigure.HttpMessageConverters` bean, this is still supported but the type itself is deprecated. If you are contributing `HttpMessageConverter` beans to the context (like a `JacksonJsonHttpMessageConverter`), this is not supported anymore and you will need to update your configuration.
+
+Instead, your application can declare one or more `ClientHttpMessageConvertersCustomizer` and `ServerHttpMessageConvertersCustomizer` that will let you customize converters in a flexible way. Each customizer can choose to contribute converters as "custom" converters considered before default ones, or instead to use a converter instance to replace a default converter that was auto-detected. You'll find https://docs.spring.io/spring-boot/4.0-SNAPSHOT/reference/web/servlet.html#web.servlet.spring-mvc.message-converters[more information and a sample in the reference documentation].
 
 
 
