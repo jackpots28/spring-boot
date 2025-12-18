@@ -193,9 +193,9 @@ The following table shows the "`starter`" POM you should be using to support a s
 | `spring-boot-starter-validation`
 | `spring-boot-starter-validation-test`
 
-| Kotlin Serialization
-| `spring-boot-starter-kotlin-serialization`
-| `spring-boot-starter-kotlin-serialization-test`
+| Kotlinx Serialization JSON
+| `spring-boot-starter-kotlinx-serialization-json`
+| `spring-boot-starter-kotlinx-serialization-json-test`
 
 | Reactor
 | `spring-boot-starter-reactor`
