@@ -25,6 +25,12 @@ TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Embedded LDAP
+Auto-configuration of an embedded LDAP server now supports SSL (LDAPS).
+To enable SSL, configure an SSL bundle using the `spring.ldap.embedded.ssl.bundle` property.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
