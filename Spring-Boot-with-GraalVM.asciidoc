@@ -26,7 +26,9 @@ To work around the problem, apply Kotlin's Gradle plugin first.
 
 * As of Spring Boot 4.0.1, Log4j2 is https://logging.apache.org/log4j/2.x/graalvm.html[supported in native images].
 * Logback is supported, including XML configuration. XML configuration is loaded at build time during AOT processing and translated into a fixed, native-friendly format. As a result, loading different XML configuration at runtime is not supported.
-* Commons Logging should be excluded in Spring Applications as `spring-jcl` provides its own version and having both leads to duplicated classpath entries.
+* Commons Logging
+** With Spring Boot 3.x, `commons-logging:commons-logging` should be excluded in favor of `spring-jcl` that provides its own implementation of the Commons Logging API
+** With Spring Boot 4.0 and later, `commons-logging:commons-logging` should be used as `spring-jcl` was removed in Spring Framework 7
 
 == Testing
 
