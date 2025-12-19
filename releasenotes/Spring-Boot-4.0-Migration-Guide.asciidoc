@@ -1306,18 +1306,20 @@ In Spring Boot 4.0 you'd use `@AutoConfigureMockMvc(htmlUnit = @HtmlUnit(webClie
 ==== Using WebClient or TestRestTemplate and @SpringBootTest
 
 Using the `@SpringBootTest` annotation will no longer provide any `WebClient` or `TestRestTemplate` beans.
-If you want to use a `WebTestClient` you should now add an `@AutoConfigureWebTestClient` annotation to the test class.
 If you want to use a `TestRestTemplate` you should add an `@AutoConfigureTestRestTemplate` annotation to the test class.
+Dependencies on `org.springframework.boot:spring-boot-resttestclient` and `org.springframework.boot:spring-boot-restclient` are also required.
 
 In addition, you might want to consider replacing any use of `TestRestTemplate` with the new `RestTestClient` class.
 To configure this, add an `@AutoConfigureRestTestClient` annotation to the test class.
 
 
 
-==== TestRestTemplate Compilation Failures
+==== TestRestTemplate Failures
 
 In the event of a compilation failure in your tests for `TestRestTemplate`, add a test-scoped dependency on `org.springframework.boot:spring-boot-resttestclient`.
 The package holding that class will also need to be updated to `org.springframework.boot.resttestclient.TestRestTemplate`.
+
+A runtime dependency on `org.springframework.boot:spring-boot-restclient` is also required.
 
 
 
