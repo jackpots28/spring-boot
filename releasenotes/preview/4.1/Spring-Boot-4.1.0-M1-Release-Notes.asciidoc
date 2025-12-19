@@ -38,6 +38,11 @@ The simple implementation may be more suitable in certain scenarios, check the {
 
 
 
+=== Restoration of Spock Support
+This release reintroduces Spock support since we now have a Spock 2.4 release that support Groovy 5.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
