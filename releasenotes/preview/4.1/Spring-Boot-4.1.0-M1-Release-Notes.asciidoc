@@ -48,6 +48,12 @@ This release reintroduces Spock support since we now have a Spock 2.4 release th
 
 
 
+=== Context Propagation of Async methods
+Context can be automatically propagated to methods running on a separate thread using `@Async`.
+See the {boot-docs}/actuator/observability.html#actuator.observability.context-propagation[Reference Guide] for more details.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
