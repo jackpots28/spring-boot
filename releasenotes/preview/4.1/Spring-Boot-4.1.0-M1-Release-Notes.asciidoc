@@ -20,6 +20,11 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== Layertools Support
+The deprecated layertools jar mode has been removed in this release.
+If you were still using it, please move to `tools` that provides the same features (and more).
+
+
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
