@@ -26,6 +26,12 @@ If you were still using it, please move to `tools` that provides the same featur
 
 
 
+=== Skip Tests and AOT Processing
+You can no longer rely on passing `-DskipTests` to a maven command to skip AOT processing of tests.
+The Spring Boot Maven Plugin now only reacts to the `maven.test.skip` property for consistency with other core plugins.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
