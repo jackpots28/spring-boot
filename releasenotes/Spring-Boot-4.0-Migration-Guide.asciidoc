@@ -905,6 +905,26 @@ Once the migration is complete, you can remove the classic starters and use the 
 
 
 
+=== Review Other Release Notes
+
+This major release moves to major releases of the rest of the Spring portfolio.
+As such, make sure to review the release notes of other projects your application is using:
+
+* https://docs.spring.io/spring-amqp/reference/4.0/whats-new.html[Spring AMQP 4.0]
+* https://github.com/spring-projects/spring-batch/wiki/Spring-Batch-6.0-Migration-Guide[Spring Batch 6.0]
+* https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2025.1-Release-Notes[Spring Data 2025.1]
+* https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-2.0[Spring GraphQL 2.0]
+* https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes[Spring Framework 7.0]
+* https://docs.spring.io/spring-integration/reference/7.0/whats-new.html[Spring Integration 7.0]
+* https://docs.spring.io/spring-kafka/reference/4.0/whats-new.html[Spring for Apache Kafka 4.0]
+* https://docs.spring.io/spring-pulsar/reference/whats-new.html[Spring for Apache Pulsar 2.0]
+* https://docs.spring.io/spring-security/reference/7.0/migration/[Spring Security 7.0]
+* https://github.com/spring-projects/spring-restdocs/wiki/Spring-REST-Docs-4.0-Release-Notes[Spring REST Docs 4.0]
+* https://docs.spring.io/spring-session/reference/4.0/whats-new.html[Spring Session 4.0]
+* https://github.com/spring-projects/spring-ws/wiki/Spring-Web-Services-5.0-Release-Notes[Spring WS 5.0]
+
+
+
 === Upgrading Core Features
 
 
