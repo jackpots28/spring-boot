@@ -197,10 +197,6 @@ The following table shows the "`starter`" POM you should be using to support a s
 | `spring-boot-starter-kotlinx-serialization-json`
 | `spring-boot-starter-kotlinx-serialization-json-test`
 
-| Reactor
-| `spring-boot-starter-reactor`
-| `spring-boot-starter-reactor-test`
-
 3+| *_Web Server Starters_*
 
 | Jetty
