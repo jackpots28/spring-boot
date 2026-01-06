@@ -47,10 +47,10 @@ We're cleaning out the issue tracker and closing issues that we've not seen much
 [source,markdown]
 ----
 Thanks for the report.
-We find that the quickest way for us to understand the problem that you're facing is to look at a sample that reproduces it.
-This allows us to see exactly what code, dependencies, and configuration is involved.
-It also reduces the need for us to make educated guesses and the potential for us misunderstanding what you've described.
-You can share a sample with us by pushing it to a separate repository on GitHub or by zipping it up and attaching it to this issue.
+
+We find that the quickest way for us to understand the problem that you're facing is to look at a sample that reproduces it. This allows us to see exactly what code, dependencies, and configuration is involved. It also reduces the need for us to make educated guesses and the potential for us misunderstanding what you've described.
+
+Please create a sample and share it with us by pushing it to a separate repository on GitHub or by zipping it up and attaching it to this issue.
 ----
 
 
