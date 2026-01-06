@@ -20,6 +20,11 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+==== jOOQ
+The supported version of jOOQ is now 3.20 which requires Java 21 or later.
+
+
+
 === Deprecated Derby Support
 The Apache Derby project team has https://db.apache.org/derby/[recently announced] that the project has been retired.
 As a result, the integration in Spring Boot has been deprecated.
