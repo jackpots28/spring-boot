@@ -1,5 +1,5 @@
 :boot-docs: https://docs.spring.io/spring-boot/4.1-SNAPSHOT
-:framework-docs:https://docs.spring.io/spring-framework/reference/7.0.x-SNAPSHOT
+:framework-docs: https://docs.spring.io/spring-framework/reference/7.0.x-SNAPSHOT
 :framework-api-docs: https://docs.spring.io/spring-framework/docs/7.0.x-SNAPSHOT/javadoc-api/org/springframework
 
 = Spring Boot 4.1.0-M1 Release Notes
