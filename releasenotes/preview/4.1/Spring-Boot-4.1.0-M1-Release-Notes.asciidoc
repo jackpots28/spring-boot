@@ -72,6 +72,13 @@ See the {boot-docs}/actuator/observability.html#actuator.observability.context-p
 
 
 
+=== bootBuildImage
+The Gradle plugin's `bootBuildImage` task now supports specifying environment variables on the command line using `--environment`.
+To specify multiple environment variables, use `--environment` multiple times.
+If an environment variable is configured both on the command line and in a build script, the value of the command line takes precedence.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
