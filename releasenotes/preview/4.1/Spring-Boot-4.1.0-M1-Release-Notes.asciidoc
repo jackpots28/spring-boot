@@ -121,11 +121,11 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* AssertJ implementations make use of `@CheckReturnValue` when applicable.
+* AssertJ `Assert` implementations make use of `@CheckReturnValue` when applicable.
 * Add a failure analyzer that provides more details when Testcontainers cannot find a suitable Docker environment.
 * `EntityManagerFactoryBuilder` can now add `PersistenceUnitPostProcessor` instances rather than just setting them.
 * JVM and System metrics use their respective meter conventions, if available.
-* Mustache support consistently use `Charset` instead of the `String` equivalent.
+* Mustache support consistently uses `Charset` instead of the `String` equivalent.
 
 
 
