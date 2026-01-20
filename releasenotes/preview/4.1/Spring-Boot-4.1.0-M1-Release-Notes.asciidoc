@@ -49,6 +49,11 @@ TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Jackson
+General reading and writing features that are common across multiple formats (CBOR, JSON, and XML) can now be auto-configured using `spring.jackson.read.*` and `spring.jackson.write.*` properties respectively.
+
+
+
 === Embedded LDAP
 Auto-configuration of an embedded LDAP server now supports SSL (LDAPS).
 To enable SSL, configure an SSL bundle using the `spring.ldap.embedded.ssl.bundle` property.
