@@ -68,7 +68,7 @@ This release reintroduces Spock support since we now have a Spock 2.4 release th
 
 === Context Propagation of Async methods
 Context can be automatically propagated to methods running on a separate thread using `@Async`.
-See the {boot-docs}/actuator/observability.html#actuator.observability.context-propagation[Reference Guide] for more details.
+See the {boot-docs}/reference/actuator/observability.html#actuator.observability.context-propagation[Reference Guide] for more details.
 
 
 
