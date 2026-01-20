@@ -127,6 +127,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * JVM and System metrics use their respective meter conventions, if available.
 * Mustache support consistently uses `Charset` instead of the `String` equivalent.
 * Auto-configuration for Spring Data REST supports a new `spring.data.rest.return-body-on-delete property.
+* The web servers' temporary directories are now deleted when the context is closed.
 
 
 
