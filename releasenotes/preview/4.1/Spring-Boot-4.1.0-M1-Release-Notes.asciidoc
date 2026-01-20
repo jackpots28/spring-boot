@@ -87,7 +87,10 @@ If an environment variable is configured both on the command line and in a build
 === Dependency Upgrades
 Spring Boot 4.0.0-M1 moves to new versions of several Spring projects:
 
-* …
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.17.0-M1[Micrometer 1.17.0-M1]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.7.0-M2[Micrometer Tracing 1.7.0-M2]
+* https://github.com/spring-projects/spring-amqp/releases/tag/v4.1.0-M1[Spring AMQP 4.1.0-M1]
+* https://github.com/spring-projects/spring-security/releases/tag/7.1.0-M1[Spring Security 7.1.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
@@ -115,8 +118,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Pooled JMS 3.2
 * https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.28.0[Rabbit AMQP Client 5.28]
 * https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v1.4.0[Rabbit Stream Client 1.4]
-* https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.39.0[Selenium 4.39]
-* https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.39.0[Selenium HtmlUnit 4.39]
+* https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.40.0[Selenium 4.40]
+* https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.40.0[Selenium HtmlUnit 4.40]
 * https://github.com/xerial/sqlite-jdbc/releases/tag/3.51.1.0[SQLite JDBC 3.51]
 * https://github.com/mojohaus/versions/releases/tag/2.20.1[Versions Maven Plugin 2.20]
 * https://github.com/xmlunit/xmlunit/releases/tag/v2.11.0[XmlUnit2 2.11]
