@@ -156,7 +156,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Add a failure analyzer that provides more details when Testcontainers cannot find a suitable Docker environment.
 * `EntityManagerFactoryBuilder` can now add `PersistenceUnitPostProcessor` instances rather than just setting them.
 * Mustache support consistently uses `Charset` instead of the `String` equivalent.
-* Auto-configuration for Spring Data REST supports a new `spring.data.rest.return-body-on-delete property.
+* Auto-configuration for Spring Data REST supports a new `spring.data.rest.return-body-on-delete` property.
 * The web servers' temporary directories are now deleted when the context is closed.
 * Beans defined by `MockRestServiceServiceAutoConfiguration` are now `@ConditionalOnMissingBean`, making them easier to replace if needed.
 
