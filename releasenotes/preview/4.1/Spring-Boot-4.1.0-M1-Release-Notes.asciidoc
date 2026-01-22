@@ -83,11 +83,18 @@ See the {boot-docs}/reference/actuator/observability.html#actuator.observability
 
 ==== Auto-configured Conventions
 
-Beans of type `KafkaListenerObservationConvention` are now automatically applied to the Kafka container factory.
+A number of improvements have been made to support for observation conventions:
 
-Beans of type `KafkaTemplateObservationConvention` are now automatically applied to the `KafkaTemplate`.
+- `KafkaListenerObservationConvention` beans are now automatically applied to the Kafka container factory.
+- `KafkaTemplateObservationConvention` beans are now automatically applied to the `KafkaTemplate`
+- `RabbitListenerObservationConvention`, `RabbitTemplateObservationConvention`, `RabbitStreamListenerObservationConvention` and `RabbitStreamTemplateObservationConvention` beans are now automatically configured on the Spring AMQP components
 
-Beans of type `RabbitListenerObservationConvention`, `RabbitTemplateObservationConvention`, `RabbitStreamListenerObservationConvention` and `RabbitStreamTemplateObservationConvention` are now automatically configured on the Spring AMQP components.
+Improvements to meter conventions have also been made:
+
+- Any `JvmMemoryMeterConventions` bean is applied to the auto-configured `JvmMemoryMetrics`
+- Any `JvmThreadMeterConventions` bean is applied to the auto-configured `JvmThreadMetrics`
+- Any `JvmClassLoadingMeterConventions` bean is applied to the auto-configured `ClassLoaderMetrics`
+- Any `JvmCpuMeterConventions` bean is applied to the auto-configured `ProcessorMetrics`
 
 
 
@@ -148,7 +155,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * AssertJ `Assert` implementations make use of `@CheckReturnValue` when applicable.
 * Add a failure analyzer that provides more details when Testcontainers cannot find a suitable Docker environment.
 * `EntityManagerFactoryBuilder` can now add `PersistenceUnitPostProcessor` instances rather than just setting them.
-* JVM and System metrics use their respective meter conventions, if available.
 * Mustache support consistently uses `Charset` instead of the `String` equivalent.
 * Auto-configuration for Spring Data REST supports a new `spring.data.rest.return-body-on-delete property.
 * The web servers' temporary directories are now deleted when the context is closed.
