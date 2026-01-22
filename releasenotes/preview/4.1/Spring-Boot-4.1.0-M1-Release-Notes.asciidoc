@@ -71,9 +71,23 @@ This release reintroduces Spock support since we now have a Spock 2.4 release th
 
 
 
-=== Context Propagation of Async methods
+=== Observability
+
+
+
+==== Context Propagation of Async methods
 Context can be automatically propagated to methods running on a separate thread using `@Async`.
 See the {boot-docs}/reference/actuator/observability.html#actuator.observability.context-propagation[Reference Guide] for more details.
+
+
+
+==== Auto-configured Conventions
+
+Beans of type `KafkaListenerObservationConvention` are now automatically applied to the Kafka container factory.
+
+Beans of type `KafkaTemplateObservationConvention` are now automatically applied to the `KafkaTemplate`.
+
+Beans of type `RabbitListenerObservationConvention`, `RabbitTemplateObservationConvention`, `RabbitStreamListenerObservationConvention` and `RabbitStreamTemplateObservationConvention` are now automatically configured on the Spring AMQP components.
 
 
 
@@ -138,9 +152,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Mustache support consistently uses `Charset` instead of the `String` equivalent.
 * Auto-configuration for Spring Data REST supports a new `spring.data.rest.return-body-on-delete property.
 * The web servers' temporary directories are now deleted when the context is closed.
-* Beans of type `KafkaListenerObservationConvention` are now automatically applied to the Kafka container factory.
-* Beans of type `KafkaTemplateObservationConvention` are now automatically applied to the `KafkaTemplate`.
-* Beans of type `RabbitListenerObservationConvention`, `RabbitTemplateObservationConvention`, `RabbitStreamListenerObservationConvention` and `RabbitStreamTemplateObservationConvention` are now automatically configured on the Spring AMQP components.
 * Beans defined by `MockRestServiceServiceAutoConfiguration` are now `@ConditionalOnMissingBean`, making them easier to replace if needed.
 
 
