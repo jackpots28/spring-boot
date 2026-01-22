@@ -103,6 +103,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://commons.apache.org/proper/commons-lang/changes.html#a3.20.0[Commons Lang3 3.20]
 * Commons Pool2 2.13.1
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 11.20]
+* https://github.com/Kotlin/kotlinx.serialization/releases/tag/v1.10.0[Kotlinx Serialization 1.10]
 * https://in.relation.to/2025/11/07/hibernate-validator-9-1-0-Final/[Hibernate Validator 9.1]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.21.0[HtmlUnit 4.21]
 * HttpClient5 5.6
