@@ -159,7 +159,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Auto-configuration for Spring Data REST supports a new `spring.data.rest.return-body-on-delete` property.
 * The web servers' temporary directories are now deleted when the context is closed.
 * Beans defined by `MockRestServiceServiceAutoConfiguration` are now `@ConditionalOnMissingBean`, making them easier to replace if needed.
-
+* A new `@AutoConfigureWebServer` test annotation has been added allowing you to add the embedded web server factory bean for tests to use.
 
 
 == Deprecations in Spring Boot 4.1.0-M1
