@@ -141,6 +141,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Beans of type `KafkaListenerObservationConvention` are now automatically applied to the Kafka container factory.
 * Beans of type `KafkaTemplateObservationConvention` are now automatically applied to the `KafkaTemplate`.
 * Beans of type `RabbitListenerObservationConvention`, `RabbitTemplateObservationConvention`, `RabbitStreamListenerObservationConvention` and `RabbitStreamTemplateObservationConvention` are now automatically configured on the Spring AMQP components.
+* Beans defined by `MockRestServiceServiceAutoConfiguration` are now `@ConditionalOnMissingBean`, making them easier to replace if needed.
 
 
 
