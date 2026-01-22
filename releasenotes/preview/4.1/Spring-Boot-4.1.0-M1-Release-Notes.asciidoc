@@ -45,7 +45,7 @@ The Spring Boot Maven Plugin now only reacts to the `maven.test.skip` property f
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-4.0.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-4.1.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
