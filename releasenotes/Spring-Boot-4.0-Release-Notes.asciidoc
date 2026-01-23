@@ -262,11 +262,9 @@ a SpEL-based `ValueExpressionResolver`.
 * Specialized interfaces have been introduced in `PropertiesConfigAdapter` for better nullability handling.
 * The property `spring.dao.exceptiontranslation.enabled` has been renamed to `spring.persistence.exceptiontranslation.enabled`.
 * The max size of Tomcat's static cache can now be configured using the `server.tomcat.resource.cache-max-size` property.
-* The JSpecify nullability annotations have been refined further.
 * You can now set `Spring-Boot-Jar-Type` to `development-tool` in your `MANIFEST.MF` to exclude dependencies from uber jars.
 * Amazon Web Services (AWS) Elastic Container Service (ECS) platform is now a recognized `CloudPlatform`.
 * Support for Micrometer's `@ObservationKeyValue` has been added.
-* JSpecify nullability annotations have been refined further.
 * Public members from configurations imported by auto-configuration classes have been made package-private.
 * HTML Unit `LocalHostWebClient` and `LocalHostWebConnectionHtmlUnitDriver` have been superseded by `UriBuilderFactoryWebClient` and `UriBuilderFactoryWebConnectionHtmlUnitDriver`.
 * A new configuration property can be used to control whether the Elasticsearch Client's sniffer is enabled.
