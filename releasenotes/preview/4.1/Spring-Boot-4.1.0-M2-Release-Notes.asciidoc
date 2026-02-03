@@ -39,9 +39,12 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Customizers for `OtlpHttpLogRecordExporterBuilder` and `OtlpGrpcLogRecordExporterBuilder` have been added.
+* Additional mime types that should be compressed when sending HTTP responses can be configured using `server.compression.additional-mime-types`
 
 
 
 == Deprecations in Spring Boot 4.1.0-M2
 
-* Additional mime types that should be compressed when sending HTTP responses can be configured using `server.compression.additional-mime-types`
+* …
+
+* 
