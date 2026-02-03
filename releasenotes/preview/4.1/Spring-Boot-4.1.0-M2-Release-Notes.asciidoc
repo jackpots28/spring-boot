@@ -14,7 +14,7 @@
 TIP: Check link:Spring-Boot-4.1.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
-=== Specify the encoding when importing configuration files
+=== Specify the Encoding When Importing Configuration Files
 
 When `spring.config.import` is used, it's now possible to specify the encoding. In the past, property files always have been loaded with the ISO-8859-1 encoding (which is still the default). To load them using a different encoding, you can use this syntax:
 
