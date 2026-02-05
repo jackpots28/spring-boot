@@ -43,6 +43,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * Customizers for `OtlpHttpLogRecordExporterBuilder` and `OtlpGrpcLogRecordExporterBuilder` have been added.
 * Additional mime types that should be compressed when sending HTTP responses can be configured using `server.compression.additional-mime-types`
+* Kotlin extensions for `TestEntityManager` have been added.
 
 
 
