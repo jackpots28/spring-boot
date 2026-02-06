@@ -1170,6 +1170,11 @@ Spring Boot 4.0 supports Jersey 4.0 which does not yet support Jackson 3.
 To process JSON with Jersey, use `spring-boot-jackson2` either in place of or alongside `spring-boot-jackson`.
 
 
+=== Tomcat
+
+If you're deploying a war file to Tomcat, you need to switch the dependency `spring-boot-starter-tomcat` to `spring-boot-starter-tomcat-runtime`.
+
+
 
 === Upgrading Data Features
 
