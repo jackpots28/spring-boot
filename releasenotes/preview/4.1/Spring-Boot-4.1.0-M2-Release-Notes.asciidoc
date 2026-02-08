@@ -45,6 +45,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Additional mime types that should be compressed when sending HTTP responses can be configured using `server.compression.additional-mime-types`
 * Kotlin extensions for `TestEntityManager` have been added.
 * The actuator info endpoint now returns certificates from the truststore, too.
+* Value objects now bind `Optional` parameters as `Optional.empty()` rather than `null`. This applies to any `@ConfigurationProperties` that use constructor binding.
 
 
 
