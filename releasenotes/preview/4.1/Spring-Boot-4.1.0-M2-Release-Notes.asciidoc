@@ -39,6 +39,46 @@ Refer to the {boot-docs}/api/rest/actuator/info.html#info.retrieving.response-st
 
 
 
+=== Service Connections to RabbitMQ Streams
+Service connections to RabbitMQ Streams are now supported with both Testcontainers and Docker Compose.
+
+When using Testcontainers, a service connection can be made using `@ServiceConnection(type = RabbitStreamConnectionDetails.class)`.
+The `rabbitmq_stream` plugin must also be enabled in the container as shown in the following example:
+
+[source,java]
+----
+private static RabbitMQContainer createRabbitMqStreamContainer() {
+	RabbitMQContainer container = TestImage.container(RabbitMQContainer.class);
+	container.addExposedPorts(RABBITMQ_STREAMS_PORT);
+	String enabledPlugins = "[rabbitmq_stream].";
+	container.withCopyToContainer(Transferable.of(enabledPlugins), "/etc/rabbitmq/enabled_plugins");
+	return container;
+}
+----
+
+When using Docker Compose, the RabbitMQ service must map container port 5552.
+As with Testcontainers, the `rabbitmq_stream` plugin must also be enabled as shown in the following example:
+
+[source,yaml]
+----
+services:
+  rabbitmq:
+    image: '{imageName}'
+    environment:
+      - 'RABBITMQ_DEFAULT_USER=myuser'
+      - 'RABBITMQ_DEFAULT_PASS=secret'
+    configs:
+      - source: plugins
+        target: /etc/rabbitmq/enabled_plugins
+    ports:
+      - '5552'
+configs:
+  plugins:
+    content: "[rabbitmq_stream]."
+----
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
 
