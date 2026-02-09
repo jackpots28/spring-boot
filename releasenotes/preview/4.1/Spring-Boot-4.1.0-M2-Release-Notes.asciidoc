@@ -24,6 +24,21 @@ spring.config.import=classpath:import.properties[encoding=utf-8]
 
 
 
+=== Info Endpoint
+The info endpoint now provides additional information about the process.
+The following fields are now available in the endpoint's response:
+
+- `process.uptime`
+- `process.startTime`
+- `process.currentTime`
+- `process.timezone`
+- `process.locale`
+- `process.workingDirectory`
+
+Refer to the {boot-docs}/api/rest/actuator/info.html#info.retrieving.response-structure.process[endpoint's API documentation] for further details.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
 
