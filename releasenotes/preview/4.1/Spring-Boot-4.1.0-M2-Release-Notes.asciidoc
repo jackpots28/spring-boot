@@ -109,4 +109,4 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 4.1.0-M2
 
-* …
+* Properties and classes for configuring the Dynatrace V1 API, in favor of using the V2 API
