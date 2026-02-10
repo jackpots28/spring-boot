@@ -104,6 +104,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Kotlin extensions for `TestEntityManager` have been added.
 * The actuator info endpoint now returns certificates from the truststore, too.
 * Value objects now bind `Optional` parameters as `Optional.empty()` rather than `null`. This applies to any `@ConfigurationProperties` that use constructor binding.
+* Compression can now be used when exporting metrics over OTLP.
+  To enable compression set `management.otlp.metrics.export.compression-mode` to `gzip`.
 
 
 
