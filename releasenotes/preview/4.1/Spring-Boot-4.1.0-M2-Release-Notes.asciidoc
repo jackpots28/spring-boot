@@ -39,6 +39,18 @@ Refer to the {boot-docs}/api/rest/actuator/info.html#info.retrieving.response-st
 
 
 
+=== Jackson Factory Configuration and Customization
+Jackson uses factories to create its readers and writers.
+These factories can now be configured using various `spring.jackson.factory` properties to fine tune Jackson's read and write constraints.
+
+Additionally, for more advanced customization various customizer callbacks are now supported:
+
+- `JsonFactoryBuilderCustomizer` for customization of the `JsonFactoryBuilder` used by the auto-configured `JsonMapper`
+- `CborFactoryBuilderCustomizer` for customization of the `CBORFactoryBuilder` used by the auto-configured `CBORMapper`
+- `XmlFactoryBuilderCustomizer` for customization of the `XmlFactoryBuilder` used by the auto-configured `XmlMapper`
+
+
+
 === Service Connections to RabbitMQ Streams
 Service connections to RabbitMQ Streams are now supported with both Testcontainers and Docker Compose.
 
