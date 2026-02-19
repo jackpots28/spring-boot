@@ -101,7 +101,7 @@ Spring Session MongoDB is now under the https://spring.io/blog/2025/10/14/spring
 As such, direct support for Spring Session MongoDB has been removed from Spring Boot itself.
 
 
-=== Spock Integration
+==== Spock Integration
 
 Spring Boot's Spock integration has been removed as Spock does not yet support Groovy 5.
 
