@@ -4,6 +4,10 @@
 
 = Spring Boot 4.1.0-M2 Release Notes
 
+For changes in earlier milestones, please refer to:
+
+- link:Spring-Boot-4.1.0-M1-Release-Notes[v4.1.0-M1]
+
 
 
 == Upgrading from Spring Boot 4.0
@@ -98,9 +102,9 @@ Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
 * https://github.com/micrometer-metrics/tracing/releases/tag/v1.7.0-M3[Micrometer Tracing 1.7.0-M3]
 * https://github.com/spring-projects/spring-amqp/releases/tag/v4.1.0-M2[Spring AMQP 4.1.0-M2]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2026.0.0-M1[Spring Data 2026.0.0-M1]
-* https://github.com/spring-projects/spring-framework/releases/tag/v7.0.5[Spring Framework 7.0.5]
 * https://github.com/spring-projects/spring-kafka/releases/tag/v4.1.0-M1[Spring Kafka 4.1.0-M1]
 * https://github.com/spring-projects/spring-integration/releases/tag/v7.1.0-M2[Spring Integration 7.1.0-M2]
+* https://github.com/spring-projects/spring-security/releases/tag/7.1.0-M2[Spring Security 7.1.0-M2]
 * https://github.com/spring-projects/spring-session/releases/tag/4.1.0-M1[Spring Session 4.1.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
@@ -110,9 +114,11 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://docs.couchbase.com/java-sdk/current/project-docs/sdk-release-notes.html[Couchbase Client 3.11.0]
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 12.0.1]
 * https://github.com/redis/jedis/releases/tag/v7.2.1[Jedis 7.2.1]
+* https://github.com/JetBrains/kotlin/releases/tag/v2.3.10[Kotlin 2.3.10]
 * https://github.com/redis/lettuce/releases/tag/7.2.1.RELEASE[Lettuce 7.2.1.RELEASE]
 * https://github.com/apache/maven-compiler-plugin/releases/tag/maven-compiler-plugin-3.15.0[Maven Compiler Plugin 3.15.0]
 * https://github.com/apache/maven-dependency-plugin/releases/tag/maven-dependency-plugin-3.10.0[Maven Dependency Plugin 3.10.0]
+* https://dev.mysql.com/doc/relnotes/connector-j/en/news-9-6-0.html[MySQL 9.6.0]
 * https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.58.0[OpenTelemetry 1.58.0]
 * https://github.com/prometheus/client_java/releases/tag/v1.5.0[Prometheus Client 1.5.0]
 * https://github.com/mariadb-corporation/mariadb-connector-r2dbc/releases/tag/1.4.0[R2DBC MariaDB 1.4.0]
@@ -129,7 +135,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Value objects now bind `Optional` parameters as `Optional.empty()` rather than `null`. This applies to any `@ConfigurationProperties` that use constructor binding.
 * Compression can now be used when exporting metrics over OTLP.
   To enable compression set `management.otlp.metrics.export.compression-mode` to `gzip`.
-
+* `publishMaxGaugeForHistograms` can be configured on the `OTLPRegistry`.
 
 
 == Deprecations in Spring Boot 4.1.0-M2
