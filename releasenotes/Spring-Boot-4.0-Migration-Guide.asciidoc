@@ -1074,6 +1074,8 @@ Supporting classes have been renamed in the same manner replacing `Json` with `J
 
 The JSON-specific `spring.jackson.read.\*` and `spring.jackson.write.*` properties have moved beneath `spring.jackson.json.read` and `spring.jackson.json.write` respectively.
 
+Where a Jackson 2 `JsonParser.Feature` has an equivalent Jackson 3 `JsonReadFeature`, `spring.jackson.parser.*` properties have been replaced with `spring.jackson.json.read` properties. Where a Jackson 2 `JsonParser.Feature` has a Jackson 3 equivalent that is not a `JsonReadFeature`, use a `JsonMapperBuilderCustomizer` to apply the desired configuration programatically.
+
 As of Spring Boot 4, Jackson will detect all modules present on the classpath and will register them with the mapper instances. In Spring Boot 3, only "well-known" modules were registered automatically. You can disable this new behavior by setting the `spring.jackson.find-and-add-modules=false` property.
 
 
