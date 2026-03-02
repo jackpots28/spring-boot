@@ -6,8 +6,8 @@
 
 For changes in earlier milestones, please refer to:
 
-- link:Spring-Boot-4.1.0-M1-Release-Notes[v4.1.0-M1]
 - link:Spring-Boot-4.1.0-M2-Release-Notes[v4.1.0-M2]
+- link:Spring-Boot-4.1.0-M1-Release-Notes[v4.1.0-M1]
 
 
 
@@ -16,12 +16,12 @@ For changes in earlier milestones, please refer to:
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-4.1.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-4.1.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
 === Dependency Upgrades
-Spring Boot 4.0.0-M2 moves to new versions of several Spring projects:
+Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
 * TBD
 
