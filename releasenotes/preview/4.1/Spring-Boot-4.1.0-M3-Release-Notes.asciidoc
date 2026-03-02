@@ -20,6 +20,16 @@ TIP: Check link:Spring-Boot-4.1.0-M3-Configuration-Changelog[the configuration c
 
 
 
+=== File Rotation Support for Log4j
+Support for configurable file rotation has been added for Log4j, with four strategies:
+
+* size (default): Rolls files based on their size.
+* time: Rolls files based on a time interval.
+* size-and-time: Rolls when both size and time conditions are met.
+* cron: Rolls based on a cron expression schedule.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
