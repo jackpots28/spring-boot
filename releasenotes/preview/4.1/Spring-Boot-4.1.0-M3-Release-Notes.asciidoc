@@ -27,7 +27,7 @@ Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* TBD
+* https://github.com/ultraq/thymeleaf-layout-dialect/releases/tag/4.0.0[Thymeleaf Layout Dialect 4.0.0]
 
 
 === Miscellaneous
