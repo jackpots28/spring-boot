@@ -30,6 +30,13 @@ Support for configurable file rotation has been added for Log4j, with four strat
 
 
 
+=== Docker Compose
+In the event of a failure when it calls `docker compose up` or `docker compose start`, Spring Boot's Docker Compose support will now log the output of `docker compose logs`.
+The log message is output at the level specified by `spring.docker.compose.start.log-level`.
+It defaults to `info`.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
 
