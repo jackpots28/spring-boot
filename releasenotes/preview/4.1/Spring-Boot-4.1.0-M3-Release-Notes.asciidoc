@@ -44,7 +44,12 @@ Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* https://github.com/redis/jedis/releases/tag/v7.3.0[Jedis 7.3.0]
+* https://github.com/redis/lettuce/releases/tag/7.5.0.RELEASE[Lettuce 7.5.0.RELEASE]
+* https://github.com/mongodb/mongo-java-driver/releases/tag/r5.7.0-beta1[MongoDB 5.7.0-beta1]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.59.0[OpenTelemetry 1.59.0]
 * https://github.com/ultraq/thymeleaf-layout-dialect/releases/tag/4.0.0[Thymeleaf Layout Dialect 4.0.0]
+
 
 
 === Miscellaneous
