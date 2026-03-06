@@ -38,7 +38,7 @@ It defaults to `info`.
 
 
 === Dependency Upgrades
-Spring Boot 4.0.0-M3 moves to new versions of several Spring projects:
+Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
 * TBD
 
