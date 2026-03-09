@@ -235,6 +235,10 @@ The following table shows the "`starter`" POM you should be using to support a s
 | `spring-boot-starter-hateoas`
 | `spring-boot-starter-hateoas-test`
 
+| Spring REST Docs
+|
+| `spring-boot-starter-restdocs` (since Spring Boot 4.0.4)
+
 | Spring Session Data Redis
 | `spring-boot-starter-session-data-redis`
 | `spring-boot-starter-session-data-redis-test`
@@ -552,6 +556,10 @@ If you prefer to not use "`starter`" POMs, you can instead declare direct module
 | Spring HATEOAS
 | `spring-boot-hateoas`
 | _none_
+
+| Spring REST Docs
+|
+| `spring-boot-restdocs`
 
 | Spring Session Data Redis
 | `spring-boot-session-data-redis`
