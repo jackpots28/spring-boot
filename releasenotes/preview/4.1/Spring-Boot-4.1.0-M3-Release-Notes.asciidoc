@@ -66,6 +66,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * OAuth2 resource servers can now be configured in non-webapps.
 * Empty objects in YAML files are now rained in the resulting `PropertySource`.
 * Properties to configure OpenTelemetry's `BatchLogRecordProcessor` have been added.
+* The new property `management.opentelemetry.tracing.sampler` has been added to select OpenTelemetry's sampler.
 
 
 == Deprecations in Spring Boot 4.1.0-M3
