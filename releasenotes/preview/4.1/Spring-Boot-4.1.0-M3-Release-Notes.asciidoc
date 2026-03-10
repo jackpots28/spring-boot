@@ -70,6 +70,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Empty objects in YAML files are now rained in the resulting `PropertySource`.
 * Properties to configure OpenTelemetry's `BatchLogRecordProcessor` have been added.
 * The new property `management.opentelemetry.tracing.sampler` has been added to select OpenTelemetry's sampler.
+* Support for OpenTelemetry's `SpanLimits` and `LogLimits` have been added. New properties under `management.opentelemetry.tracing.limits.*` and `management.opentelemetry.logging.limits.*` can be used to configure them.
 
 
 == Deprecations in Spring Boot 4.1.0-M3
