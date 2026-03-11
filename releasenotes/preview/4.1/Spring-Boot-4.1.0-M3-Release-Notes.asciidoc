@@ -71,7 +71,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Properties to configure OpenTelemetry's `BatchLogRecordProcessor` have been added.
 * The new property `management.opentelemetry.tracing.sampler` has been added to select OpenTelemetry's sampler.
 * Support for OpenTelemetry's `SpanLimits` and `LogLimits` have been added. New properties under `management.opentelemetry.tracing.limits.*` and `management.opentelemetry.logging.limits.*` can be used to configure them.
-
+* Auto-configuration for https://opentelemetry.io/docs/specs/otel/metrics/data-model/#exemplars[OTLP exemplars] has been added.
 
 == Deprecations in Spring Boot 4.1.0-M3
 
