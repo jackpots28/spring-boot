@@ -49,6 +49,18 @@ This will automatically be configured if you're using metrics over OTLP and Micr
 
 
 
+=== BuildInfo Gradle Task
+By default, the `BuildInfo` Gradle task now produces a file named `META-INF/build-info.properties` in its configured destination directory.
+Previously, the file was named `build-info.properties`.
+The new `filename` property can be used to customize the name and, if required, restore the previous name.
+
+The `buildInfo` methods on the Spring Boot DSL have been updated to improve the configuration of task inter-dependencies.
+The destination directory of the `bootBuildInfo` task is now configured as a source directory of the main source set's resources.
+This improves the visibility of the generated file in IDEs that do not delegate to Gradle.
+It also provides Gradle with better information about the tasks' interdependencies and the relationship between their inputs and outputs.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
