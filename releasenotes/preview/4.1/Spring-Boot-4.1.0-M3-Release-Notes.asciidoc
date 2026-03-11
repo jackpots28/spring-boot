@@ -36,6 +36,18 @@ The log message is output at the level specified by `spring.docker.compose.start
 It defaults to `info`.
 
 
+=== OpenTelemetry enhancements
+
+Properties have been added to configure OpenTelemetry's `BatchLogRecordProcessor`, similar to the properties for `BatchSpanProcessor`.
+
+A new property `management.opentelemetry.tracing.sampler` has been added for configuring OpenTelemetry's sampler.
+
+There's also auto-configuration for `SpanLimits` and `LogLimits`, with properties under `management.opentelemetry.tracing.limits.*` and `management.opentelemetry.logging.limits.*` to configure them.
+
+Support for https://opentelemetry.io/docs/specs/otel/metrics/data-model/#exemplars[OTLP exemplars] has been added to Micrometer's `OtlpRegistry`.
+This will automatically be configured if you're using metrics over OTLP and Micrometer Tracing.
+
+
 
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
@@ -68,10 +80,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new `FailureAnalyzedException` has been added and can be used when you want to throw an exception that include its own failure analysis.
 * OAuth2 resource servers can now be configured in non-webapps.
 * Empty objects in YAML files are now rained in the resulting `PropertySource`.
-* Properties to configure OpenTelemetry's `BatchLogRecordProcessor` have been added.
-* The new property `management.opentelemetry.tracing.sampler` has been added to select OpenTelemetry's sampler.
-* Support for OpenTelemetry's `SpanLimits` and `LogLimits` have been added. New properties under `management.opentelemetry.tracing.limits.*` and `management.opentelemetry.logging.limits.*` can be used to configure them.
-* Auto-configuration for https://opentelemetry.io/docs/specs/otel/metrics/data-model/#exemplars[OTLP exemplars] has been added.
 
 == Deprecations in Spring Boot 4.1.0-M3
 
