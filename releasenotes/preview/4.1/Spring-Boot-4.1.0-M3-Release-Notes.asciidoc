@@ -38,6 +38,11 @@ It defaults to `info`.
 
 === OpenTelemetry enhancements
 
+The new property `management.opentelemetry.enabled` can be used to disable the OpenTelemetry SDK.
+It then uses no-op implementations for the `SdkTracerProvider`,
+`SdkLoggerProvider` and `SdkMeterProvider`, but still configures the propagators.
+Additionally, it doesn't create the tracing and logging beans which would be superfluous for a disabled SDK.
+
 Properties have been added to configure OpenTelemetry's `BatchLogRecordProcessor`, similar to the properties for `BatchSpanProcessor`.
 
 A new property `management.opentelemetry.tracing.sampler` has been added for configuring OpenTelemetry's sampler.
