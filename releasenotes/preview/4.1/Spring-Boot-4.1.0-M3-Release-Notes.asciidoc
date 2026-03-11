@@ -73,7 +73,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://activemq.apache.org/components/artemis/download/release-notes-2.52.0[Artemis 2.52.0]
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 12.1.0]
 * https://github.com/infinispan/infinispan/releases/tag/16.1.0[Infinispan 16.1.0]
-* https://github.com/redis/jedis/releases/tag/v7.3.0[Jedis 7.3.0]
+* https://github.com/redis/jedis/releases/tag/v7.4.0[Jedis 7.4.0]
 * https://github.com/redis/lettuce/releases/tag/7.5.0.RELEASE[Lettuce 7.5.0.RELEASE]
 * https://github.com/mockito/mockito/releases/tag/v5.22.0[Mockito 5.22.0]
 * https://github.com/mongodb/mongo-java-driver/releases/tag/r5.7.0-beta1[MongoDB 5.7.0-beta1]
