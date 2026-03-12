@@ -66,6 +66,15 @@ It also provides Gradle with better information about the tasks' interdependenci
 
 
 
+=== HTTP Client Cookie Handling
+Cookie handling with `TestRestTemplate` has been updated to align with `RestTemplate`.
+The new `withCookieHandling` method can be used to configure the handling as required.
+
+Similar to `TestRestTemplate`, `RestTemplateBuilder` and `HttpClientSettings` also now allow cookie handling to be configured.
+When using an auto-configured HTTP client, cookie handling can be configured using the new `spring.http.clients.cookie-handling` configuration property.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
