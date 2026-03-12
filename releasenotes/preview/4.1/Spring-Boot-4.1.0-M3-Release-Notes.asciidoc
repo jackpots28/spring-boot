@@ -97,6 +97,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * A new `FailureAnalyzedException` has been added and can be used when you want to throw an exception that include its own failure analysis.
 * OAuth2 resource servers can now be configured in non-webapps.
 * Empty objects in YAML files are now rained in the resulting `PropertySource`.
+* The property `management.tracing.exemplars.filter` can be used to exercise more fine-grained support for selecting metric exemplars.
 
 == Deprecations in Spring Boot 4.1.0-M3
 
