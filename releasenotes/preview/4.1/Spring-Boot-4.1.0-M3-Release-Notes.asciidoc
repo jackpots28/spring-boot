@@ -47,7 +47,7 @@ Properties have been added to configure OpenTelemetry's `BatchLogRecordProcessor
 
 A new property `management.opentelemetry.tracing.sampler` has been added for configuring OpenTelemetry's sampler.
 
-There's also auto-configuration for `SpanLimits` and `LogLimits`, with properties under `management.opentelemetry.tracing.limits.*` and `management.opentelemetry.logging.limits.*` to configure them.
+There's also auto-configuration for `SpanLimits` and `LogLimits`, with properties under `management.opentelemetry.tracing.limits.**` and `management.opentelemetry.logging.limits.**` to configure them.
 
 Support for https://opentelemetry.io/docs/specs/otel/metrics/data-model/#exemplars[OTLP exemplars] has been added to Micrometer's `OtlpRegistry`.
 This will automatically be configured if you're using metrics over OTLP and Micrometer Tracing.
