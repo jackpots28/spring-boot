@@ -201,6 +201,33 @@ spring:
 
 
 
+=== Bean Conditions and Generic Return Types
+
+Bean conditions now consider generics when matching against the return type of a `@Bean` method. For example, consider the following:
+
+[source,java]
+----
+@Bean
+@ConditionalOnMissingBean
+public Converter<String, Integer> converter() {
+     // ...
+}
+----
+
+The condition will match if there are no `Converter<String, Integer>` beans in the context.
+To match against any `Converter` bean, irrespective of its generics, specify the type in the condition annotation:
+
+[source,java]
+----
+@Bean
+@ConditionalOnMissingBean(Converter.class)
+public Converter<String, Integer> converter() {
+     // ...
+}
+----
+
+
+
 === Deprecations from Spring Boot 3.3
 
 Classes, methods, and properties that were deprecated in Spring Boot 3.3 and marked for removal in 3.5 have been removed in this release. Please ensure that you aren’t calling deprecated methods or otherwise using deprecated functionality before upgrading.
