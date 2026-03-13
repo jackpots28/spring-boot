@@ -52,7 +52,9 @@ There's also auto-configuration for `SpanLimits` and `LogLimits`, with propertie
 Support for https://opentelemetry.io/docs/specs/otel/metrics/data-model/#exemplars[OTLP exemplars] has been added to Micrometer's `OtlpRegistry`.
 This will automatically be configured if you're using metrics over OTLP and Micrometer Tracing.
 
-SSL bundle support has been added to OTLP logging exporters.
+SSL bundle support has been added to OTLP logging and trace exporters.
+
+
 
 === BuildInfo Gradle Task
 By default, the `BuildInfo` Gradle task now produces a file named `META-INF/build-info.properties` in its configured destination directory.
