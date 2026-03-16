@@ -77,6 +77,15 @@ When using an auto-configured HTTP client, cookie handling can be configured usi
 
 
 
+=== OAuth2 Resource Server
+Auto-configuration is now provided for extracting authorities from a JWT using one or more SpEL expressions.
+To enable the support, set the `spring.security.oauth2.resourceserver.jwt.authorities-claim-expressions` property.
+It is supported in both Servlet and Reactive applications and is mutually exclusive with the existing
+`spring.security.oauth2.resourceserver.jwt.authorities-claim-name` and `spring.security.oauth2.resourceserver.jwt.authorities-claim-delimiter` properties.
+Set `spring.security.oauth2.resourceserver.jwt.authority-prefix` if the resulting authorities should have a prefix other than the `SCOPE_` default.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
