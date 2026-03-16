@@ -86,6 +86,14 @@ Set `spring.security.oauth2.resourceserver.jwt.authority-prefix` if the resultin
 
 
 
+=== MongoDB Support for Spring Batch
+Auto-configuration for Spring Batch using MongoDB is provided, alongside a new `spring-boot-batch-data-mongo` starter.
+
+The schema required to run Spring Batch jobs can be created automatically on startup by settings the `spring.batch.data.mongo.schema.initialize` property to `true`.
+By default, the default schema is applied but a custom newline-delimited JSON script can be provided.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
