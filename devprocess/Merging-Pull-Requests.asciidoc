@@ -1,6 +1,12 @@
+== Prerequisites
+
+To merge a PR as we'd like, it must be made from a development branch and not directly from `main`.
+If the contribution is from `main`, ask them to update it before proceeding.
+This may require them to close the PR and open a new one.
+
+
+
 == Fetching PRs
-To ensure consistent and clean history, pull requests should never be merged using GitHub's user interface.
-Instead you should always fetch a pull-request to your local machine to merge it.
 
 TIP: You can install https://github.com/philwebb/spring-userscripts/blob/master/github-manual-merge.user.js[this user-script] in your browser to add manual merge steps to the GitHub UI
 
@@ -9,6 +15,7 @@ There are few ways to fetch PRs
 
 
 === Adding Remote Repos
+
 If you have a regular contributor, you might want to add them as a remote repository so that you can easily fetch any branch that they create.
 
 Do do this, you can use the following command:
@@ -36,6 +43,7 @@ The example above creates a local branch named `pr/1234` that will track the `so
 
 
 === Fetching a Single PR
+
 Adding a new remote for each pull-request can be annoying, so alternatively you can directly fetch a remote branch:
 
 ----
@@ -57,7 +65,7 @@ Or with https://cli.github.com/[GitHub CLI]:
 $ gh pr checkout 1234 -b pr/1234
 ----
 
-### Fetching All PRs
+=== Fetching All PRs
 
 GitHub allows you to automatically fetch all pull-requests for a repository.
 To do this, you first have to edit the `.git/config` file for the repository.
@@ -92,6 +100,7 @@ $ git checkout pr/15144
 
 
 == Rebasing PRs
+
 Once you have fetched a PR locally, you'll need to rebase it.
 First, fetch from `<upstream>` to ensure that you have an up-to-date via of the origin repository, as shown in the following example:
 
@@ -123,7 +132,45 @@ For example, if the original commit's title is `Add support for some new feature
 
 
 
+== Updating the Contributor's Branch
+
+We try to process PRs such that GitHub recognises that the changes have been merged.
+This requires the contributor's branch to contain the exact commit(s) that will be merged.
+
+
+
+=== Updating the Base Branch
+
+The PR may have been made against the wrong base branch.
+If so, use the GitHub Web UI to change it.
+Click on the edit icon next to PR's title and then use the resulting drop down to change the base branch.
+This will almost certainly result in conflicts or the PR containing unwanted commits.
+These will be addressed by pushing commits to the contributor's branch in their fork.
+
+
+
+=== Pushing to the Contributor's Branch
+
+GitHub's documentation [describes](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/committing-changes-to-a-pull-request-branch-created-from-a-fork) one way to achieve this.
+Another is to use the `gh` CLI. `gh pr checkout` will [set things up](https://github.com/cli/cli/issues/3370#issuecomment-814773566) such that `gh push` will then push to the contributor's branch.
+
+
+
 == Merging PRs
+
+With the contributor's branch updated, the PR can now be merged.
+
+
+
+=== GitHub Web UI
+
+Perhaps the safest way to merge a PR is through the GitHub Web UI as this ensures that things are in the correct state for GitHub to recognise the merge.
+The PR should be merged using a merge commit.
+
+
+
+=== Command Line
+
 Check out the branch into which the changes will be merged, as shown in the following example:
 
 ----
