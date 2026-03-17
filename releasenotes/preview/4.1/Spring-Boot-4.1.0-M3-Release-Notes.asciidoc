@@ -134,6 +134,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * OAuth2 resource servers can now be configured in non-webapps.
 * Empty objects in YAML files are now rained in the resulting `PropertySource`.
 * The property `management.tracing.exemplars.filter` can be used to exercise more fine-grained support for selecting metric exemplars.
+* It's now possible to bind default properties when an empty property is defined (see {boot-docs}/reference/features/external-config.html#features.external-config.typesafe-configuration-properties.constructor-binding.default-values[the updated documentation] for details)
 
 == Deprecations in Spring Boot 4.1.0-M3
 
