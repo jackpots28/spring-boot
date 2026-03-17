@@ -100,12 +100,13 @@ Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.17.0-M3[Micrometer 1.17.0-M3]
 * https://github.com/micrometer-metrics/tracing/releases/tag/v1.7.0-M4[Micrometer Tracing 1.7.0-M4]
 * https://github.com/reactor/reactor/releases/tag/2025.0.4[Reactor Bom 2025.0.4]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v4.1.0-M2[Spring Kafka 4.1.0-M2]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
 * https://activemq.apache.org/components/artemis/download/release-notes-2.52.0[Artemis 2.52.0]
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 12.1.0]
-* https://github.com/infinispan/infinispan/releases/tag/16.1.0[Infinispan 16.1.0]
+* https://github.com/infinispan/infinispan/releases/tag/16.1.2[Infinispan 16.1.2]
 * https://github.com/redis/jedis/releases/tag/v7.4.0[Jedis 7.4.0]
 * https://github.com/redis/lettuce/releases/tag/7.5.0.RELEASE[Lettuce 7.5.0.RELEASE]
 * https://github.com/mockito/mockito/releases/tag/v5.22.0[Mockito 5.22.0]
