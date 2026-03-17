@@ -94,6 +94,13 @@ By default, the default schema is applied but a custom newline-delimited JSON sc
 
 
 
+=== SSL Support for RabbitMQ Streams
+Auto-configuration of SSL is now supported when using RabbitMQ Streams.
+To enable the support, set `spring.rabbitmq.stream.ssl.enabled` to `true` or use `spring.rabbitmq.stream.ssl.bundle` to configure the SSL bundle to use.
+SSL is also supported when using RabbitMQ Streams with Docker Compose or Testcontainers.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
