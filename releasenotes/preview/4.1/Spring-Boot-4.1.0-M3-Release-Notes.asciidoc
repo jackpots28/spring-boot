@@ -113,6 +113,15 @@ Auto-configured Jackson mappers (JSON, XML, and CBOR) are configured with a `Han
 
 
 
+=== AMQP 1.0 Support
+Support for AMQP 1.0 support has been added in the `spring-boot-amqp` module and related starters.
+This is a generic support using QPid Proton, suitable to connect to any AMQP 1.0-compliant broker.
+See the https://docs.spring.io/spring-amqp/reference/4.1/amqp10-client.html[Spring AMQP reference guide] for more details.
+
+Users wishing to keep the same RabbitMQ features should migrate to `spring-boot-starter-rabbitmq`.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
