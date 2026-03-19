@@ -15,6 +15,13 @@ For changes in earlier milestones, please refer to:
 
 
 
+=== RabbitMQ support
+Our RabbitMQ support has moved from `spring-boot-amqp` to `spring-boot-rabbitmq` in preparation for AMQP 1.0 support.
+Users of RabbitMQ should migrate their Spring Boot dependencies from `amqp` to `rabbitmq`.
+Configuration properties remain in the `spring.rabbitmq` namespace.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.1.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
