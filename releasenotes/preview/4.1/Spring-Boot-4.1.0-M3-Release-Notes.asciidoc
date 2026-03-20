@@ -15,19 +15,6 @@ For changes in earlier milestones, please refer to:
 
 
 
-=== Spring gRPC Support
-
-Spring Boot 4.1 now provides support for writing and testing gRPC server and client applications.
-You can write both stand-alone servers (backed by Netty) or use Servlet integration and expose gRPC over HTTP/2.
-
-Documentation for this feature will be delivered in our RC release next month.
-Adventurous early adopters can review the `spring-boot-grpc-server`,  `spring-boot-grpc-client` and `spring-boot-grpc-test` modules.
-There are also a few https://github.com/spring-projects/spring-boot/tree/main/smoke-test[smoke tests] in our repository and https://github.com/spring-projects/spring-grpc/tree/main/samples[samples in the `spring-grpc` repository] that you can take a look at.
-
-Current Spring gRPC 1.0 users might want to look at commits https://github.com/spring-projects/spring-grpc/commit/76ff80a234ac096667dad655e5d8fd339d1f4e7e[`76ff80a2`] and https://github.com/spring-projects/spring-grpc/commit/5ab487f1ee43f792ac305d2331a8a5252229f387[`5ab487f1`] which show the updates that we needed to make to migrate to Spring Boot 4.1.
-
-
-
 === RabbitMQ Support
 
 Our RabbitMQ support has moved from `spring-boot-amqp` to `spring-boot-rabbitmq` in preparation for AMQP 1.0 support.
@@ -38,6 +25,19 @@ Configuration properties remain in the `spring.rabbitmq` namespace.
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.1.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== Spring gRPC Support
+
+Spring Boot 4.1 now provides support for writing and testing gRPC server and client applications.
+You can write both stand-alone servers (backed by Netty) or use Servlet integration and expose gRPC over HTTP/2.
+
+Documentation for this feature will be delivered in our RC release next month.
+Adventurous early adopters can review the `spring-boot-grpc-server`,  `spring-boot-grpc-client` and `spring-boot-grpc-test` modules.
+There are also a few https://github.com/spring-projects/spring-boot/tree/main/smoke-test[smoke tests] in our repository and https://github.com/spring-projects/spring-grpc/tree/main/samples[samples in the `spring-grpc` repository] that you can take a look at.
+
+Current Spring gRPC 1.0 users might want to look at commits https://github.com/spring-projects/spring-grpc/commit/76ff80a234ac096667dad655e5d8fd339d1f4e7e[`76ff80a2`] and https://github.com/spring-projects/spring-grpc/commit/5ab487f1ee43f792ac305d2331a8a5252229f387[`5ab487f1`] which show the updates that we needed to make to migrate to Spring Boot 4.1.
 
 
 
