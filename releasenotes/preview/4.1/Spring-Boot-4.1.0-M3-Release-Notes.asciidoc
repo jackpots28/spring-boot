@@ -15,7 +15,19 @@ For changes in earlier milestones, please refer to:
 
 
 
-=== RabbitMQ support
+=== Spring gRPC Support
+
+Spring Boot 4.1 now provides support for writing and testing gRPC server and client applications.
+You can write both stand-alone servers (backed by Netty) or use Servlet integration and expose gRPC over HTTP/2.
+
+Documentation for this feature will be delivered in our RC release next month.
+Adventurous early adopters can review the `spring-boot-grpc-server`,  `spring-boot-grpc-client` and `spring-boot-grpc-test` modules.
+There are also a few https://github.com/spring-projects/spring-boot/tree/main/smoke-test[smoke tests] in our repository and https://github.com/spring-projects/spring-grpc/tree/main/samples[samples in the `spring-grpc` repository] that you can take a look at.
+
+
+
+=== RabbitMQ Support
+
 Our RabbitMQ support has moved from `spring-boot-amqp` to `spring-boot-rabbitmq` in preparation for AMQP 1.0 support.
 Users of RabbitMQ should migrate their Spring Boot dependencies from `amqp` to `rabbitmq`.
 Configuration properties remain in the `spring.rabbitmq` namespace.
