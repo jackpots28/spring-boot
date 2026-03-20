@@ -57,7 +57,7 @@ The log message is output at the level specified by `spring.docker.compose.start
 It defaults to `info`.
 
 
-=== OpenTelemetry enhancements
+=== OpenTelemetry Enhancements
 
 The new property `management.opentelemetry.enabled` can be used to disable the OpenTelemetry SDK.
 It then uses no-op implementations for the `SdkTracerProvider`,
@@ -99,6 +99,7 @@ When using an auto-configured HTTP client, cookie handling can be configured usi
 
 
 === OAuth2 Resource Server
+
 Auto-configuration is now provided for extracting authorities from a JWT using one or more SpEL expressions.
 To enable the support, set the `spring.security.oauth2.resourceserver.jwt.authorities-claim-expressions` property.
 It is supported in both Servlet and Reactive applications and is mutually exclusive with the existing
@@ -108,6 +109,7 @@ Set `spring.security.oauth2.resourceserver.jwt.authority-prefix` if the resultin
 
 
 === MongoDB Support for Spring Batch
+
 Auto-configuration for Spring Batch using MongoDB is provided, alongside a new `spring-boot-batch-data-mongo` starter.
 
 The schema required to run Spring Batch jobs can be created automatically on startup by settings the `spring.batch.data.mongo.schema.initialize` property to `true`.
@@ -116,6 +118,7 @@ By default, the default schema is applied but a custom newline-delimited JSON sc
 
 
 === SSL Support for RabbitMQ Streams
+
 Auto-configuration of SSL is now supported when using RabbitMQ Streams.
 To enable the support, set `spring.rabbitmq.stream.ssl.enabled` to `true` or use `spring.rabbitmq.stream.ssl.bundle` to configure the SSL bundle to use.
 SSL is also supported when using RabbitMQ Streams with Docker Compose or Testcontainers.
@@ -123,11 +126,13 @@ SSL is also supported when using RabbitMQ Streams with Docker Compose or Testcon
 
 
 === Jackson
+
 Auto-configured Jackson mappers (JSON, XML, and CBOR) are configured with a `HandlerInstantiator` that creates handler instances from beans defined in the application context.
 
 
 
 === AMQP 1.0 Support
+
 Support for AMQP 1.0 support has been added in the `spring-boot-amqp` module and related starters.
 This is a generic support using QPid Proton, suitable to connect to any AMQP 1.0-compliant broker.
 See the https://docs.spring.io/spring-amqp/reference/4.1/amqp10-client.html[Spring AMQP reference guide] for more details.
@@ -137,6 +142,7 @@ Users wishing to keep the same RabbitMQ features should migrate to `spring-boot-
 
 
 === Dependency Upgrades
+
 Spring Boot 4.1.0-M3 moves to new versions of several Spring projects:
 
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.17.0-M3[Micrometer 1.17.0-M3]
@@ -169,6 +175,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 
 === Miscellaneous
+
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * A new `FailureAnalyzedException` has been added and can be used when you want to throw an exception that include its own failure analysis.
