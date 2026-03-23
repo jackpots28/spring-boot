@@ -118,6 +118,9 @@ Log4j2 support has been updated with new extensions that provide the following f
 
 For details, please see the {docs}/features.html#features.logging.log4j2-extensions[updated documentation].
 
+These enhancements will typically replace the need for Log4j2's `log4j-spring-boot` module.
+Any dependencies on that module should be removed when upgrading.
+
 
 
 ==== Improved @ConstructorBinding Detection
