@@ -21,6 +21,8 @@ Our RabbitMQ support has moved from `spring-boot-amqp` to `spring-boot-rabbitmq`
 Users of RabbitMQ should migrate their Spring Boot dependencies from `amqp` to `rabbitmq`.
 Configuration properties remain in the `spring.rabbitmq` namespace.
 
+NOTE: The RabbitMQ updates caused some unexpected issues and were reverted in Spring Boot 4.1.0-M4.
+They are now scheduled for Spring Boot 4.2. 
 
 
 == New and Noteworthy
@@ -139,6 +141,8 @@ See the https://docs.spring.io/spring-amqp/reference/4.1/amqp10-client.html[Spri
 
 Users wishing to keep the same RabbitMQ features should migrate to `spring-boot-starter-rabbitmq`.
 
+NOTE: The RabbitMQ updates caused some unexpected issues and were reverted in Spring Boot 4.1.0-M4.
+They are now scheduled for Spring Boot 4.2. 
 
 
 === Dependency Upgrades
