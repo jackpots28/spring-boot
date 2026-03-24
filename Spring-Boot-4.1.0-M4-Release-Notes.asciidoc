@@ -14,6 +14,11 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 4.0
 
+This is an out-of-band release to revert Rabbit and AMQP changes made in M3.
+
+It also fixes https://github.com/spring-projects/spring-boot/issues/49724[a regression in `application.properties`/`application.yaml`] processing. 
+
+
 
 
 == New and Noteworthy
