@@ -19,8 +19,13 @@ If you are upgrading from M3, you may need to revert to the previous AMQP starte
 
 It also fixes https://github.com/spring-projects/spring-boot/issues/49724[a regression in `application.properties`/`application.yaml`] processing. 
 
+=== Spring Data JPA Bootstrap Modes
 
+The `spring.data.jpa.repositories.bootstrap-mode` property has been refined to better align typical application usage.
 
+* If you set the mode to `deferred`, you will now get an exception if a suitable `AsycTaskExecutor` bean cannot be found for use with the auto-configured `LocalContainerEntityManagerFactoryBean` bootstrap executor.
+
+* If you set the mode to `lazy`, then the auto-configured `LocalContainerEntityManagerFactoryBean` bootstrap executor is no longer set as it's generally not needed.
 
 == New and Noteworthy
 
