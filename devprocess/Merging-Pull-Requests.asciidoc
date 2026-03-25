@@ -152,7 +152,7 @@ These will be addressed by pushing commits to the contributor's branch in their 
 === Pushing to the Contributor's Branch
 
 GitHub's documentation https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/committing-changes-to-a-pull-request-branch-created-from-a-fork[describes] one way to achieve this.
-Another is to use the `gh` CLI. `gh pr checkout` will https://github.com/cli/cli/issues/3370#issuecomment-814773566[set things up] such that `gh push` will then push to the contributor's branch.
+Another is to use the `gh` CLI. `gh pr checkout` will https://github.com/cli/cli/issues/3370#issuecomment-814773566[set things up] such that `git push` will then push to the contributor's branch.
 
 
 
