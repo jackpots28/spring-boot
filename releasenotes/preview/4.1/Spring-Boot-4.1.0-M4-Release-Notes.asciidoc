@@ -6,7 +6,7 @@
 
 For changes in earlier milestones, please refer to:
 
-- link:Spring-Boot-4.1.0-M2-Release-Notes[v4.1.0-M3]
+- link:Spring-Boot-4.1.0-M3-Release-Notes[v4.1.0-M3]
 - link:Spring-Boot-4.1.0-M2-Release-Notes[v4.1.0-M2]
 - link:Spring-Boot-4.1.0-M1-Release-Notes[v4.1.0-M1]
 
@@ -17,7 +17,9 @@ For changes in earlier milestones, please refer to:
 This is an out-of-band release to revert Rabbit and AMQP changes made in M3.
 If you are upgrading from M3, you may need to revert to the previous AMQP starter POMs.
 
-It also fixes https://github.com/spring-projects/spring-boot/issues/49724[a regression in `application.properties`/`application.yaml`] processing. 
+It also fixes https://github.com/spring-projects/spring-boot/issues/49724[a regression in `application.properties`/`application.yaml`] processing.
+
+
 
 === Spring Data JPA Bootstrap Modes
 
@@ -27,14 +29,23 @@ The `spring.data.jpa.repositories.bootstrap-mode` property has been refined to b
 
 * If you set the mode to `lazy`, then the auto-configured `LocalContainerEntityManagerFactoryBean` bootstrap executor is no longer set as it's generally not needed.
 
-== New and Noteworthy
 
-TIP: Check link:Spring-Boot-4.1.0-M3-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+== New and Noteworthy
+TIP: Check link:Spring-Boot-4.1.0-M4-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
 
 
 === Dependency Upgrades
 
-_none_
+Spring Boot 4.1.0-M4 moves to new versions of several Spring projects:
+
+* ...
+
+Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
+
+* ...
+
 
 === Miscellaneous
 
@@ -42,8 +53,9 @@ Apart from the changes listed above, there have also been a few minor tweaks and
 
 * A new `spring.jpa.bootstrap` property has been added to allow you to configure async background bootstrapping of the `LocalContainerEntityManagerFactoryBean`.
 
-== Deprecations in Spring Boot 4.1.0-M3
 
-_none_
+
+== Deprecations in Spring Boot 4.1.0-M4
+
 
 
