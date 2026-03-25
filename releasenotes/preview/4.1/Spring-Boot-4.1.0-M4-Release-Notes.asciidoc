@@ -38,13 +38,13 @@ TIP: Check link:Spring-Boot-4.1.0-M4-Configuration-Changelog[the configuration c
 
 === Dependency Upgrades
 
-Spring Boot 4.1.0-M4 moves to new versions of several Spring projects:
+Numerous third-party dependencies have been updated, some of the more noteworthy of which are the following:
 
-* ...
-
-Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
-
-* ...
+* https://activemq.apache.org/components/artemis/download/release-notes-2.53.0[Artemis 2.53.0]
+* https://github.com/grpc/grpc-java/releases/tag/v1.80.0[Grpc Java 1.80.0]
+* https://github.com/jOOQ/jOOQ/releases/tag/version-3.21.0[jOOQ 3.21.0]
+* https://github.com/ascopes/protobuf-maven-plugin/tag/v5.1.0[Protobuf Maven Plugin 5.1.0]
+* https://github.com/googleapis/sdk-platform-java/releases/tag/v-2.67.0[Protobuf Common Protos 2.67.0]
 
 
 === Miscellaneous
@@ -56,6 +56,8 @@ Apart from the changes listed above, there have also been a few minor tweaks and
 
 
 == Deprecations in Spring Boot 4.1.0-M4
+
+* None.
 
 
 
