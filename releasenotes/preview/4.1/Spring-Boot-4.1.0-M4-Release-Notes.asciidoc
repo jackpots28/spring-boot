@@ -52,7 +52,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been a few minor tweaks and improvements including:
 
 * A new `spring.jpa.bootstrap` property has been added to allow you to configure async background bootstrapping of the `LocalContainerEntityManagerFactoryBean`.
-
+* Custom gRPC server-side conventions are associated with the auto-configured `ObservationGrpcServerInterceptor`.
 
 
 == Deprecations in Spring Boot 4.1.0-M4
