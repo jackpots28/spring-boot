@@ -1,1 +1,57 @@
 Configuration property changes between `4.1.0-M3` and `4.1.0-M4`
+
+
+
+== Default Changed in 4.1.0-M4
+
+_None_.
+
+
+
+== Deprecated in 4.1.0-M4
+
+_None_.
+
+
+
+== Added in 4.1.0-M4
+
+|======================
+| Key | Default value | Description
+
+| `spring.jpa.bootstrap`
+| `default`
+| Bootstrap method to use.
+|======================
+
+
+
+== Removed in 4.1.0-M4
+
+|======================
+| Key | Replacement | Reason
+
+| `spring.amqp.client.completion-timeout`
+|
+|
+
+| `spring.amqp.client.default-to-address`
+|
+|
+
+| `spring.amqp.host`
+|
+|
+
+| `spring.amqp.password`
+|
+|
+
+| `spring.amqp.port`
+|
+|
+
+| `spring.amqp.username`
+|
+|
+|======================
