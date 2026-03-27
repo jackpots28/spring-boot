@@ -962,7 +962,7 @@ NOTE: The deprecated form of the `EnvironmentPostProcessor` is still available i
 ==== Property Mapper API Changes
 
 The `PropertyMapper` class no longer calls adapter or predicate methods by default when the source value is `null`.
-This has removed the need for the `alwaysApplyingNotNull()` method which has been removed.
+This has removed the need for the `alwaysApplyingWhenNonNull()` method which has been removed.
 
 If you need to perform a mapping even for `null` values you can use the new `always()` method.
 
