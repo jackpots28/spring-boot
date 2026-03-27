@@ -57,6 +57,35 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 Once you have reviewed the state of your project and its dependencies, upgrade to the latest maintenance release of Spring Boot 4.0.
 
 
+
+=== Configuration Properties Migration
+
+Configuration properties were renamed/removed and developers need to update their `application.properties`/`application.yml` accordingly.
+To help you with that, Spring Boot provides a `spring-boot-properties-migrator` module.
+Once added as a dependency to your project, this will not only analyze your application's environment and print diagnostics at startup, but also temporarily migrate properties at runtime for you.
+
+You can add the migrator by adding the following to your Maven `pom.xml`:
+
+[source,xml]
+----
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-properties-migrator</artifactId>
+	<scope>runtime</scope>
+</dependency>
+----
+
+Or if you use Gradle:
+
+[source]
+----
+runtimeOnly("org.springframework.boot:spring-boot-properties-migrator")
+----
+
+NOTE: Once you're done with the migration, please make sure to remove this module from your project's dependencies.
+
+
+
 === Features Removed From This Release
 
 The features have been removed from this release and are no longer available
