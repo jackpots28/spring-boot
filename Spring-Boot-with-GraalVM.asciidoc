@@ -54,6 +54,9 @@ If you require an in-memory database, please use H2 instead.
 
 
 === Flyway
+
+==== Java Migrations
+
 Automatic detection of Java migrations are not supported in native image, see https://github.com/spring-projects/spring-boot/issues/33458[#33458]. You can work around this limitation in Flyway by using a `FlywayConfigurationCustomizer` to register your Java migrations:
 
 [source,java]
@@ -69,6 +72,16 @@ class JavaMigrationsFlywayCustomizer implements FlywayConfigurationCustomizer {
 }
 ----
 
+==== Log warnings
+
+Flyway will log messages such as this on startup:
+
+```
+WARN org.flywaydb.core.FlywayExecutor: Unable to scan location: /db/migration (unsupported protocol: resource)
+```
+
+As Flyway https://github.com/flyway/flyway/issues/2927[lacks proper native-image] support, we had to workaround this issue, and those log messages are an artifact of that.
+They can be safely ignored.
 
 
 === Hibernate
