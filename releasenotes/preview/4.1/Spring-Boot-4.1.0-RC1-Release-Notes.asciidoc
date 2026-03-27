@@ -38,7 +38,7 @@ Numerous third-party dependencies have been updated, some of the more noteworthy
 
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* ...
+* Application-wide HTML escaping configuration for webflux can be configured using `spring.webflux.default-html-escape`.
 
 
 == Deprecations in Spring Boot 4.1.0-RC1
