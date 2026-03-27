@@ -21,6 +21,14 @@ For changes in earlier milestones, please refer to:
 TIP: Check link:Spring-Boot-4.1.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Load Layers Configuration from the Classpath with Maven
+
+It is now possible to load the layers configuration that the Maven plugin should use to repackage the application.
+Custom layers should be placed in `META-INF/spring/layers/<name>.xml` and added as a plugin's dependency.
+
+Review the {boot-docs}/maven-plugin/packaging.html#packaging.layers.configuration[documentation] for more details.
+
+
 
 === Dependency Upgrades
 
