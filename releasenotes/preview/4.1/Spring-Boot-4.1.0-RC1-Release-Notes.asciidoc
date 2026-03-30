@@ -29,6 +29,13 @@ Custom layers should be placed in `META-INF/spring/layers/<name>.xml` and added 
 Review the {boot-docs}/maven-plugin/packaging.html#packaging.layers.configuration[documentation] for more details.
 
 
+=== OpenTelemetry Support
+
+Support has been added to read most of the OpenTelemetry environment variables (for example https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/[those], https://opentelemetry.io/docs/specs/otel/protocol/exporter/[those], and https://opentelemetry.io/docs/specs/otel/metrics/sdk_exporters/otlp/[those]).
+
+A complete list of all supported variables and their corresponding Spring Boot configuration property can be found in the documentation.
+
+
 
 === Dependency Upgrades
 
