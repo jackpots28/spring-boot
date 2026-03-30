@@ -33,7 +33,7 @@ Review the {boot-docs}/maven-plugin/packaging.html#packaging.layers.configuratio
 
 Support has been added to read most of the OpenTelemetry environment variables (for example https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/[those], https://opentelemetry.io/docs/specs/otel/protocol/exporter/[those], and https://opentelemetry.io/docs/specs/otel/metrics/sdk_exporters/otlp/[those]).
 
-A complete list of all supported variables and their corresponding Spring Boot configuration property can be found in the documentation.
+A complete list of all supported variables and their corresponding Spring Boot configuration property can be found in the https://docs.spring.io/spring-boot/4.1-SNAPSHOT/reference/actuator/observability.html#actuator.observability.opentelemetry.environment-variables[documentation].
 
 
 
