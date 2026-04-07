@@ -1389,11 +1389,11 @@ A runtime dependency on `org.springframework.boot:spring-boot-restclient` is als
 The `@PropertyMapping` annotation has been relocated from the `org.springframework.boot.test.autoconfigure.properties` package to `org.springframework.boot.test.context`.
 In addition, the `skip` attribute now takes `org.springframework.boot.test.context.PropertyMapping.Skip` rather than `org.springframework.boot.test.autoconfigure.properties.Skip`.
 
-==== `@MockBean` and `@SpyBean` deprecations
+==== `@MockBean` and `@SpyBean` Removal
 
-Spring Boot's `@MockBean` and `@SpyBean` support has been deprecated in this release, in favor of `@MockitoBean` and `@MockitoSpyBean` support. You can temporarily work around this deprecation by adding `@SuppressWarnings("removal")` in your tests, or https://github.com/spring-projects/spring-framework/issues/33934#issuecomment-2514372031[using a custom annotation] if there are many occurrences in your codebase.
+Spring Boot's `@MockBean` and `@SpyBean` support has been removed in this release, in favor of `@MockitoBean` and `@MockitoSpyBean` support.
 
-While working around the deprecation can be useful, it is only a temporary situation as `@MockBean` and `@SpyBean` support will be removed in the future. If your tests are using `@MockBean` and `@SpyBean` as fields in test classes, you can consider a direct replacement:
+If your tests are using `@MockBean` and `@SpyBean` as fields in test classes, you can consider a direct replacement:
 
 [source,java]
 ----
@@ -1412,7 +1412,9 @@ class ApplicationTests {
 
 Behavior is explained in more details in the https://docs.spring.io/spring-framework/reference/testing/annotations/integration-spring/annotation-mockitobean.html#page-title[Spring Framework reference docs section named `@MockitoBean` and `@MockitoSpyBean`].
 
-There is a key difference between `@MockBean`/`@SpyBean` and `@MockitoBean`/`@MockitoSpyBean`. The new annotations are allowed to be used as fields in test classes, but not in `@Configuration` classes. Using those in `@Configuration` is a way to declare a set of mocked beans without repeating those fields in different test classes:
+There is a key difference between `@MockBean`/`@SpyBean` and `@MockitoBean`/`@MockitoSpyBean`.
+The new annotations are allowed to be used as fields in test classes, but not in `@Configuration` classes.
+Using those in `@Configuration` is a way to declare a set of mocked beans without repeating those fields in different test classes:
 
 
 [source,java]
