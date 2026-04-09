@@ -84,6 +84,27 @@ As Flyway https://github.com/flyway/flyway/issues/2927[lacks proper native-image
 They can be safely ignored.
 
 
+
+==== HTTPS URLs
+Since 12.3 (the default in Spring Boot 4.1), Flyway creates (but does not access) a number of `https://` URLs during startup. This causes a failure:
+
+----
+    ... 
+Caused by: java.net.MalformedURLException: Accessing a URL protocol that was not enabled. The URL protocol https is supported but not enabled by default. It must be enabled by adding the --enable-url-protocols=https option to the native-image command.
+    at org.graalvm.nativeimage.builder/com.oracle.svm.core.jdk.JavaNetSubstitutions.unsupported(JavaNetSubstitutions.java:247)
+    at org.graalvm.nativeimage.builder/com.oracle.svm.core.jdk.JavaNetSubstitutions.getURLStreamHandler(JavaNetSubstitutions.java:221)
+    at java.base@25/java.net.URL.getURLStreamHandler(URL.java:80)
+    at java.base@25/java.net.URL.<init>(URL.java:741)
+    at java.base@25/java.net.URL.of(URL.java:871)
+    at java.base@25/java.net.URI.toURL(URI.java:1176)
+    at org.flywaydb.core.internal.util.FlywayDbWebsiteLinks.getRedirectLinkFromSlug(FlywayDbWebsiteLinks.java:100)
+    ... 35 more
+----
+
+To avoid this, the native image must be built with `--enable-url-protocols=https`.
+
+
+
 === Hibernate
 Gradle projects written in Kotlin will fail with a `ClassCastException` when attempting to configure https://docs.jboss.org/hibernate/orm/6.1/userguide/html_single/Hibernate_User_Guide.html#tooling-gradle-enhancement[Hibernate's bytecode enhancement]. https://hibernate.atlassian.net/browse/HHH-15707[HHH-15707] is tracking the problem.
 
