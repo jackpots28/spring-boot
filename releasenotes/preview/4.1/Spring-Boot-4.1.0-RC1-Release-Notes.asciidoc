@@ -37,6 +37,13 @@ A complete list of all supported variables and their corresponding Spring Boot c
 
 
 
+=== Lazy JDBC connection Fetching Support
+
+Added a new `spring.datasource.connection-fetch` property (eager, lazy).
+When set to `lazy`, the auto-configured pooled DataSource is wrapped with {framework-api-docs}/jdbc/datasource/LazyConnectionDataSourceProxy.html[`LazyConnectionDataSourceProxy`] so a physical connection is taken from the pool only when a JDBC statement is actually needed.
+
+
+
 === Dependency Upgrades
 
 Spring Boot 4.1.0-RC1 moves to new versions of several Spring projects:
