@@ -59,11 +59,18 @@ The token should have `spring-projects` as the resource owner, grant access to `
 To upgrade to new releases, use the `bomrUpgrade` task.
 A milestone must be provided using the `--milestone` option, for example:
 
-For example:
+For example, on 3.5.x or earlier:
 
 [source,shell]
 ----
 $ ./gradlew --no-scan spring-boot-project:spring-boot-dependencies:bomrUpgrade --milestone=3.5.1
+----
+
+or for 4.0.x or later:
+
+[source,shell]
+----
+$ ./gradlew --no-scan paltform:spring-boot-dependencies:bomrUpgrade --milestone=4.0.6
 ----
 
 When working on a maintenance branch, you would typically merge forward using `--strategy=ours`:
