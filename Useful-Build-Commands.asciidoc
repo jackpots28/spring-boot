@@ -63,7 +63,7 @@ For example:
 
 [source,shell]
 ----
-$ ./gradlew --no-scan spring-boot-project:spring-boot-dependencies:bomrUpgrade --milestone=2.7.7
+$ ./gradlew --no-scan spring-boot-project:spring-boot-dependencies:bomrUpgrade --milestone=3.5.1
 ----
 
 When working on a maintenance branch, you would typically merge forward using `--strategy=ours`:
