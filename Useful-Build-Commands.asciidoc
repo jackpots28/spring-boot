@@ -70,7 +70,7 @@ or for 4.0.x or later:
 
 [source,shell]
 ----
-$ ./gradlew --no-scan paltform:spring-boot-dependencies:bomrUpgrade --milestone=4.0.6
+$ ./gradlew --no-scan platform:spring-boot-dependencies:bomrUpgrade --milestone=4.0.1
 ----
 
 When working on a maintenance branch, you would typically merge forward using `--strategy=ours`:
