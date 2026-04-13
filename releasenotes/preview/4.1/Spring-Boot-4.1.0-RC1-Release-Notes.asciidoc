@@ -44,6 +44,18 @@ When set to `lazy`, the auto-configured pooled DataSource is wrapped with {frame
 
 
 
+=== @RedisListener auto-configuration
+
+Add auto-configure for Spring Data Redis’s @RedisListener endpoints.
+
+If the application does not define a RedisMessageListenerContainer, a default container is registered so listener methods can be discovered and invoked without extra wiring.
+See `spring.data.redis.listener.*` for a list of options.
+Applications that need additional containers can use `RedisMessageListenerContainerConfigurer` to apply the same defaults as auto-configuration when building their own RedisMessageListenerContainer beans.
+
+The `spring-boot-starter-data-redis` starter now also declares a dependency on `spring-messaging`, which is required by this feature.
+
+
+
 === Dependency Upgrades
 
 Spring Boot 4.1.0-RC1 moves to new versions of several Spring projects:
