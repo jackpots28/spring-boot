@@ -54,6 +54,12 @@ Applications that need additional containers can use `RedisMessageListenerContai
 
 The `spring-boot-starter-data-redis` starter now also declares a dependency on `spring-messaging`, which is required by this feature.
 
+=== HTTP Client SSRF Mitigation with InetAddressFilter
+
+Both reactive and blocking HTTP clients can now be configured with an `InetAddressFilter` which can block outgoing requests to specific addresses.
+This feature is useful for hardening your applications against SSRF attacks.
+
+For more details on how to use the `InetAddressFilter` please see the {boot-docs}/reference/io/rest-client.html#io.rest-client.global-configuration.inetaddress-filtering[updated reference documentation].
 
 
 === Dependency Upgrades
