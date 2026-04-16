@@ -66,14 +66,19 @@ For more details on how to use the `InetAddressFilter` please see the {boot-docs
 
 Spring Boot 4.1.0-RC1 moves to new versions of several Spring projects:
 
-* ...
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.17.0-RC1[Micrometer 1.17.0-RC1]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.7.0-RC1[Micrometer Tracing 1.7.0-RC1]
+
 
 Numerous third-party dependencies have been updated, some of the more noteworthy of which are the following:
 
 * https://github.com/ehcache/ehcache3/releases/tag/v3.12.0[Ehcache3 3.12.0]
-* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 12.3.0]
+* https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 12.4.0]
 * https://github.com/git-commit-id/git-commit-id-maven-plugin/releases/tag/v9.2.0[Git Commit ID Maven Plugin 9.2.0]
 * https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.60.1[OpenTelemetry 1.60.1]
+* https://github.com/googleapis/sdk-platform-java/releases/tag/v-2.70.0[Protobuf Common Protos 2.70.0]
+* https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.30.0[Rabbit AMQP Client 5.30.0]
+* https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v1.6.0[Rabbit Stream Client 1.6.0]
 
 
 
