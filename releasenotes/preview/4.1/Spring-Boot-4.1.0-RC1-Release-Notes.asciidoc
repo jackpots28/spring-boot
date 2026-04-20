@@ -92,7 +92,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Application-wide HTML escaping configuration for webflux can be configured using `spring.webflux.default-html-escape`.
 * Console ANSI support is now enabled by default on Microsoft Windows 11 and later.
 * Add support for configuring `closeTimeout` and `allowNonTransactional` on `KafkaTemplate`.
-
+* Add Docker Compose support for `docker.elastic.co/elasticsearch/elasticsearch`.
 
 == Deprecations in Spring Boot 4.1.0-RC1
 
