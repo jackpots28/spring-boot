@@ -97,6 +97,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Console ANSI support is now enabled by default on Microsoft Windows 11 and later.
 * Add support for configuring `closeTimeout` and `allowNonTransactional` on `KafkaTemplate`.
 * Add Docker Compose support for `docker.elastic.co/elasticsearch/elasticsearch`.
+* Expiry times from certificates in the truststore are now also available as metrics.
+
 
 == Deprecations in Spring Boot 4.1.0-RC1
 
