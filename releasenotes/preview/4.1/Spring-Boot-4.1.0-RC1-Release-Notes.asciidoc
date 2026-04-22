@@ -62,6 +62,13 @@ This feature is useful for hardening your applications against SSRF attacks.
 For more details on how to use the `InetAddressFilter` please see the {boot-docs}/reference/io/rest-client.html#io.rest-client.global-configuration.inetaddress-filtering[updated reference documentation].
 
 
+=== gRPC Support
+
+The gRPC support added in the earlier milestone {boot-docs}/reference/io/grpc.html[now has reference documentation].
+In addition, support has been added for the `@GrpcAdvice` annotation.
+
+
+
 === Dependency Upgrades
 
 Spring Boot 4.1.0-RC1 moves to new versions of several Spring projects:
