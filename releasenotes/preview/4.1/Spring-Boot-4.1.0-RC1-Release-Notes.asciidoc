@@ -15,6 +15,12 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 4.0
 
+=== ReactorClientHttpRequestFactoryBuilder and ReactorClientHttpConnectorBuilder defaults.
+
+Defaults for `ReactorClientHttpRequestFactoryBuilder` and `ReactorClientHttpConnectorBuilder` have been updated to align with Spring Framework. Specifically, `proxyWithSystemProperties()` is not configured on the underling `HttpClient`.
+
+If you want different defaults, you can use the withHttpClientDefaults` method, or to remove defaults entirely you can use the `withoutHttpClientDefaults` method.
+
 
 
 == New and Noteworthy
