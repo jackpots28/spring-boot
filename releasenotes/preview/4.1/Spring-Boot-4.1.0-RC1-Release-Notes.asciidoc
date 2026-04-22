@@ -78,10 +78,13 @@ Spring Boot 4.1.0-RC1 moves to new versions of several Spring projects:
 * https://github.com/spring-projects/spring-amqp/releases/tag/v4.1.0-RC1[Spring AMQP 4.1.0-RC1]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2026.0.0-RC1[Spring Data Bom 2026.0.0-RC1]
 * https://github.com/spring-projects/spring-framework/releases/tag/v7.0.7[Spring Framework 7.0.7]
+* https://github.com/spring-projects/spring-graphql/releases/tag/v2.0.3[Spring GraphQL 2.0.3]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/3.1.0-RC1[Spring HATEOAS 3.1.0-RC1]
+* https://github.com/spring-projects/spring-integration/releases/tag/v7.1.0-RC1[Spring Integration 7.1.0-RC1]
 * https://github.com/spring-projects/spring-kafka/releases/tag/v4.1.0-RC1[Spring Kafka 4.1.0-RC1]
 * https://github.com/spring-projects/spring-ldap/releases/tag/4.1.0-RC1[Spring LDAP 4.1.0-RC1]
 * https://github.com/spring-projects/spring-security/releases/tag/7.1.0-RC1[Spring Security 7.1.0-RC1]
+* https://github.com/spring-projects/spring-session/releases/tag/4.1.0-RC1[Spring Session 4.1.0-RC1]
 
 Numerous third-party dependencies have been updated, some of the more noteworthy of which are the following:
 
