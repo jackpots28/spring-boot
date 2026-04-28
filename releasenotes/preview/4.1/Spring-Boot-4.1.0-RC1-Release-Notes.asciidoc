@@ -21,7 +21,7 @@ For changes in earlier milestones, please refer to:
 
 Defaults for `ReactorClientHttpRequestFactoryBuilder` and `ReactorClientHttpConnectorBuilder` have been updated to align with Spring Framework. Specifically, `proxyWithSystemProperties()` is not configured on the underling `HttpClient`.
 
-If you want different defaults, you can use the withHttpClientDefaults` method, or he `withoutHttpClientDefaults` method to remove defaults entirely.
+If you want different defaults, you can use the `withHttpClientDefaults` method, or the `withoutHttpClientDefaults` method to remove defaults entirely.
 
 
 
