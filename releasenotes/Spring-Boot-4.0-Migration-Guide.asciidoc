@@ -1204,6 +1204,25 @@ Instead, your application can declare one or more `ClientHttpMessageConvertersCu
 
 
 
+==== Forwarded Headers Strategy
+
+The `server.forward-headers-strategy` property no longer has an effect when deploying a war file to an external container.
+This aligns with its place in the `server.*` property namespace.
+If you were relying on `server.forward-headers-strategy=framework` in a war deployment, you must now define the bean yourself. For example:
+
+[,java]
+----
+@Bean
+FilterRegistrationBean<ForwardedHeaderFilter> forwardedHeaderFilter() {
+	ForwardedHeaderFilter filter = new ForwardedHeaderFilter();
+	FilterRegistrationBean<ForwardedHeaderFilter> registration = new FilterRegistrationBean<>(filter);
+	registration.setDispatcherTypes(DispatcherType.REQUEST, DispatcherType.ASYNC, DispatcherType.ERROR);
+	registration.setOrder(Ordered.HIGHEST_PRECEDENCE);
+	return registration;
+}
+----
+
+
 === Jersey
 Spring Boot 4.0 supports Jersey 4.0 which does not yet support Jackson 3.
 To process JSON with Jersey, use `spring-boot-jackson2` either in place of or alongside `spring-boot-jackson`.
